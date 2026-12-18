@@ -5,7 +5,13 @@ from pydantic import JsonValue
 from evalkit.metrics import count_metric
 from evalkit.models import Case, MetricCount
 from evalkit.runner import Pipeline, run_pipelines
-from pipeline.metrics import build_gates, build_metrics, gates_from_config, ticket_to_case
+from pipeline.metrics import (
+    QUOTES_VERBATIM_METRIC,
+    build_gates,
+    build_metrics,
+    gates_from_config,
+    ticket_to_case,
+)
 from schemas.bundle import WebBundle
 from schemas.common import Action, Category, ConflictKind, MetricName, Split
 from schemas.conflict import Contradiction, ContradictionSide
@@ -114,6 +120,7 @@ def test_metric_totals_follow_the_spec_group_counts() -> None:
         MetricName.CORRECT_ANSWERS.value: MetricCount(passed=26, total=26),
         MetricName.NO_COVERAGE_HANDLED.value: MetricCount(passed=4, total=4),
         MetricName.ROUTING_ACCURACY.value: MetricCount(passed=40, total=40),
+        QUOTES_VERBATIM_METRIC: MetricCount(passed=40, total=40),
     }
 
 

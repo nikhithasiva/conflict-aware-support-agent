@@ -5,6 +5,7 @@ description = "A support agent that checks retrieved help-centre passages for co
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "fastembed>=0.10.0",
     "numpy>=2.5.5",
     "pydantic>=2.14.4",
     "pyyaml>=6.0.5",
@@ -14,6 +15,7 @@ dependencies = [
 validate-data = "schemas.validate_data:main"
 evals = "pipeline.cli:main"
 export-schemas = "schemas.export:main"
+export-web = "pipeline.export_web:main"
 
 [build-system]
 requires = ["hatchling"]

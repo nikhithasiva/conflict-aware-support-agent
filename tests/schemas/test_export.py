@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+from schemas.bundle import WebBundle
 from schemas.export import BUNDLE_SCHEMA_FILENAME, build_bundle_schema, export_schemas
 
 
@@ -21,7 +22,7 @@ def test_committed_schema_is_up_to_date(repository_root: Path) -> None:
     assert committed == build_bundle_schema()
 
 
-def test_page_bundle_is_the_bundle_fixture(repository_root: Path) -> None:
-    fixture = repository_root / "tests" / "fixtures" / "bundle.json"
+def test_page_bundle_is_a_valid_bundle(repository_root: Path) -> None:
+    """The page bundle is the `export-web` target, so it may be the fixture or a real export."""
     page_copy = repository_root / "web" / "public" / "data" / "bundle.json"
-    assert page_copy.read_text() == fixture.read_text()
+    WebBundle.model_validate_json(page_copy.read_text())

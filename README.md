@@ -14,6 +14,8 @@ A support agent for the fictional invoicing product Tallybrook. It checks whethe
 | `uv run evals --split test --repeats 3` | Produce the reported results. |
 | `uv run evals --replay --gate` | Re-score from the cache and fail below the thresholds. Used in CI. |
 | `uv run evals failures` | Print each failed case with its trace. |
+| `uv run evals retrieval --split dev` | Dev only: report whether the expected articles are in the top 6 for each ticket. |
+| `uv run export-web` | Build `web/public/data/bundle.json` from the finished test-split run in `runs/`. |
 | `uv run pytest` | Run the unit tests. |
 | `uv run export-schemas` | Write the JSON Schema the page's types are generated from (`web/schemas/`). |
 | `pnpm --dir web gen:types` | Generate TypeScript types from `web/schemas/` into `web/src/types/`. |

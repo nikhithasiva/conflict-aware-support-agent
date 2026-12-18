@@ -23,6 +23,8 @@ def test_help_exits_zero() -> None:
     assert exit_info.value.code == 0
 
 
-def test_stubs_exit_two(capsys: pytest.CaptureFixture[str]) -> None:
+def test_empty_registry_exits_two_with_a_clear_message(
+    capsys: pytest.CaptureFixture[str],
+) -> None:
     assert main(["--split", "dev"]) == 2
-    assert "not implemented" in capsys.readouterr().err
+    assert "no pipelines registered yet" in capsys.readouterr().err

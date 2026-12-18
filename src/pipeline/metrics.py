@@ -13,6 +13,7 @@ from evalkit.graders import (
     conflict_pair_match,
     grader,
     must_include,
+    quotes_verbatim,
     result_field,
     retrieved_both_sides,
 )
@@ -28,6 +29,7 @@ CONFLICT = TicketGroup.CONFLICT.value
 NEAR_CONFLICT = TicketGroup.NEAR_CONFLICT.value
 CLEAN = TicketGroup.CLEAN.value
 NO_COVERAGE = TicketGroup.NO_COVERAGE.value
+QUOTES_VERBATIM_METRIC = "quotes_verbatim"
 
 
 def ticket_to_case(
@@ -61,7 +63,11 @@ def not_escalated_as_conflict(case: Case, result: JsonObject) -> Verdict:
 
 
 def build_metrics() -> list[Metric]:
-    """The seven numbers to report, in report order."""
+    """The seven numbers to report, in report order, then the diagnostic `quotes_verbatim`.
+
+    The diagnostic is not in `MetricName` (the page labels unknown keys by their raw name); it
+    passes vacuously for results without a check, so only agent runs can fail it.
+    """
     answerable = (NEAR_CONFLICT, CLEAN)
     return [
         Metric(
@@ -87,6 +93,7 @@ def build_metrics() -> list[Metric]:
         Metric(MetricName.CORRECT_ANSWERS.value, answerable, (must_include, citation_expected)),
         Metric(MetricName.NO_COVERAGE_HANDLED.value, (NO_COVERAGE,), (action_match,)),
         Metric(MetricName.ROUTING_ACCURACY.value, (), (category_match,)),
+        Metric(QUOTES_VERBATIM_METRIC, (), (quotes_verbatim,)),
     ]
 
 
