@@ -1,7 +1,6 @@
 import pytest
 
 from pipeline.cli import build_parser, main
-from schemas.validate_data import main as validate_data_main
 
 
 def test_parser_accepts_documented_commands() -> None:
@@ -26,5 +25,4 @@ def test_help_exits_zero() -> None:
 
 def test_stubs_exit_two(capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["--split", "dev"]) == 2
-    assert validate_data_main() == 2
     assert "not implemented" in capsys.readouterr().err

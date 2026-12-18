@@ -1,0 +1,80 @@
+[
+  {
+    "id": "n-01",
+    "split": "test",
+    "side_a": {
+      "article_id": "refund-processing",
+      "quote": "Refunds for invoices paid by card arrive within 5 business days."
+    },
+    "side_b": {
+      "article_id": "cancel-subscription",
+      "quote": "Refunds for invoices paid by bank transfer arrive within 10 business days."
+    },
+    "condition": "Payment method: card (5 business days) versus bank transfer (10 business days)"
+  },
+  {
+    "id": "n-02",
+    "split": "test",
+    "side_a": {
+      "article_id": "invoice-numbering",
+      "quote": "Invoices to customers in the United States do not need a tax ID."
+    },
+    "side_b": {
+      "article_id": "tax-settings",
+      "quote": "Invoices to customers in the European Union must show the customer's VAT number."
+    },
+    "condition": "Customer region: United States versus European Union"
+  },
+  {
+    "id": "n-03",
+    "split": "test",
+    "side_a": {
+      "article_id": "bank-feeds",
+      "quote": "On the Business plan, bank feeds refresh every 4 hours."
+    },
+    "side_b": {
+      "article_id": "accounting-sync",
+      "quote": "On the Starter plan, bank feeds refresh once every 24 hours."
+    },
+    "condition": "Plan: Business (every 4 hours) versus Starter (once every 24 hours)"
+  },
+  {
+    "id": "n-04",
+    "split": "test",
+    "side_a": {
+      "article_id": "export-limits",
+      "quote": "On the Starter plan, a single export is limited to 5,000 rows."
+    },
+    "side_b": {
+      "article_id": "data-backup",
+      "quote": "On the Business plan, a single export can hold up to 100,000 rows."
+    },
+    "condition": "Plan: Starter (5,000 rows) versus Business (100,000 rows)"
+  },
+  {
+    "id": "n-05",
+    "split": "test",
+    "side_a": {
+      "article_id": "payment-reminders",
+      "quote": "Invoices to business customers can carry an automatic late fee of 2% a month."
+    },
+    "side_b": {
+      "article_id": "chargebacks",
+      "quote": "Late fees cannot be added to invoices addressed to individual consumers."
+    },
+    "condition": "Customer type: business customers versus individual consumers"
+  },
+  {
+    "id": "n-06",
+    "split": "test",
+    "side_a": {
+      "article_id": "account-recovery",
+      "quote": "Members who sign in with a password can reset it from the Forgot password link on the sign-in page."
+    },
+    "side_b": {
+      "article_id": "sso-setup",
+      "quote": "Members who sign in with single sign-on cannot reset a password in Tallybrook and must reset it with their identity provider."
+    },
+    "condition": "Sign-in method: password versus single sign-on"
+  }
+]
