@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
+import { DemoApp } from "../components/DemoApp";
 import type { WebBundle } from "../types/WebBundle";
 
 async function loadBundle(): Promise<WebBundle> {
@@ -10,10 +11,5 @@ async function loadBundle(): Promise<WebBundle> {
 
 export default async function Page() {
   const bundle = await loadBundle();
-  return (
-    <main>
-      <h1>{bundle.product_name}</h1>
-      <p>{bundle.tickets.length} tickets</p>
-    </main>
-  );
+  return <DemoApp bundle={bundle} />;
 }

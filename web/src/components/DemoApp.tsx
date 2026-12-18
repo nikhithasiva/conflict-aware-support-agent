@@ -1,0 +1,93 @@
+"use client";
+
+import { useState } from "react";
+
+import type { WebBundle } from "../types/WebBundle";
+import { defaultTicketId, repeatNumbers } from "../lib/bundle";
+import type { GroupFilter } from "../lib/bundle";
+import { FixList } from "./FixList";
+import { Lanes } from "./Lanes";
+import { ResultsTab } from "./ResultsTab";
+import { TicketList } from "./TicketList";
+import { TraceDrawer } from "./TraceDrawer";
+
+type TabName = "tickets" | "results";
+
+export function DemoApp({ bundle }: { bundle: WebBundle }) {
+  const repeats = repeatNumbers(bundle.runs);
+  const [tab, setTab] = useState<TabName>("tickets");
+  const [filter, setFilter] = useState<GroupFilter>("all");
+  const [selectedId, setSelectedId] = useState(defaultTicketId(bundle.tickets));
+  const [repeat, setRepeat] = useState(repeats[0] ?? 1);
+  const [traceId, setTraceId] = useState<string | undefined>(undefined);
+
+  const selectedTicket = bundle.tickets.find((ticket) => ticket.id === selectedId);
+
+  function selectTicket(ticketId: string) {
+    setSelectedId(ticketId);
+    setFilter("all");
+    setTab("tickets");
+  }
+
+  return (
+    <div className="app">
+      <header className="app-header">
+        <div>
+          <h1>{bundle.product_name}</h1>
+          <p className="muted">
+            Recorded results: a plain retrieval bot against an agent that escalates when help
+            articles contradict each other.
+          </p>
+        </div>
+        <nav className="tabs" aria-label="Views">
+          <button type="button" aria-pressed={tab === "tickets"} onClick={() => setTab("tickets")}>
+            Tickets
+          </button>
+          <button type="button" aria-pressed={tab === "results"} onClick={() => setTab("results")}>
+            Results
+          </button>
+        </nav>
+        <label className="repeat-select">
+          Repeat{" "}
+          <select value={repeat} onChange={(event) => setRepeat(Number(event.target.value))}>
+            {repeats.map((number) => (
+              <option key={number} value={number}>
+                Run {number}
+              </option>
+            ))}
+          </select>
+        </label>
+      </header>
+      {tab === "tickets" ? (
+        <main className="columns">
+          <TicketList
+            tickets={bundle.tickets}
+            filter={filter}
+            selectedId={selectedId}
+            onFilterChange={setFilter}
+            onSelect={setSelectedId}
+          />
+          <Lanes
+            ticket={selectedTicket}
+            runs={bundle.runs}
+            repeat={repeat}
+            articles={bundle.articles}
+            onViewTrace={setTraceId}
+          />
+          <FixList entries={bundle.fix_list} articles={bundle.articles} onSelectTicket={selectTicket} />
+        </main>
+      ) : (
+        <main>
+          <ResultsTab bundle={bundle} />
+        </main>
+      )}
+      {traceId !== undefined && (
+        <TraceDrawer
+          traceId={traceId}
+          events={bundle.traces[traceId]}
+          onClose={() => setTraceId(undefined)}
+        />
+      )}
+    </div>
+  );
+}
