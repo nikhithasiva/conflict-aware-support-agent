@@ -1,0 +1,555 @@
+{
+  "commit": "0000000-fixture",
+  "split": "test",
+  "test_runs_so_far": 0,
+  "pipelines": {
+    "plain": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 21,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 1,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 38,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 16,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 22,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 2,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 39,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 16,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 21,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 1,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 38,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 15,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.0035,
+      "median_latency_ms": 2180.0
+    },
+    "agent": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 9,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 24,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 5,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 20,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 38,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 9,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 5,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 16,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              }
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 8,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 23,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 5,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 21,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 39,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 8,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 5,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 16,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              }
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 9,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 10,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 25,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 20,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 3,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 38,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 9,
+                "total": 10
+              }
+            },
+            "near_conflict": {
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "clean": {
+              "correct_answers": {
+                "passed": 15,
+                "total": 20
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 3,
+                "total": 4
+              }
+            },
+            "numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "policy": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "procedure": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              }
+            },
+            "stale": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 2
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.0089,
+      "median_latency_ms": 6240.0
+    }
+  },
+  "gates": [
+    {
+      "gate": "contradictions_caught",
+      "pipeline": "agent",
+      "direction": "min",
+      "threshold": 8,
+      "observed": 8,
+      "out_of": 10,
+      "passed": true
+    },
+    {
+      "gate": "false_escalations",
+      "pipeline": "agent",
+      "direction": "max",
+      "threshold": 3,
+      "observed": 3,
+      "out_of": 26,
+      "passed": true
+    }
+  ],
+  "failed_cases": [
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-031",
+      "grader": "action_match",
+      "reason": "expected action 'answer', got 'escalate_conflict'",
+      "trace_id": "agent-t-031-r2"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-017",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-t-017-r1"
+    }
+  ]
+}

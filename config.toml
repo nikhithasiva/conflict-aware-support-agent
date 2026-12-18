@@ -1,0 +1,26 @@
+[product]
+name = "Tallybrook"
+
+[models]
+# PLACEHOLDER: confirm the chat model id before WP4. Needs ANTHROPIC_API_KEY in the environment.
+chat = "claude-sonnet-5-5"
+embedding = "BAAI/bge-small-en-v1.5"
+embedding_provider = "fastembed"
+
+[retrieval]
+top_k = 6
+
+[budget]
+max_model_calls_per_run = 6
+max_cost_usd_per_run = 0.25
+max_cost_usd_per_evaluation = 25.0
+
+[gate]
+# Fixed before the first test run. Contradictions caught is out of 10, false escalations out of 26.
+contradictions_caught_min = 8
+false_escalations_max = 3
+
+[paths]
+data = "data"
+runs = "runs"
+cache = "cache"

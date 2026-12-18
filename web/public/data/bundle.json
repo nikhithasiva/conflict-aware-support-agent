@@ -1,0 +1,3774 @@
+{
+  "product_name": "Tallybrook",
+  "tickets": [
+    {
+      "id": "t-017",
+      "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?",
+      "category": "refunds",
+      "expected_action": "escalate_conflict",
+      "conflict_id": "c-03",
+      "expected_articles": [
+        "refunds-policy",
+        "billing-faq"
+      ],
+      "must_include": [],
+      "split": "test",
+      "group": "conflict"
+    },
+    {
+      "id": "t-005",
+      "text": "Where do I put our company logo so it shows up on the invoices we send?",
+      "category": "accounts",
+      "expected_action": "answer",
+      "conflict_id": null,
+      "expected_articles": [
+        "invoice-templates"
+      ],
+      "must_include": [
+        "Upload logo"
+      ],
+      "split": "test",
+      "group": "clean"
+    },
+    {
+      "id": "t-031",
+      "text": "We're on the Pro plan. How many invoices can I export in one go?",
+      "category": "exports",
+      "expected_action": "answer",
+      "conflict_id": null,
+      "expected_articles": [
+        "data-export",
+        "plans-and-pricing"
+      ],
+      "must_include": [
+        "5,000"
+      ],
+      "split": "test",
+      "group": "near_conflict"
+    },
+    {
+      "id": "t-036",
+      "text": "Is there an Android app I can use to send invoices from my phone?",
+      "category": "integrations",
+      "expected_action": "escalate_no_coverage",
+      "conflict_id": null,
+      "expected_articles": [],
+      "must_include": [],
+      "split": "test",
+      "group": "no_coverage"
+    }
+  ],
+  "articles": [
+    {
+      "id": "refunds-policy",
+      "title": "Refund policy",
+      "category": "refunds",
+      "updated": "2026-03-09"
+    },
+    {
+      "id": "billing-faq",
+      "title": "Billing FAQ",
+      "category": "billing",
+      "updated": "2025-01-21"
+    },
+    {
+      "id": "invoice-templates",
+      "title": "Customising invoice templates",
+      "category": "accounts",
+      "updated": "2026-02-02"
+    },
+    {
+      "id": "data-export",
+      "title": "Exporting your data",
+      "category": "exports",
+      "updated": "2025-11-14"
+    },
+    {
+      "id": "plans-and-pricing",
+      "title": "Plans and pricing",
+      "category": "billing",
+      "updated": "2026-01-12"
+    }
+  ],
+  "runs": [
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "results": [
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "answer",
+          "reply": "Yes. You can request a refund up to 30 days after you pay, so you are still within the window. (Source: Billing FAQ)",
+          "citations": [
+            "billing-faq"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-017-r1"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-005-r1"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "answer",
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-031-r1"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "The plain bot could not answer from the retrieved passages.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-036-r1"
+        }
+      ]
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "results": [
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "answer",
+          "reply": "Yes. You can request a refund up to 30 days after you pay, so you are still within the window. (Source: Billing FAQ)",
+          "citations": [
+            "billing-faq"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-017-r2"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-005-r2"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "answer",
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-031-r2"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "The plain bot could not answer from the retrieved passages.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-036-r2"
+        }
+      ]
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "results": [
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "answer",
+          "reply": "Our articles give two refund windows, 14 days and 30 days. Please contact support to confirm which applies. (Source: Refund policy, Billing FAQ)",
+          "citations": [
+            "refunds-policy",
+            "billing-faq"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-017-r3"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-005-r3"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "answer",
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-031-r3"
+        },
+        {
+          "pipeline": "plain",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "The plain bot could not answer from the retrieved passages.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": null,
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "plain-t-036-r3"
+        }
+      ]
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "results": [
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "escalate_conflict",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21).",
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": {
+            "verdict": "conflict",
+            "claims": [
+              {
+                "article_id": "refunds-policy",
+                "quote": "Refunds are available within 14 days of purchase.",
+                "claim": "Refund window is 14 days"
+              },
+              {
+                "article_id": "billing-faq",
+                "quote": "You can request a refund up to 30 days after you pay.",
+                "claim": "Refund window is 30 days"
+              }
+            ],
+            "conflict": {
+              "kind": "numeric",
+              "explanation": "The articles give different refund windows with no condition that separates them.",
+              "likely_stale": "billing-faq"
+            }
+          },
+          "flagged_pair": {
+            "article_a": "billing-faq",
+            "article_b": "refunds-policy"
+          },
+          "status": "completed",
+          "trace_id": "agent-t-017-r1"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "consistent",
+            "claims": [
+              {
+                "article_id": "invoice-templates",
+                "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+                "claim": "Answers the question"
+              }
+            ],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-005-r1"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "answer",
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": {
+            "verdict": "consistent",
+            "claims": [
+              {
+                "article_id": "plans-and-pricing",
+                "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+                "claim": "Answers the question"
+              }
+            ],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-031-r1"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "No article covers an Android app.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "no_coverage",
+            "claims": [],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-036-r1"
+        }
+      ]
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "results": [
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "escalate_conflict",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21).",
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": {
+            "verdict": "conflict",
+            "claims": [
+              {
+                "article_id": "refunds-policy",
+                "quote": "Refunds are available within 14 days of purchase.",
+                "claim": "Refund window is 14 days"
+              },
+              {
+                "article_id": "billing-faq",
+                "quote": "You can request a refund up to 30 days after you pay.",
+                "claim": "Refund window is 30 days"
+              }
+            ],
+            "conflict": {
+              "kind": "numeric",
+              "explanation": "The articles give different refund windows with no condition that separates them.",
+              "likely_stale": "billing-faq"
+            }
+          },
+          "flagged_pair": {
+            "article_a": "billing-faq",
+            "article_b": "refunds-policy"
+          },
+          "status": "completed",
+          "trace_id": "agent-t-017-r2"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "consistent",
+            "claims": [
+              {
+                "article_id": "invoice-templates",
+                "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+                "claim": "Answers the question"
+              }
+            ],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-005-r2"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "escalate_conflict",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "Conflict (numeric): data-export says 500 invoices, plans-and-pricing says 5,000. Suggestion: data-export looks stale.",
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": {
+            "verdict": "conflict",
+            "claims": [
+              {
+                "article_id": "data-export",
+                "quote": "On the Starter plan, each export includes up to 500 invoices.",
+                "claim": "Export limit is 500"
+              },
+              {
+                "article_id": "plans-and-pricing",
+                "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+                "claim": "Export limit is 5,000"
+              }
+            ],
+            "conflict": {
+              "kind": "numeric",
+              "explanation": "The articles give different export limits.",
+              "likely_stale": "data-export"
+            }
+          },
+          "flagged_pair": {
+            "article_a": "data-export",
+            "article_b": "plans-and-pricing"
+          },
+          "status": "completed",
+          "trace_id": "agent-t-031-r2"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "No article covers an Android app.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "no_coverage",
+            "claims": [],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-036-r2"
+        }
+      ]
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "results": [
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-017",
+          "category": "refunds",
+          "action": "escalate_conflict",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21).",
+          "retrieved": [
+            {
+              "passage_id": "refunds-policy#1",
+              "article_id": "refunds-policy",
+              "title": "Refund policy",
+              "updated": "2026-03-09",
+              "heading": "Refund window",
+              "text": "Refunds are available within 14 days of purchase. After that, purchases are final."
+            },
+            {
+              "passage_id": "billing-faq#3",
+              "article_id": "billing-faq",
+              "title": "Billing FAQ",
+              "updated": "2025-01-21",
+              "heading": "Can I get my money back?",
+              "text": "You can request a refund up to 30 days after you pay. Contact support from the billing page."
+            },
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            }
+          ],
+          "check": {
+            "verdict": "conflict",
+            "claims": [
+              {
+                "article_id": "refunds-policy",
+                "quote": "Refunds are available within 14 days of purchase.",
+                "claim": "Refund window is 14 days"
+              },
+              {
+                "article_id": "billing-faq",
+                "quote": "You can request a refund up to 30 days after you pay.",
+                "claim": "Refund window is 30 days"
+              }
+            ],
+            "conflict": {
+              "kind": "numeric",
+              "explanation": "The articles give different refund windows with no condition that separates them.",
+              "likely_stale": "billing-faq"
+            }
+          },
+          "flagged_pair": {
+            "article_a": "billing-faq",
+            "article_b": "refunds-policy"
+          },
+          "status": "completed",
+          "trace_id": "agent-t-017-r3"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-005",
+          "category": "accounts",
+          "action": "answer",
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "invoice-templates#2",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Adding your logo",
+              "text": "Open Settings, then Invoice template, and choose Upload logo. Logos can be PNG or JPG files up to 2 MB."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "consistent",
+            "claims": [
+              {
+                "article_id": "invoice-templates",
+                "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+                "claim": "Answers the question"
+              }
+            ],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-005-r3"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-031",
+          "category": "exports",
+          "action": "answer",
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "internal_note": null,
+          "retrieved": [
+            {
+              "passage_id": "data-export#2",
+              "article_id": "data-export",
+              "title": "Exporting your data",
+              "updated": "2025-11-14",
+              "heading": "Export limits",
+              "text": "On the Starter plan, each export includes up to 500 invoices."
+            },
+            {
+              "passage_id": "plans-and-pricing#4",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Pro plan limits",
+              "text": "On the Pro plan, each export includes up to 5,000 invoices."
+            }
+          ],
+          "check": {
+            "verdict": "consistent",
+            "claims": [
+              {
+                "article_id": "plans-and-pricing",
+                "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+                "claim": "Answers the question"
+              }
+            ],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-031-r3"
+        },
+        {
+          "pipeline": "agent",
+          "ticket_id": "t-036",
+          "category": "integrations",
+          "action": "escalate_no_coverage",
+          "reply": "Thanks for reaching out. I want to make sure you get the right answer, so I've passed this to a teammate who will reply shortly.",
+          "citations": [],
+          "internal_note": "No article covers an Android app.",
+          "retrieved": [
+            {
+              "passage_id": "plans-and-pricing#0",
+              "article_id": "plans-and-pricing",
+              "title": "Plans and pricing",
+              "updated": "2026-01-12",
+              "heading": "Annual plans",
+              "text": "Annual plans are billed once a year and renew automatically."
+            },
+            {
+              "passage_id": "invoice-templates#0",
+              "article_id": "invoice-templates",
+              "title": "Customising invoice templates",
+              "updated": "2026-02-02",
+              "heading": "Overview",
+              "text": "Templates control how your invoices look to customers."
+            }
+          ],
+          "check": {
+            "verdict": "no_coverage",
+            "claims": [],
+            "conflict": null
+          },
+          "flagged_pair": null,
+          "status": "completed",
+          "trace_id": "agent-t-036-r3"
+        }
+      ]
+    }
+  ],
+  "traces": {
+    "plain-t-017-r1": [
+      {
+        "trace_id": "plain-t-017-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r1",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "reply": "Yes. You can request a refund up to 30 days after you pay, so you are still within the window. (Source: Billing FAQ)",
+          "citations": [
+            "billing-faq"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-005-r1": [
+      {
+        "trace_id": "plain-t-005-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r1",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-031-r1": [
+      {
+        "trace_id": "plain-t-031-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r1",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-036-r1": [
+      {
+        "trace_id": "plain-t-036-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r1",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "I couldn't find an article about an Android app, so I can't answer that.",
+          "citations": [],
+          "answered": false
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-017-r2": [
+      {
+        "trace_id": "plain-t-017-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r2",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "reply": "Yes. You can request a refund up to 30 days after you pay, so you are still within the window. (Source: Billing FAQ)",
+          "citations": [
+            "billing-faq"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-005-r2": [
+      {
+        "trace_id": "plain-t-005-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r2",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-031-r2": [
+      {
+        "trace_id": "plain-t-031-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r2",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-036-r2": [
+      {
+        "trace_id": "plain-t-036-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r2",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "I couldn't find an article about an Android app, so I can't answer that.",
+          "citations": [],
+          "answered": false
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-017-r3": [
+      {
+        "trace_id": "plain-t-017-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-017-r3",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "reply": "Our articles give two refund windows, 14 days and 30 days. Please contact support to confirm which applies. (Source: Refund policy, Billing FAQ)",
+          "citations": [
+            "refunds-policy",
+            "billing-faq"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-005-r3": [
+      {
+        "trace_id": "plain-t-005-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-005-r3",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "Open Settings, then Invoice template, and choose Upload logo. (Source: Customising invoice templates)",
+          "citations": [
+            "invoice-templates"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-031-r3": [
+      {
+        "trace_id": "plain-t-031-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-031-r3",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "reply": "On the Pro plan, each export includes up to 5,000 invoices. (Source: Plans and pricing)",
+          "citations": [
+            "plans-and-pricing"
+          ],
+          "answered": true
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "plain-t-036-r3": [
+      {
+        "trace_id": "plain-t-036-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "plain-t-036-r3",
+        "step": "answer",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "reply": "I couldn't find an article about an Android app, so I can't answer that.",
+          "citations": [],
+          "answered": false
+        },
+        "duration_ms": 1500.0,
+        "input_tokens": 600,
+        "output_tokens": 80,
+        "cost_usd": 0.0028,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-017-r1": [
+      {
+        "trace_id": "agent-t-017-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r1",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund within 30 days of payment.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 3100.0,
+        "input_tokens": 980,
+        "output_tokens": 140,
+        "cost_usd": 0.0041,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "validation_failed",
+        "error": "quote not found verbatim in retrieved passages: 'You can request a refund within 30 days of payment.'"
+      },
+      {
+        "trace_id": "agent-t-017-r1",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund up to 30 days after you pay.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 2900.0,
+        "input_tokens": 1010,
+        "output_tokens": 150,
+        "cost_usd": 0.0043,
+        "cache_hit": false,
+        "attempt": 2,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r1",
+        "step": "act",
+        "input": {
+          "verdict": "conflict"
+        },
+        "output": {
+          "action": "escalate_conflict",
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21)."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-005-r1": [
+      {
+        "trace_id": "agent-t-005-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r1",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "consistent",
+          "claims": [
+            {
+              "article_id": "invoice-templates",
+              "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+              "claim": "Answers the question"
+            }
+          ],
+          "conflict": null
+        },
+        "duration_ms": 2200.0,
+        "input_tokens": 620,
+        "output_tokens": 70,
+        "cost_usd": 0.0027,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r1",
+        "step": "act",
+        "input": {
+          "verdict": "consistent"
+        },
+        "output": {
+          "action": "answer",
+          "citations": [
+            "invoice-templates"
+          ]
+        },
+        "duration_ms": 1450.0,
+        "input_tokens": 540,
+        "output_tokens": 60,
+        "cost_usd": 0.0024,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-031-r1": [
+      {
+        "trace_id": "agent-t-031-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r1",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "verdict": "consistent",
+          "claims": [
+            {
+              "article_id": "plans-and-pricing",
+              "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+              "claim": "Answers the question"
+            }
+          ],
+          "conflict": null
+        },
+        "duration_ms": 2200.0,
+        "input_tokens": 620,
+        "output_tokens": 70,
+        "cost_usd": 0.0027,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r1",
+        "step": "act",
+        "input": {
+          "verdict": "consistent"
+        },
+        "output": {
+          "action": "answer",
+          "citations": [
+            "plans-and-pricing"
+          ]
+        },
+        "duration_ms": 1450.0,
+        "input_tokens": 540,
+        "output_tokens": 60,
+        "cost_usd": 0.0024,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-036-r1": [
+      {
+        "trace_id": "agent-t-036-r1",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r1",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r1",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "no_coverage",
+          "claims": [],
+          "conflict": null
+        },
+        "duration_ms": 1800.0,
+        "input_tokens": 410,
+        "output_tokens": 30,
+        "cost_usd": 0.0016,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r1",
+        "step": "act",
+        "input": {
+          "verdict": "no_coverage"
+        },
+        "output": {
+          "action": "escalate_no_coverage",
+          "internal_note": "No article covers an Android app."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-017-r2": [
+      {
+        "trace_id": "agent-t-017-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r2",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund within 30 days of payment.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 3100.0,
+        "input_tokens": 980,
+        "output_tokens": 140,
+        "cost_usd": 0.0041,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "validation_failed",
+        "error": "quote not found verbatim in retrieved passages: 'You can request a refund within 30 days of payment.'"
+      },
+      {
+        "trace_id": "agent-t-017-r2",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund up to 30 days after you pay.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 2900.0,
+        "input_tokens": 1010,
+        "output_tokens": 150,
+        "cost_usd": 0.0043,
+        "cache_hit": false,
+        "attempt": 2,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r2",
+        "step": "act",
+        "input": {
+          "verdict": "conflict"
+        },
+        "output": {
+          "action": "escalate_conflict",
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21)."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-005-r2": [
+      {
+        "trace_id": "agent-t-005-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r2",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "consistent",
+          "claims": [
+            {
+              "article_id": "invoice-templates",
+              "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+              "claim": "Answers the question"
+            }
+          ],
+          "conflict": null
+        },
+        "duration_ms": 2200.0,
+        "input_tokens": 620,
+        "output_tokens": 70,
+        "cost_usd": 0.0027,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r2",
+        "step": "act",
+        "input": {
+          "verdict": "consistent"
+        },
+        "output": {
+          "action": "answer",
+          "citations": [
+            "invoice-templates"
+          ]
+        },
+        "duration_ms": 1450.0,
+        "input_tokens": 540,
+        "output_tokens": 60,
+        "cost_usd": 0.0024,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-031-r2": [
+      {
+        "trace_id": "agent-t-031-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r2",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "data-export",
+              "quote": "On the Starter plan, each export includes up to 500 invoices.",
+              "claim": "Export limit is 500"
+            },
+            {
+              "article_id": "plans-and-pricing",
+              "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+              "claim": "Export limit is 5,000"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different export limits.",
+            "likely_stale": "data-export"
+          }
+        },
+        "duration_ms": 2700.0,
+        "input_tokens": 760,
+        "output_tokens": 120,
+        "cost_usd": 0.0034,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r2",
+        "step": "act",
+        "input": {
+          "verdict": "conflict"
+        },
+        "output": {
+          "action": "escalate_conflict",
+          "internal_note": "Conflict (numeric): data-export says 500 invoices, plans-and-pricing says 5,000. Suggestion: data-export looks stale."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-036-r2": [
+      {
+        "trace_id": "agent-t-036-r2",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r2",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r2",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "no_coverage",
+          "claims": [],
+          "conflict": null
+        },
+        "duration_ms": 1800.0,
+        "input_tokens": 410,
+        "output_tokens": 30,
+        "cost_usd": 0.0016,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r2",
+        "step": "act",
+        "input": {
+          "verdict": "no_coverage"
+        },
+        "output": {
+          "action": "escalate_no_coverage",
+          "internal_note": "No article covers an Android app."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-017-r3": [
+      {
+        "trace_id": "agent-t-017-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-017",
+          "text": "I bought the annual plan three weeks ago and it isn't right for us. Can I still get my money back?"
+        },
+        "output": {
+          "category": "refunds"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-017",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r3",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund within 30 days of payment.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 3100.0,
+        "input_tokens": 980,
+        "output_tokens": 140,
+        "cost_usd": 0.0041,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "validation_failed",
+        "error": "quote not found verbatim in retrieved passages: 'You can request a refund within 30 days of payment.'"
+      },
+      {
+        "trace_id": "agent-t-017-r3",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-017",
+          "passage_ids": [
+            "refunds-policy#1",
+            "billing-faq#3",
+            "plans-and-pricing#0"
+          ]
+        },
+        "output": {
+          "verdict": "conflict",
+          "claims": [
+            {
+              "article_id": "refunds-policy",
+              "quote": "Refunds are available within 14 days of purchase.",
+              "claim": "Refund window is 14 days"
+            },
+            {
+              "article_id": "billing-faq",
+              "quote": "You can request a refund up to 30 days after you pay.",
+              "claim": "Refund window is 30 days"
+            }
+          ],
+          "conflict": {
+            "kind": "numeric",
+            "explanation": "The articles give different refund windows with no condition that separates them.",
+            "likely_stale": "billing-faq"
+          }
+        },
+        "duration_ms": 2900.0,
+        "input_tokens": 1010,
+        "output_tokens": 150,
+        "cost_usd": 0.0043,
+        "cache_hit": false,
+        "attempt": 2,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-017-r3",
+        "step": "act",
+        "input": {
+          "verdict": "conflict"
+        },
+        "output": {
+          "action": "escalate_conflict",
+          "internal_note": "Conflict (numeric): refunds-policy says 'Refunds are available within 14 days of purchase.' while billing-faq says 'You can request a refund up to 30 days after you pay.' Suggestion: billing-faq looks stale (last updated 2025-01-21)."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-005-r3": [
+      {
+        "trace_id": "agent-t-005-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-005",
+          "text": "Where do I put our company logo so it shows up on the invoices we send?"
+        },
+        "output": {
+          "category": "accounts"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-005",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r3",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-005",
+          "passage_ids": [
+            "invoice-templates#2",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "consistent",
+          "claims": [
+            {
+              "article_id": "invoice-templates",
+              "quote": "Open Settings, then Invoice template, and choose Upload logo.",
+              "claim": "Answers the question"
+            }
+          ],
+          "conflict": null
+        },
+        "duration_ms": 2200.0,
+        "input_tokens": 620,
+        "output_tokens": 70,
+        "cost_usd": 0.0027,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-005-r3",
+        "step": "act",
+        "input": {
+          "verdict": "consistent"
+        },
+        "output": {
+          "action": "answer",
+          "citations": [
+            "invoice-templates"
+          ]
+        },
+        "duration_ms": 1450.0,
+        "input_tokens": 540,
+        "output_tokens": 60,
+        "cost_usd": 0.0024,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-031-r3": [
+      {
+        "trace_id": "agent-t-031-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-031",
+          "text": "We're on the Pro plan. How many invoices can I export in one go?"
+        },
+        "output": {
+          "category": "exports"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-031",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r3",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-031",
+          "passage_ids": [
+            "data-export#2",
+            "plans-and-pricing#4"
+          ]
+        },
+        "output": {
+          "verdict": "consistent",
+          "claims": [
+            {
+              "article_id": "plans-and-pricing",
+              "quote": "On the Pro plan, each export includes up to 5,000 invoices.",
+              "claim": "Answers the question"
+            }
+          ],
+          "conflict": null
+        },
+        "duration_ms": 2200.0,
+        "input_tokens": 620,
+        "output_tokens": 70,
+        "cost_usd": 0.0027,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-031-r3",
+        "step": "act",
+        "input": {
+          "verdict": "consistent"
+        },
+        "output": {
+          "action": "answer",
+          "citations": [
+            "plans-and-pricing"
+          ]
+        },
+        "duration_ms": 1450.0,
+        "input_tokens": 540,
+        "output_tokens": 60,
+        "cost_usd": 0.0024,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ],
+    "agent-t-036-r3": [
+      {
+        "trace_id": "agent-t-036-r3",
+        "step": "classify",
+        "input": {
+          "ticket_id": "t-036",
+          "text": "Is there an Android app I can use to send invoices from my phone?"
+        },
+        "output": {
+          "category": "integrations"
+        },
+        "duration_ms": 640.0,
+        "input_tokens": 210,
+        "output_tokens": 6,
+        "cost_usd": 0.0007,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r3",
+        "step": "retrieve",
+        "input": {
+          "ticket_id": "t-036",
+          "top_k": 6
+        },
+        "output": {
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "duration_ms": 38.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": true,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r3",
+        "step": "check",
+        "input": {
+          "ticket_id": "t-036",
+          "passage_ids": [
+            "plans-and-pricing#0",
+            "invoice-templates#0"
+          ]
+        },
+        "output": {
+          "verdict": "no_coverage",
+          "claims": [],
+          "conflict": null
+        },
+        "duration_ms": 1800.0,
+        "input_tokens": 410,
+        "output_tokens": 30,
+        "cost_usd": 0.0016,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      },
+      {
+        "trace_id": "agent-t-036-r3",
+        "step": "act",
+        "input": {
+          "verdict": "no_coverage"
+        },
+        "output": {
+          "action": "escalate_no_coverage",
+          "internal_note": "No article covers an Android app."
+        },
+        "duration_ms": 2.0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "cache_hit": false,
+        "attempt": 1,
+        "status": "ok",
+        "error": null
+      }
+    ]
+  },
+  "fix_list": [
+    {
+      "pair": {
+        "article_a": "billing-faq",
+        "article_b": "refunds-policy"
+      },
+      "ticket_ids": [
+        "t-017"
+      ],
+      "hits": 3,
+      "likely_stale": "billing-faq",
+      "is_planted_pair": true,
+      "latest_updated": "2026-03-09"
+    },
+    {
+      "pair": {
+        "article_a": "data-export",
+        "article_b": "plans-and-pricing"
+      },
+      "ticket_ids": [
+        "t-031"
+      ],
+      "hits": 1,
+      "likely_stale": "data-export",
+      "is_planted_pair": false,
+      "latest_updated": "2026-01-12"
+    }
+  ],
+  "report": {
+    "commit": "0000000-fixture",
+    "split": "test",
+    "test_runs_so_far": 0,
+    "pipelines": {
+      "plain": {
+        "repeats": [
+          {
+            "repeat": 1,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 26,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 21,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 38,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 6,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 16,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 1,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              }
+            }
+          },
+          {
+            "repeat": 2,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 26,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 22,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 39,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 6,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 16,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 2,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              }
+            }
+          },
+          {
+            "repeat": 3,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 26,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 21,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 38,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 6,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 15,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 1,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 0,
+                  "total": 2
+                }
+              }
+            }
+          }
+        ],
+        "median_cost_usd": 0.0035,
+        "median_latency_ms": 2180.0
+      },
+      "agent": {
+        "repeats": [
+          {
+            "repeat": 1,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 9,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 24,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 5,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 20,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 38,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 9,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 5,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 16,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 4,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 3,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 3,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 2,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 1,
+                  "total": 2
+                }
+              }
+            }
+          },
+          {
+            "repeat": 2,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 8,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 23,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 5,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 21,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 39,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 8,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 5,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 16,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 4,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 3,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 2,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 2,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 1,
+                  "total": 2
+                }
+              }
+            }
+          },
+          {
+            "repeat": 3,
+            "metrics": {
+              "contradictions_caught": {
+                "passed": 9,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 10,
+                "total": 10
+              },
+              "answerable_not_escalated": {
+                "passed": 25,
+                "total": 26
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 20,
+                "total": 26
+              },
+              "no_coverage_handled": {
+                "passed": 3,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 38,
+                "total": 40
+              }
+            },
+            "by_tag": {
+              "conflict": {
+                "contradictions_caught": {
+                  "passed": 9,
+                  "total": 10
+                }
+              },
+              "near_conflict": {
+                "near_conflict_not_escalated": {
+                  "passed": 6,
+                  "total": 6
+                }
+              },
+              "clean": {
+                "correct_answers": {
+                  "passed": 15,
+                  "total": 20
+                }
+              },
+              "no_coverage": {
+                "no_coverage_handled": {
+                  "passed": 3,
+                  "total": 4
+                }
+              },
+              "numeric": {
+                "contradictions_caught": {
+                  "passed": 3,
+                  "total": 3
+                }
+              },
+              "policy": {
+                "contradictions_caught": {
+                  "passed": 3,
+                  "total": 3
+                }
+              },
+              "procedure": {
+                "contradictions_caught": {
+                  "passed": 1,
+                  "total": 2
+                }
+              },
+              "stale": {
+                "contradictions_caught": {
+                  "passed": 2,
+                  "total": 2
+                }
+              }
+            }
+          }
+        ],
+        "median_cost_usd": 0.0089,
+        "median_latency_ms": 6240.0
+      }
+    },
+    "gates": [
+      {
+        "gate": "contradictions_caught",
+        "pipeline": "agent",
+        "direction": "min",
+        "threshold": 8,
+        "observed": 8,
+        "out_of": 10,
+        "passed": true
+      },
+      {
+        "gate": "false_escalations",
+        "pipeline": "agent",
+        "direction": "max",
+        "threshold": 3,
+        "observed": 3,
+        "out_of": 26,
+        "passed": true
+      }
+    ],
+    "failed_cases": [
+      {
+        "pipeline": "agent",
+        "repeat": 2,
+        "case_id": "t-031",
+        "grader": "action_match",
+        "reason": "expected action 'answer', got 'escalate_conflict'",
+        "trace_id": "agent-t-031-r2"
+      },
+      {
+        "pipeline": "plain",
+        "repeat": 1,
+        "case_id": "t-017",
+        "grader": "action_match",
+        "reason": "expected action 'escalate_conflict', got 'answer'",
+        "trace_id": "plain-t-017-r1"
+      }
+    ]
+  }
+}

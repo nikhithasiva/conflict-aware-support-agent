@@ -1,0 +1,842 @@
+{
+  "$defs": {
+    "Action": {
+      "enum": [
+        "answer",
+        "escalate_conflict",
+        "escalate_no_coverage",
+        "escalate_check_failed"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "ArticleMeta": {
+      "additionalProperties": false,
+      "description": "Front matter of an article file.",
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "updated": {
+          "format": "date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "category",
+        "updated"
+      ],
+      "title": "ArticleMeta",
+      "type": "object"
+    },
+    "BundleRun": {
+      "additionalProperties": false,
+      "description": "Every ticket's result for one pipeline in one repeat. Repeat numbering starts at 1.",
+      "properties": {
+        "pipeline": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "repeat": {
+          "type": "integer"
+        },
+        "results": {
+          "items": {
+            "$ref": "#/$defs/PipelineResult"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "pipeline",
+        "repeat",
+        "results"
+      ],
+      "title": "BundleRun",
+      "type": "object"
+    },
+    "Category": {
+      "enum": [
+        "billing",
+        "refunds",
+        "accounts",
+        "integrations",
+        "exports",
+        "security"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "CheckOutput": {
+      "additionalProperties": false,
+      "description": "The check step's result. `conflict` is present if and only if the verdict is conflict.",
+      "properties": {
+        "verdict": {
+          "$ref": "#/$defs/Verdict"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "type": "array"
+        },
+        "conflict": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ConflictDetail"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "verdict",
+        "claims"
+      ],
+      "title": "CheckOutput",
+      "type": "object"
+    },
+    "Claim": {
+      "additionalProperties": false,
+      "description": "A claim with the line that supports it. The quote is verified against the passages.",
+      "properties": {
+        "article_id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "claim": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "article_id",
+        "quote",
+        "claim"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "ConflictDetail": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/ConflictKind"
+        },
+        "explanation": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "likely_stale": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "kind",
+        "explanation"
+      ],
+      "title": "ConflictDetail",
+      "type": "object"
+    },
+    "ConflictKind": {
+      "enum": [
+        "numeric",
+        "policy",
+        "procedure",
+        "stale"
+      ],
+      "title": "ConflictKind",
+      "type": "string"
+    },
+    "FailedCase": {
+      "additionalProperties": false,
+      "description": "A case that failed a grader, with the trace to open for error analysis.",
+      "properties": {
+        "pipeline": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "repeat": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "case_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "grader": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "trace_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "pipeline",
+        "repeat",
+        "case_id",
+        "grader",
+        "reason",
+        "trace_id"
+      ],
+      "title": "FailedCase",
+      "type": "object"
+    },
+    "FixListEntry": {
+      "additionalProperties": false,
+      "description": "One article pair flagged as conflicting, aggregated over all repeats.\n\n`hits` counts flagged (repeat, ticket) occurrences; `ticket_ids` lists the distinct tickets.\n`latest_updated` is the more recent `updated` date of the two articles and breaks ties.\n`is_planted_pair` is true when the pair is a planted contradiction, so wrong flags show up.",
+      "properties": {
+        "pair": {
+          "$ref": "#/$defs/FlaggedPair"
+        },
+        "ticket_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "hits": {
+          "type": "integer"
+        },
+        "likely_stale": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "is_planted_pair": {
+          "type": "boolean"
+        },
+        "latest_updated": {
+          "format": "date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pair",
+        "ticket_ids",
+        "hits",
+        "likely_stale",
+        "is_planted_pair",
+        "latest_updated"
+      ],
+      "title": "FixListEntry",
+      "type": "object"
+    },
+    "FlaggedPair": {
+      "additionalProperties": false,
+      "description": "Two article ids in sorted order, so two pairs are equal exactly when they hold the same\narticles.",
+      "properties": {
+        "article_a": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "article_b": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "article_a",
+        "article_b"
+      ],
+      "title": "FlaggedPair",
+      "type": "object"
+    },
+    "GateResult": {
+      "additionalProperties": false,
+      "description": "One gate check, evaluated on the worst repeat.\n\n`direction` \"min\" passes when observed >= threshold; \"max\" passes when observed <= threshold.",
+      "properties": {
+        "gate": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pipeline": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "min",
+            "max"
+          ],
+          "type": "string"
+        },
+        "threshold": {
+          "type": "integer"
+        },
+        "observed": {
+          "type": "integer"
+        },
+        "out_of": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "passed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "gate",
+        "pipeline",
+        "direction",
+        "threshold",
+        "observed",
+        "out_of",
+        "passed"
+      ],
+      "title": "GateResult",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "MetricCount": {
+      "additionalProperties": false,
+      "description": "A count out of a total. `passed` is the number of cases the metric's grader passed.",
+      "properties": {
+        "passed": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "total": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "passed",
+        "total"
+      ],
+      "title": "MetricCount",
+      "type": "object"
+    },
+    "Passage": {
+      "additionalProperties": false,
+      "description": "One heading's section of an article.\n\n`passage_id` is `\"{article_id}#{heading_index}\"`, where heading_index is the zero-based\nposition of the section in the article.",
+      "properties": {
+        "passage_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "article_id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated": {
+          "format": "date",
+          "type": "string"
+        },
+        "heading": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "passage_id",
+        "article_id",
+        "title",
+        "updated",
+        "heading",
+        "text"
+      ],
+      "title": "Passage",
+      "type": "object"
+    },
+    "PipelineReport": {
+      "additionalProperties": false,
+      "description": "Every repeat of one pipeline, plus medians over all of its test tickets.",
+      "properties": {
+        "repeats": {
+          "items": {
+            "$ref": "#/$defs/RepeatReport"
+          },
+          "type": "array"
+        },
+        "median_cost_usd": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "median_latency_ms": {
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "repeats",
+        "median_cost_usd",
+        "median_latency_ms"
+      ],
+      "title": "PipelineReport",
+      "type": "object"
+    },
+    "PipelineResult": {
+      "additionalProperties": false,
+      "description": "What `Pipeline.run` produced for one ticket.\n\n`pipeline` is \"plain\" or \"agent\". `category` is null only when the run ended before the\nclassify step finished. `citations` are article ids. `check` is null for the plain bot and\nwhen no check ran. `flagged_pair` is set if and only if `action` is escalate_conflict.\n`reply` is the customer-facing text; for every escalation it is the fixed holding reply.",
+      "properties": {
+        "pipeline": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "ticket_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "action": {
+          "$ref": "#/$defs/Action"
+        },
+        "reply": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "internal_note": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrieved": {
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "type": "array"
+        },
+        "check": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CheckOutput"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "flagged_pair": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FlaggedPair"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/RunStatus"
+        },
+        "trace_id": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "pipeline",
+        "ticket_id",
+        "category",
+        "action",
+        "reply",
+        "citations",
+        "internal_note",
+        "retrieved",
+        "check",
+        "flagged_pair",
+        "status",
+        "trace_id"
+      ],
+      "title": "PipelineResult",
+      "type": "object"
+    },
+    "RepeatReport": {
+      "additionalProperties": false,
+      "description": "Counts from one repeat of one pipeline. Repeat numbering starts at 1.",
+      "properties": {
+        "repeat": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "metrics": {
+          "additionalProperties": {
+            "$ref": "#/$defs/MetricCount"
+          },
+          "type": "object"
+        },
+        "by_tag": {
+          "additionalProperties": {
+            "additionalProperties": {
+              "$ref": "#/$defs/MetricCount"
+            },
+            "type": "object"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "repeat",
+        "metrics",
+        "by_tag"
+      ],
+      "title": "RepeatReport",
+      "type": "object"
+    },
+    "Report": {
+      "additionalProperties": false,
+      "description": "The contents of report.json.",
+      "properties": {
+        "commit": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "dev",
+            "test"
+          ],
+          "type": "string"
+        },
+        "test_runs_so_far": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "pipelines": {
+          "additionalProperties": {
+            "$ref": "#/$defs/PipelineReport"
+          },
+          "type": "object"
+        },
+        "gates": {
+          "items": {
+            "$ref": "#/$defs/GateResult"
+          },
+          "type": "array"
+        },
+        "failed_cases": {
+          "items": {
+            "$ref": "#/$defs/FailedCase"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "commit",
+        "split",
+        "test_runs_so_far",
+        "pipelines",
+        "gates",
+        "failed_cases"
+      ],
+      "title": "Report",
+      "type": "object"
+    },
+    "RunStatus": {
+      "description": "Outcome of a whole pipeline run.",
+      "enum": [
+        "completed",
+        "failed",
+        "budget_exceeded"
+      ],
+      "title": "RunStatus",
+      "type": "string"
+    },
+    "Split": {
+      "enum": [
+        "dev",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "StepStatus": {
+      "description": "Outcome of one attempt at one step.",
+      "enum": [
+        "ok",
+        "validation_failed",
+        "error",
+        "budget_exceeded",
+        "replay_miss"
+      ],
+      "title": "StepStatus",
+      "type": "string"
+    },
+    "Ticket": {
+      "additionalProperties": false,
+      "description": "One line of tickets.dev.jsonl or tickets.test.jsonl.\n\nThe first seven fields are the spec's JSON. `conflict_id` is set only for the conflict\ngroup and is null otherwise. `must_include` lists strings a correct reply contains and is\nempty for tickets that are escalated.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "expected_action": {
+          "$ref": "#/$defs/Action"
+        },
+        "conflict_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expected_articles": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "must_include": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "split": {
+          "$ref": "#/$defs/Split"
+        },
+        "group": {
+          "$ref": "#/$defs/TicketGroup"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "category",
+        "expected_action",
+        "conflict_id",
+        "expected_articles",
+        "must_include",
+        "split",
+        "group"
+      ],
+      "title": "Ticket",
+      "type": "object"
+    },
+    "TicketGroup": {
+      "enum": [
+        "conflict",
+        "near_conflict",
+        "clean",
+        "no_coverage"
+      ],
+      "title": "TicketGroup",
+      "type": "string"
+    },
+    "TraceEvent": {
+      "additionalProperties": false,
+      "description": "One line of a JSONL trace: one attempt at one step.\n\nA step that fails validation and is retried produces two events with attempts 1 and 2.\nEvents appear in the file in execution order. One file holds one run, identified by trace_id.",
+      "properties": {
+        "trace_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "step": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/JsonValue"
+        },
+        "output": {
+          "$ref": "#/$defs/JsonValue"
+        },
+        "duration_ms": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "input_tokens": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "output_tokens": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "cost_usd": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "cache_hit": {
+          "type": "boolean"
+        },
+        "attempt": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "status": {
+          "$ref": "#/$defs/StepStatus"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "trace_id",
+        "step",
+        "input",
+        "output",
+        "duration_ms",
+        "input_tokens",
+        "output_tokens",
+        "cost_usd",
+        "cache_hit",
+        "attempt",
+        "status",
+        "error"
+      ],
+      "title": "TraceEvent",
+      "type": "object"
+    },
+    "Verdict": {
+      "enum": [
+        "consistent",
+        "conflict",
+        "no_coverage"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Everything the page renders. `traces` is keyed by trace id.",
+  "properties": {
+    "product_name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "tickets": {
+      "items": {
+        "$ref": "#/$defs/Ticket"
+      },
+      "type": "array"
+    },
+    "articles": {
+      "items": {
+        "$ref": "#/$defs/ArticleMeta"
+      },
+      "type": "array"
+    },
+    "runs": {
+      "items": {
+        "$ref": "#/$defs/BundleRun"
+      },
+      "type": "array"
+    },
+    "traces": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/TraceEvent"
+        },
+        "type": "array"
+      },
+      "type": "object"
+    },
+    "fix_list": {
+      "items": {
+        "$ref": "#/$defs/FixListEntry"
+      },
+      "type": "array"
+    },
+    "report": {
+      "$ref": "#/$defs/Report"
+    }
+  },
+  "required": [
+    "product_name",
+    "tickets",
+    "articles",
+    "runs",
+    "traces",
+    "fix_list",
+    "report"
+  ],
+  "title": "WebBundle",
+  "type": "object"
+}
