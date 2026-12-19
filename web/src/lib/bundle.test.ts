@@ -176,3 +176,13 @@ describe("claimsFlaggedFirst", () => {
     expect(claimsFlaggedFirst(check, null).map((claim) => claim.article_id)).toEqual(["c", "a", "b"]);
   });
 });
+
+describe("metricLabel", () => {
+  it("labels the quotes_verbatim diagnostic", () => {
+    expect(metricLabel("quotes_verbatim")).toBe("Quotes verbatim (diagnostic)");
+  });
+
+  it("falls back to the raw key for unknown metrics", () => {
+    expect(metricLabel("some_new_metric")).toBe("some_new_metric");
+  });
+});

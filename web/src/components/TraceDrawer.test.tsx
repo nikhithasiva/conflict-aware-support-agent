@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
+import { traceEvent } from "../lib/testBundle";
 import { TraceDrawer } from "./TraceDrawer";
 
 afterEach(cleanup);
@@ -44,5 +45,21 @@ describe("TraceDrawer", () => {
     );
     expect(screen.getByText("classify")).toBeTruthy();
     expect(screen.getByText(/Cache hit: yes/)).toBeTruthy();
+  });
+
+  it("traps focus: Tab wraps last to first, Shift+Tab wraps first to last", () => {
+    render(<TraceDrawer traceId="t" events={[traceEvent("t")]} onClose={() => undefined} />);
+    const dialog = screen.getByRole("dialog");
+    const closeButton = screen.getByRole("button", { name: "Close" });
+    const summaries = screen.getAllByText(/^(Input|Output)$/);
+    const last = summaries[summaries.length - 1];
+
+    expect(document.activeElement).toBe(closeButton);
+    fireEvent.keyDown(closeButton, { key: "Tab", shiftKey: true });
+    expect(document.activeElement).toBe(last);
+
+    fireEvent.keyDown(last, { key: "Tab" });
+    expect(document.activeElement).toBe(closeButton);
+    expect(dialog.contains(document.activeElement)).toBe(true);
   });
 });

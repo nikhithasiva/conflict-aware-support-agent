@@ -3,8 +3,9 @@
 import { useState } from "react";
 
 import type { WebBundle } from "../types/WebBundle";
-import { defaultTicketId, repeatNumbers } from "../lib/bundle";
+import { defaultTicketId, isFixtureData, repeatNumbers } from "../lib/bundle";
 import type { GroupFilter } from "../lib/bundle";
+import { FixtureBanner } from "./FixtureBanner";
 import { FixList } from "./FixList";
 import { Lanes } from "./Lanes";
 import { ResultsTab } from "./ResultsTab";
@@ -31,6 +32,7 @@ export function DemoApp({ bundle }: { bundle: WebBundle }) {
 
   return (
     <div className="app">
+      {isFixtureData(bundle) && <FixtureBanner />}
       <header className="app-header">
         <div>
           <h1>{bundle.product_name}</h1>

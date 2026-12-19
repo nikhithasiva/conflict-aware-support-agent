@@ -165,10 +165,26 @@ p { margin: 0 0 0.5rem; }
   border: 1px solid var(--accent);
   border-radius: 6px;
 }
-.claims { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem; margin-bottom: 0.5rem; }
+.panel { container-type: inline-size; }
+.evidence { border-width: 2px; }
+.evidence h3 { color: var(--accent); }
+.claims { display: grid; grid-template-columns: 1fr; gap: 0.75rem; margin-bottom: 0.75rem; }
+@container (min-width: 560px) {
+  .claims { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .claim { margin: 0; padding: 0.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
 .claim blockquote { margin: 0.4rem 0; padding-left: 0.6rem; border-left: 3px solid var(--accent); font-style: italic; }
 .suggestion { color: var(--warn); background: var(--warn-bg); padding: 0.2rem 0.5rem; border-radius: 4px; }
+.fixture-banner {
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--warn);
+  border-radius: 6px;
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-weight: 700;
+}
+.cost-note { margin-top: -1rem; margin-bottom: 1.5rem; }
 .warning { color: var(--fail); font-weight: 600; }
 
 .button { margin-top: 0.75rem; }

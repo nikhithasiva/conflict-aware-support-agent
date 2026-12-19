@@ -99,12 +99,13 @@ function MetricsTable({ bundle, columns }: { bundle: WebBundle; columns: Column[
 
 function MedianTable({ report }: { report: Report }) {
   return (
+    <>
     <table>
-      <caption>Median cost and latency per ticket</caption>
+      <caption>Median notional cost and latency per ticket</caption>
       <thead>
         <tr>
           <th scope="col">Pipeline</th>
-          <th scope="col">Median cost (USD)</th>
+          <th scope="col">Median notional cost (USD)</th>
           <th scope="col">Median latency (ms)</th>
         </tr>
       </thead>
@@ -118,6 +119,11 @@ function MedianTable({ report }: { report: Report }) {
         ))}
       </tbody>
     </table>
+    <p className="muted cost-note">
+      Cost is the figure Claude Code reports for each call; the runs used a subscription, so it was
+      not billed.
+    </p>
+    </>
   );
 }
 

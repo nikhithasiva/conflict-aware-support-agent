@@ -12,8 +12,8 @@ export function Evidence({ check, flaggedPair, articles }: EvidenceProps) {
   if (!conflict) return null;
   const claims = claimsFlaggedFirst(check, flaggedPair);
   return (
-    <section className="evidence" aria-label="Conflicting evidence">
-      <h4>Evidence</h4>
+    <section className="evidence" aria-labelledby="evidence-heading">
+      <h3 id="evidence-heading">Evidence for the agent&apos;s escalation</h3>
       <div className="claims">
         {claims.map((claim, index) => {
           const article = findArticle(articles, claim.article_id);

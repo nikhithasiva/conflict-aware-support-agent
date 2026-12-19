@@ -1,5 +1,6 @@
 import type { ArticleMeta, BundleRun, Ticket } from "../types/WebBundle";
 import { AGENT_PIPELINE, PLAIN_PIPELINE, findResult } from "../lib/bundle";
+import { Evidence } from "./Evidence";
 import { Lane } from "./Lane";
 
 interface LanesProps {
@@ -18,6 +19,7 @@ export function Lanes({ ticket, runs, repeat, articles, onViewTrace }: LanesProp
       </section>
     );
   }
+  const agentResult = findResult(runs, AGENT_PIPELINE, repeat, ticket.id);
   return (
     <section className="panel" aria-label={`Ticket ${ticket.id}`}>
       <h2>Ticket {ticket.id}</h2>
@@ -35,11 +37,14 @@ export function Lanes({ ticket, runs, repeat, articles, onViewTrace }: LanesProp
           heading="Conflict-aware agent"
           isAgent
           ticket={ticket}
-          result={findResult(runs, AGENT_PIPELINE, repeat, ticket.id)}
+          result={agentResult}
           articles={articles}
           onViewTrace={onViewTrace}
         />
       </div>
+      {agentResult?.check && (
+        <Evidence check={agentResult.check} flaggedPair={agentResult.flagged_pair} articles={articles} />
+      )}
     </section>
   );
 }

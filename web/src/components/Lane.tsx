@@ -1,6 +1,5 @@
 import type { ArticleMeta, PipelineResult, Ticket } from "../types/WebBundle";
 import { actionLabel, findArticle, matchesExpected } from "../lib/bundle";
-import { Evidence } from "./Evidence";
 
 interface LaneProps {
   heading: string;
@@ -61,9 +60,6 @@ export function Lane({ heading, isAgent, ticket, result, articles, onViewTrace }
           <h4>Internal note</h4>
           <p className="note">{result.internal_note}</p>
         </>
-      )}
-      {result.check?.conflict && (
-        <Evidence check={result.check} flaggedPair={result.flagged_pair} articles={articles} />
       )}
       <button type="button" className="button" onClick={() => onViewTrace(result.trace_id)}>
         View trace

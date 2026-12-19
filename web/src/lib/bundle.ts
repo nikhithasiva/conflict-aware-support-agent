@@ -46,9 +46,16 @@ const METRIC_LABELS: Record<string, string> = {
   correct_answers: "Correct answers",
   no_coverage_handled: "No coverage handled",
   routing_accuracy: "Routing accuracy",
+  quotes_verbatim: "Quotes verbatim (diagnostic)",
 };
 
 const FALSE_ESCALATION_KEYS = new Set(["answerable_not_escalated", "near_conflict_not_escalated"]);
+
+export const FIXTURE_COMMIT_MARKER = "fixture";
+
+export function isFixtureData(bundle: WebBundle): boolean {
+  return bundle.report.commit.includes(FIXTURE_COMMIT_MARKER);
+}
 
 export function metricLabel(key: string): string {
   return METRIC_LABELS[key] ?? key;
