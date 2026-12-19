@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3144.741,
+  "response": {
+    "reply": "Hi there! You can connect your payment processor from inside Tallybrook. Per the Payment gateways article: \"To connect a payment gateway, open Settings > Integrations > Payments and select Connect.\" You'll then be sent to your provider to approve the link and returned to Tallybrook.\n\nOnce it's connected, the same article says it \"lets your customers pay an invoice online with a card.\" Paid invoices are marked as paid automatically, and the money goes to the account you linked.\n\nThe article also suggests sending yourself a small test invoice and paying it with your own card. That lets you check that the invoice is marked as paid and the money shows up in your provider's dashboard."
+  },
+  "usage": {
+    "cost_usd": 0.0097912,
+    "input_tokens": 2566,
+    "output_tokens": 260
+  }
+}

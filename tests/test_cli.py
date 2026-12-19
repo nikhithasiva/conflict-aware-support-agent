@@ -21,10 +21,3 @@ def test_help_exits_zero() -> None:
     with pytest.raises(SystemExit) as exit_info:
         main(["--help"])
     assert exit_info.value.code == 0
-
-
-def test_empty_registry_exits_two_with_a_clear_message(
-    capsys: pytest.CaptureFixture[str],
-) -> None:
-    assert main(["--split", "dev"]) == 2
-    assert "no pipelines registered yet" in capsys.readouterr().err

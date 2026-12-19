@@ -1,0 +1,16 @@
+{
+  "duration_ms": 4336.449,
+  "response": {
+    "answered": true,
+    "citations": [
+      "sso-setup",
+      "plan-pricing"
+    ],
+    "reply": "Thanks for asking! Unfortunately, single sign-on isn't available on the Starter plan. According to the \"Single sign-on\" article, it's available on the Business plan only. The \"Plans and pricing\" article confirms that Business adds single sign-on and the audit log on top of everything in Starter. If you upgrade to Business, the workspace owner can set it up under Settings > Security > Single sign-on by pasting in the metadata address from your identity provider."
+  },
+  "usage": {
+    "cost_usd": 0.0088778,
+    "input_tokens": 2362,
+    "output_tokens": 255
+  }
+}

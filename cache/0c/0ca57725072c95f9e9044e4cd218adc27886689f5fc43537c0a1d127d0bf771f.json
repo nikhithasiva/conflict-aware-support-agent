@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2628.752,
+  "response": {
+    "answered": true,
+    "citations": [
+      "refund-processing"
+    ],
+    "reply": "Good news on the approval! According to \"How refunds are processed\", refunds for invoices paid by card arrive within 5 business days. Weekends and public holidays aren't counted as business days. We issue the refund on the next business day after approval. Your bank may show it as pending before it's final, so the exact timing depends on your bank. If it still hasn't arrived after 15 business days, write to support with your invoice number. Keep your refund email too, because it contains the reference number support will ask for."
+  },
+  "usage": {
+    "cost_usd": 0.0119289,
+    "input_tokens": 2299,
+    "output_tokens": 253
+  }
+}

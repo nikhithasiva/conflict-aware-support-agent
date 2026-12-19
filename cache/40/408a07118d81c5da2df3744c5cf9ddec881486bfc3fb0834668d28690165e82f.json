@@ -1,0 +1,15 @@
+{
+  "duration_ms": 3248.248,
+  "response": {
+    "answered": true,
+    "citations": [
+      "payment-gateways"
+    ],
+    "reply": "Happy to help! According to the \"Payment gateways\" article, open Settings > Integrations > Payments and select Connect. You'll be sent to your payment provider to approve the link, then returned to Tallybrook. Once connected, clients can pay an invoice online with a card, and the invoice is marked as paid automatically. Tallybrook never holds your customers' money; it only passes the payment request to your provider. To check it works, send yourself a small test invoice and pay it with your own card. Then confirm the invoice shows as paid and the money appears in your provider's dashboard. You can disconnect the gateway at any time without affecting invoices that are already paid."
+  },
+  "usage": {
+    "cost_usd": 0.0094673,
+    "input_tokens": 2369,
+    "output_tokens": 311
+  }
+}

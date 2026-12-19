@@ -1,0 +1,15 @@
+{
+  "duration_ms": 3311.177,
+  "response": {
+    "answered": true,
+    "citations": [
+      "export-limits"
+    ],
+    "reply": "On the Starter plan, a single export is limited to 5,000 rows, as described in \"Export limits\". If you need more, split the work into smaller date ranges and export each one separately. The export page also tells you before you start if your selection is too large. Exports over 1,000 rows are prepared in the background, and we email you a link when the file is ready. That usually takes less than a minute. Hope that helps!"
+  },
+  "usage": {
+    "cost_usd": 0.0082627,
+    "input_tokens": 2288,
+    "output_tokens": 224
+  }
+}

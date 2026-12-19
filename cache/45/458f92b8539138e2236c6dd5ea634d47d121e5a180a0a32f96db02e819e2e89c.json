@@ -1,0 +1,15 @@
+{
+  "duration_ms": 3190.257,
+  "response": {
+    "answered": false,
+    "citations": [
+      "webhooks"
+    ],
+    "reply": "Thanks for asking! The Webhooks article says you can subscribe to the invoice.paid event, which is the one that fires when an invoice is paid. However, the help centre passages I have don't say where to paste your webhook URL, such as a menu path or settings page. I can't answer that part from the help centre, so please contact our support team for the exact location."
+  },
+  "usage": {
+    "cost_usd": 0.008526,
+    "input_tokens": 2361,
+    "output_tokens": 210
+  }
+}

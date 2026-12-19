@@ -10,8 +10,8 @@ from pipeline.retrieve import build_retriever
 from schemas.result import PipelineResult
 
 
-def test_the_real_registry_starts_empty() -> None:
-    assert PIPELINE_BUILDERS == {}
+def test_the_real_registry_holds_the_plain_bot_and_the_agent() -> None:
+    assert sorted(PIPELINE_BUILDERS) == ["agent", "plain"]
 
 
 def test_trace_ids_are_deterministic() -> None:

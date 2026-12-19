@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2651.788,
+  "response": {
+    "claims": [
+      {
+        "article_id": "api-rate-limits",
+        "claim": "Use the batch endpoint, which takes up to 50 invoices per call, so 500 invoices need about 10 requests.",
+        "quote": "If you need to create many invoices, use the batch endpoint. One batch call accepts up to 50 invoices, which uses one request instead of fifty."
+      },
+      {
+        "article_id": "api-rate-limits",
+        "claim": "The rate limit is 100 requests per minute per key, so about 10 batch calls fit well within it.",
+        "quote": "Each API key can make up to 100 requests per minute."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009028399999999999,
+    "input_tokens": 3916,
+    "output_tokens": 263
+  }
+}

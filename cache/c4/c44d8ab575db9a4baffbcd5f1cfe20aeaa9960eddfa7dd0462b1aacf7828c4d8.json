@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2621.744,
+  "response": {
+    "reply": "Hi, thanks for reaching out. Your new password needs to be at least 12 characters long. Our Password rules article says: \"Passwords must be at least 12 characters long.\"\n\nThe same article recommends a passphrase made of several unrelated words. It's easier to remember than a short string of symbols. It also says Tallybrook refuses passwords that appear in lists of commonly used or leaked passwords, so avoid anything obvious.\n\nI hope that helps you get a new password set."
+  },
+  "usage": {
+    "cost_usd": 0.011957,
+    "input_tokens": 2433,
+    "output_tokens": 201
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3568.364,
+  "response": {
+    "reply": "Hi there, thanks for asking. Unfortunately, you can't set up single sign-on on the Starter plan. Our Single sign-on article says: \"Single sign-on is available on the Business plan only.\" The Plans and pricing article says the same thing from the other direction: \"Business adds single sign-on and the audit log on top of everything in Starter.\" So to use single sign-on with your team, you'd need to be on the Business plan. If you move to Business, only the workspace owner can set it up. Let us know if you have any other questions."
+  },
+  "usage": {
+    "cost_usd": 0.012676900000000001,
+    "input_tokens": 2548,
+    "output_tokens": 217
+  }
+}

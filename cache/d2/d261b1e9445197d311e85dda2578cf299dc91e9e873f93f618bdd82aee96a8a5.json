@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2453.782,
+  "response": {
+    "claims": [
+      {
+        "article_id": "payment-gateways",
+        "claim": "Connect a payment gateway via Settings > Integrations > Payments and select Connect.",
+        "quote": "To connect a payment gateway, open Settings > Integrations > Payments and select Connect."
+      },
+      {
+        "article_id": "payment-gateways",
+        "claim": "Once a gateway is connected, customers can pay invoices online by card.",
+        "quote": "Connecting a payment gateway lets your customers pay an invoice online with a card."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008824799999999999,
+    "input_tokens": 3944,
+    "output_tokens": 231
+  }
+}

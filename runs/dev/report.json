@@ -1,0 +1,755 @@
+{
+  "commit": "0927b018c04b2adbab19d36c6bc5c3105a916b7c-dirty",
+  "split": "dev",
+  "test_runs_so_far": 0,
+  "pipelines": {
+    "plain": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 3
+            },
+            "both_sides_retrieved": {
+              "passed": 2,
+              "total": 3
+            },
+            "answerable_not_escalated": {
+              "passed": 7,
+              "total": 7
+            },
+            "near_conflict_not_escalated": {
+              "passed": 2,
+              "total": 2
+            },
+            "correct_answers": {
+              "passed": 6,
+              "total": 7
+            },
+            "no_coverage_handled": {
+              "passed": 2,
+              "total": 2
+            },
+            "routing_accuracy": {
+              "passed": 12,
+              "total": 12
+            },
+            "quotes_verbatim": {
+              "passed": 12,
+              "total": 12
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "category:billing": {
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "category:exports": {
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "category:refunds": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.0137575,
+      "median_latency_ms": 5244.601728500693
+    },
+    "agent": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 2,
+              "total": 3
+            },
+            "both_sides_retrieved": {
+              "passed": 2,
+              "total": 3
+            },
+            "answerable_not_escalated": {
+              "passed": 7,
+              "total": 7
+            },
+            "near_conflict_not_escalated": {
+              "passed": 2,
+              "total": 2
+            },
+            "correct_answers": {
+              "passed": 6,
+              "total": 7
+            },
+            "no_coverage_handled": {
+              "passed": 2,
+              "total": 2
+            },
+            "routing_accuracy": {
+              "passed": 12,
+              "total": 12
+            },
+            "quotes_verbatim": {
+              "passed": 12,
+              "total": 12
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "category:billing": {
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "category:exports": {
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "category:refunds": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 1
+              },
+              "quotes_verbatim": {
+                "passed": 1,
+                "total": 1
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.020751099999999998,
+      "median_latency_ms": 6532.645917990591
+    }
+  },
+  "gates": [
+    {
+      "gate": "contradictions_caught",
+      "pipeline": "agent",
+      "direction": "min",
+      "threshold": 8,
+      "observed": 2,
+      "out_of": 3,
+      "passed": false
+    },
+    {
+      "gate": "false_escalations",
+      "pipeline": "agent",
+      "direction": "max",
+      "threshold": 3,
+      "observed": 0,
+      "out_of": 7,
+      "passed": true
+    }
+  ],
+  "failed_cases": [
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-001",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-d-001"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-001",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-d-001"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-005",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-d-005"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-005",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-d-005"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-d-009"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-d-009"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['connector-apps']",
+      "trace_id": "plain-r1-d-009"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "d-010",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['Developers']",
+      "trace_id": "plain-r1-d-010"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r1-d-009"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r1-d-009"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['connector-apps']",
+      "trace_id": "agent-r1-d-009"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-010",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['Developers']",
+      "trace_id": "agent-r1-d-010"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-010",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['webhooks']",
+      "trace_id": "agent-r1-d-010"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2841.478,
+  "response": {
+    "claims": [
+      {
+        "article_id": "session-timeout",
+        "claim": "Idle sessions end after 30 minutes.",
+        "quote": "Sessions end automatically after 30 minutes of inactivity."
+      },
+      {
+        "article_id": "password-policy",
+        "claim": "Users are signed out after 60 minutes of inactivity.",
+        "quote": "For your protection, you are signed out after 60 minutes of inactivity."
+      }
+    ],
+    "conflict": {
+      "explanation": "The two articles give different inactivity limits (30 vs 60 minutes) for the same situation, with no plan or condition separating them, so both cannot be true.",
+      "kind": "numeric",
+      "likely_stale": "session-timeout"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.0146429,
+    "input_tokens": 3921,
+    "output_tokens": 302
+  }
+}

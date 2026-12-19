@@ -1,0 +1,13 @@
+{
+  "duration_ms": 3169.206,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! Unfortunately, I can't answer this from the help centre. The articles I have cover invoices, billing emails, plans and pricing, payment reminders, and syncing invoices, customers and tax rates with an accounting package. None of them mention photographing receipts or logging business expenses. I'd suggest contacting our support team directly to confirm whether this is possible. Sorry I couldn't give you a definite answer."
+  },
+  "usage": {
+    "cost_usd": 0.008717500000000001,
+    "input_tokens": 2372,
+    "output_tokens": 235
+  }
+}

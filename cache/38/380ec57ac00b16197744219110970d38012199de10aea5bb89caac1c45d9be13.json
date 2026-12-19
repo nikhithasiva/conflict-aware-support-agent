@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2098.034,
+  "response": {
+    "claims": [
+      {
+        "article_id": "password-policy",
+        "claim": "A Tallybrook password must be at least 12 characters long.",
+        "quote": "Passwords must be at least 12 characters long."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0128588,
+    "input_tokens": 3913,
+    "output_tokens": 134
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 4529.65,
+  "response": {
+    "reply": "Hi, since your refund is going to a Visa card, it should arrive within 5 business days. Our article \"How refunds are processed\" says: \"Refunds for invoices paid by card arrive within 5 business days.\" Weekends and public holidays don't count as business days, and your bank may show the refund as pending before it's final.\n\nThe 10 business day timing in \"Cancelling your subscription\" applies only to bank transfer payments, so it doesn't apply to you.\n\nIf the money still hasn't arrived after 15 business days, write to support with your invoice number. Please keep your refund email, because it contains the reference number support will ask for."
+  },
+  "usage": {
+    "cost_usd": 0.0126811,
+    "input_tokens": 2500,
+    "output_tokens": 246
+  }
+}

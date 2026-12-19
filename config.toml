@@ -2,7 +2,7 @@
 name = "Tallybrook"
 
 [models]
-# PLACEHOLDER: confirm the chat model id before WP4. Needs ANTHROPIC_API_KEY in the environment.
+# Chat calls go through the Claude Code CLI on the subscription login; no API key is used.
 chat = "claude-sonnet-5-5"
 embedding = "BAAI/bge-small-en-v1.5"
 embedding_provider = "fastembed"
@@ -12,6 +12,8 @@ top_k = 6
 
 [budget]
 max_model_calls_per_run = 6
+# Worst case per ticket is five calls: classify and check with one retry each, then the reply.
+# Cost is the CLI's notional list-price figure, not money charged to a subscription.
 max_cost_usd_per_run = 0.25
 max_cost_usd_per_evaluation = 25.0
 

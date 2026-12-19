@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2417.683,
+  "response": {
+    "claims": [
+      {
+        "article_id": "sso-setup",
+        "claim": "SSO is only available on the Business plan, so a Starter plan team cannot set it up.",
+        "quote": "Single sign-on is available on the Business plan only."
+      },
+      {
+        "article_id": "plan-pricing",
+        "claim": "SSO is an addition of Business over Starter, so Starter does not include it.",
+        "quote": "Business adds single sign-on and the audit log on top of everything in Starter."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0137997,
+    "input_tokens": 3940,
+    "output_tokens": 217
+  }
+}

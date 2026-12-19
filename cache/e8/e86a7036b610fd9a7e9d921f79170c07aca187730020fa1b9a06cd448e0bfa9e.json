@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2742.543,
+  "response": {
+    "answered": true,
+    "citations": [
+      "plan-pricing"
+    ],
+    "reply": "Thanks for asking! According to the Plans and pricing article, the top tier is the Business plan, which costs $39 per month and has no invoice limit. It includes 10 seats, plus single sign-on and the audit log on top of everything in Starter. Extra seats cost $5 per month each. If you choose annual billing, you get two months free compared with paying monthly."
+  },
+  "usage": {
+    "cost_usd": 0.008659,
+    "input_tokens": 2397,
+    "output_tokens": 219
+  }
+}

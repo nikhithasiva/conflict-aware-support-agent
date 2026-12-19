@@ -4,39 +4,30 @@ To add a pipeline, write a builder `(RunContext) -> Pipeline[TicketInput, Pipeli
 import it here and add one entry to `PIPELINE_BUILDERS`.
 """
 
-from collections.abc import Callable, Mapping
-from dataclasses import dataclass
+from collections.abc import Mapping
 
 from pydantic import JsonValue
 
 from evalkit.runner import PipelineFactory
-from harness import Pipeline, RunSettings
+from harness import RunSettings
+from pipeline.agent import build_agent
 from pipeline.config import Config
+from pipeline.context import PipelineBuilder, ResultPipeline, RunContext, trace_id_for
 from pipeline.inputs import TicketInput
+from pipeline.plain import build_plain
 from pipeline.retrieve import Retriever
-from schemas.result import PipelineResult
 
-ResultPipeline = Pipeline[TicketInput, PipelineResult]
+__all__ = [
+    "PIPELINE_BUILDERS",
+    "EvalPipeline",
+    "PipelineBuilder",
+    "ResultPipeline",
+    "RunContext",
+    "build_factories",
+    "trace_id_for",
+]
 
-
-@dataclass(frozen=True)
-class RunContext:
-    """What a pipeline builder may use. `repeat` starts at 1 and belongs in model-call params so
-    that repeats are independent samples."""
-
-    config: Config
-    settings: RunSettings
-    retriever: Retriever
-    repeat: int
-
-
-PipelineBuilder = Callable[[RunContext], ResultPipeline]
-
-PIPELINE_BUILDERS: dict[str, PipelineBuilder] = {}
-
-
-def trace_id_for(pipeline: str, repeat: int, ticket_id: str) -> str:
-    return f"{pipeline}-r{repeat}-{ticket_id}"
+PIPELINE_BUILDERS: dict[str, PipelineBuilder] = {"plain": build_plain, "agent": build_agent}
 
 
 class EvalPipeline:

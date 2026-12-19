@@ -1,0 +1,16 @@
+{
+  "duration_ms": 5381.5,
+  "response": {
+    "answered": true,
+    "citations": [
+      "session-timeout",
+      "password-policy"
+    ],
+    "reply": "Thanks for asking! Our help centre gives two different answers, so I can't give you one firm number. The article \"Sessions and timeouts\" (last updated 2025-02-24) says sessions end after 30 minutes of inactivity. The more recently updated article \"Password rules\" (2025-07-29) says you're signed out after 60 minutes of inactivity. The newer one may be the current figure, but I can't confirm that, so please check with support if the exact time matters. Either way, unsaved invoice drafts are kept for you. Only clicking, typing or loading a page counts as activity, so a background tab won't keep you signed in."
+  },
+  "usage": {
+    "cost_usd": 0.0151056,
+    "input_tokens": 2344,
+    "output_tokens": 546
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2858.591,
+  "response": {
+    "answered": true,
+    "citations": [
+      "api-rate-limits"
+    ],
+    "reply": "Use the batch endpoint, as described in \"API rate limits\". One batch call accepts up to 50 invoices, so your 500 invoices would take 10 calls instead of 500 separate requests. Results come back one invoice at a time, so a single bad invoice won't stop the others from being created. That also keeps you well within the limit of 100 requests per minute for each API key. Going over that limit returns a 429 status code, and the request isn't processed."
+  },
+  "usage": {
+    "cost_usd": 0.0086784,
+    "input_tokens": 2338,
+    "output_tokens": 245
+  }
+}

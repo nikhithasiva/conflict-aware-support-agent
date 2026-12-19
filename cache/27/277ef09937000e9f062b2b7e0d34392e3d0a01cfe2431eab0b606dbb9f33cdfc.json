@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3096.51,
+  "response": {
+    "reply": "Hi there! Our top tier, the Business plan, costs $39 per month. According to the Plans and pricing article: \"The Business plan costs $39 per month and has no invoice limit.\" The same article also says that choosing annual billing gives you two months free compared with paying monthly. Let us know if you'd like any other details about the plans."
+  },
+  "usage": {
+    "cost_usd": 0.008367399999999999,
+    "input_tokens": 2497,
+    "output_tokens": 155
+  }
+}

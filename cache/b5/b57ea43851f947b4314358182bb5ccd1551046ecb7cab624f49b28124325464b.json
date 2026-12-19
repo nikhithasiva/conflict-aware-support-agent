@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3160.966,
+  "response": {
+    "reply": "Hi there! The efficient way is to use the batch endpoint. According to our \"API rate limits\" article: \"If you need to create many invoices, use the batch endpoint. One batch call accepts up to 50 invoices, which uses one request instead of fifty.\" So your 500 invoices need about 10 batch calls.\n\nThat fits comfortably within the limit. The same article says: \"Each API key can make up to 100 requests per minute.\" If you go over, the API returns a 429 status code and doesn't process the request.\n\nBatch calls are also reported one invoice at a time, so a single bad invoice won't stop the others from being created."
+  },
+  "usage": {
+    "cost_usd": 0.0096953,
+    "input_tokens": 2568,
+    "output_tokens": 246
+  }
+}

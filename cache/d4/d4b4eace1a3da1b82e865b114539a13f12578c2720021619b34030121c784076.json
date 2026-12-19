@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2645.419,
+  "response": {
+    "reply": "Hi there, on the Starter plan you can export up to 5,000 rows in a single export. That's why your file stopped short. The \"Export limits\" article says: \"On the Starter plan, a single export is limited to 5,000 rows.\"\n\nIf you need more than that, the same article suggests splitting the work into smaller date ranges and exporting each range separately. The export page also tells you before you start if your selection is too large, so you shouldn't end up with a half-finished file.\n\nHope that helps!"
+  },
+  "usage": {
+    "cost_usd": 0.0084148,
+    "input_tokens": 2392,
+    "output_tokens": 203
+  }
+}
