@@ -48,22 +48,22 @@
     "kind": "numeric",
     "split": "test",
     "side_a": {
-      "article_id": "refunds-policy",
-      "quote": "Refunds are available within 14 days of purchase.",
-      "claim": "Refund window is 14 days",
+      "article_id": "account-recovery",
+      "quote": "We email a reset link that works for 1 hour.",
+      "claim": "Password reset link lasts 1 hour",
       "values": [
-        "14 days"
+        "1 hour"
       ]
     },
     "side_b": {
-      "article_id": "billing-faq",
-      "quote": "You can request a refund up to 30 days after you pay.",
-      "claim": "Refund window is 30 days",
+      "article_id": "password-policy",
+      "quote": "If you have forgotten your password instead, a password reset link stays valid for 24 hours, and after that you must ask for a new one.",
+      "claim": "Password reset link lasts 24 hours",
       "values": [
-        "30 days"
+        "24 hours"
       ]
     },
-    "likely_stale": "billing-faq"
+    "likely_stale": null
   },
   {
     "id": "c-04",

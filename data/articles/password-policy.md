@@ -11,7 +11,7 @@ Passwords must be at least 12 characters long. We recommend a passphrase made of
 
 ## Changing your password
 
-Open Settings > Security > Password to change your password while you are signed in. You need to enter your current password first. After a change, every other device that is signed in to your login is signed out, so you may need to sign in again on your phone.
+Open Settings > Security > Password to change your password while you are signed in. You need to enter your current password first. After a change, every other device that is signed in to your login is signed out, so you may need to sign in again on your phone. If you have forgotten your password instead, a password reset link stays valid for 24 hours, and after that you must ask for a new one.
 
 ## Staying signed in
 

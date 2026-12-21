@@ -2,12 +2,12 @@
 id: refunds-policy
 title: Refunds policy
 category: refunds
-updated: 2025-12-08
+updated: 2026-11-24
 ---
 
 ## Who can get a refund
 
-Refunds are available within 14 days of purchase. This applies to new subscriptions and to renewals, and it covers the subscription charge only. Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately.
+Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans. The window is counted from the date the payment was taken. This applies to new subscriptions and to renewals, and it covers the subscription charge only. Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately.
 
 ## How to ask
 

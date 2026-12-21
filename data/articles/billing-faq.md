@@ -2,7 +2,7 @@
 id: billing-faq
 title: Billing FAQ
 category: billing
-updated: 2024-03-12
+updated: 2026-11-24
 ---
 
 ## How billing works
@@ -15,4 +15,4 @@ You can move between plans at any time. Upgrades take effect straight away, and 
 
 ## Refunds
 
-You can request a refund up to 30 days after you pay. Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly. Approved refunds go back to the original payment method, and you will get an email when the refund has been issued.
+You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan. Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly. Approved refunds go back to the original payment method, and you will get an email when the refund has been issued.
