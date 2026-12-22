@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2870.454,
+  "response": {
+    "claims": [
+      {
+        "article_id": "partial-refunds",
+        "claim": "Partial refunds of subscription charges are not offered on any plan, including yearly payments.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "credit-notes",
+        "claim": "Support can refund part of a subscription charge and issue a credit note.",
+        "quote": "Support can refund part of a subscription charge, and you will receive a credit note for the amount."
+      }
+    ],
+    "conflict": {
+      "explanation": "One article says partial refunds are never offered on any plan, while the other says support can refund part of a subscription charge. Both claim to apply to this customer's yearly subscription, so they cannot both be true.",
+      "kind": "policy",
+      "likely_stale": "partial-refunds"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.0195371,
+    "input_tokens": 3971,
+    "output_tokens": 344
+  }
+}

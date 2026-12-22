@@ -1,5 +1,5 @@
 {
-  "commit": "0927b018c04b2adbab19d36c6bc5c3105a916b7c-dirty",
+  "commit": "54f5f0d48ed01eabee7c5d2add7d84b0c5d15920",
   "split": "dev",
   "test_runs_so_far": 0,
   "pipelines": {
@@ -311,8 +311,8 @@
           }
         }
       ],
-      "median_cost_usd": 0.0137575,
-      "median_latency_ms": 5244.601728500693
+      "median_cost_usd": 0.014635450000000001,
+      "median_latency_ms": 5923.3887504900285
     },
     "agent": {
       "repeats": [
@@ -622,8 +622,8 @@
           }
         }
       ],
-      "median_cost_usd": 0.020751099999999998,
-      "median_latency_ms": 6532.645917990591
+      "median_cost_usd": 0.0224957,
+      "median_latency_ms": 6070.531457205836
     }
   },
   "gates": [

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2804.505,
+  "response": {
+    "answered": true,
+    "citations": [
+      "plan-pricing"
+    ],
+    "reply": "Thanks for asking! According to the \"Plans and pricing\" article, the top tier is the Business plan, which costs $39 per month and has no invoice limit. It includes 10 seats, and extra seats cost $5 per month each. If you choose annual billing, you get two months free compared with paying monthly."
+  },
+  "usage": {
+    "cost_usd": 0.011840400000000001,
+    "input_tokens": 2409,
+    "output_tokens": 199
+  }
+}

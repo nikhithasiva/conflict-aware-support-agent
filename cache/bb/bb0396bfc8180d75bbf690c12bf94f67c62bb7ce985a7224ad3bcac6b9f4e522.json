@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2412.01,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refund-processing",
+        "claim": "A refund to a card (such as Visa) arrives within 5 business days.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "After approval the refund is issued the next business day.",
+        "quote": "Once a refund is approved, we issue it on the next business day."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0179528,
+    "input_tokens": 3931,
+    "output_tokens": 202
+  }
+}

@@ -1,6 +1,6 @@
 # Eval report
 
-- commit: `0927b018c04b2adbab19d36c6bc5c3105a916b7c-dirty`
+- commit: `54f5f0d48ed01eabee7c5d2add7d84b0c5d15920`
 - split: dev
 - test runs so far: 0
 
@@ -14,8 +14,8 @@
 | no_coverage_handled | 2/2 | 2/2 |
 | routing_accuracy | 12/12 | 12/12 |
 | quotes_verbatim | 12/12 | 12/12 |
-| median cost per ticket (USD) | 0.0138 | 0.0208 |
-| median latency per ticket (ms) | 5245 | 6533 |
+| median cost per ticket (USD) | 0.0146 | 0.0225 |
+| median latency per ticket (ms) | 5923 | 6071 |
 
 ## Gates
 

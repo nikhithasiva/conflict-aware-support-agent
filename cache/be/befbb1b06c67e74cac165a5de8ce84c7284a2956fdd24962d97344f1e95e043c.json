@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3506.017,
+  "response": {
+    "reply": "Hi there, good news that your refund was approved. Your Visa refund should arrive within 5 business days.\n\nPer our article \"How refunds are processed\": \"Refunds for invoices paid by card arrive within 5 business days.\" The same article says, \"Once a refund is approved, we issue it on the next business day.\" Weekends and public holidays aren't counted as business days. Your bank may show the refund as pending before it's final, and the exact timing depends on your bank.\n\nIf it still hasn't arrived after 15 business days, write to support with your invoice number and the reference number from your refund email. We'll trace the payment and report back by email."
+  },
+  "usage": {
+    "cost_usd": 0.0094069,
+    "input_tokens": 2529,
+    "output_tokens": 246
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1803.597,
+  "response": {
+    "claims": [
+      {
+        "article_id": "password-policy",
+        "claim": "The minimum password length is 12 characters.",
+        "quote": "Passwords must be at least 12 characters long."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0172705,
+    "input_tokens": 3945,
+    "output_tokens": 128
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1813.031,
+  "response": {
+    "claims": [
+      {
+        "article_id": "plan-pricing",
+        "claim": "The top tier, Business, costs $39 per month.",
+        "quote": "The Business plan costs $39 per month and has no invoice limit."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0175404,
+    "input_tokens": 3984,
+    "output_tokens": 139
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2374.536,
+  "response": {
+    "reply": "Hi there, thanks for asking! Our top tier, the Business plan, costs $39 per month. According to our \"Plans and pricing\" article: \"The Business plan costs $39 per month and has no invoice limit.\" The same article says that choosing annual billing gives you two months free compared with paying monthly. It also says Business includes 10 seats, and extra seats cost $5 per month each on any paid plan. If you'd like to know more about what's included, just let us know."
+  },
+  "usage": {
+    "cost_usd": 0.012293199999999999,
+    "input_tokens": 2510,
+    "output_tokens": 197
+  }
+}
