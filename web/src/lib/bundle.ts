@@ -47,6 +47,7 @@ const METRIC_LABELS: Record<string, string> = {
   no_coverage_handled: "No coverage handled",
   routing_accuracy: "Routing accuracy",
   quotes_verbatim: "Quotes verbatim (diagnostic)",
+  both_quotes_retrieved: "Both quoted sentences retrieved (diagnostic)",
 };
 
 const FALSE_ESCALATION_KEYS = new Set(["answerable_not_escalated", "near_conflict_not_escalated"]);

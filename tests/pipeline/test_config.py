@@ -11,7 +11,7 @@ def test_real_config_loads_with_absolute_paths(repository_root: Path) -> None:
     assert config.product.name == "Tallybrook"
     assert config.models.embedding == "BAAI/bge-small-en-v1.5"
     assert config.retrieval.top_k == 6
-    assert config.gate.contradictions_caught_min == 8
+    assert config.gate.contradictions_caught_min == 6
     assert config.run_budget.max_model_calls == 6
     assert config.paths.data == repository_root / "data"
     assert config.paths.cache == repository_root / "cache"

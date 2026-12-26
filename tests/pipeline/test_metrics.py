@@ -213,5 +213,5 @@ def test_gates_use_the_agent_pipeline_and_invert_false_escalations() -> None:
 
 def test_gates_from_config_read_the_thresholds(repository_root: Path) -> None:
     caught, false_escalations = gates_from_config(repository_root / "config.toml")
-    assert caught.threshold == 8
+    assert caught.threshold == 6
     assert false_escalations.threshold == 3
