@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-122", "name": "Greywacke Survey Partners", "email": "finance.greywacke@example.com", "plan": "annual", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-3221", "customer_id": "cus-122", "amount_cents": 46800, "paid_at": "2026-04-27T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-122", "customer_id": "cus-122", "text": "I think we paid for our year back in early March so we've probably missed the boat, but is there any way to get it refunded?", "category": "refunds", "status": "open", "created_at": "2026-05-06T15:00:00Z"}
+  ]
+}

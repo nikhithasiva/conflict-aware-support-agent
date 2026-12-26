@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-212", "name": "Galloway Brewing", "email": "taproom.galloway@example.net", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-4121", "customer_id": "cus-212", "amount_cents": 4900, "paid_at": "2026-04-29T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-212", "customer_id": "cus-212", "text": "Refund for the 29 April payment please.", "category": "refunds", "status": "open", "created_at": "2026-05-03T10:00:00Z"}
+  ]
+}

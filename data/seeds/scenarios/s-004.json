@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-104", "name": "Theo Marchetti", "email": "theo.marchetti@example.com", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3041", "customer_id": "cus-104", "amount_cents": 1700, "paid_at": "2026-04-06T13:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-104", "customer_id": "cus-104", "text": "Hi, I signed up a while back and never really got round to using it. Any chance of a refund on what I paid?", "category": "refunds", "status": "open", "created_at": "2026-05-09T19:20:00Z"}
+  ]
+}

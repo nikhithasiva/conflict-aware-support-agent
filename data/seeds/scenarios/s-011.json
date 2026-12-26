@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-111", "name": "Lantern Community Kitchen", "email": "team.lanternkitchen@example.org", "plan": "monthly", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-3111", "customer_id": "cus-111", "amount_cents": 1200, "paid_at": "2026-03-01T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-111", "customer_id": "cus-111", "text": "We're a registered charity. Do you do a discounted rate for non-profits, and if so how do we get it?", "category": "billing", "status": "open", "created_at": "2026-03-12T12:25:00Z"}
+  ]
+}

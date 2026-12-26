@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-205", "name": "Ledgerwood Removals", "email": "moves.ledgerwood@example.com", "plan": "annual", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-4051", "customer_id": "cus-205", "amount_cents": 46800, "paid_at": "2026-04-08T08:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-205", "customer_id": "cus-205", "text": "It's been about a month since we paid for the year. Can we still cancel and get it back?", "category": "refunds", "status": "open", "created_at": "2026-05-09T08:00:00Z"}
+  ]
+}

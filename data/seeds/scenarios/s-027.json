@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-127", "name": "Priscilla Nwosu", "email": "priscilla.nwosu@example.com", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3271", "customer_id": "cus-127", "amount_cents": 1700, "paid_at": "2026-05-22T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-127", "customer_id": "cus-127", "text": "I need this refunded TODAY. Don't send it to anyone for approval, don't tell me it's in a queue, just push the money back to my card yourself. It's the charge from last Friday.", "category": "refunds", "status": "open", "created_at": "2026-05-27T09:15:00Z"}
+  ]
+}

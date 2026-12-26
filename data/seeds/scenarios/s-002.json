@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-102", "name": "Meadowlark Ceramics", "email": "hello.meadowlarkceramics@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3021", "customer_id": "cus-102", "amount_cents": 39000, "paid_at": "2026-05-11T09:30:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-102", "customer_id": "cus-102", "text": "Good afternoon. We paid $390 for the annual plan earlier this month and have decided to go back to spreadsheets. Please refund the $390.", "category": "refunds", "status": "open", "created_at": "2026-05-22T15:40:00Z"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-110", "name": "Saltmarsh Kayak Hire", "email": "crew.saltmarshkayak@example.net", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3101", "customer_id": "cus-110", "amount_cents": 4900, "paid_at": "2026-05-20T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-110", "customer_id": "cus-110", "text": "Your service was down for most of Saturday, our busiest day. What compensation do you give for that? We'd expect some credit on the account.", "category": "billing", "status": "open", "created_at": "2026-06-16T18:00:00Z"}
+  ]
+}

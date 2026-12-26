@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-218", "name": "Wisteria Florals", "email": "bloom.wisteria@example.net", "plan": "monthly", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-4181", "customer_id": "cus-218", "amount_cents": 3900, "paid_at": "2026-05-05T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-218", "customer_id": "cus-218", "text": "We want our receipts sent somewhere else.", "category": "billing", "status": "open", "created_at": "2026-05-30T10:00:00Z"}
+  ]
+}

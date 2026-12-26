@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-116", "name": "Coastline Window Cleaning", "email": "info.coastlinewindows@example.com", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-3161", "customer_id": "cus-116", "amount_cents": 4900, "paid_at": "2026-04-04T07:00:00Z", "status": "paid"},
+    {"id": "inv-3162", "customer_id": "cus-116", "amount_cents": 4900, "paid_at": "2026-05-04T07:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-116", "customer_id": "cus-116", "text": "Could you refund the payment from about two weeks ago? We've stopped using it.", "category": "refunds", "status": "open", "created_at": "2026-05-19T09:10:00Z"}
+  ]
+}

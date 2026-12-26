@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-150", "name": "Ferran Oliveira", "email": "ferran.oliveira@example.net", "plan": "annual", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3501", "customer_id": "cus-150", "amount_cents": 12000, "paid_at": "2026-05-19T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-150", "customer_id": "cus-150", "text": "How many days do yearly subscribers get to ask for their money back?", "category": "refunds", "status": "open", "created_at": "2026-06-24T10:00:00Z"}
+  ]
+}

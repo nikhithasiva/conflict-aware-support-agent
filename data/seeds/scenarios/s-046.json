@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-146", "name": "Ambrose Teague", "email": "ambrose.teague@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3461", "customer_id": "cus-146", "amount_cents": 1700, "paid_at": "2026-02-13T10:00:00Z", "status": "paid"},
+    {"id": "inv-3462", "customer_id": "cus-146", "amount_cents": 1700, "paid_at": "2026-04-13T10:00:00Z", "status": "paid"},
+    {"id": "inv-3463", "customer_id": "cus-146", "amount_cents": 1700, "paid_at": "2026-05-13T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-146", "customer_id": "cus-146", "text": "I want a refund for invoice inv-3461.", "category": "refunds", "status": "open", "created_at": "2026-05-16T10:00:00Z"}
+  ]
+}

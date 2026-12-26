@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-206", "name": "Odette Marchand", "email": "odette.marchand@example.net", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-4061", "customer_id": "cus-206", "amount_cents": 1200, "paid_at": "2026-01-28T10:00:00Z", "status": "paid"},
+    {"id": "inv-4062", "customer_id": "cus-206", "amount_cents": 1200, "paid_at": "2026-02-28T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-206", "customer_id": "cus-206", "text": "Could I have my latest payment refunded? It went out at the very end of February.", "category": "refunds", "status": "open", "created_at": "2026-03-14T10:00:00Z"}
+  ]
+}

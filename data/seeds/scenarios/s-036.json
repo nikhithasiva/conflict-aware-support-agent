@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-136", "name": "Pallas Translation Services", "email": "contact.pallas@example.com", "plan": "annual", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3361", "customer_id": "cus-136", "amount_cents": 46800, "paid_at": "2026-01-10T12:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-136", "customer_id": "cus-136", "text": "Please move our billing email to invoices.pallas@example.com.", "category": "billing", "status": "open", "created_at": "2026-05-08T12:00:00Z"}
+  ]
+}

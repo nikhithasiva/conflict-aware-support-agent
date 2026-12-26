@@ -1,0 +1,15 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-106", "name": "Quarrystone Landscaping", "email": "admin.quarrystone@example.com", "plan": "monthly", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-3061", "customer_id": "cus-106", "amount_cents": 4900, "paid_at": "2026-06-01T08:00:00Z", "status": "refunded"}
+  ],
+  "tickets": [
+    {"id": "tk-106", "customer_id": "cus-106", "text": "You approved a refund for us a couple of days ago and we'd paid that invoice by bank transfer. How long until the money shows up?", "category": "refunds", "status": "open", "created_at": "2026-06-11T14:30:00Z"}
+  ],
+  "refunds": [
+    {"id": "ref-3060", "invoice_id": "inv-3061", "amount_cents": 4900, "status": "completed", "created_at": "2026-06-09T10:00:00Z"}
+  ]
+}

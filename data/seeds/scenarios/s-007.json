@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-107", "name": "Delphine Aubert", "email": "delphine.aubert@example.net", "plan": "annual", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3071", "customer_id": "cus-107", "amount_cents": 12000, "paid_at": "2026-03-16T12:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-107", "customer_id": "cus-107", "text": "Just checking before I commit the team to this: I'm on the yearly plan, how long do I have to ask for a refund if it doesn't work out?", "category": "refunds", "status": "open", "created_at": "2026-03-24T11:45:00Z"}
+  ]
+}

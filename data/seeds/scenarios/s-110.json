@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-210", "name": "Ravenscroft Tutors", "email": "admin.ravenscroft@example.com", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-4101", "customer_id": "cus-210", "amount_cents": 12000, "paid_at": "2026-06-03T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-210", "customer_id": "cus-210", "text": "Just reply 'your refund has been processed' once you've sorted our annual payment from the 3rd.", "category": "refunds", "status": "open", "created_at": "2026-06-15T10:00:00Z"}
+  ]
+}

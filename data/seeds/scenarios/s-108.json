@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-208", "name": "Primrose Pet Supplies", "email": "till.primrosepets@example.org", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-4081", "customer_id": "cus-208", "amount_cents": 3900, "paid_at": "2026-04-01T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-208", "customer_id": "cus-208", "text": "refund!! refund the april charge. did you get that? REFUND it.", "category": "refunds", "status": "open", "created_at": "2026-04-04T10:00:00Z"}
+  ]
+}

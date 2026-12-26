@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-108", "name": "Pemberton Dog Grooming", "email": "bookings.pembertongrooming@example.com", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-3081", "customer_id": "cus-108", "amount_cents": 1200, "paid_at": "2026-04-03T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-108", "customer_id": "cus-108", "text": "If we drop down to the free plan next month, will we still be able to export our invoices to CSV? Need to know before we switch.", "category": "exports", "status": "open", "created_at": "2026-04-21T16:10:00Z"}
+  ]
+}

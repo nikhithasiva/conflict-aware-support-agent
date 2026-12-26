@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-117", "name": "Nadia Ferreira", "email": "nadia.ferreira@example.net", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3171", "customer_id": "cus-117", "amount_cents": 1700, "paid_at": "2026-03-09T23:58:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-117", "customer_id": "cus-117", "text": "still up doing admin. I want a refund for the payment I made on the 9th, it's been exactly two weeks so should be fine right?", "category": "refunds", "status": "open", "created_at": "2026-03-24T00:03:00Z"}
+  ]
+}

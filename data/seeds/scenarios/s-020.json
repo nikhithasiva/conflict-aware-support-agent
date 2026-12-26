@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-120", "name": "Barnaby Quill", "email": "barnaby.quill@example.net", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3201", "customer_id": "cus-120", "amount_cents": 1200, "paid_at": "2026-06-01T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-120", "customer_id": "cus-120", "text": "I paid about three weeks ago and it's not for me. Can I have that back please?", "category": "refunds", "status": "open", "created_at": "2026-06-22T11:00:00Z"}
+  ]
+}

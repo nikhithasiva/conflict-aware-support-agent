@@ -1,0 +1,15 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-112", "name": "Ottoline Vance", "email": "ottoline.vance@example.com", "plan": "annual", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3121", "customer_id": "cus-112", "amount_cents": 39000, "paid_at": "2026-05-23T10:00:00Z", "status": "partially_refunded"}
+  ],
+  "tickets": [
+    {"id": "tk-112", "customer_id": "cus-112", "text": "You sent $100 of my annual payment back a few days ago. I've made up my mind now, I want to leave. Please refund whatever is left on it.", "category": "refunds", "status": "open", "created_at": "2026-06-04T13:05:00Z"}
+  ],
+  "refunds": [
+    {"id": "ref-3120", "invoice_id": "inv-3121", "amount_cents": 10000, "status": "completed", "created_at": "2026-06-01T09:00:00Z"}
+  ]
+}

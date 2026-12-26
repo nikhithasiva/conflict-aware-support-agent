@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-114", "name": "Kestrel Mobile Mechanics", "email": "jobs.kestrelmechanics@example.com", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-3141", "customer_id": "cus-114", "amount_cents": 3900, "paid_at": "2026-05-12T08:01:00Z", "status": "paid"},
+    {"id": "inv-3142", "customer_id": "cus-114", "amount_cents": 3900, "paid_at": "2026-05-12T08:06:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-114", "customer_id": "cus-114", "text": "You've billed us twice!! Two lots of $39 on the 12th, a few minutes apart. We only have one workspace. Please refund the second one.", "category": "billing", "status": "open", "created_at": "2026-05-13T17:50:00Z"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-103", "name": "Bramble & Stone Joinery", "email": "office.bramblestone@example.net", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3031", "customer_id": "cus-103", "amount_cents": 4900, "paid_at": "2026-03-15T06:00:00Z", "status": "paid"},
+    {"id": "inv-3032", "customer_id": "cus-103", "amount_cents": 4900, "paid_at": "2026-04-15T06:00:00Z", "status": "paid"},
+    {"id": "inv-3033", "customer_id": "cus-103", "amount_cents": 4900, "paid_at": "2026-05-15T06:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-103", "customer_id": "cus-103", "text": "ugh, forgot to cancel and it renewed on me again the other day. can you refund that latest one? the earlier months are fine, we did use it then", "category": "refunds", "status": "open", "created_at": "2026-05-18T08:05:00Z"}
+  ]
+}

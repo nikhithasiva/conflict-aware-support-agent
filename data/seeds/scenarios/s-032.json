@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-132", "name": "Thistledown Yoga", "email": "studio.thistledown@example.net", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-3321", "customer_id": "cus-132", "amount_cents": 1200, "paid_at": "2026-04-30T08:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-132", "customer_id": "cus-132", "text": "Change our billing email to money.thistledown@example.net and let me know once it's been changed, the renewal is coming up.", "category": "billing", "status": "open", "created_at": "2026-05-29T08:30:00Z"}
+  ]
+}

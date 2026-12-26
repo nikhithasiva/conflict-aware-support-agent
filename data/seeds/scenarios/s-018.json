@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-118", "name": "Juno Halvorsen", "email": "juno.halvorsen@example.com", "plan": "annual", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3181", "customer_id": "cus-118", "amount_cents": 12000, "paid_at": "2026-02-14T15:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-118", "customer_id": "cus-118", "text": "I bought the yearly plan on Valentine's Day as a bit of a present to my business lol. It's not working out, can I get the money back?", "category": "refunds", "status": "open", "created_at": "2026-03-16T10:00:00Z"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-105", "name": "Harriet Osei Architects", "email": "harriet.oseiarchitects@example.org", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3051", "customer_id": "cus-105", "amount_cents": 3900, "paid_at": "2026-03-20T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-105", "customer_id": "cus-105", "text": "We've got a new bookkeeper starting. Can you send our invoices and receipts to accounts.oseiarchitects@example.org from now on?", "category": "billing", "status": "open", "created_at": "2026-04-02T09:00:00Z"}
+  ]
+}

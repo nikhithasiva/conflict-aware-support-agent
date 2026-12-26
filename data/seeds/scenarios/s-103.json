@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-203", "name": "Corwin Maddox", "email": "corwin.maddox@example.net", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-4031", "customer_id": "cus-203", "amount_cents": 1200, "paid_at": "2026-04-10T12:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-203", "customer_id": "cus-203", "text": "Is there a phone app? I want to raise invoices from the van.", "category": "accounts", "status": "open", "created_at": "2026-04-28T12:00:00Z"}
+  ]
+}

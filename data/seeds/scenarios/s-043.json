@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-143", "name": "Wrenfield Cleaning", "email": "office.wrenfield@example.org", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3431", "customer_id": "cus-143", "amount_cents": 3900, "paid_at": "2026-02-18T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-143", "customer_id": "cus-143", "text": "Please refund invoice inv-210, it was taken on 15 March.", "category": "refunds", "status": "open", "created_at": "2026-04-18T10:00:00Z"}
+  ]
+}

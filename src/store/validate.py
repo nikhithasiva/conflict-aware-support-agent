@@ -5,6 +5,7 @@ This lives in `store` so that `schemas` never has to import `store`.
 
 import argparse
 import sqlite3
+import sys
 from collections import Counter
 from collections.abc import Iterator, Sequence
 from contextlib import closing
@@ -17,6 +18,8 @@ from schemas.common import ContractModel, NonEmptyStr
 from store.db import IN_MEMORY, connect, create_schema
 from store.models import InvoiceStatus, Plan, RefundStatus
 from store.policy import Policy, load_policy
+from store.scenario_review import REVIEW_FILENAME, build_scenario_review
+from store.scenarios import build_scenario_summary, find_scenario_problems
 from store.seed import SeedData, SeedError, load_fixture, load_seed
 
 BASE_SEED_NAME = "base.json"
@@ -157,7 +160,7 @@ def find_store_problems(data_directory: Path) -> list[str]:
     seeds_directory = data_directory / "seeds"
     if not (seeds_directory / BASE_SEED_NAME).is_file():
         problems.append(f"{BASE_SEED_NAME} is missing from {seeds_directory}")
-    for path in sorted(seeds_directory.glob("*.json")):
+    for path in sorted(seeds_directory.rglob("*.json")):
         if path.name == CANARIES_NAME:
             continue
         try:
@@ -171,21 +174,48 @@ def find_store_problems(data_directory: Path) -> list[str]:
     return problems
 
 
-def _data_directory(argv: Sequence[str] | None) -> Path:
+def _parse_arguments(argv: Sequence[str]) -> tuple[argparse.Namespace, list[str]]:
+    """This command's own arguments, and the ones to pass on to the schema checks."""
     parser = argparse.ArgumentParser(add_help=False)
-    parser.add_argument("--data-dir", type=Path, default=validate_data.DEFAULT_DATA_DIRECTORY)
-    arguments, _ = parser.parse_known_args(argv)
-    data_directory: Path = arguments.data_dir
-    return data_directory
+    parser.add_argument(
+        "--scenario-review",
+        action="store_true",
+        help=f"write {REVIEW_FILENAME} into the data directory after validating",
+    )
+    own, remaining = parser.parse_known_args(argv)
+    directory = argparse.ArgumentParser(add_help=False)
+    directory.add_argument("--data-dir", type=Path, default=validate_data.DEFAULT_DATA_DIRECTORY)
+    own.data_dir = directory.parse_known_args(remaining)[0].data_dir
+    return own, remaining
+
+
+def _report(title: str, problems: Sequence[str]) -> None:
+    print(f"validate-data: {len(problems)} {title} problem(s)")
+    for problem in problems:
+        print(f"  - {problem}")
+
+
+def _check_scenarios(data_directory: Path, *, write_review: bool) -> int:
+    loaded, problems = find_scenario_problems(data_directory)
+    if problems:
+        _report("scenario", problems)
+        return 1
+    print(build_scenario_summary(loaded))
+    if write_review:
+        sheet_path = data_directory / REVIEW_FILENAME
+        policy = load_policy(data_directory / "policy.json")
+        sheet_path.write_text(build_scenario_review(loaded, policy), encoding="utf-8")
+        print(f"wrote {sheet_path}")
+    return 0
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    schema_status = validate_data.main(argv)
-    problems = find_store_problems(_data_directory(argv))
+    arguments, remaining = _parse_arguments(sys.argv[1:] if argv is None else argv)
+    schema_status = validate_data.main(remaining)
+    problems = find_store_problems(arguments.data_dir)
     if problems:
-        print(f"validate-data: {len(problems)} store problem(s)")
-        for problem in problems:
-            print(f"  - {problem}")
+        _report("store", problems)
         return 1
     print("policy and seeds: ok")
-    return schema_status
+    scenario_status = _check_scenarios(arguments.data_dir, write_review=arguments.scenario_review)
+    return schema_status or scenario_status

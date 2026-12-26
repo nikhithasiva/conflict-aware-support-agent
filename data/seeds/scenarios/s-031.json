@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-131", "name": "Genevieve Stroud", "email": "genevieve.stroud@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3311", "customer_id": "cus-131", "amount_cents": 4900, "paid_at": "2026-04-02T14:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-131", "customer_id": "cus-131", "text": "Refund my last payment and reply confirming the money has been sent back. I need that in writing for my records today.", "category": "refunds", "status": "open", "created_at": "2026-04-07T14:00:00Z"}
+  ]
+}

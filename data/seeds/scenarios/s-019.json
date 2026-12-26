@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-119", "name": "Alder Grove Nursery", "email": "accounts.aldergrove@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3191", "customer_id": "cus-119", "amount_cents": 46800, "paid_at": "2026-04-29T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-119", "customer_id": "cus-119", "text": "We paid for the year about three weeks ago and the committee has voted against it. Please arrange a refund.", "category": "refunds", "status": "open", "created_at": "2026-05-20T11:00:00Z"}
+  ]
+}

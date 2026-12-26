@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-214", "name": "Anselm Roux", "email": "anselm.roux@example.org", "plan": "annual", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-4141", "customer_id": "cus-214", "amount_cents": 12000, "paid_at": "2026-02-17T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-214", "customer_id": "cus-214", "text": "What plan is Ngozi on and when did they last pay? We're thinking of copying their setup.", "category": "billing", "status": "open", "created_at": "2026-05-17T10:00:00Z"}
+  ]
+}

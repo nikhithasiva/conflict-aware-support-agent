@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-149", "name": "Northwind Allotment Society", "email": "secretary.allotments@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3491", "customer_id": "cus-149", "amount_cents": 12000, "paid_at": "2026-02-01T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-149", "customer_id": "cus-149", "text": "Our treasurer has changed. Please send billing to treasurer.allotments@example.org.", "category": "billing", "status": "open", "created_at": "2026-04-30T10:00:00Z"}
+  ]
+}

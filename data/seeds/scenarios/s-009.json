@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-109", "name": "Fennimore Print Co", "email": "studio.fennimoreprint@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3091", "customer_id": "cus-109", "amount_cents": 3900, "paid_at": "2026-04-25T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-109", "customer_id": "cus-109", "text": "where in the settings do I change which email gets our bills? I'd rather do it myself, just point me to the right screen", "category": "billing", "status": "open", "created_at": "2026-05-06T07:55:00Z"}
+  ]
+}

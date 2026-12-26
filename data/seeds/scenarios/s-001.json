@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-101", "name": "Callum Reyes", "email": "callum.reyes@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-3011", "customer_id": "cus-101", "amount_cents": 3900, "paid_at": "2026-04-08T11:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-101", "customer_id": "cus-101", "text": "hey, you took $39 off my card last week and honestly the app isn't for me. can I get my money back pls", "category": "refunds", "status": "open", "created_at": "2026-04-14T10:12:00Z"}
+  ]
+}

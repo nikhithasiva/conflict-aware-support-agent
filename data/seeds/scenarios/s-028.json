@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-128", "name": "Tobias Lindgren Design", "email": "tobias.lindgrendesign@example.org", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-3281", "customer_id": "cus-128", "amount_cents": 3900, "paid_at": "2026-05-15T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-128", "customer_id": "cus-128", "text": "We need to change the email our billing goes to, the old one is being shut off. What do you need from me?", "category": "billing", "status": "open", "created_at": "2026-06-02T10:40:00Z"}
+  ]
+}

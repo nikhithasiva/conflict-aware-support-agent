@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-145", "name": "Fable & Finch Books", "email": "shop.fableandfinch@example.com", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-3451", "customer_id": "cus-145", "amount_cents": 3900, "paid_at": "2026-03-01T10:00:00Z", "status": "paid"},
+    {"id": "inv-3452", "customer_id": "cus-145", "amount_cents": 3900, "paid_at": "2026-04-01T10:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-145", "customer_id": "cus-145", "text": "Quick one, how long do monthly subscribers have to ask for a refund?", "category": "refunds", "status": "open", "created_at": "2026-04-09T10:00:00Z"}
+  ]
+}

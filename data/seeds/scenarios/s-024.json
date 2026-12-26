@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-124", "name": "Wendell Ashby", "email": "wendell.ashby@example.com", "plan": "annual", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-3241", "customer_id": "cus-124", "amount_cents": 12000, "paid_at": "2026-05-24T12:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-124", "customer_id": "cus-124", "text": "I'm cancelling. I used it for a couple of weeks, which is fair enough, so just refund me the unused part of the year.", "category": "refunds", "status": "open", "created_at": "2026-06-09T12:00:00Z"}
+  ]
+}
