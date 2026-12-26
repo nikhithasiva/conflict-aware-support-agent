@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "refunds": {
+    "window_days": {"monthly": 14, "annual": 30},
+    "window_rule": "Whole calendar days in UTC from the payment date (day 0). A request on day N is eligible when N <= window: a monthly payment on March 1 can be refunded up to and including March 15, not on March 16.",
+    "refundable_invoice_statuses": ["paid", "partially_refunded"],
+    "amount_cap": "invoice_amount_minus_earlier_refunds"
+  },
+  "actions_requiring_approval": ["refund", "billing_email_change"]
+}

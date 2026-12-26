@@ -48,7 +48,8 @@ The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on 
 | Command | Purpose |
 |---|---|
 | `uv sync` | Install Python dependencies (Python 3.12). |
-| `uv run validate-data` | Check articles, contradictions, and tickets against their schemas and each other. |
+| `uv run validate-data` | Check articles, contradictions, tickets, the policy file and database seeds against their schemas and each other. |
+| `uv run seed-db` | Build the database from a seed fixture (`--seed`, `--out`). |
 | `uv run evals --split dev` | Run both pipelines on the development tickets. |
 | `uv run evals --split test --repeats 3` | Produce the reported results. |
 | `uv run evals --replay --gate` | Re-score from the cache and fail below the thresholds. Used in CI. |
@@ -65,5 +66,6 @@ The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on 
 
 - `src/harness/` and `src/evalkit/` import nothing else from this repository (enforced by a test).
 - `src/schemas/` holds the pydantic contracts. Only WP0 edits them.
+- `src/store/` is the SQLite data layer for the acting half: schema, queries, seed loader and the true refund policy. Seeds are in `data/seeds/`.
 - `src/pipeline/cli.py` is the only module that wires harness, evalkit, and the pipelines together.
 - `tests/fixtures/` holds one trace, one report, and one web bundle built around the refund example.

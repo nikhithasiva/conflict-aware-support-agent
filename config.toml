@@ -27,6 +27,10 @@ max_cost_usd_per_evaluation = 25.0
 contradictions_caught_min = 6
 false_escalations_max = 3
 
+[store]
+# Built by `uv run seed-db`; git-ignored.
+database = "var/tallybrook.db"
+
 [paths]
 data = "data"
 runs = "runs"

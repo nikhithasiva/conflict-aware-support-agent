@@ -9,6 +9,9 @@ __pycache__/
 dist/
 build/
 
+# Built databases
+var/
+
 # Node
 node_modules/
 web/.next/

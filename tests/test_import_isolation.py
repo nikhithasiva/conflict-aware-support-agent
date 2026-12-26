@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 SOURCE_ROOT = Path(__file__).resolve().parents[1] / "src"
-REPOSITORY_PACKAGES = {"harness", "evalkit", "pipeline", "schemas"}
+REPOSITORY_PACKAGES = {"harness", "evalkit", "pipeline", "schemas", "store"}
 
 
 def imported_top_level_modules(source: str) -> set[str]:
@@ -33,6 +33,11 @@ def forbidden_imports(package: str) -> dict[str, set[str]]:
 @pytest.mark.parametrize("package", ["harness", "evalkit"])
 def test_isolated_package_imports_no_other_repository_package(package: str) -> None:
     assert forbidden_imports(package) == {}
+
+
+def test_schemas_does_not_import_store() -> None:
+    for path in (SOURCE_ROOT / "schemas").rglob("*.py"):
+        assert "store" not in imported_top_level_modules(path.read_text(encoding="utf-8"))
 
 
 def test_scanner_detects_plain_nested_and_from_imports() -> None:

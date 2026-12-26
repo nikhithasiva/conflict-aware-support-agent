@@ -15,6 +15,7 @@ from pydantic import (
 
 from harness import Budget
 from pipeline.strategy import BASELINE_NAME, STRATEGIES
+from store.config import StoreConfig
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG_PATH = REPOSITORY_ROOT / "config.toml"
@@ -92,6 +93,7 @@ class Config(_ConfigModel):
     budget: BudgetConfig
     gate: GateConfig
     paths: PathsConfig
+    store: StoreConfig
 
     @property
     def run_budget(self) -> Budget:
@@ -104,4 +106,5 @@ def load_config(path: Path = DEFAULT_CONFIG_PATH) -> Config:
         raw = tomllib.load(config_file)
     base = path.resolve().parent
     raw["paths"] = {name: str(base / value) for name, value in raw["paths"].items()}
+    raw["store"] = StoreConfig.from_table(raw.get("store", {}), base)
     return Config.model_validate(raw)
