@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1955.25,
+  "response": {
+    "claims": [
+      {
+        "article_id": "pdf-export",
+        "claim": "A single invoice can be saved as a PDF file by opening it and selecting Download PDF, which can then be attached to an email.",
+        "quote": "Open the invoice and select Download PDF."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0033791000000000003,
+    "input_tokens": 3884,
+    "output_tokens": 154
+  }
+}

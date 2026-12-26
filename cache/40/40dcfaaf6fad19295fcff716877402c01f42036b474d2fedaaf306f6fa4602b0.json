@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2351.558,
+  "response": {
+    "reply": "Hi there, the code in your authenticator app changes every 30 seconds.\n\nThis comes from our help-centre article \"Two-factor authentication\" (section \"About the codes\"), which says: \"The code in your authenticator app changes every 30 seconds.\"\n\nIf a code gets rejected, the same article suggests checking that your phone's clock is set automatically. A clock that is a minute out of step produces codes we can't accept.\n\nLet us know if you have any other questions."
+  },
+  "usage": {
+    "cost_usd": 0.0038513000000000006,
+    "input_tokens": 2474,
+    "output_tokens": 193
+  }
+}

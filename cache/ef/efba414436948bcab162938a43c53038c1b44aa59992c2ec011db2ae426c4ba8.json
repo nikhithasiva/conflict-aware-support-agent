@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3303.688,
+  "response": {
+    "reply": "Hi there, thanks for getting in touch. Your office manager is blocked because of her role. In our \"Team roles\" article, the Admin role is described like this: \"Admins manage the team and the workspace settings but cannot open the Billing area.\" So Admins can't open Billing, even though they have broad control elsewhere.\n\nThe \"Billing email\" article says the same thing: \"only owners can open the Billing area.\" Owners are the ones who manage billing, so she'd need to be an owner to get in. If she needs something done in Billing, an owner on your workspace will need to do it."
+  },
+  "usage": {
+    "cost_usd": 0.0093471,
+    "input_tokens": 2556,
+    "output_tokens": 229
+  }
+}

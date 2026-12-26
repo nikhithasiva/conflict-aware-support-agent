@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2490.765,
+  "response": {
+    "reply": "Hi there, thanks for reaching out. Payments that can't be matched to an invoice end up in a list called Needs review.\n\nAccording to our Bank feeds article, Tallybrook matches incoming payments to open invoices using the amount and the payment reference. Matched invoices are marked as paid automatically. \"Payments that could not be matched with confidence are placed in a list called Needs review, where you can link each one to an invoice by hand.\"\n\nSo you can open Needs review and link each of those payments to the right invoice yourself. Let us know if you need anything else."
+  },
+  "usage": {
+    "cost_usd": 0.0041852,
+    "input_tokens": 2498,
+    "output_tokens": 225
+  }
+}

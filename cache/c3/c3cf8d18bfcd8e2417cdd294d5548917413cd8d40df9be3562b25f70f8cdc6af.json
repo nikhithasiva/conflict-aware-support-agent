@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1832.032,
+  "response": {
+    "claims": [
+      {
+        "article_id": "data-backup",
+        "claim": "Business plan exports can hold up to 100,000 rows per file.",
+        "quote": "On the Business plan, a single export can hold up to 100,000 rows."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0034931000000000003,
+    "input_tokens": 3881,
+    "output_tokens": 144
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2192.721,
+  "response": {
+    "answered": true,
+    "citations": [
+      "plan-pricing"
+    ],
+    "reply": "Thanks for asking! According to the Plans and pricing article, the entry-level paid plan is Starter, which costs $12 per month and allows up to 100 invoices a month. It includes 3 seats. If you choose annual billing, you get two months free compared with paying monthly."
+  },
+  "usage": {
+    "cost_usd": 0.0035970000000000004,
+    "input_tokens": 2363,
+    "output_tokens": 191
+  }
+}

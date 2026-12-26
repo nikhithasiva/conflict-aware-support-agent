@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3389.781,
+  "response": {
+    "reply": "Hi there, since you paid by bank transfer, your refund should arrive within 10 business days. Our article \"Cancelling your subscription\" says: \"Refunds for invoices paid by bank transfer arrive within 10 business days.\" The 5 business day timing in \"How refunds are processed\" applies only to card payments, so it doesn't apply to you.\n\nPer \"How refunds are processed,\" once a refund is approved, we issue it on the next business day. We'll email you with the refund amount. Weekends and public holidays don't count as business days.\n\nIf the money still hasn't arrived after 15 business days, write to support with your invoice number and we'll trace the payment. Please keep your refund email, because it contains the reference number support will ask for."
+  },
+  "usage": {
+    "cost_usd": 0.009984699999999999,
+    "input_tokens": 2571,
+    "output_tokens": 280
+  }
+}

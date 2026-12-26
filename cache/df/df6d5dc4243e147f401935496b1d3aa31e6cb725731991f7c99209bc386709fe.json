@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2915.469,
+  "response": {
+    "answered": false,
+    "citations": [
+      "invoice-numbering",
+      "tax-settings"
+    ],
+    "reply": "Thanks for asking! Unfortunately, the help centre passages I have don't say whether invoices can be sent in French or in any other language, so I can't answer that from the help centre. The \"Invoice numbering\" article says that adding a customer's full address lets Tallybrook pick the right currency and invoice layout, and that you can preview any invoice before sending it. Since your Lyon clients are in the European Union, the \"Tax settings\" article also says those invoices must show the customer's VAT number. Please contact our support team to confirm language options."
+  },
+  "usage": {
+    "cost_usd": 0.0093553,
+    "input_tokens": 2399,
+    "output_tokens": 279
+  }
+}

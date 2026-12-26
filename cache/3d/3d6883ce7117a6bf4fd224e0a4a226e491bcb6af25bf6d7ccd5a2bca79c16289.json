@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1891.257,
+  "response": {
+    "claims": [
+      {
+        "article_id": "two-factor-auth",
+        "claim": "The authenticator app code changes every 30 seconds.",
+        "quote": "The code in your authenticator app changes every 30 seconds."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0034537,
+    "input_tokens": 3948,
+    "output_tokens": 139
+  }
+}

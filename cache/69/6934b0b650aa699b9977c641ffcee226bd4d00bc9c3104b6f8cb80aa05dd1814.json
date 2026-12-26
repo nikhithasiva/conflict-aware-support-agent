@@ -1,0 +1,16 @@
+{
+  "duration_ms": 5856.092,
+  "response": {
+    "answered": true,
+    "citations": [
+      "change-login-email",
+      "billing-email"
+    ],
+    "reply": "Thanks for getting in touch. Our help centre gives two different paths for this, so I can't be sure which one matches your account.\n\nThe more recently updated article, \"Changing your email address,\" says to open Settings > Account > Profile and edit the Billing email field. Receipts and renewal notices go to that address.\n\nThe older \"Billing email\" article says to go to Settings > Billing > Invoice contacts and select Edit. Only owners can open the Billing area. That change applies to all future messages straight away, and older receipts aren't re-sent.\n\nI'd try Settings > Account > Profile first. If you don't see the field there, use the Billing route as an owner.\n\nYou can also add up to 3 extra addresses that get a copy of every billing email."
+  },
+  "usage": {
+    "cost_usd": 0.0142421,
+    "input_tokens": 2322,
+    "output_tokens": 808
+  }
+}

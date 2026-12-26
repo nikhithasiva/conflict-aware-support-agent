@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3010.08,
+  "response": {
+    "reply": "Hi there, thanks for asking. Your account isn't deleted when you cancel. According to our article \"Cancelling your subscription,\" \"When the paid period ends, your workspace drops to the Free plan.\" Your paid features stay available until the end of the period you've already paid for.\n\nYour old invoices are kept too. The same article says: \"Your invoices, customers, and settings are kept, so you can come back later and pick up where you left off.\" It also says: \"You can still download each invoice as a PDF on the Free plan.\"\n\nCancelling doesn't trigger a refund by itself. If you think you're owed money, you'll need to request a refund separately."
+  },
+  "usage": {
+    "cost_usd": 0.009688,
+    "input_tokens": 2585,
+    "output_tokens": 251
+  }
+}

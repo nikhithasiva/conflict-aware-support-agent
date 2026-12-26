@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1733.062,
+  "response": {
+    "category": "accounts"
+  },
+  "usage": {
+    "cost_usd": 0.0032716,
+    "input_tokens": 1482,
+    "output_tokens": 53
+  }
+}

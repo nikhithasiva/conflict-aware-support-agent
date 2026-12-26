@@ -1,0 +1,16 @@
+{
+  "duration_ms": 6198.292,
+  "response": {
+    "answered": true,
+    "citations": [
+      "account-recovery",
+      "password-policy"
+    ],
+    "reply": "I'm afraid the link is probably dead by tomorrow, so it's best to request a new one. Our help articles don't fully agree on how long it lasts. The \"Account recovery\" article, which is the more recent of the two, says the reset link works for 1 hour. The \"Password rules\" article says a reset link stays valid for 24 hours, and after that you must ask for a new one. Under either figure, a link from this morning will have expired, or be about to, by tomorrow. Use the Forgot password link on the sign-in page to get a fresh email. If it doesn't arrive, check your spam folder and make sure you entered the address you use to sign in."
+  },
+  "usage": {
+    "cost_usd": 0.010120800000000001,
+    "input_tokens": 2332,
+    "output_tokens": 822
+  }
+}

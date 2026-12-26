@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2444.828,
+  "response": {
+    "reply": "Yes, you need to show your client's VAT number on the invoice. Germany is in the European Union, and the Tax settings article says: \"Invoices to customers in the European Union must show the customer's VAT number.\"\n\nTo make this easy, save the number on the customer record. The same article says it \"prints on every invoice to that customer automatically.\"\n\nTallybrook doesn't check whether a VAT number is valid. Please confirm the number with your client before you send the first invoice.\n\nIf you'd like to double-check how it looks, you can preview any invoice before sending it."
+  },
+  "usage": {
+    "cost_usd": 0.009021000000000001,
+    "input_tokens": 2547,
+    "output_tokens": 223
+  }
+}

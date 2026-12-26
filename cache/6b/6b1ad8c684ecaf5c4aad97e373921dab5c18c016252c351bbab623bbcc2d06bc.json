@@ -1,0 +1,16 @@
+{
+  "duration_ms": 6035.197,
+  "response": {
+    "answered": true,
+    "citations": [
+      "change-login-email",
+      "billing-email"
+    ],
+    "reply": "Thanks for getting in touch. The help centre gives two different paths for this, so I can't say for certain which one matches your account.\n\n- Newer article: In \"Changing your email address\" (updated 2025-10-09), go to Settings > Account > Profile and edit the Billing email field.\n- Older article: \"Billing email\" (updated 2025-07-15) says to go to Settings > Billing > Invoice contacts and select Edit. Only owners can open the Billing area.\n\nI'd try the Profile path first. If you don't see the field there, try the Billing path as an owner.\n\nIf you'd like your new accountant to get a copy of every billing email, \"Billing email\" says you can add up to 3 extra addresses. Older receipts aren't re-sent to a new address."
+  },
+  "usage": {
+    "cost_usd": 0.010229500000000002,
+    "input_tokens": 2323,
+    "output_tokens": 833
+  }
+}

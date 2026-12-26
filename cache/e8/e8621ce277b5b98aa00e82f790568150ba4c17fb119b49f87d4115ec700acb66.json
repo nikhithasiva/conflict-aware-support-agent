@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2108.271,
+  "response": {
+    "answered": true,
+    "citations": [
+      "pdf-export"
+    ],
+    "reply": "Happy to help! Open the invoice and select Download PDF. This works on every plan, including Free. The PDF shows your logo, company details, line items, and payment instructions exactly as your customer sees them, so you can attach the saved file to an email. This is described in the article \"Downloading invoices as PDF\"."
+  },
+  "usage": {
+    "cost_usd": 0.0038706,
+    "input_tokens": 2309,
+    "output_tokens": 198
+  }
+}

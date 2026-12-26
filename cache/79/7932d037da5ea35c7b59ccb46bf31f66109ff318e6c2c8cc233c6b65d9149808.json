@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2479.435,
+  "response": {
+    "reply": "Hi there, the link in an export email lasts 48 hours. As the Export limits article says, \"The link in an export email stays valid for 48 hours.\" After that it stops working, so a link clicked a few days later won't open.\n\nYou don't need to run the export again, though. The Export history article says, \"Every export you run is listed under Reports > History for 30 days, with a link to download the file again.\" Go to Reports > History, find your export and download it from there. If it's been more than 30 days, the entry and file are deleted, and you'd need to run the export again.\n\nHope that helps!"
+  },
+  "usage": {
+    "cost_usd": 0.009071999999999998,
+    "input_tokens": 2494,
+    "output_tokens": 227
+  }
+}

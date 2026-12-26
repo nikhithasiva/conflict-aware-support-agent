@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2278.431,
+  "response": {
+    "answered": true,
+    "citations": [
+      "bank-feeds"
+    ],
+    "reply": "Thanks for asking! According to the \"Bank feeds\" article, Tallybrook matches incoming payments to open invoices using the amount and the payment reference. Any payments it can't match with confidence are placed in a list called Needs review. From there, you can link each one to an invoice by hand."
+  },
+  "usage": {
+    "cost_usd": 0.0039235,
+    "input_tokens": 2362,
+    "output_tokens": 194
+  }
+}

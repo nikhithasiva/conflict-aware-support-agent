@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3023.191,
+  "response": {
+    "claims": [
+      {
+        "article_id": "delete-account",
+        "claim": "Workspace data is permanently erased 30 days after deletion.",
+        "quote": "All workspace data is permanently erased 30 days after you delete the account."
+      },
+      {
+        "article_id": "data-retention",
+        "claim": "Workspace data is permanently erased 90 days after deletion.",
+        "quote": "Once an account is deleted, we permanently erase all of its workspace data after 90 days."
+      }
+    ],
+    "conflict": {
+      "explanation": "Both passages state when all workspace data is permanently erased after account deletion, but give 30 days versus 90 days. Nothing in the passages or ticket separates the two cases, so they cannot both be true.",
+      "kind": "numeric",
+      "likely_stale": "data-retention"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.009598399999999998,
+    "input_tokens": 3880,
+    "output_tokens": 327
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2801.593,
+  "response": {
+    "answered": true,
+    "citations": [
+      "webhooks"
+    ],
+    "reply": "Sorry to hear about the downtime. We do keep trying. According to the Webhooks article, if your server doesn't answer with a success code, failed deliveries are retried up to 5 times over 24 hours. If your server is still unreachable after the last attempt, the event is dropped, so you'd miss it. The endpoint is also flagged in the list, so you can see it needs attention. If your server came back within that window, a retry may still have reached you. The articles don't say how to resend a dropped event."
+  },
+  "usage": {
+    "cost_usd": 0.0045589,
+    "input_tokens": 2364,
+    "output_tokens": 257
+  }
+}

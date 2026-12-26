@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2641.061,
+  "response": {
+    "answered": false,
+    "citations": [
+      "payment-methods",
+      "free-trial"
+    ],
+    "reply": "Thanks for asking! The passages don't say how long the free trial lasts, so I can't give you the exact length from the help centre. What they do say: a payment card is required to start the trial (Payment methods), and you won't be charged until it ends. You can cancel any time before then without paying. If you need longer, write to support before the trial ends. The Free trial article says a trial can be extended once, by 7 days. A second extension isn't available, but you can upgrade to a paid plan at any point and keep everything you've set up."
+  },
+  "usage": {
+    "cost_usd": 0.0045782999999999996,
+    "input_tokens": 2365,
+    "output_tokens": 268
+  }
+}

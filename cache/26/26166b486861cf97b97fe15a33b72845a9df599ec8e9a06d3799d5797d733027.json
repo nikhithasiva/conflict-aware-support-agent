@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3115.282,
+  "response": {
+    "claims": [
+      {
+        "article_id": "webhooks",
+        "claim": "If the server doesn't respond with a success code, the webhook is retried up to 5 times over 24 hours, so an afternoon outage may be covered by retries.",
+        "quote": "Failed deliveries are retried up to 5 times over 24 hours."
+      },
+      {
+        "article_id": "webhooks",
+        "claim": "If all retries fail, the event is dropped and the endpoint is flagged, so the customer could miss events if the outage outlasts the retries.",
+        "quote": "After the last attempt the event is dropped, and the endpoint is flagged in the list so you can see that something needs attention."
+      },
+      {
+        "article_id": "webhooks",
+        "claim": "An invoice.paid event exists, so the customer's 'invoice paid' pings are webhook events covered by the retry policy.",
+        "quote": "You can subscribe to invoice.sent, invoice.paid, and invoice.overdue events."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.005756400000000001,
+    "input_tokens": 3940,
+    "output_tokens": 369
+  }
+}

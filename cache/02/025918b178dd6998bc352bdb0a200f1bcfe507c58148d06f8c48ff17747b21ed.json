@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2248.992,
+  "response": {
+    "claims": [
+      {
+        "article_id": "bulk-invoice-download",
+        "claim": "Customer can download all invoices at once as a single ZIP file from the Invoices page.",
+        "quote": "Select Download all on the Invoices page to get every invoice as one ZIP file."
+      },
+      {
+        "article_id": "bulk-invoice-download",
+        "claim": "A date range filter can be set so the ZIP contains only last year's invoices.",
+        "quote": "The ZIP contains a PDF for each invoice that matches the filters you have set, such as the date range or a single customer."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0088242,
+    "input_tokens": 3908,
+    "output_tokens": 246
+  }
+}

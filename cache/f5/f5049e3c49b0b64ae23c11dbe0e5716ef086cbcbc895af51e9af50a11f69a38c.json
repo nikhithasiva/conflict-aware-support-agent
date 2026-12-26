@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2729.391,
+  "response": {
+    "answered": true,
+    "citations": [
+      "scheduled-reports"
+    ],
+    "reply": "Yes, you can. According to the Scheduled reports article, reports can be scheduled to arrive by email every week or every month. Open the report, select Schedule, choose how often you want it, and add the people who should receive it. Each email contains the report as a PDF attachment.\n\nThe help centre doesn't say whether you can pick Monday as the delivery day, so I can't confirm that part. Also, schedules belong to the person who created them. A schedule stops arriving if that person is removed from the workspace. To change or stop it, select Schedule again on the report."
+  },
+  "usage": {
+    "cost_usd": 0.0092306,
+    "input_tokens": 2376,
+    "output_tokens": 277
+  }
+}

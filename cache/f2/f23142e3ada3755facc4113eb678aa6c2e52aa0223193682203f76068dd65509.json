@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2749.166,
+  "response": {
+    "claims": [
+      {
+        "article_id": "team-roles",
+        "claim": "The Admin role cannot open the Billing area, so the office manager is blocked because of her role.",
+        "quote": "Admins manage the team and the workspace settings but cannot open the Billing area."
+      },
+      {
+        "article_id": "billing-email",
+        "claim": "Only owners can open the Billing area, which agrees with the Admin restriction.",
+        "quote": "You must be an owner to do this, because only owners can open the Billing area."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0051341,
+    "input_tokens": 3943,
+    "output_tokens": 308
+  }
+}

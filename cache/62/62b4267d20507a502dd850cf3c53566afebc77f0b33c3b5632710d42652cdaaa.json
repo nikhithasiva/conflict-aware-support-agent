@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2903.996,
+  "response": {
+    "answered": false,
+    "citations": [
+      "chargebacks"
+    ],
+    "reply": "Thanks for getting in touch. The help centre doesn't give a deadline for sending us your evidence, so I can't say exactly how long you have. The \"Disputed payments\" article does say we email you as soon as a dispute is opened and ask for any evidence you have, such as a signed quote or messages with your customer. It also says disputes left unanswered are usually lost, so it's best to reply quickly. Once we receive your evidence, we forward it to the card network within 3 business days. For the exact response deadline, please check the dispute email we sent you."
+  },
+  "usage": {
+    "cost_usd": 0.0090834,
+    "input_tokens": 2366,
+    "output_tokens": 274
+  }
+}

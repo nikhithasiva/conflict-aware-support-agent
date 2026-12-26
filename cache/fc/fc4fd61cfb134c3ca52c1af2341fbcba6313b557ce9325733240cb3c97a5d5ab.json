@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2719.444,
+  "response": {
+    "answered": true,
+    "citations": [
+      "scheduled-reports"
+    ],
+    "reply": "Yes, you can set up a recurring email. According to the Scheduled reports article, reports can be scheduled to arrive by email every week or every month. Open the report, select Schedule, choose how often you want it, and add the people who should receive it. Each email contains the report as a PDF attachment.\n\nThe help centre doesn't say whether you can choose Monday as the day. So I can't confirm that the email will arrive on Mondays. Also, a schedule belongs to the person who created it. It stops arriving if that person is removed from the workspace."
+  },
+  "usage": {
+    "cost_usd": 0.004727,
+    "input_tokens": 2378,
+    "output_tokens": 273
+  }
+}

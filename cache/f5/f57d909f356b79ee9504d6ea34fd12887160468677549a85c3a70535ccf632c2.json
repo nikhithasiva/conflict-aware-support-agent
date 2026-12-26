@@ -1,0 +1,11 @@
+{
+  "duration_ms": 4675.3,
+  "response": {
+    "reply": "Sorry the refund hasn't arrived yet. Per our help article \"How refunds are processed\", \"Refunds for invoices paid by card arrive within 5 business days.\" Weekends and public holidays don't count as business days, and your bank may show the refund as pending before it's final, so check your bank statement and pending transactions first.\n\nYou should get in touch if it's still missing after 15 business days. The article says: \"write to support and include the invoice number, and we will trace the payment with our processor and report back to you by email.\" Please keep your refund email until the money arrives, because it contains the reference number support will ask for."
+  },
+  "usage": {
+    "cost_usd": 0.009573,
+    "input_tokens": 2589,
+    "output_tokens": 238
+  }
+}

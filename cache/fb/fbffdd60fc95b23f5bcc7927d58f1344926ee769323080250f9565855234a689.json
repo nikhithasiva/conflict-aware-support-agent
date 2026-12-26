@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2469.951,
+  "response": {
+    "reply": "Hi there, you can save a single invoice as a PDF and attach it to your email. According to our help article \"Downloading invoices as PDF\": \"Open the invoice and select Download PDF.\" This works on every plan, including Free. The PDF shows your logo, company details, line items, and payment instructions exactly as your customer sees them. Once it's downloaded, you can attach the file to an email as you normally would. Let me know if you have any trouble finding the button!"
+  },
+  "usage": {
+    "cost_usd": 0.0038528,
+    "input_tokens": 2429,
+    "output_tokens": 194
+  }
+}

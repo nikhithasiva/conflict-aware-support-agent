@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2505.219,
+  "response": {
+    "answered": true,
+    "citations": [
+      "sso-setup",
+      "account-recovery"
+    ],
+    "reply": "Thanks for asking! Members who sign in with single sign-on can't reset a password in Tallybrook, because Tallybrook doesn't hold a password for them. Your teammate needs to reset it with your company's identity provider instead (see the \"Single sign-on\" article). If your provider is down, owners can still sign in with their own Tallybrook password. The \"Forgot password\" link described in \"Account recovery\" is only for members who sign in with a password, so it won't apply to your teammate."
+  },
+  "usage": {
+    "cost_usd": 0.0045085,
+    "input_tokens": 2356,
+    "output_tokens": 261
+  }
+}

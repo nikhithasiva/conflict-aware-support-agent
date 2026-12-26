@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2870.058,
+  "response": {
+    "answered": true,
+    "citations": [
+      "export-history",
+      "export-limits"
+    ],
+    "reply": "Good news: you don't need to repeat the export. According to the \"Export history\" article, every export you run is listed under Reports > History for 30 days, with a link to download the file again. After 30 days the entry disappears and the file is deleted, so yesterday's export is still available there. Please note that the link in the original export email is only valid for 48 hours, according to \"Export limits\". If you use that email link, do it soon. Otherwise, the Reports > History page is the safer option."
+  },
+  "usage": {
+    "cost_usd": 0.0043861,
+    "input_tokens": 2294,
+    "output_tokens": 250
+  }
+}

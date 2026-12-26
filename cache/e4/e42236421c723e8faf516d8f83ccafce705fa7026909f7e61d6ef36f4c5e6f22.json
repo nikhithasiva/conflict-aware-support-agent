@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2765.342,
+  "response": {
+    "reply": "Yes, you can. According to our Scheduled reports article, \"Reports can be scheduled to arrive by email every week or every month,\" so a weekly sales summary will arrive without you doing anything each time.\n\nTo set it up once, follow the article's steps: \"Open the report, select Schedule, choose how often you want it, and add the people who should receive it.\" Each email includes the report as a PDF attachment.\n\nThe article doesn't say which day of the week the email is sent. After you choose weekly, check the Schedule options to see whether you can pick Monday.\n\nAlso, schedules belong to the person who created them. If that person is removed from the workspace, the emails stop arriving."
+  },
+  "usage": {
+    "cost_usd": 0.0097949,
+    "input_tokens": 2594,
+    "output_tokens": 258
+  }
+}

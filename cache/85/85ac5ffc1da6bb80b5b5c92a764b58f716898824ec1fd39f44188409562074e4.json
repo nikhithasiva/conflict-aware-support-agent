@@ -1,0 +1,13 @@
+{
+  "duration_ms": 2679.173,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! Unfortunately, the help centre passages I have don't say whether there's an iPhone app for sending invoices, so I can't answer that from the help centre. I'd suggest contacting our support team directly to confirm. In the meantime, the passages do mention that you can preview any invoice before you send it (see \"Invoice numbering\"), but they don't describe how to send from a phone."
+  },
+  "usage": {
+    "cost_usd": 0.0041218,
+    "input_tokens": 2351,
+    "output_tokens": 222
+  }
+}

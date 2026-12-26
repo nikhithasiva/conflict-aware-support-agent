@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2643.974,
+  "response": {
+    "answered": true,
+    "citations": [
+      "data-backup"
+    ],
+    "reply": "Yes, you can. According to the article \"Backing up your workspace\", the workspace owner can download a full backup from Settings > Workspace > Backup. It's a ZIP file holding your invoices, customers, tax rates, and settings in plain files. It's prepared in the background and emailed to the owner. Keep the file somewhere private, because it contains your customers' contact details and every invoice you've sent. A backup can't be imported with a button in the workspace. To restore one, write to support from the owner's email address, and they can load it into a new, empty workspace for you."
+  },
+  "usage": {
+    "cost_usd": 0.0092035,
+    "input_tokens": 2386,
+    "output_tokens": 278
+  }
+}

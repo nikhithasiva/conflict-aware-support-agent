@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2771.401,
+  "response": {
+    "reply": "Hi there, and thanks for asking. On the Starter plan, your bank connection picks up new payments once every 24 hours. This comes from our help article \"Accounting package sync\", which says: \"On the Starter plan, bank feeds refresh once every 24 hours.\"\n\nThe \"Bank feeds\" article mentions a 4-hour refresh. That applies only to the Business plan, so it doesn't apply to you.\n\nIf you need to see a payment sooner, the \"Accounting package sync\" article says you can start a sync yourself from the Integrations page. You can only do this once in any 15 minutes.\n\nLet us know if you have any other questions."
+  },
+  "usage": {
+    "cost_usd": 0.0096517,
+    "input_tokens": 2576,
+    "output_tokens": 251
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2130.46,
+  "response": {
+    "claims": [
+      {
+        "article_id": "plan-pricing",
+        "claim": "Paying annually gives a discount equal to two free months compared with monthly billing.",
+        "quote": "Choosing annual billing gives you two months free compared with paying monthly."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0079836,
+    "input_tokens": 3937,
+    "output_tokens": 150
+  }
+}

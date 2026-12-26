@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3064.155,
+  "response": {
+    "reply": "Yes, you can pay with a Mastercard. According to our Payment methods article, \"Tallybrook accepts Visa, Mastercard, and American Express cards for subscription payments.\" The same article says you can also pay by bank transfer.\n\nTo add a card, go to Settings > Billing > Payment method and select Add card. We verify it with a temporary $1 hold, which your bank releases within a few days. Payments are taken in US dollars, so your bank may add a currency conversion fee if your card is issued in another currency."
+  },
+  "usage": {
+    "cost_usd": 0.0087696,
+    "input_tokens": 2449,
+    "output_tokens": 215
+  }
+}

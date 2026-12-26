@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3440.708,
+  "response": {
+    "claims": [
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Refunds for bank transfer payments arrive within 10 business days.",
+        "quote": "Refunds for invoices paid by bank transfer arrive within 10 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "The 5 business day timing applies only to card payments, so it does not apply to this bank transfer customer.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "The refund is issued on the next business day after approval.",
+        "quote": "Once a refund is approved, we issue it on the next business day."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.019791700000000002,
+    "input_tokens": 3943,
+    "output_tokens": 381
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3013.511,
+  "response": {
+    "reply": "Yes, you can download them all at once. According to our article \"Downloading all your invoices at once,\" you just \"Select Download all on the Invoices page to get every invoice as one ZIP file.\"\n\nTo get only last year's invoices, set a date range filter first. The same article says \"The ZIP contains a PDF for each invoice that matches the filters you have set, such as the date range or a single customer.\" So filter the Invoices page to last year, then select Download all. You'll get one ZIP with a PDF for each invoice, ready to send to your accountant."
+  },
+  "usage": {
+    "cost_usd": 0.0092323,
+    "input_tokens": 2552,
+    "output_tokens": 219
+  }
+}

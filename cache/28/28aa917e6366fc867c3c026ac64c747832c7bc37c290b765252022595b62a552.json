@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2538.235,
+  "response": {
+    "answered": false,
+    "citations": [
+      "team-roles"
+    ],
+    "reply": "Thanks for asking! The help centre passages I have mention that role changes are recorded in the audit log (see \"Team roles\"), but they don't say how far back the audit log goes. They also don't say whether other workspace setting changes are tracked there. So I can't answer your question from the help centre. I'd suggest contacting support, who can confirm the retention period for you."
+  },
+  "usage": {
+    "cost_usd": 0.0040368,
+    "input_tokens": 2321,
+    "output_tokens": 214
+  }
+}

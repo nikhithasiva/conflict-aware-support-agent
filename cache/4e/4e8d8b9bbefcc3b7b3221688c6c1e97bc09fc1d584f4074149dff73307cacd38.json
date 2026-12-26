@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2228.389,
+  "response": {
+    "claims": [
+      {
+        "article_id": "sso-setup",
+        "claim": "SSO members must reset their password with their identity provider, not in Tallybrook.",
+        "quote": "Members who sign in with single sign-on cannot reset a password in Tallybrook and must reset it with their identity provider."
+      },
+      {
+        "article_id": "account-recovery",
+        "claim": "The Forgot password link applies only to members who sign in with a password, so it does not apply to SSO members.",
+        "quote": "Members who sign in with a password can reset it from the Forgot password link on the sign-in page."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.004536,
+    "input_tokens": 3931,
+    "output_tokens": 248
+  }
+}

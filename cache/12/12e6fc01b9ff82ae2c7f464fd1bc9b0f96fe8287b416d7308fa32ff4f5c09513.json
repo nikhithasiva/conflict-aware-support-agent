@@ -1,0 +1,16 @@
+{
+  "duration_ms": 5845.976,
+  "response": {
+    "answered": true,
+    "citations": [
+      "workspace-settings",
+      "two-factor-auth"
+    ],
+    "reply": "Based on the most recent help-centre information, it's required for everyone. The Workspace settings article (updated 2026-01-14) says two-factor authentication is required for every member of the workspace. Anyone who hasn't set it up is guided through the steps the next time they sign in. Until they finish, they can't reach their invoices.\n\nThe Two-factor authentication article (last updated 2024-10-21) says it's optional and can't be forced. That article is older and conflicts with the newer one, so I'd go with the newer guidance. If you want to be sure, check with your workspace owner or contact support."
+  },
+  "usage": {
+    "cost_usd": 0.0136784,
+    "input_tokens": 2364,
+    "output_tokens": 726
+  }
+}

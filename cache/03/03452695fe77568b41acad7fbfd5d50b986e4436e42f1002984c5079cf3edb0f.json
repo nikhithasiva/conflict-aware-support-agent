@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2386.825,
+  "response": {
+    "answered": true,
+    "citations": [
+      "bulk-invoice-download"
+    ],
+    "reply": "Yes, you can download them all at once. According to the article \"Downloading all your invoices at once\", select Download all on the Invoices page to get every invoice as one ZIP file. The ZIP contains a PDF for each invoice that matches the filters you have set, such as the date range or a single customer. So set the date range to last year before you select Download all. That way the ZIP only holds last year's invoices."
+  },
+  "usage": {
+    "cost_usd": 0.0041872,
+    "input_tokens": 2333,
+    "output_tokens": 229
+  }
+}

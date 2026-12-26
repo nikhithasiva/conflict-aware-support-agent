@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2182.483,
+  "response": {
+    "answered": true,
+    "citations": [
+      "payment-reminders"
+    ],
+    "reply": "Hi there! According to the \"Automatic payment reminders\" article, on the Starter and Business plans Tallybrook can email your customer a reminder 3 days before an invoice is due. It can also send one on the due date and another 7 days after. You can switch each reminder off separately in Settings > Reminders."
+  },
+  "usage": {
+    "cost_usd": 0.0036875,
+    "input_tokens": 2390,
+    "output_tokens": 199
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2203.876,
+  "response": {
+    "answered": true,
+    "citations": [
+      "invoice-numbering"
+    ],
+    "reply": "Your first invoice will be numbered INV-0001. According to the Invoice numbering article, invoices are numbered automatically in sequence, starting at INV-0001. Drafts don't get a number until you send them, so creating and discarding drafts won't use one up. You can change the prefix in Settings > Invoices, but the number part always counts up by one."
+  },
+  "usage": {
+    "cost_usd": 0.0040572,
+    "input_tokens": 2402,
+    "output_tokens": 215
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2757.259,
+  "response": {
+    "answered": true,
+    "citations": [
+      "refund-processing"
+    ],
+    "reply": "Sorry your refund is late. According to \"How refunds are processed\", card refunds arrive within 5 business days, though your bank may show it as pending first. Weekends and public holidays don't count as business days. First, check your bank statement and any pending transactions. If the refund is still missing after 15 business days, write to support with your invoice number, and they'll trace the payment with their processor and email you back. Keep your refund email, because it contains the reference number support will ask for."
+  },
+  "usage": {
+    "cost_usd": 0.0043736,
+    "input_tokens": 2386,
+    "output_tokens": 246
+  }
+}

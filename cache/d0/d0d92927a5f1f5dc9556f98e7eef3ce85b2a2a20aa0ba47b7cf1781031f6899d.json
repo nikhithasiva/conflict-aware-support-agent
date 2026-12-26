@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2627.646,
+  "response": {
+    "claims": [
+      {
+        "article_id": "cancel-subscription",
+        "claim": "After cancelling, the account moves to the Free plan once the paid period ends.",
+        "quote": "When the paid period ends, your workspace drops to the Free plan."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Invoices, customers and settings are kept after cancellation.",
+        "quote": "Your invoices, customers, and settings are kept, so you can come back later and pick up where you left off."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Old invoices can still be downloaded as PDFs on the Free plan.",
+        "quote": "You can still download each invoice as a PDF on the Free plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0092048,
+    "input_tokens": 3888,
+    "output_tokens": 292
+  }
+}

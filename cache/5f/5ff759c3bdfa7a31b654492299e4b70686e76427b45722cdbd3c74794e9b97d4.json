@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2911.659,
+  "response": {
+    "answered": true,
+    "citations": [
+      "payment-reminders",
+      "chargebacks"
+    ],
+    "reply": "Good news: since your clients are all companies, automatic late fees can apply. Per the \"Automatic payment reminders\" article, invoices to business customers can carry an automatic late fee of 2% a month. The fee appears as a new line on the next reminder, and the invoice total updates at the same time. You can waive the fee on any single invoice by deleting that line before the customer pays. Late fees can't be added to invoices addressed to individual consumers (see \"Disputed payments\"), but that shouldn't affect you. The passages don't say how to switch the late fee on, so I can't answer that part from the help centre."
+  },
+  "usage": {
+    "cost_usd": 0.0049204999999999995,
+    "input_tokens": 2423,
+    "output_tokens": 300
+  }
+}

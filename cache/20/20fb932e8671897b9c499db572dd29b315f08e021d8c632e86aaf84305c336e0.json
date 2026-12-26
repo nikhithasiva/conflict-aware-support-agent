@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2997.15,
+  "response": {
+    "answered": true,
+    "citations": [
+      "chargebacks"
+    ],
+    "reply": "Thanks for getting in touch. Our \"Disputed payments\" article doesn't give a fixed deadline for sending proof. It does say we email you as soon as a dispute is opened and ask for your evidence, such as a signed quote or messages with your customer. We forward what you send to the card network within 3 business days of receiving it. It also advises you to respond quickly, because disputes left unanswered are usually lost. While the dispute is open, the invoice shows as disputed and the funds are held back. I can't confirm an exact cut-off date from the help centre, so please check the dispute email we sent you."
+  },
+  "usage": {
+    "cost_usd": 0.0048151,
+    "input_tokens": 2365,
+    "output_tokens": 291
+  }
+}

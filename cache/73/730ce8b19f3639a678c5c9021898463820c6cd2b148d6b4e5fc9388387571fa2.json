@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2248.846,
+  "response": {
+    "answered": false,
+    "citations": [
+      "team-roles"
+    ],
+    "reply": "Thanks for asking! The help centre mentions that role changes are recorded in the audit log (see \"Team roles\"). However, the passages I have don't say how far back the audit log goes, so I can't answer that from the help centre. I'm sorry I can't give you a time period. Please contact support, who can confirm the retention period for you."
+  },
+  "usage": {
+    "cost_usd": 0.0039378,
+    "input_tokens": 2321,
+    "output_tokens": 204
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1654.84,
+  "response": {
+    "category": "integrations"
+  },
+  "usage": {
+    "cost_usd": 0.0021351,
+    "input_tokens": 1505,
+    "output_tokens": 53
+  }
+}

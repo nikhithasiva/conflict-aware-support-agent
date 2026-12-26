@@ -1,0 +1,23 @@
+{
+  "duration_ms": 3173.075,
+  "response": {
+    "claims": [
+      {
+        "article_id": "export-limits",
+        "claim": "Export email links last 48 hours, so a link clicked a few days later would have expired.",
+        "quote": "The link in an export email stays valid for 48 hours."
+      },
+      {
+        "article_id": "export-history",
+        "claim": "The customer can download the file again from Reports > History for 30 days, without rerunning the export.",
+        "quote": "Every export you run is listed under Reports > History for 30 days, with a link to download the file again."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0096956,
+    "input_tokens": 3867,
+    "output_tokens": 350
+  }
+}

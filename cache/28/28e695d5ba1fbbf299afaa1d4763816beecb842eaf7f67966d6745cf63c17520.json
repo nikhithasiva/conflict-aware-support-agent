@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2682.996,
+  "response": {
+    "claims": [
+      {
+        "article_id": "plan-pricing",
+        "claim": "CSV export of invoices is not available on the Free plan.",
+        "quote": "CSV export is available on paid plans only."
+      },
+      {
+        "article_id": "csv-export",
+        "claim": "CSV export is available on every plan, including Free.",
+        "quote": "CSV export is available on every plan."
+      }
+    ],
+    "conflict": {
+      "explanation": "One article says CSV export is restricted to paid plans, while the other says it is available on every plan, so a Free plan customer cannot both have and not have access.",
+      "kind": "policy",
+      "likely_stale": "csv-export"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.0049352,
+    "input_tokens": 3943,
+    "output_tokens": 278
+  }
+}

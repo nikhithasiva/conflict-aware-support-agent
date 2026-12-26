@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2595.283,
+  "response": {
+    "reply": "Hi there, since your team signs in with single sign-on, your teammate needs to reset their password with your company's identity provider, not in Tallybrook. Our Single sign-on article says: \"Members who sign in with single sign-on cannot reset a password in Tallybrook and must reset it with their identity provider.\" Tallybrook doesn't hold a password for them.\n\nThe Forgot password link on the sign-in page, described in Account recovery, applies only to members who sign in with a password, so it isn't the right route for your teammate.\n\nIf your provider is down, owners can still sign in with their own Tallybrook password."
+  },
+  "usage": {
+    "cost_usd": 0.0096596,
+    "input_tokens": 2580,
+    "output_tokens": 242
+  }
+}

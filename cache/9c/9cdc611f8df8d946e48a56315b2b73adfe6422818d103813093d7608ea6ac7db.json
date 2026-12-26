@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2541.836,
+  "response": {
+    "reply": "Yes, we do. According to our Plans and pricing article, \"Choosing annual billing gives you two months free compared with paying monthly.\" So if you pay for the full year upfront, you get a discount equal to two months free compared with monthly billing.\n\nFor reference, the same article lists the Starter plan at $12 per month and the Business plan at $39 per month. I hope that helps! Let us know if you have any other questions."
+  },
+  "usage": {
+    "cost_usd": 0.0085301,
+    "input_tokens": 2474,
+    "output_tokens": 181
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3136.891,
+  "response": {
+    "reply": "Hi there, thanks for asking. The earliest automatic reminder goes out 3 days before the invoice is due.\n\nThis comes from our help article \"Automatic payment reminders\", which says: \"On the Starter and Business plans, Tallybrook can email your customer a reminder 3 days before an invoice is due, on the due date, and 7 days after it.\" So this applies if you're on the Starter or Business plan.\n\nYou can switch each reminder off separately in Settings > Reminders. If you'd like to change which ones your client receives, that's the place to do it."
+  },
+  "usage": {
+    "cost_usd": 0.0092509,
+    "input_tokens": 2542,
+    "output_tokens": 225
+  }
+}

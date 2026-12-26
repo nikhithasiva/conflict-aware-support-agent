@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2379.753,
+  "response": {
+    "claims": [
+      {
+        "article_id": "data-backup",
+        "claim": "Workspace owners can download a full backup from Settings > Workspace > Backup.",
+        "quote": "Owners can download a full backup of the workspace from Settings > Workspace > Backup."
+      },
+      {
+        "article_id": "data-backup",
+        "claim": "The backup is a ZIP containing invoices, customers, tax rates and settings, so it is a complete copy.",
+        "quote": "The backup is a ZIP file that holds your invoices, customers, tax rates, and settings in plain files."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.004510800000000001,
+    "input_tokens": 3960,
+    "output_tokens": 245
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "duration_ms": 2606.226,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! Unfortunately, I can't answer this from the help centre. The articles I have cover downloading invoices as PDF, workspace settings (company name, address and logo), billing email and webhooks. None of them mention using your own company's web address for invoice links. I'd suggest contacting our support team directly to confirm whether this is possible."
+  },
+  "usage": {
+    "cost_usd": 0.008208,
+    "input_tokens": 2316,
+    "output_tokens": 207
+  }
+}

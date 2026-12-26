@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1856.991,
+  "response": {
+    "claims": [
+      {
+        "article_id": "payment-methods",
+        "claim": "Mastercard is an accepted card for subscription payments.",
+        "quote": "Tallybrook accepts Visa, Mastercard, and American Express cards for subscription payments."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0033559,
+    "input_tokens": 3913,
+    "output_tokens": 151
+  }
+}

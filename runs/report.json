@@ -1,0 +1,3707 @@
+{
+  "commit": "b466351711397f70f2a9a2e6dd3466a1f8ff5803",
+  "split": "test",
+  "test_runs_so_far": 1,
+  "pipelines": {
+    "plain": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 24,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 31,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 4,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 5,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 20,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 18,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 16,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 24,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 29,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 5,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 20,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 18,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 14,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 0,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 24,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 30,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 5,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 20,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 18,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 15,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.007401349999999999,
+      "median_latency_ms": 4475.247187974073
+    },
+    "agent": {
+      "repeats": [
+        {
+          "repeat": 1,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 6,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 23,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 31,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 4,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 5,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 20,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 17,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 16,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 6,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 6,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 26,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 23,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 29,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 5,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 5,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 20,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 17,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 14,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 6,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "metrics": {
+            "contradictions_caught": {
+              "passed": 6,
+              "total": 10
+            },
+            "both_sides_retrieved": {
+              "passed": 8,
+              "total": 10
+            },
+            "answerable_not_escalated": {
+              "passed": 25,
+              "total": 26
+            },
+            "near_conflict_not_escalated": {
+              "passed": 6,
+              "total": 6
+            },
+            "correct_answers": {
+              "passed": 22,
+              "total": 26
+            },
+            "no_coverage_handled": {
+              "passed": 4,
+              "total": 4
+            },
+            "routing_accuracy": {
+              "passed": 30,
+              "total": 40
+            },
+            "quotes_verbatim": {
+              "passed": 40,
+              "total": 40
+            }
+          },
+          "by_tag": {
+            "category:accounts": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "no_coverage_handled": {
+                "passed": 2,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 9
+              },
+              "quotes_verbatim": {
+                "passed": 9,
+                "total": 9
+              }
+            },
+            "category:billing": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 2
+              },
+              "answerable_not_escalated": {
+                "passed": 8,
+                "total": 8
+              },
+              "near_conflict_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 8,
+                "total": 8
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 11,
+                "total": 11
+              },
+              "quotes_verbatim": {
+                "passed": 11,
+                "total": 11
+              }
+            },
+            "category:exports": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 5
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 4,
+                "total": 5
+              },
+              "routing_accuracy": {
+                "passed": 8,
+                "total": 8
+              },
+              "quotes_verbatim": {
+                "passed": 8,
+                "total": 8
+              }
+            },
+            "category:integrations": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 3,
+                "total": 3
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 3
+              },
+              "no_coverage_handled": {
+                "passed": 1,
+                "total": 1
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 5
+              },
+              "quotes_verbatim": {
+                "passed": 5,
+                "total": 5
+              }
+            },
+            "category:refunds": {
+              "answerable_not_escalated": {
+                "passed": 4,
+                "total": 4
+              },
+              "near_conflict_not_escalated": {
+                "passed": 1,
+                "total": 1
+              },
+              "correct_answers": {
+                "passed": 3,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            },
+            "category:security": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "answerable_not_escalated": {
+                "passed": 2,
+                "total": 2
+              },
+              "correct_answers": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "clean": {
+              "answerable_not_escalated": {
+                "passed": 19,
+                "total": 20
+              },
+              "correct_answers": {
+                "passed": 16,
+                "total": 20
+              },
+              "routing_accuracy": {
+                "passed": 15,
+                "total": 20
+              },
+              "quotes_verbatim": {
+                "passed": 20,
+                "total": 20
+              }
+            },
+            "conflict": {
+              "contradictions_caught": {
+                "passed": 6,
+                "total": 10
+              },
+              "both_sides_retrieved": {
+                "passed": 8,
+                "total": 10
+              },
+              "routing_accuracy": {
+                "passed": 9,
+                "total": 10
+              },
+              "quotes_verbatim": {
+                "passed": 10,
+                "total": 10
+              }
+            },
+            "kind:numeric": {
+              "contradictions_caught": {
+                "passed": 3,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:policy": {
+              "contradictions_caught": {
+                "passed": 2,
+                "total": 3
+              },
+              "both_sides_retrieved": {
+                "passed": 3,
+                "total": 3
+              },
+              "routing_accuracy": {
+                "passed": 3,
+                "total": 3
+              },
+              "quotes_verbatim": {
+                "passed": 3,
+                "total": 3
+              }
+            },
+            "kind:procedure": {
+              "contradictions_caught": {
+                "passed": 1,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "kind:stale": {
+              "contradictions_caught": {
+                "passed": 0,
+                "total": 2
+              },
+              "both_sides_retrieved": {
+                "passed": 1,
+                "total": 2
+              },
+              "routing_accuracy": {
+                "passed": 2,
+                "total": 2
+              },
+              "quotes_verbatim": {
+                "passed": 2,
+                "total": 2
+              }
+            },
+            "near_conflict": {
+              "answerable_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "near_conflict_not_escalated": {
+                "passed": 6,
+                "total": 6
+              },
+              "correct_answers": {
+                "passed": 6,
+                "total": 6
+              },
+              "routing_accuracy": {
+                "passed": 5,
+                "total": 6
+              },
+              "quotes_verbatim": {
+                "passed": 6,
+                "total": 6
+              }
+            },
+            "no_coverage": {
+              "no_coverage_handled": {
+                "passed": 4,
+                "total": 4
+              },
+              "routing_accuracy": {
+                "passed": 1,
+                "total": 4
+              },
+              "quotes_verbatim": {
+                "passed": 4,
+                "total": 4
+              }
+            }
+          }
+        }
+      ],
+      "median_cost_usd": 0.01470375,
+      "median_latency_ms": 6396.799624901563
+    }
+  },
+  "gates": [
+    {
+      "gate": "contradictions_caught",
+      "pipeline": "agent",
+      "direction": "min",
+      "threshold": 8,
+      "observed": 6,
+      "out_of": 10,
+      "passed": false
+    },
+    {
+      "gate": "false_escalations",
+      "pipeline": "agent",
+      "direction": "max",
+      "threshold": 3,
+      "observed": 1,
+      "out_of": 26,
+      "passed": true
+    }
+  ],
+  "failed_cases": [
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-002",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-002",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r1-t-006"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-007",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-007",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-011",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-011",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "plain-r1-t-014"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "plain-r1-t-015"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-016",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-016",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-017",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-017",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r1-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r1-t-019"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-020",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-020",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r1-t-025"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "plain-r1-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "plain-r1-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r1-t-035"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r1-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r1-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "plain-r1-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r1-t-038"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "plain-r1-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited ['team-roles'], expected one of ['audit-log']",
+      "trace_id": "plain-r1-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "plain-r1-t-040"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r1-t-040"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-002",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-002",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r2-t-006"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-007",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-007",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-011",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-011",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "plain-r2-t-014"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "plain-r2-t-015"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-016",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-016",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-017",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-017",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r2-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r2-t-019"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-020",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-020",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r2-t-025"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "plain-r2-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "plain-r2-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r2-t-035"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r2-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r2-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "plain-r2-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-037",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r2-t-037"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r2-t-038"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "plain-r2-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited ['team-roles'], expected one of ['audit-log']",
+      "trace_id": "plain-r2-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "category_match",
+      "reason": "expected category 'security', got 'accounts'",
+      "trace_id": "plain-r2-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "plain-r2-t-040"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 2,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r2-t-040"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-002",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-002",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-002"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r3-t-006"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-007",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-007",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-007"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-011",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-011",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-011"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "plain-r3-t-014"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "plain-r3-t-015"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-016",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-016",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-016"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-017",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-017",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r3-t-017"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r3-t-019"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-020",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-020",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-020"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-024"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r3-t-025"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "plain-r3-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "plain-r3-t-028"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-032"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r3-t-035"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "plain-r3-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "plain-r3-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "plain-r3-t-036"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-037",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "plain-r3-t-037"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "plain-r3-t-038"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "plain-r3-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited ['team-roles'], expected one of ['audit-log']",
+      "trace_id": "plain-r3-t-039"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "plain-r3-t-040"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 3,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "plain-r3-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r1-t-006"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "agent-r1-t-014"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-015",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['3 business days']",
+      "trace_id": "agent-r1-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-015",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['chargebacks']",
+      "trace_id": "agent-r1-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "agent-r1-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r1-t-017"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r1-t-019"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r1-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r1-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r1-t-025"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "agent-r1-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r1-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "agent-r1-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r1-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r1-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r1-t-035"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r1-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r1-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "agent-r1-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r1-t-038"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "agent-r1-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['audit-log']",
+      "trace_id": "agent-r1-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "agent-r1-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-040",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['free-trial']",
+      "trace_id": "agent-r1-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r1-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r2-t-006"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "agent-r2-t-014"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-015",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['3 business days']",
+      "trace_id": "agent-r2-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-015",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['chargebacks']",
+      "trace_id": "agent-r2-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "agent-r2-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r2-t-017"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r2-t-019"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r2-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r2-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r2-t-025"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "agent-r2-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r2-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "agent-r2-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r2-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r2-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r2-t-035"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r2-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r2-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "agent-r2-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-037",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r2-t-037"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r2-t-038"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "agent-r2-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['audit-log']",
+      "trace_id": "agent-r2-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-039",
+      "grader": "category_match",
+      "reason": "expected category 'security', got 'accounts'",
+      "trace_id": "agent-r2-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "agent-r2-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-040",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['free-trial']",
+      "trace_id": "agent-r2-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 2,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r2-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-006",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r3-t-006"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-014",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'accounts'",
+      "trace_id": "agent-r3-t-014"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-015",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['3 business days']",
+      "trace_id": "agent-r3-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-015",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['chargebacks']",
+      "trace_id": "agent-r3-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-015",
+      "grader": "category_match",
+      "reason": "expected category 'refunds', got 'billing'",
+      "trace_id": "agent-r3-t-015"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-017",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r3-t-017"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-019",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r3-t-019"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-024",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r3-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-024",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r3-t-024"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-025",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r3-t-025"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'escalate_no_coverage'",
+      "trace_id": "agent-r3-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r3-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-028",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['invite-teammates']",
+      "trace_id": "agent-r3-t-028"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-032",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r3-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-032",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r3-t-032"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-033",
+      "grader": "not_escalated_as_conflict",
+      "reason": "action was 'escalate_conflict'",
+      "trace_id": "agent-r3-t-033"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-033",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['30 days']",
+      "trace_id": "agent-r3-t-033"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-033",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['export-history']",
+      "trace_id": "agent-r3-t-033"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-035",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r3-t-035"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "action_match",
+      "reason": "expected action 'escalate_conflict', got 'answer'",
+      "trace_id": "agent-r3-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "conflict_pair_match",
+      "reason": "result.flagged_pair is missing or null",
+      "trace_id": "agent-r3-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-036",
+      "grader": "retrieved_both_sides",
+      "reason": "expected articles not retrieved: ['export-history']",
+      "trace_id": "agent-r3-t-036"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-037",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'security'",
+      "trace_id": "agent-r3-t-037"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-038",
+      "grader": "category_match",
+      "reason": "expected category 'integrations', got 'billing'",
+      "trace_id": "agent-r3-t-038"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-039",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['12 months']",
+      "trace_id": "agent-r3-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-039",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['audit-log']",
+      "trace_id": "agent-r3-t-039"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-040",
+      "grader": "must_include",
+      "reason": "reply is missing required strings: ['21 days']",
+      "trace_id": "agent-r3-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-040",
+      "grader": "citation_expected",
+      "reason": "cited [], expected one of ['free-trial']",
+      "trace_id": "agent-r3-t-040"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 3,
+      "case_id": "t-040",
+      "grader": "category_match",
+      "reason": "expected category 'accounts', got 'billing'",
+      "trace_id": "agent-r3-t-040"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2816.465,
+  "response": {
+    "answered": true,
+    "citations": [
+      "account-recovery"
+    ],
+    "reply": "Sorry about the lockout! According to the Account recovery article, after 5 failed sign-in attempts your login is locked for 15 minutes. Waiting is the only fix, and trying again during the lock restarts the clock, so it's best to hold off until the full 15 minutes have passed. Please don't create a second login to get around the lock, because invoices are tied to your original login. If you've forgotten your password, you can use the Forgot password link on the sign-in page to get a reset link that works for 1 hour."
+  },
+  "usage": {
+    "cost_usd": 0.008924200000000002,
+    "input_tokens": 2354,
+    "output_tokens": 263
+  }
+}

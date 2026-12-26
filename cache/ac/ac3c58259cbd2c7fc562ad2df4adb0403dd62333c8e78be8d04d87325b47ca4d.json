@@ -1,0 +1,13 @@
+{
+  "duration_ms": 2454.789,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! Unfortunately, the help centre passages I have don't say whether Tallybrook has an iPhone app, so I can't answer that from the help centre. I'd suggest contacting our support team directly to confirm. Sorry I couldn't be more help."
+  },
+  "usage": {
+    "cost_usd": 0.0081115,
+    "input_tokens": 2351,
+    "output_tokens": 183
+  }
+}

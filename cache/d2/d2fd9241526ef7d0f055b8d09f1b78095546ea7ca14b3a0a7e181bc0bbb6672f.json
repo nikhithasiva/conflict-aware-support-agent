@@ -1,0 +1,16 @@
+{
+  "duration_ms": 5683.685,
+  "response": {
+    "answered": true,
+    "citations": [
+      "delete-account",
+      "data-retention"
+    ],
+    "reply": "Your workspace is closed straight away, but the help centre gives two different timings for the full erasure. The more recently updated article, \"Deleting your account\" (March 2025), says all workspace data is permanently erased 30 days after you delete the account. The older \"Data retention\" article (December 2024) says 90 days. I'd go with the 30 days, but I can't confirm which figure is current from the help centre alone, so please check with support if the exact timing matters to you. Until the erasure, your data is hidden from everyone. If you delete by mistake, the owner can write to support during that period to have the workspace restored."
+  },
+  "usage": {
+    "cost_usd": 0.0129854,
+    "input_tokens": 2306,
+    "output_tokens": 677
+  }
+}

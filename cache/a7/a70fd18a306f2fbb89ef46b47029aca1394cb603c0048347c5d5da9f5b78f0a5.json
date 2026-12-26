@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2462.823,
+  "response": {
+    "claims": [
+      {
+        "article_id": "account-recovery",
+        "claim": "After 5 failed sign-in attempts the login is locked for 15 minutes, so the customer must wait 15 minutes.",
+        "quote": "After 5 failed sign-in attempts, the login is locked for 15 minutes."
+      },
+      {
+        "article_id": "account-recovery",
+        "claim": "The customer should only wait; trying again during the lock restarts the 15-minute timer.",
+        "quote": "Waiting is the only fix, and trying again during the lock restarts the clock."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0044902,
+    "input_tokens": 3928,
+    "output_tokens": 243
+  }
+}

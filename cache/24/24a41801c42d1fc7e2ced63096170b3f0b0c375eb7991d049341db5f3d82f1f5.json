@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1862.656,
+  "response": {
+    "claims": [
+      {
+        "article_id": "plan-pricing",
+        "claim": "The entry-level paid plan, Starter, costs $12 per month.",
+        "quote": "The Starter plan costs $12 per month and allows up to 100 invoices a month."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0035639,
+    "input_tokens": 3937,
+    "output_tokens": 151
+  }
+}

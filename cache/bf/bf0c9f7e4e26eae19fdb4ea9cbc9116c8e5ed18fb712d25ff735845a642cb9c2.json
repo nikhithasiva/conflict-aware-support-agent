@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2689.039,
+  "response": {
+    "reply": "Hi there, you can stop Tallybrook adding tax on top by switching on the \"Prices include tax\" option on the invoice.\n\nThis comes from our Tax settings article, which says: \"If your prices already contain tax, switch on the Prices include tax option on the invoice.\" Tallybrook then works backwards to show the tax portion instead of adding more on top.\n\nThe option is set for each invoice, so you'll need to switch it on for every invoice where your prices include tax. As the article puts it, \"you can mix tax-inclusive and tax-exclusive invoices in the same workspace.\"\n\nI hope that helps!"
+  },
+  "usage": {
+    "cost_usd": 0.0097308,
+    "input_tokens": 2618,
+    "output_tokens": 242
+  }
+}

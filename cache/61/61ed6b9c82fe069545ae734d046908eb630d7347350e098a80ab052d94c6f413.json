@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3260.515,
+  "response": {
+    "reply": "Yes, that's possible. According to our article \"Backing up your workspace,\" \"Owners can download a full backup of the workspace from Settings > Workspace > Backup.\" The backup is a ZIP file that \"holds your invoices, customers, tax rates, and settings in plain files,\" so it's a complete copy of your workspace. Only the workspace owner can do this. The article adds that the backup is prepared in the background and emailed to the owner.\n\nThe file includes your customers' contact details and every invoice you've sent, so keep it somewhere private. If you ever need to restore it, write to support from the owner's email address. The article says we can load the backup into a new, empty workspace for you."
+  },
+  "usage": {
+    "cost_usd": 0.0098735,
+    "input_tokens": 2604,
+    "output_tokens": 262
+  }
+}

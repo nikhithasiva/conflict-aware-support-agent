@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2812.587,
+  "response": {
+    "reply": "Hi, sorry for the hassle! You'll be able to try again after 15 minutes. Our Account recovery article says: \"After 5 failed sign-in attempts, the login is locked for 15 minutes.\"\n\nPlease don't try to sign in during that time. The same article says, \"Waiting is the only fix, and trying again during the lock restarts the clock.\" It also asks that you not create a second login to get around the lock, because invoices are tied to the original login.\n\nOnce the 15 minutes are up, you can sign in again as normal."
+  },
+  "usage": {
+    "cost_usd": 0.009227599999999999,
+    "input_tokens": 2558,
+    "output_tokens": 216
+  }
+}

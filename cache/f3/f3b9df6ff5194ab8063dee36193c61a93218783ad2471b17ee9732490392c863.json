@@ -1,0 +1,11 @@
+{
+  "duration_ms": 4284.756,
+  "response": {
+    "reply": "Hi there, your account isn't closed when you cancel. According to our article \"Cancelling your subscription,\" \"When the paid period ends, your workspace drops to the Free plan.\" Until then, your paid features stay available for the period you've already paid for, and you won't be charged again after that.\n\nYour old invoices are kept too. The same article says, \"Your invoices, customers, and settings are kept, so you can come back later and pick up where you left off.\" It also says, \"You can still download each invoice as a PDF on the Free plan.\"\n\nJust so you know, only owners can cancel, from Settings > Billing > Plan > Cancel plan."
+  },
+  "usage": {
+    "cost_usd": 0.0096807,
+    "input_tokens": 2593,
+    "output_tokens": 247
+  }
+}

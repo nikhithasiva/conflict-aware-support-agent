@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2143.346,
+  "response": {
+    "claims": [
+      {
+        "article_id": "bank-feeds",
+        "claim": "Unmatched bank payments go to the Needs review list, where each can be manually linked to an invoice.",
+        "quote": "Payments that could not be matched with confidence are placed in a list called Needs review, where you can link each one to an invoice by hand."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0037995000000000004,
+    "input_tokens": 3936,
+    "output_tokens": 174
+  }
+}

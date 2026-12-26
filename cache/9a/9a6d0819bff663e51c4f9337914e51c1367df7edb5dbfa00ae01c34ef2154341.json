@@ -1,0 +1,18 @@
+{
+  "duration_ms": 1924.382,
+  "response": {
+    "claims": [
+      {
+        "article_id": "payment-methods",
+        "claim": "A payment card must be provided before the free trial starts; no charge until the trial ends and it can be cancelled before then.",
+        "quote": "A payment card is required to start the free trial."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0033507,
+    "input_tokens": 3961,
+    "output_tokens": 150
+  }
+}

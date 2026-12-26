@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3163.954,
+  "response": {
+    "claims": [
+      {
+        "article_id": "account-recovery",
+        "claim": "A password reset link is valid for only 1 hour, so it would be dead by tomorrow.",
+        "quote": "We email a reset link that works for 1 hour."
+      },
+      {
+        "article_id": "password-policy",
+        "claim": "A password reset link is valid for 24 hours, so it might still work tomorrow.",
+        "quote": "If you have forgotten your password instead, a password reset link stays valid for 24 hours, and after that you must ask for a new one."
+      }
+    ],
+    "conflict": {
+      "explanation": "The two articles give different validity durations (1 hour vs 24 hours) for the same password reset link, and the answer to whether it works tomorrow depends on which is right.",
+      "kind": "numeric",
+      "likely_stale": "account-recovery"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.005420300000000001,
+    "input_tokens": 3905,
+    "output_tokens": 337
+  }
+}

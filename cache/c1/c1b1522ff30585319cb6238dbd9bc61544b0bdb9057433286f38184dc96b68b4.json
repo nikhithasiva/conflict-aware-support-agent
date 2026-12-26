@@ -1,0 +1,13 @@
+{
+  "duration_ms": 2566.974,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! I'm sorry, but I can't answer this from the help centre. The articles I have cover payment reminders, billing, payment methods, payment gateways, scheduled reports and single sign-on. None of them say whether Tallybrook can track your hours or bill clients by the hour. I'd rather not guess, so please contact our support team directly to confirm whether this is available."
+  },
+  "usage": {
+    "cost_usd": 0.0041039,
+    "input_tokens": 2409,
+    "output_tokens": 219
+  }
+}

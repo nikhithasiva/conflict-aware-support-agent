@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2596.636,
+  "response": {
+    "reply": "Hi there, thanks for considering Tallybrook! Yes, you do need to add a payment card to start the free trial. Our Payment methods article says: \"A payment card is required to start the free trial.\" It also says you won't be charged until the trial ends, and you can cancel at any time before then without paying anything. If the card can't be verified, the trial won't begin, and you'll see an error message explaining what to fix. We accept Visa, Mastercard and American Express cards. Let us know if you have any other questions!"
+  },
+  "usage": {
+    "cost_usd": 0.0089143,
+    "input_tokens": 2496,
+    "output_tokens": 210
+  }
+}

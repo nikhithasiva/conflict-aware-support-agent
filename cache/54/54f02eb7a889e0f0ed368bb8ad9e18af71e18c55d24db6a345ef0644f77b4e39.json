@@ -1,0 +1,23 @@
+{
+  "duration_ms": 3472.165,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refund-processing",
+        "claim": "Card refunds are expected within 5 business days.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "If a refund is still missing after 15 business days, the customer should contact support with the invoice number.",
+        "quote": "If the refund is still missing after 15 business days, write to support and include the invoice number, and we will trace the payment with our processor and report back to you by email."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.006195599999999999,
+    "input_tokens": 3960,
+    "output_tokens": 413
+  }
+}

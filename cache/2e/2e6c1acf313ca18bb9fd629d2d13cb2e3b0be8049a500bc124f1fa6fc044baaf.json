@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1716.291,
+  "response": {
+    "category": "security"
+  },
+  "usage": {
+    "cost_usd": 0.0021124,
+    "input_tokens": 1478,
+    "output_tokens": 51
+  }
+}

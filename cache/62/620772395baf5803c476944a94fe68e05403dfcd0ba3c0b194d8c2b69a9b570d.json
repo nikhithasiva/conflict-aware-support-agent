@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3449.952,
+  "response": {
+    "reply": "Hi there, on the Business plan a single export can hold up to 100,000 rows. This comes from our article \"Backing up your workspace\", which says: \"On the Business plan, a single export can hold up to 100,000 rows.\" It also says exports above that size should be split into date ranges.\n\nThe 5,000-row limit in \"Export limits\" applies only to the Starter plan, so it doesn't affect you.\n\n\"Export limits\" also says exports with more than 1,000 rows are prepared in the background. We email you a link when the file is ready, which usually takes less than a minute. You can keep working while you wait."
+  },
+  "usage": {
+    "cost_usd": 0.0092888,
+    "input_tokens": 2496,
+    "output_tokens": 238
+  }
+}

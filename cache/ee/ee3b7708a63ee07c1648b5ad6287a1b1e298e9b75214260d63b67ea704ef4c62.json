@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2137.462,
+  "response": {
+    "answered": true,
+    "citations": [
+      "two-factor-auth"
+    ],
+    "reply": "Hi there! According to the \"Two-factor authentication\" article, the code in your authenticator app changes every 30 seconds. If a code is rejected, check that your phone's clock is set automatically, because a clock that is a minute out of step produces codes we can't accept."
+  },
+  "usage": {
+    "cost_usd": 0.0082382,
+    "input_tokens": 2372,
+    "output_tokens": 187
+  }
+}

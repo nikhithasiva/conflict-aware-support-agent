@@ -1,0 +1,16 @@
+{
+  "duration_ms": 3120.957,
+  "response": {
+    "answered": true,
+    "citations": [
+      "team-roles",
+      "billing-email"
+    ],
+    "reply": "Hi there, thanks for getting in touch. This is by design. According to the Team roles article, admins manage the team and the workspace settings but cannot open the Billing area. Only owners can open Billing. The Billing email article says the same thing. So your office manager is being blocked because of her admin role, and it isn't a fault with her account. To get into billing, she would need to be an owner. An existing owner can handle billing tasks, such as changing the billing email under Settings > Billing > Invoice contacts, for now."
+  },
+  "usage": {
+    "cost_usd": 0.004567099999999999,
+    "input_tokens": 2368,
+    "output_tokens": 267
+  }
+}

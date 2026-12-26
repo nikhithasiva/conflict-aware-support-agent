@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2275.629,
+  "response": {
+    "answered": true,
+    "citations": [
+      "plan-pricing"
+    ],
+    "reply": "Yes! According to our Plans and pricing article, choosing annual billing gives you two months free compared with paying monthly. For reference, the Starter plan is $12 per month and the Business plan is $39 per month. The article doesn't give a separate yearly price figure, so I can't quote an exact total from the help centre."
+  },
+  "usage": {
+    "cost_usd": 0.003988,
+    "input_tokens": 2362,
+    "output_tokens": 203
+  }
+}

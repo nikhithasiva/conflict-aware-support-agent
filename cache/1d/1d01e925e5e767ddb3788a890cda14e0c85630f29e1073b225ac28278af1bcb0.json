@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1504.877,
+  "response": {
+    "category": "exports"
+  },
+  "usage": {
+    "cost_usd": 0.0033016,
+    "input_tokens": 1492,
+    "output_tokens": 52
+  }
+}

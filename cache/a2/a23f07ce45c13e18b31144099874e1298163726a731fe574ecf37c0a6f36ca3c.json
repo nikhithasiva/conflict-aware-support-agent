@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2288.213,
+  "response": {
+    "claims": [
+      {
+        "article_id": "accounting-sync",
+        "claim": "On the Starter plan, bank feeds refresh once every 24 hours.",
+        "quote": "On the Starter plan, bank feeds refresh once every 24 hours."
+      },
+      {
+        "article_id": "bank-feeds",
+        "claim": "The 4-hour refresh applies only to the Business plan, so it does not contradict the Starter rate.",
+        "quote": "On the Business plan, bank feeds refresh every 4 hours."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.004353,
+    "input_tokens": 3951,
+    "output_tokens": 229
+  }
+}

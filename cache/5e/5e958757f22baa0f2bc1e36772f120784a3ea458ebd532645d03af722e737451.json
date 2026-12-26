@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2323.075,
+  "response": {
+    "claims": [
+      {
+        "article_id": "tax-settings",
+        "claim": "Germany is in the EU, so the invoice must show the German client's VAT number.",
+        "quote": "Invoices to customers in the European Union must show the customer's VAT number."
+      },
+      {
+        "article_id": "tax-settings",
+        "claim": "Saving the VAT number on the customer record makes it print automatically on invoices.",
+        "quote": "Save the number on the customer record and it prints on every invoice to that customer automatically."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0042916000000000004,
+    "input_tokens": 3935,
+    "output_tokens": 223
+  }
+}

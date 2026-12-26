@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1773.416,
+  "response": {
+    "category": "billing"
+  },
+  "usage": {
+    "cost_usd": 0.0026679,
+    "input_tokens": 1494,
+    "output_tokens": 106
+  }
+}

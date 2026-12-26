@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2320.965,
+  "response": {
+    "claims": [
+      {
+        "article_id": "scheduled-reports",
+        "claim": "Reports can be scheduled to arrive by email weekly, so a recurring weekly delivery is possible without manual action.",
+        "quote": "Reports can be scheduled to arrive by email every week or every month."
+      },
+      {
+        "article_id": "scheduled-reports",
+        "claim": "Setup is done once by opening the report, selecting Schedule, choosing frequency and adding recipients.",
+        "quote": "Open the report, select Schedule, choose how often you want it, and add the people who should receive it."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.004335800000000001,
+    "input_tokens": 3951,
+    "output_tokens": 249
+  }
+}

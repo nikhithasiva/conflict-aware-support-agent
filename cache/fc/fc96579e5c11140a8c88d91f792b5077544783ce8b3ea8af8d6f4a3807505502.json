@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2774.614,
+  "response": {
+    "answered": true,
+    "citations": [
+      "accounting-sync",
+      "bank-feeds"
+    ],
+    "reply": "Thanks for your question! On the Starter plan, bank feeds refresh once every 24 hours, according to the \"Accounting package sync\" article. If you need to see a payment sooner, you can start a sync yourself from the Integrations page. You can only do this once in any 15 minutes. (The 4-hour refresh and \"Refresh now\" option described in the \"Bank feeds\" article apply to the Business plan, not Starter.)"
+  },
+  "usage": {
+    "cost_usd": 0.004373500000000001,
+    "input_tokens": 2378,
+    "output_tokens": 246
+  }
+}

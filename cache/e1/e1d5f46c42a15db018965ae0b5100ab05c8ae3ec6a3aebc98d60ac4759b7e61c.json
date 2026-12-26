@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2396.278,
+  "response": {
+    "claims": [
+      {
+        "article_id": "scheduled-reports",
+        "claim": "Reports can be scheduled to be emailed weekly, so a recurring weekly sales summary is possible without manual action.",
+        "quote": "Reports can be scheduled to arrive by email every week or every month."
+      },
+      {
+        "article_id": "scheduled-reports",
+        "claim": "Setup is a one-time process: open the report, select Schedule, choose the frequency and add recipients.",
+        "quote": "Open the report, select Schedule, choose how often you want it, and add the people who should receive it."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0088109,
+    "input_tokens": 3952,
+    "output_tokens": 248
+  }
+}

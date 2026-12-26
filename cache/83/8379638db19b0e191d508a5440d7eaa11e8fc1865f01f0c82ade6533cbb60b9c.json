@@ -1,0 +1,11 @@
+{
+  "duration_ms": 2890.78,
+  "response": {
+    "reply": "Hi there, on the Business plan a single export can hold up to 100,000 rows. That comes from our article \"Backing up your workspace\", which says: \"On the Business plan, a single export can hold up to 100,000 rows.\" The same article says exports above that size should be split into date ranges. So if your invoices go past 100,000 rows, export them in several date ranges, one file for each range. Hope that helps with your export!"
+  },
+  "usage": {
+    "cost_usd": 0.0083216,
+    "input_tokens": 2415,
+    "output_tokens": 180
+  }
+}

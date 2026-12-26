@@ -1,0 +1,18 @@
+{
+  "duration_ms": 5755.664,
+  "response": {
+    "answered": true,
+    "citations": [
+      "plan-pricing",
+      "csv-export",
+      "pdf-export",
+      "bulk-invoice-download"
+    ],
+    "reply": "Thanks for asking. Our help centre gives conflicting answers on this. The more recently updated \"Plans and pricing\" article (September 2025) says CSV export is available on paid plans only. The older \"Exporting invoices to CSV\" article (April 2025) says it's available on every plan. I'd trust the newer one, so CSV export probably isn't included on Free.\n\nTo try it, open the Invoices page, select Export, and then choose CSV. If it isn't offered, you'll need a paid plan.\n\nOn Free, you can still download each invoice as a PDF with Download PDF, as described in \"Downloading invoices as PDF\". The \"Downloading all your invoices at once\" article says you can also select Download all on the Invoices page to get a ZIP of PDFs."
+  },
+  "usage": {
+    "cost_usd": 0.010035700000000002,
+    "input_tokens": 2368,
+    "output_tokens": 813
+  }
+}

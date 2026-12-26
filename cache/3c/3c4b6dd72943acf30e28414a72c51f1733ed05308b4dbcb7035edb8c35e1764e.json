@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1556.491,
+  "response": {
+    "category": "refunds"
+  },
+  "usage": {
+    "cost_usd": 0.0021292,
+    "input_tokens": 1485,
+    "output_tokens": 53
+  }
+}

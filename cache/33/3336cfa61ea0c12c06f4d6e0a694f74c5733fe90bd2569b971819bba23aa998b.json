@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3008.485,
+  "response": {
+    "claims": [
+      {
+        "article_id": "api-keys",
+        "claim": "States the per-key limit is 60 requests per minute.",
+        "quote": "The API accepts up to 60 requests per minute per key."
+      },
+      {
+        "article_id": "api-rate-limits",
+        "claim": "States the per-key limit is 100 requests per minute.",
+        "quote": "Each API key can make up to 100 requests per minute."
+      }
+    ],
+    "conflict": {
+      "explanation": "Both articles give the per-key requests-per-minute limit for the same API but with different numbers (60 vs 100), so they cannot both be true, and nothing in the ticket or passages separates them.",
+      "kind": "numeric",
+      "likely_stale": "api-keys"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.0188886,
+    "input_tokens": 3906,
+    "output_tokens": 306
+  }
+}

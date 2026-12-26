@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2284.95,
+  "response": {
+    "claims": [
+      {
+        "article_id": "payment-reminders",
+        "claim": "The earliest automatic reminder is sent 3 days before the invoice due date (on the Starter and Business plans).",
+        "quote": "On the Starter and Business plans, Tallybrook can email your customer a reminder 3 days before an invoice is due, on the due date, and 7 days after it."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0082749,
+    "input_tokens": 3963,
+    "output_tokens": 190
+  }
+}

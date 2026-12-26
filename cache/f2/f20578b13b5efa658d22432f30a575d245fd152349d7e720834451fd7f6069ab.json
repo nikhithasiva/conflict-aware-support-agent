@@ -1,0 +1,13 @@
+{
+  "duration_ms": 2381.236,
+  "response": {
+    "answered": false,
+    "citations": [],
+    "reply": "Thanks for asking! I'm sorry, but I can't answer this from the help centre. The articles I have cover downloading invoices as PDF, changing company details in Settings > Workspace, and billing email settings. None of them say whether invoice links can use your own company's web address. Please contact our support team directly to confirm whether this is possible."
+  },
+  "usage": {
+    "cost_usd": 0.0039028,
+    "input_tokens": 2313,
+    "output_tokens": 202
+  }
+}

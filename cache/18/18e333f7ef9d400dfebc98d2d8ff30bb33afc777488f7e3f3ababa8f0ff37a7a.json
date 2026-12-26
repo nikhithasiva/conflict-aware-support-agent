@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2946.949,
+  "response": {
+    "answered": true,
+    "citations": [
+      "api-rate-limits"
+    ],
+    "reply": "Each API key can make up to 100 requests per minute, according to the \"API rate limits\" article. This is its most recent version. The older \"API keys\" article says 60, but it was last updated in 2024, so I'd go with 100. Going over the limit returns a 429 status code, and that request isn't processed. The 429 response includes a Retry-After header. Wait at least that many seconds, and double the delay if you get another 429. The limit applies per key, so separate keys for separate programs don't slow each other down. If you're creating many invoices, the batch endpoint takes up to 50 invoices in one request."
+  },
+  "usage": {
+    "cost_usd": 0.0048163,
+    "input_tokens": 2331,
+    "output_tokens": 292
+  }
+}

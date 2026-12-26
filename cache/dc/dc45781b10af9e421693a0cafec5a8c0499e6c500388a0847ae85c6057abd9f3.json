@@ -1,0 +1,16 @@
+{
+  "duration_ms": 6732.024,
+  "response": {
+    "answered": true,
+    "citations": [
+      "account-recovery",
+      "password-policy"
+    ],
+    "reply": "Thanks for getting in touch. I'd plan on the link being dead by tomorrow, so request a new one with the Forgot password link on the sign-in page.\n\nOur help centre gives two different lifetimes for reset links. The \"Account recovery\" article, which is the newer one and covers forgotten passwords, says the link works for 1 hour. The \"Password rules\" article says 24 hours, and after that you must ask for a new one. Even by the longer figure, a link from this morning could expire before you use it tomorrow.\n\nIf the email doesn't show up, check your spam folder. Also make sure you entered the address you use to sign in."
+  },
+  "usage": {
+    "cost_usd": 0.013798500000000002,
+    "input_tokens": 2331,
+    "output_tokens": 760
+  }
+}

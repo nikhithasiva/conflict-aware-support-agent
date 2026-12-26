@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2368.435,
+  "response": {
+    "claims": [
+      {
+        "article_id": "data-backup",
+        "claim": "On the Business plan, one export can contain up to 100,000 rows.",
+        "quote": "On the Business plan, a single export can hold up to 100,000 rows."
+      },
+      {
+        "article_id": "export-limits",
+        "claim": "The 5,000-row limit applies only to the Starter plan, so it does not conflict with the Business plan limit.",
+        "quote": "On the Starter plan, a single export is limited to 5,000 rows."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0085629,
+    "input_tokens": 3880,
+    "output_tokens": 226
+  }
+}

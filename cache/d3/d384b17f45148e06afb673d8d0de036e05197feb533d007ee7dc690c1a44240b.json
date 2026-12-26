@@ -1,0 +1,28 @@
+{
+  "duration_ms": 4654.887,
+  "response": {
+    "claims": [
+      {
+        "article_id": "export-history",
+        "claim": "The customer can download the export again from Reports > History for 30 days.",
+        "quote": "Every export you run is listed under Reports > History for 30 days, with a link to download the file again."
+      },
+      {
+        "article_id": "export-history",
+        "claim": "The file is kept for 30 days and then deleted.",
+        "quote": "After 30 days the entry disappears and the file is deleted."
+      },
+      {
+        "article_id": "export-limits",
+        "claim": "The emailed link expires after 48 hours. This is separate from the History entry, and yesterday's export is still inside that window.",
+        "quote": "The link in an export email stays valid for 48 hours."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.011692899999999999,
+    "input_tokens": 3871,
+    "output_tokens": 548
+  }
+}

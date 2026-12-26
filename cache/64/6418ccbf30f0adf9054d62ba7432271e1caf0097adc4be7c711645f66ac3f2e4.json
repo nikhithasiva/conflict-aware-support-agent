@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2680.985,
+  "response": {
+    "answered": false,
+    "citations": [
+      "team-roles"
+    ],
+    "reply": "Thanks for asking! The help centre passages I have mention that role changes are recorded in the audit log (see \"Team roles\"). However, they don't say how far back the audit log goes or how long entries are kept. They also don't cover whether other settings changes are logged. I can't answer your question from the help centre, so I'd suggest contacting support to confirm the retention period."
+  },
+  "usage": {
+    "cost_usd": 0.0083135,
+    "input_tokens": 2322,
+    "output_tokens": 215
+  }
+}

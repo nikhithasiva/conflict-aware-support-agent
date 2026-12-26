@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2379.876,
+  "response": {
+    "claims": [
+      {
+        "article_id": "tax-settings",
+        "claim": "Turning on the Prices include tax option on the invoice stops Tallybrook adding tax on top.",
+        "quote": "If your prices already contain tax, switch on the Prices include tax option on the invoice."
+      },
+      {
+        "article_id": "tax-settings",
+        "claim": "The option applies per invoice, so it must be switched on for each invoice that needs it.",
+        "quote": "The option is set for each invoice, so you can mix tax-inclusive and tax-exclusive invoices in the same workspace."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0045575,
+    "input_tokens": 3976,
+    "output_tokens": 249
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2835.197,
+  "response": {
+    "answered": true,
+    "citations": [
+      "export-limits",
+      "export-history"
+    ],
+    "reply": "Sorry about the dead link! According to the \"Export limits\" article, the link in an export email stays valid for 48 hours, so after that it stops working and you need to run the export again. You may not need to, though. The \"Export history\" article says every export you run is listed under Reports > History for 30 days, with a link to download the file again. If your export is within that window, you can grab it from there. After 30 days the entry disappears and the file is deleted."
+  },
+  "usage": {
+    "cost_usd": 0.0084181,
+    "input_tokens": 2292,
+    "output_tokens": 238
+  }
+}

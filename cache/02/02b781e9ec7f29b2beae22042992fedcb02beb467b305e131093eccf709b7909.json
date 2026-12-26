@@ -1,0 +1,12 @@
+{
+  "duration_ms": 2045.57,
+  "response": {
+    "claims": [],
+    "verdict": "no_coverage"
+  },
+  "usage": {
+    "cost_usd": 0.0033255,
+    "input_tokens": 3882,
+    "output_tokens": 127
+  }
+}

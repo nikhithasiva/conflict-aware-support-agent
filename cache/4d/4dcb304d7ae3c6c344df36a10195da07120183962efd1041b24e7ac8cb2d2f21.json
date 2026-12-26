@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2777.126,
+  "response": {
+    "answered": false,
+    "citations": [
+      "team-roles",
+      "workspace-settings"
+    ],
+    "reply": "Thanks for your question. Unfortunately, the help centre passages I have don't explain how to invite or add a new team member, so I can't answer that from the help centre. They do cover a few related points. Owners and Admins can change a person's role from the members list (see \"Team roles\"). Two-factor authentication is required for every member, so your bookkeeper will be guided through setting it up the next time she signs in (see \"Workspace settings\"). I'd suggest contacting support for the steps to add her."
+  },
+  "usage": {
+    "cost_usd": 0.0087186,
+    "input_tokens": 2308,
+    "output_tokens": 261
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "duration_ms": 3390.635,
+  "response": {
+    "reply": "Yes, you can get it again without repeating the export. Our \"Export history\" article says: \"Every export you run is listed under Reports > History for 30 days, with a link to download the file again.\" So go to Reports > History, find yesterday's export and use the download link. After 30 days the entry disappears and the file is deleted.\n\nOne extra detail from \"Export limits\": the link in an export email stays valid for 48 hours. That only applies to the emailed link. Yesterday's export is still inside that window, but History is the better route because it keeps the file for 30 days."
+  },
+  "usage": {
+    "cost_usd": 0.0090316,
+    "input_tokens": 2496,
+    "output_tokens": 222
+  }
+}

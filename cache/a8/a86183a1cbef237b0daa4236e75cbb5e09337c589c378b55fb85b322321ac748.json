@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2559.435,
+  "response": {
+    "answered": true,
+    "citations": [
+      "tax-settings"
+    ],
+    "reply": "Happy to help! In the Tax settings article, switch on the \"Prices include tax\" option on the invoice. Tallybrook will then work backwards to show the tax portion instead of adding more on top. The option is set for each invoice, so you can mix tax-inclusive and tax-exclusive invoices in the same workspace. Just remember to switch it on for each invoice whose prices already include tax."
+  },
+  "usage": {
+    "cost_usd": 0.008762599999999999,
+    "input_tokens": 2402,
+    "output_tokens": 227
+  }
+}

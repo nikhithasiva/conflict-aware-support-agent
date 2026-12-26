@@ -1,0 +1,16 @@
+{
+  "duration_ms": 5620.58,
+  "response": {
+    "answered": true,
+    "citations": [
+      "account-recovery",
+      "password-policy"
+    ],
+    "reply": "I'm sorry about the meeting. The link will most likely have expired by tomorrow. The Account recovery article, which was updated more recently, says the reset link works for 1 hour. Our Password rules article says 24 hours, but it's the older of the two. Even on that figure, a link requested this morning could be gone by tomorrow morning.\n\nI'd use the Forgot password link on the sign-in page to request a fresh email when you're ready. If it doesn't show up, check your spam folder and make sure you entered the address you use to sign in."
+  },
+  "usage": {
+    "cost_usd": 0.0087968,
+    "input_tokens": 2331,
+    "output_tokens": 690
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2144.934,
+  "response": {
+    "claims": [
+      {
+        "article_id": "bank-feeds",
+        "claim": "Bank payments that can't be matched to an invoice go to the Needs review list, where they can be linked manually.",
+        "quote": "Payments that could not be matched with confidence are placed in a list called Needs review, where you can link each one to an invoice by hand."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0082421,
+    "input_tokens": 3936,
+    "output_tokens": 176
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2950.197,
+  "response": {
+    "claims": [
+      {
+        "article_id": "two-factor-auth",
+        "claim": "2FA is optional and cannot be forced on any member; each person decides for their own login.",
+        "quote": "Two-factor authentication is optional, and no member can be forced to use it."
+      },
+      {
+        "article_id": "workspace-settings",
+        "claim": "2FA is required for every member of the workspace, and owners control sign-in security.",
+        "quote": "Two-factor authentication is required for every member of the workspace."
+      }
+    ],
+    "conflict": {
+      "explanation": "One article says 2FA is optional and cannot be forced on members, while the other says it is required for every member of the workspace. Both cannot be true for this team, and nothing in the ticket or passages separates them.",
+      "kind": "policy",
+      "likely_stale": "two-factor-auth"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.0055181,
+    "input_tokens": 3941,
+    "output_tokens": 335
+  }
+}

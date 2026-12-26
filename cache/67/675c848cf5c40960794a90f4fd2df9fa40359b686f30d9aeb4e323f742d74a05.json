@@ -1,0 +1,16 @@
+{
+  "duration_ms": 2387.382,
+  "response": {
+    "answered": true,
+    "citations": [
+      "data-backup",
+      "export-limits"
+    ],
+    "reply": "On the Business plan, a single export can hold up to 100,000 rows, according to \"Backing up your workspace\". If you have more than that, split the export into date ranges. Exports with more than 1,000 rows are prepared in the background, and we email you a link when the file is ready. That usually takes less than a minute, according to \"Export limits\"."
+  },
+  "usage": {
+    "cost_usd": 0.0039956,
+    "input_tokens": 2306,
+    "output_tokens": 210
+  }
+}

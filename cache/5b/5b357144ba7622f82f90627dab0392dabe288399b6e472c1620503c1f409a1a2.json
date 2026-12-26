@@ -1,0 +1,16 @@
+{
+  "duration_ms": 6137.009,
+  "response": {
+    "answered": true,
+    "citations": [
+      "change-login-email",
+      "billing-email"
+    ],
+    "reply": "Congratulations on the new accountant! The most recent article, \"Changing your email address\", says to open Settings > Account > Profile and edit the Billing email field. Receipts and renewal notices go to that address.\n\nAn older article, \"Billing email\", gives a different path: Settings > Billing > Invoice contacts, then select Edit. Only owners can open the Billing area. If you don't see the Profile field, try that route. The change applies to all future messages straight away, and older receipts aren't re-sent.\n\n\"Billing email\" also says you can add up to 3 extra addresses that get a copy of every billing email. That could suit your accountant."
+  },
+  "usage": {
+    "cost_usd": 0.010199999999999999,
+    "input_tokens": 2321,
+    "output_tokens": 831
+  }
+}

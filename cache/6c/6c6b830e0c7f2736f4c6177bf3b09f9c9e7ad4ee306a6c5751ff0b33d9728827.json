@@ -1,0 +1,15 @@
+{
+  "duration_ms": 2429.268,
+  "response": {
+    "answered": true,
+    "citations": [
+      "tax-settings"
+    ],
+    "reply": "Yes. Germany is in the European Union, and the Tax settings article says invoices to EU customers must show the customer's VAT number. Save the number on the customer record and it will print automatically on every invoice to that customer. Tallybrook doesn't check whether a VAT number is valid, so please confirm it with your client before you send the first invoice. You can also set tax rates in Settings > Tax, and each line item can use a different rate."
+  },
+  "usage": {
+    "cost_usd": 0.004284100000000001,
+    "input_tokens": 2360,
+    "output_tokens": 238
+  }
+}

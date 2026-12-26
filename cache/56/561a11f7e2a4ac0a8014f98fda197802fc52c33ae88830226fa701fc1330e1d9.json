@@ -1,0 +1,23 @@
+{
+  "duration_ms": 5281.409,
+  "response": {
+    "claims": [
+      {
+        "article_id": "export-history",
+        "claim": "The lost export can be downloaded again from Reports > History, where it is kept for 30 days.",
+        "quote": "Every export you run is listed under Reports > History for 30 days, with a link to download the file again."
+      },
+      {
+        "article_id": "export-limits",
+        "claim": "Only the link in the export email expires after 48 hours. This is a different thing from the History entry, and yesterday's export is still inside that window.",
+        "quote": "The link in an export email stays valid for 48 hours."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.007697599999999999,
+    "input_tokens": 3870,
+    "output_tokens": 565
+  }
+}
