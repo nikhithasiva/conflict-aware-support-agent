@@ -6,15 +6,22 @@ from dataclasses import dataclass
 from pydantic import BaseModel, JsonValue
 
 from harness import StepContext
-from pipeline.config import Config
-from pipeline.models_adapter import ChatModel, ClaudeCodeChat
+from pipeline.config import ChatBackend, Config
+from pipeline.models_adapter import AnthropicChat, ChatModel, ClaudeCodeChat
 
 ChatFactory = Callable[[Config], ChatModel]
 
 
-def default_chat(config: Config) -> ChatModel:
-    """The one place that decides which chat model the real pipelines use."""
+def chat_for_backend(config: Config, backend: ChatBackend) -> ChatModel:
+    """The one place that turns a backend name into a chat model."""
+    if backend == "anthropic":
+        return AnthropicChat(config.models.chat, config.models.price_of(config.models.chat))
     return ClaudeCodeChat(config.models.chat)
+
+
+def default_chat(config: Config) -> ChatModel:
+    """The chat model the answer pipelines use."""
+    return chat_for_backend(config, config.models.chat_backend)
 
 
 @dataclass(frozen=True)

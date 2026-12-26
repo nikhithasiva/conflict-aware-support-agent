@@ -1,15 +1,20 @@
 import json
 from pathlib import Path
 
+import anthropic
 import pytest
+from anthropic.types import Message
 from pydantic import BaseModel
 
 from pipeline.models_adapter import (
     ISOLATION_FLAGS,
+    AnthropicChat,
     ChatModelError,
     ClaudeCodeChat,
     CommandRequest,
     CommandResult,
+    TokenPrice,
+    load_api_key,
     run_subprocess,
 )
 
@@ -143,3 +148,94 @@ def test_the_real_runner_hides_api_credentials_and_passes_stdin(
     result = run_subprocess(request)
     assert result.returncode == 0
     assert result.stdout == "key=[]\nfrom stdin"
+
+
+PRICE = TokenPrice(input=2.0, output=10.0, cache_write=2.5, cache_read=0.1)
+
+
+def api_message(text: str, stop_reason: str = "end_turn") -> Message:
+    return Message.model_validate(
+        {
+            "id": "msg_1",
+            "type": "message",
+            "role": "assistant",
+            "model": "some-model",
+            "content": [{"type": "text", "text": text}],
+            "stop_reason": stop_reason,
+            "stop_sequence": None,
+            "usage": {
+                "input_tokens": 1000,
+                "cache_creation_input_tokens": 200,
+                "cache_read_input_tokens": 300,
+                "output_tokens": 50,
+            },
+        }
+    )
+
+
+class FakeCreate:
+    def __init__(self, outcome: Message | Exception) -> None:
+        self.outcome = outcome
+        self.requests: list[dict[str, object]] = []
+
+    def __call__(self, **request: object) -> Message:
+        self.requests.append(request)
+        if isinstance(self.outcome, Exception):
+            raise self.outcome
+        return self.outcome
+
+
+def api_chat(outcome: Message | Exception) -> tuple[AnthropicChat, FakeCreate]:
+    create = FakeCreate(outcome)
+    return AnthropicChat("some-model", PRICE, create=create), create
+
+
+def test_api_structured_reply_usage_and_cost() -> None:
+    chat, create = api_chat(api_message('{"colour": "red"}'))
+
+    reply, usage = chat.complete("be brief", "pick", Pick)
+
+    assert reply == {"colour": "red"}
+    assert (usage.input_tokens, usage.output_tokens) == (1500, 50)
+    assert usage.cost_usd == pytest.approx((1000 * 2 + 200 * 2.5 + 300 * 0.1 + 50 * 10) / 1e6)
+    [request] = create.requests
+    assert request["model"] == "some-model"
+    assert request["system"] == "be brief"
+    assert request["messages"] == [{"role": "user", "content": "pick"}]
+    schema = request["output_config"]["format"]["schema"]  # type: ignore[index]
+    assert schema["additionalProperties"] is False
+
+
+def test_api_text_reply_sends_no_output_format() -> None:
+    chat, create = api_chat(api_message("hello"))
+    assert chat.complete("s", "u")[0] == "hello"
+    assert create.requests[0]["output_config"] is anthropic.omit
+
+
+@pytest.mark.parametrize("stop_reason", ["max_tokens", "refusal", "schema_enforcement_failed"])
+def test_api_early_stop_is_an_error(stop_reason: str) -> None:
+    chat, _ = api_chat(api_message('{"colour": "red"}', stop_reason))
+    with pytest.raises(ChatModelError, match=stop_reason):
+        chat.complete("s", "u", Pick)
+
+
+@pytest.mark.parametrize("text", ["not json", '{"size": 1}'])
+def test_api_reply_must_match_the_schema(text: str) -> None:
+    chat, _ = api_chat(api_message(text))
+    with pytest.raises(ChatModelError):
+        chat.complete("s", "u", Pick)
+
+
+def test_api_errors_become_chat_errors() -> None:
+    chat, _ = api_chat(anthropic.AnthropicError("boom"))
+    with pytest.raises(ChatModelError, match="AnthropicError"):
+        chat.complete("s", "u")
+
+
+def test_api_key_comes_from_the_environment_then_the_env_file(tmp_path: Path) -> None:
+    env_file = tmp_path / ".env"
+    env_file.write_text('# comment\nOTHER=1\nexport ANTHROPIC_API_KEY="from-file"\n')
+    assert load_api_key(env_file, {}) == "from-file"
+    assert load_api_key(env_file, {"ANTHROPIC_API_KEY": "from-env"}) == "from-env"
+    with pytest.raises(ChatModelError, match="ANTHROPIC_API_KEY is not set"):
+        load_api_key(tmp_path / "absent", {})

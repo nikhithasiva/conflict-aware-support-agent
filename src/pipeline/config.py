@@ -2,6 +2,7 @@
 
 import tomllib
 from pathlib import Path
+from typing import Literal
 
 from pydantic import (
     BaseModel,
@@ -14,6 +15,7 @@ from pydantic import (
 )
 
 from harness import Budget
+from pipeline.models_adapter import TokenPrice
 from pipeline.strategy import BASELINE_NAME, STRATEGIES
 from store.config import StoreConfig
 
@@ -25,10 +27,20 @@ class _ConfigModel(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
 
+ChatBackend = Literal["claude_code", "anthropic"]
+
+
 class ModelsConfig(_ConfigModel):
     chat: StrictStr = Field(min_length=1)
     embedding: StrictStr = Field(min_length=1)
     embedding_provider: StrictStr = Field(min_length=1)
+    chat_backend: ChatBackend = "claude_code"
+    prices: dict[str, TokenPrice] = Field(default_factory=dict)
+
+    def price_of(self, model: str) -> TokenPrice:
+        if model not in self.prices:
+            raise ValueError(f"config.toml has no [models.prices] entry for {model!r}")
+        return self.prices[model]
 
 
 class RetrievalConfig(_ConfigModel):
@@ -86,6 +98,13 @@ class PathsConfig(_ConfigModel):
         return self.runs_for(split) / "traces"
 
 
+class McpConfig(_ConfigModel):
+    """The MCP server: its chat backend, and where it keeps its own cache and traces."""
+
+    chat_backend: ChatBackend = "anthropic"
+    state: Path = Path("var/mcp")
+
+
 class Config(_ConfigModel):
     product: ProductConfig
     models: ModelsConfig
@@ -94,6 +113,7 @@ class Config(_ConfigModel):
     gate: GateConfig
     paths: PathsConfig
     store: StoreConfig
+    mcp: McpConfig = McpConfig()
 
     @property
     def run_budget(self) -> Budget:
@@ -107,4 +127,6 @@ def load_config(path: Path = DEFAULT_CONFIG_PATH) -> Config:
     base = path.resolve().parent
     raw["paths"] = {name: str(base / value) for name, value in raw["paths"].items()}
     raw["store"] = StoreConfig.from_table(raw.get("store", {}), base)
+    mcp = McpConfig.model_validate(raw.get("mcp", {}))
+    raw["mcp"] = McpConfig(chat_backend=mcp.chat_backend, state=base / mcp.state)
     return Config.model_validate(raw)

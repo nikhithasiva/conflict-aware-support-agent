@@ -1,8 +1,8 @@
-"""The chat-model boundary: a `ChatModel` protocol and its Claude Code CLI implementation.
+"""The chat-model boundary: a `ChatModel` protocol and its two implementations.
 
 Every pipeline step talks to a `ChatModel`; nothing else in the repository knows how a model is
-reached. To use the Anthropic API instead, add another class with the same `complete` method
-here and change the one place that builds the model (`pipeline.chat.default_chat`).
+reached. `ClaudeCodeChat` goes through the Claude Code CLI, `AnthropicChat` through the Anthropic
+API; `pipeline.chat.chat_for_backend` is the one place that chooses between them.
 """
 
 import json
@@ -15,11 +15,17 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
-from pydantic import BaseModel, ConfigDict, JsonValue, ValidationError
+import anthropic
+from anthropic.types import Message, MessageParam, OutputConfigParam
+from pydantic import BaseModel, ConfigDict, Field, JsonValue, ValidationError
 
 from harness import Usage
 
 DEFAULT_TIMEOUT_SECONDS = 180.0
+DEFAULT_MAX_TOKENS = 8000
+API_KEY_VARIABLE = "ANTHROPIC_API_KEY"
+DEFAULT_ENV_FILE = Path(__file__).resolve().parents[2] / ".env"
+TOKENS_PER_PRICE_UNIT = 1_000_000
 
 # Together these cut the per-call input overhead from about 11,500 tokens (Claude Code's own
 # tool definitions, memory and MCP servers) to about 600. Each flag is needed: `--tools ""`
@@ -197,6 +203,10 @@ def _reply(envelope: _CliEnvelope, schema: type[BaseModel] | None) -> JsonValue:
     value = envelope.structured_output
     if value is None:
         value = _json_from_text(envelope.result)
+    return _matching(value, schema)
+
+
+def _matching(value: JsonValue, schema: type[BaseModel]) -> JsonValue:
     try:
         schema.model_validate(value)
     except ValidationError as error:
@@ -226,4 +236,143 @@ def _usage(envelope: _CliEnvelope) -> Usage:
         ),
         output_tokens=counts.output_tokens,
         cost_usd=envelope.total_cost_usd,
+    )
+
+
+class TokenPrice(BaseModel):
+    """List price of one model, in US dollars per million tokens."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    input: float = Field(ge=0)
+    output: float = Field(ge=0)
+    cache_write: float = Field(ge=0)
+    cache_read: float = Field(ge=0)
+
+
+class MessageCreator(Protocol):
+    """The one SDK call `AnthropicChat` makes: `client.messages.create` without streaming."""
+
+    def __call__(
+        self,
+        *,
+        model: str,
+        max_tokens: int,
+        system: str,
+        messages: list[MessageParam],
+        output_config: OutputConfigParam | anthropic.Omit,
+    ) -> Message: ...
+
+
+def load_api_key(
+    env_file: Path = DEFAULT_ENV_FILE, environment: Mapping[str, str] = os.environ
+) -> str:
+    """The API key from the environment, else from the `.env` file. The value is never logged."""
+    key = environment.get(API_KEY_VARIABLE) or _read_env_file(env_file).get(API_KEY_VARIABLE)
+    if not key:
+        raise ChatModelError(
+            f"{API_KEY_VARIABLE} is not set: export it or add it to the .env file "
+            "at the repository root"
+        )
+    return key
+
+
+def _read_env_file(path: Path) -> dict[str, str]:
+    """`NAME=value` lines; blank lines and comments are skipped, surrounding quotes removed."""
+    if not path.is_file():
+        return {}
+    values: dict[str, str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        name, separator, value = line.strip().removeprefix("export ").partition("=")
+        if separator and not name.startswith("#"):
+            values[name.strip()] = value.strip().strip("'\"")
+    return values
+
+
+class AnthropicChat:
+    """Chat through the Anthropic API, with structured output validated by pydantic.
+
+    The client and the key are only loaded on the first call. `cost_usd` is computed from list
+    prices and the token counts the API reports.
+    """
+
+    def __init__(
+        self,
+        model: str,
+        price: TokenPrice,
+        *,
+        max_tokens: int = DEFAULT_MAX_TOKENS,
+        create: MessageCreator | None = None,
+    ) -> None:
+        self._model = model
+        self._price = price
+        self._max_tokens = max_tokens
+        self._create = create
+
+    def complete(
+        self, system: str, user: str, schema: type[BaseModel] | None = None
+    ) -> tuple[JsonValue, Usage]:
+        message = self._request(system, user, schema)
+        if message.stop_reason != "end_turn":
+            raise ChatModelError(f"the model stopped early: {message.stop_reason}")
+        text = "".join(block.text for block in message.content if block.type == "text")
+        reply = text if schema is None else _matching(_json_from_text(text), schema)
+        return reply, _api_usage(message, self._price)
+
+    def _request(self, system: str, user: str, schema: type[BaseModel] | None) -> Message:
+        output_config: OutputConfigParam | anthropic.Omit = anthropic.omit
+        if schema is not None:
+            json_schema = anthropic.transform_schema(schema)
+            output_config = {"format": {"type": "json_schema", "schema": json_schema}}
+        try:
+            if self._create is None:
+                self._create = _api_creator(load_api_key())
+            return self._create(
+                model=self._model,
+                max_tokens=self._max_tokens,
+                system=system,
+                messages=[{"role": "user", "content": user}],
+                output_config=output_config,
+            )
+        except anthropic.AnthropicError as error:
+            raise ChatModelError(f"{type(error).__name__}: {error}") from error
+
+
+def _api_creator(api_key: str) -> MessageCreator:
+    client = anthropic.Anthropic(api_key=api_key, timeout=DEFAULT_TIMEOUT_SECONDS)
+
+    def create(
+        *,
+        model: str,
+        max_tokens: int,
+        system: str,
+        messages: list[MessageParam],
+        output_config: OutputConfigParam | anthropic.Omit,
+    ) -> Message:
+        return client.messages.create(
+            model=model,
+            max_tokens=max_tokens,
+            system=system,
+            messages=messages,
+            output_config=output_config,
+        )
+
+    return create
+
+
+def _api_usage(message: Message, price: TokenPrice) -> Usage:
+    """Input tokens count fresh, cache-written and cache-read tokens alike."""
+    counts = message.usage
+    cache_write = counts.cache_creation_input_tokens or 0
+    cache_read = counts.cache_read_input_tokens or 0
+    cost = (
+        counts.input_tokens * price.input
+        + cache_write * price.cache_write
+        + cache_read * price.cache_read
+        + counts.output_tokens * price.output
+    ) / TOKENS_PER_PRICE_UNIT
+    return Usage(
+        input_tokens=counts.input_tokens + cache_write + cache_read,
+        output_tokens=counts.output_tokens,
+        cost_usd=cost,
     )

@@ -2,10 +2,19 @@
 name = "Tallybrook"
 
 [models]
-# Chat calls go through the Claude Code CLI on the subscription login; no API key is used.
+# The answer pipelines (`uv run evals`) use this backend: "claude_code" calls the Claude Code CLI
+# on the subscription login; "anthropic" calls the API with ANTHROPIC_API_KEY from .env.
+chat_backend = "claude_code"
 chat = "claude-sonnet-5-5"
 embedding = "BAAI/bge-small-en-v1.5"
 embedding_provider = "fastembed"
+
+# List prices in US dollars per million tokens (docs/versions.md), for the "anthropic" backend.
+[models.prices."claude-sonnet-5-5"]
+input = 2.0
+output = 10.0
+cache_write = 2.5
+cache_read = 0.10
 
 [retrieval]
 top_k = 6
@@ -30,6 +39,12 @@ false_escalations_max = 3
 [store]
 # Built by `uv run seed-db`; git-ignored.
 database = "var/tallybrook.db"
+
+[mcp]
+# `check_policy` in the MCP server calls the API. Its cache and traces stay out of the
+# committed cache/ and runs/ directories.
+chat_backend = "anthropic"
+state = "var/mcp"
 
 [paths]
 data = "data"

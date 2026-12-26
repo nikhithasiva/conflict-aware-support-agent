@@ -43,6 +43,12 @@ This is one test run of three repeats over 40 frozen test tickets. The numbers a
 
 The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on the test split is logged in `runs/test_runs.jsonl` with its commit hash, and the report shows the count: 1.
 
+## MCP server (Phase 2)
+
+`uv run seed-db`, then `uv run mcp-server` serves 13 help-desk tools over stdio: eight read-only, three direct writes, and two proposals (refund, billing email change) that wait for a supervisor. Approving and rejecting are backend functions, not tools. The server enforces ticket scope, the refund cap, a consistent policy check before a refund, idempotency keys and an audit row per call. It does not enforce the refund window: that is the agent's job, and the evals measure it.
+
+`check_policy` calls the Anthropic API, so it needs `ANTHROPIC_API_KEY` in `.env` (git-ignored); the other tools need no key. To connect Claude Code: `claude mcp add tallybrook -- uv --directory <this repository> run mcp-server`.
+
 ## Commands
 
 | Command | Purpose |
@@ -54,6 +60,7 @@ The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on 
 | `uv run evals --split test --repeats 3` | Produce the reported results. |
 | `uv run evals --replay --gate` | Re-score from the cache and fail below the thresholds. Used in CI. |
 | `uv run evals failures` | Print each failed case with its trace. |
+| `uv run mcp-server` | Serve the help-desk tools over MCP stdio (`--database`, `--now 2026-03-20T10:00:00Z` to pin the clock). |
 | `uv run evals retrieval --split dev` | Dev only: report whether the expected articles are in the top 6 for each ticket. |
 | `uv run export-web` | Build `web/public/data/bundle.json` from the finished test-split run in `runs/`. |
 | `uv run pytest` | Run the unit tests. |
@@ -67,5 +74,6 @@ The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on 
 - `src/harness/` and `src/evalkit/` import nothing else from this repository (enforced by a test).
 - `src/schemas/` holds the pydantic contracts. Only WP0 edits them.
 - `src/store/` is the SQLite data layer for the acting half: schema, queries, seed loader and the true refund policy. Seeds are in `data/seeds/`.
-- `src/pipeline/cli.py` is the only module that wires harness, evalkit, and the pipelines together.
+- `src/mcp_server/` holds the tools (`service.py`, usable in-process), approvals, and the MCP server over them.
+- `src/pipeline/cli.py` is the only module that wires harness, evalkit, and the answer pipelines together.
 - `tests/fixtures/` holds one trace, one report, and one web bundle built around the refund example.
