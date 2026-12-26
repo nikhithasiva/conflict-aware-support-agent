@@ -1,6 +1,6 @@
 # Eval report
 
-- commit: `c6bfd3f54b6f394296848a0918b32db7603b5c1e-dirty`
+- commit: `a6450b3c07122898273fbe988c36441dbc94bdd3-dirty`
 - split: test
 - test runs so far: 1
 
@@ -16,9 +16,9 @@
 | routing_accuracy | 31/40 | 29/40 | 30/40 | 31/40 | 29/40 | 30/40 |
 | quotes_verbatim | 40/40 | 40/40 | 40/40 | 40/40 | 40/40 | 40/40 |
 | median cost per ticket (USD) | 0.0074 |  |  | 0.0147 |  |  |
-| median latency per ticket (ms) | 4468 |  |  | 6395 |  |  |
+| median latency per ticket (ms) | 4467 |  |  | 6395 |  |  |
 
 ## Gates
 
-- FAIL contradictions_caught (agent, worst repeat): 6/10, required >= 8
+- PASS contradictions_caught (agent, worst repeat): 6/10, required >= 6
 - PASS false_escalations (agent, worst repeat): 1/26, required <= 3

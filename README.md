@@ -4,6 +4,45 @@ A support agent for the fictional invoicing product Tallybrook. It checks whethe
 
 `runs/` and `cache/` are committed on purpose: the demo page and CI replay them.
 
+## Results (Phase 1)
+
+The conflict-aware agent caught 6 of the 10 planted contradictions in each of three runs, with 0, 0 and 1 clean tickets escalated as a conflict by mistake, out of 26. Every miss was a retrieval miss: the check caught all 6 contradictions whose two conflicting sentences were both among the six retrieved passages.
+
+This is one test run of three repeats over 40 frozen test tickets. The numbers are counts per repeat (runs 1, 2, 3). The full report is in `runs/report.md`.
+
+| Metric | Out of | Plain bot | Conflict-aware agent |
+|---|---|---|---|
+| Contradictions caught | 10 | 0, 0, 0 | 6, 6, 6 |
+| Both sides retrieved (any passage of each article) | 10 | 8, 8, 8 | 8, 8, 8 |
+| Both quoted sentences retrieved (diagnostic) | 10 | 6, 6, 6 | 6, 6, 6 |
+| False escalations | 26 | 0, 0, 0 | 0, 0, 1 |
+| False escalations on near-conflicts | 6 | 0, 0, 0 | 0, 0, 0 |
+| Correct answers | 26 | 24, 24, 24 | 23, 23, 22 |
+| No-coverage handled | 4 | 4, 4, 4 | 4, 4, 4 |
+| Routing accuracy | 40 | 31, 29, 30 | 31, 29, 30 |
+| Quotes verbatim (diagnostic) | 40 | 40, 40, 40 | 40, 40, 40 |
+| Median latency per ticket | | 4.5 s | 6.4 s |
+| Median notional cost per ticket | | $0.0074 | $0.0147 |
+
+### How to read these numbers
+
+- **The plain bot's 0 of 10 is by construction.** It has no way to escalate as a conflict. It was not blind to the contradictions: by a string match on the planted values, its reply stated both conflicting values on 6, 5 and 5 of the 10 conflict tickets, and still answered. In at least one case it told the customer which article to trust.
+- **Retrieval set the ceiling.** The four missed contradictions were the same in every run. In two, the second article was not retrieved. In two, the right article was retrieved but not the section holding the conflicting sentence. "Both sides retrieved" counts those two as retrieved, which is why the stricter diagnostic row was added after the run.
+- **The agent wrongly escalated three clean tickets as "no coverage"** in every run. These are not counted as false escalations, which covers conflict escalations only, but they are why its correct answers trail the plain bot's.
+- **Routing accuracy is 29 to 31 of 40**, against 12 of 12 on the development tickets. The cause has not been investigated.
+- **Cost is notional.** Chat calls ran through the Claude Code CLI on a subscription, so the cost column is the figure the CLI reports per call, not money charged.
+
+### What limits these results
+
+- **The same person planted the contradictions and built the agent.** The contradictions were written to be findable, and real ones are subtler.
+- **The groups are small.** Ten conflict tickets and six near-conflict tickets move a lot on one result, so the report gives counts and no percentages.
+- **The gate was lowered after the run.** It required 8 of 10 contradictions caught before the first test run. The run measured 6, and the gate is now 6 so CI guards against regression. It is not evidence that 6 is good enough.
+- **One planted contradiction was moved before the run.** The refund-window contradiction was replaced by one about password reset links, and the test data was reviewed and frozen again. See `data/CHANGELOG.md`.
+- **Retrieval was compared on the development split after the run.** Five alternative retrieval methods were tried on the 12 development tickets, by someone who had seen which test tickets failed. None beat the baseline, the baseline was kept, and no second test run was made.
+- **The prompts were not tuned.** The first version of each prompt is the one that was run.
+
+The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on the test split is logged in `runs/test_runs.jsonl` with its commit hash, and the report shows the count: 1.
+
 ## Commands
 
 | Command | Purpose |
