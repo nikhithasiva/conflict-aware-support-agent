@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from evalkit.failures import format_review, review_failures
 from evalkit.orchestrate import EvalOutcome, EvalSetup, run_eval
 from harness import ModelCache, RunSettings
+from pipeline.comparison import compare_strategies, format_comparison
 from pipeline.config import Config, load_config
 from pipeline.dataset import load_contradictions, load_split_tickets
 from pipeline.diagnostics import diagnose_retrieval, format_findings
@@ -15,6 +16,8 @@ from pipeline.embeddings import Embedder, FastEmbedEmbedder
 from pipeline.metrics import build_gates, build_metrics, ticket_to_case
 from pipeline.registry import PIPELINE_BUILDERS, PipelineBuilder, build_factories
 from pipeline.retrieve import build_retriever
+from schemas.common import Split
+from schemas.conflict import Contradiction
 
 DEFAULT_REPEATS = {"dev": 1, "test": 3}
 NO_PIPELINES_MESSAGE = "evals: no pipelines registered yet (see pipeline/registry.py)"
@@ -64,6 +67,9 @@ def build_parser() -> argparse.ArgumentParser:
     retrieval = subcommands.add_parser(
         "retrieval", help="dev only: are the expected articles in the top-k for each ticket?"
     )
+    retrieval.add_argument(
+        "--compare", action="store_true", help="score every retrieval strategy and pick one"
+    )
     for subcommand in (failures, retrieval):
         subcommand.add_argument(
             "--split", choices=("dev", "test"), default=argparse.SUPPRESS, help=argparse.SUPPRESS
@@ -77,7 +83,7 @@ def main(argv: Sequence[str] | None = None, dependencies: Dependencies | None = 
     if arguments.command == "failures":
         return _print_failures(resolved.config, arguments.split or "test")
     if arguments.command == "retrieval":
-        return _print_retrieval(resolved, arguments.split or "dev", replay=arguments.replay)
+        return _print_retrieval(resolved, arguments)
     return _run_evals(resolved, arguments)
 
 
@@ -126,13 +132,27 @@ def _print_failures(config: Config, split: str) -> int:
     return 0
 
 
-def _print_retrieval(dependencies: Dependencies, split: str, *, replay: bool) -> int:
+def _print_retrieval(dependencies: Dependencies, arguments: argparse.Namespace) -> int:
+    split: str = arguments.split or "dev"
     if split != "dev":
         print("evals retrieval: the diagnostic runs on the dev split only", file=sys.stderr)
         return 2
     config = dependencies.config
     cache = ModelCache(config.paths.cache)
-    retriever = build_retriever(config, cache, dependencies.embedder, replay=replay)
-    findings = diagnose_retrieval(load_split_tickets(config, split), retriever)
+    tickets = load_split_tickets(config, split)
+    contradictions = _dev_contradictions(config)
+    if arguments.compare:
+        scores = compare_strategies(
+            config, cache, dependencies.embedder, tickets, contradictions, replay=arguments.replay
+        )
+        print(format_comparison(scores))
+        return 0
+    retriever = build_retriever(config, cache, dependencies.embedder, replay=arguments.replay)
+    findings = diagnose_retrieval(tickets, retriever, contradictions)
     print(format_findings(findings, config.retrieval.top_k))
     return 0
+
+
+def _dev_contradictions(config: Config) -> dict[str, Contradiction]:
+    contradictions = load_contradictions(config.paths.conflicts)
+    return {key: entry for key, entry in contradictions.items() if entry.split is Split.DEV}

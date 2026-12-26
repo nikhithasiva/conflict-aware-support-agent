@@ -1,5 +1,5 @@
 {
-  "commit": "54f5f0d48ed01eabee7c5d2add7d84b0c5d15920",
+  "commit": "c6bfd3f54b6f394296848a0918b32db7603b5c1e-dirty",
   "split": "dev",
   "test_runs_so_far": 0,
   "pipelines": {
@@ -13,6 +13,10 @@
               "total": 3
             },
             "both_sides_retrieved": {
+              "passed": 2,
+              "total": 3
+            },
+            "both_quotes_retrieved": {
               "passed": 2,
               "total": 3
             },
@@ -109,6 +113,10 @@
                 "passed": 0,
                 "total": 1
               },
+              "both_quotes_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
               "answerable_not_escalated": {
                 "passed": 2,
                 "total": 2
@@ -132,6 +140,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -162,6 +174,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -209,6 +225,10 @@
                 "passed": 2,
                 "total": 3
               },
+              "both_quotes_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
               "routing_accuracy": {
                 "passed": 3,
                 "total": 3
@@ -224,6 +244,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -245,6 +269,10 @@
                 "passed": 1,
                 "total": 1
               },
+              "both_quotes_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
               "routing_accuracy": {
                 "passed": 1,
                 "total": 1
@@ -260,6 +288,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 0,
                 "total": 1
               },
@@ -312,7 +344,7 @@
         }
       ],
       "median_cost_usd": 0.014635450000000001,
-      "median_latency_ms": 5923.3887504900285
+      "median_latency_ms": 5543.552770953592
     },
     "agent": {
       "repeats": [
@@ -324,6 +356,10 @@
               "total": 3
             },
             "both_sides_retrieved": {
+              "passed": 2,
+              "total": 3
+            },
+            "both_quotes_retrieved": {
               "passed": 2,
               "total": 3
             },
@@ -420,6 +456,10 @@
                 "passed": 0,
                 "total": 1
               },
+              "both_quotes_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
               "answerable_not_escalated": {
                 "passed": 2,
                 "total": 2
@@ -443,6 +483,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -473,6 +517,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -520,6 +568,10 @@
                 "passed": 2,
                 "total": 3
               },
+              "both_quotes_retrieved": {
+                "passed": 2,
+                "total": 3
+              },
               "routing_accuracy": {
                 "passed": 3,
                 "total": 3
@@ -535,6 +587,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 1,
                 "total": 1
               },
@@ -556,6 +612,10 @@
                 "passed": 1,
                 "total": 1
               },
+              "both_quotes_retrieved": {
+                "passed": 1,
+                "total": 1
+              },
               "routing_accuracy": {
                 "passed": 1,
                 "total": 1
@@ -571,6 +631,10 @@
                 "total": 1
               },
               "both_sides_retrieved": {
+                "passed": 0,
+                "total": 1
+              },
+              "both_quotes_retrieved": {
                 "passed": 0,
                 "total": 1
               },
@@ -623,7 +687,7 @@
         }
       ],
       "median_cost_usd": 0.0224957,
-      "median_latency_ms": 6070.531457205836
+      "median_latency_ms": 6070.35410399276
     }
   },
   "gates": [
@@ -706,6 +770,14 @@
     {
       "pipeline": "plain",
       "repeat": 1,
+      "case_id": "d-009",
+      "grader": "retrieved_both_quotes",
+      "reason": "planted sentence not retrieved from: ['connector-apps']",
+      "trace_id": "plain-r1-d-009"
+    },
+    {
+      "pipeline": "plain",
+      "repeat": 1,
       "case_id": "d-010",
       "grader": "must_include",
       "reason": "reply is missing required strings: ['Developers']",
@@ -733,6 +805,14 @@
       "case_id": "d-009",
       "grader": "retrieved_both_sides",
       "reason": "expected articles not retrieved: ['connector-apps']",
+      "trace_id": "agent-r1-d-009"
+    },
+    {
+      "pipeline": "agent",
+      "repeat": 1,
+      "case_id": "d-009",
+      "grader": "retrieved_both_quotes",
+      "reason": "planted sentence not retrieved from: ['connector-apps']",
       "trace_id": "agent-r1-d-009"
     },
     {

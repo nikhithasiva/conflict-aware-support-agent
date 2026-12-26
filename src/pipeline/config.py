@@ -3,9 +3,18 @@
 import tomllib
 from pathlib import Path
 
-from pydantic import BaseModel, ConfigDict, Field, StrictFloat, StrictInt, StrictStr
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    StrictFloat,
+    StrictInt,
+    StrictStr,
+    field_validator,
+)
 
 from harness import Budget
+from pipeline.strategy import BASELINE_NAME, STRATEGIES
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG_PATH = REPOSITORY_ROOT / "config.toml"
@@ -23,6 +32,14 @@ class ModelsConfig(_ConfigModel):
 
 class RetrievalConfig(_ConfigModel):
     top_k: StrictInt = Field(ge=1)
+    strategy: StrictStr = BASELINE_NAME
+
+    @field_validator("strategy")
+    @classmethod
+    def _strategy_is_known(cls, name: str) -> str:
+        if name not in STRATEGIES:
+            raise ValueError(f"unknown strategy {name!r}; choose one of {sorted(STRATEGIES)}")
+        return name
 
 
 class BudgetConfig(_ConfigModel):

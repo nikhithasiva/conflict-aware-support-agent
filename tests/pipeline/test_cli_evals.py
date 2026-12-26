@@ -136,3 +136,20 @@ def test_the_retrieval_diagnostic_reports_each_dev_ticket(
     assert "d-2 [clean] an expected article" in printed
     assert "t-1" not in printed
     assert "conflict tickets with both sides retrieved: 1/1" in printed
+    assert "conflict tickets with both quoted sentences retrieved: 1/1" in printed
+
+
+def test_the_strategy_comparison_replays_from_the_cache_and_refuses_the_test_split(
+    dependencies: Dependencies, capsys: pytest.CaptureFixture[str], embed_calls: list[list[str]]
+) -> None:
+    assert main(["retrieval", "--compare", "--split", "test"], dependencies) == 2
+    assert embed_calls == []
+    assert main(["retrieval", "--compare"], dependencies) == 0
+    first = capsys.readouterr().out
+    embed_calls.clear()
+    assert main(["--replay", "retrieval", "--compare"], dependencies) == 0
+    assert capsys.readouterr().out == first
+    assert embed_calls == []
+    assert "| sentence_window | 6 |" in first
+    assert "| baseline (spec deviation) | 10 |" in first
+    assert "selected by the rule: baseline" in first

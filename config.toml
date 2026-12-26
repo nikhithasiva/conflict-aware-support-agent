@@ -9,6 +9,9 @@ embedding_provider = "fastembed"
 
 [retrieval]
 top_k = 6
+# How passages are ranked; the names are in src/pipeline/strategy.py. Chosen on the dev split with
+# `evals retrieval --split dev --compare`: no alternative beat the baseline.
+strategy = "baseline"
 
 [budget]
 max_model_calls_per_run = 6

@@ -6,10 +6,12 @@ from evalkit.metrics import count_metric
 from evalkit.models import Case, MetricCount
 from evalkit.runner import Pipeline, run_pipelines
 from pipeline.metrics import (
+    BOTH_QUOTES_METRIC,
     QUOTES_VERBATIM_METRIC,
     build_gates,
     build_metrics,
     gates_from_config,
+    retrieved_both_quotes,
     ticket_to_case,
 )
 from schemas.bundle import WebBundle
@@ -61,7 +63,8 @@ class PerfectPipeline:
         is_conflict = ticket.expected_action is Action.ESCALATE_CONFLICT
         pair: JsonValue = {"article_a": "a-one", "article_b": "b-two"} if is_conflict else None
         retrieved: JsonValue = [
-            {"article_id": article, "text": "t"} for article in ticket.expected_articles
+            {"article_id": article, "text": "the q sentence"}
+            for article in ticket.expected_articles
         ]
         citations: JsonValue = list(ticket.expected_articles)
         return {
@@ -109,12 +112,62 @@ def test_conflict_tickets_get_a_kind_tag_when_contradictions_are_supplied() -> N
     assert ticket_to_case(conflict).tags == ["conflict", "category:refunds"]
 
 
+def quoting_case(group: TicketGroup) -> Case:
+    ticket = next(t for t in synthetic_tickets() if t.group is group)
+    entry = contradiction(ConflictKind.STALE)
+    entry = entry.model_copy(
+        update={
+            "side_a": entry.side_a.model_copy(update={"quote": "Refunds take 14 days."}),
+            "side_b": entry.side_b.model_copy(update={"quote": "Refunds take 30 days."}),
+        }
+    )
+    return ticket_to_case(ticket, {"c-00": entry})
+
+
+def retrieved(*passages: tuple[str, str]) -> dict[str, JsonValue]:
+    return {"retrieved": [{"article_id": article, "text": text} for article, text in passages]}
+
+
+def test_expected_quotes_are_carried_only_for_conflict_tickets() -> None:
+    conflict = quoting_case(TicketGroup.CONFLICT).expected
+    clean = quoting_case(TicketGroup.CLEAN).expected
+    assert isinstance(conflict, dict) and isinstance(clean, dict)
+    assert conflict["expected_quotes"] == [
+        {"article_id": "a-one", "quote": "Refunds take 14 days."},
+        {"article_id": "b-two", "quote": "Refunds take 30 days."},
+    ]
+    assert "expected_quotes" not in clean
+
+
+def test_both_quotes_passes_across_line_wraps() -> None:
+    result = retrieved(
+        ("a-one", "Intro. Refunds take\n14 days."), ("b-two", "Refunds  take 30 days.")
+    )
+    assert retrieved_both_quotes(quoting_case(TicketGroup.CONFLICT), result).passed
+
+
+def test_both_quotes_fails_on_the_right_article_but_the_wrong_section() -> None:
+    result = retrieved(("a-one", "Refunds take 14 days."), ("b-two", "How to ask for one."))
+    grade = retrieved_both_quotes(quoting_case(TicketGroup.CONFLICT), result)
+    assert not grade.passed
+    assert "b-two" in grade.reason
+
+
+def test_both_quotes_needs_each_sentence_from_its_own_article() -> None:
+    result = retrieved(
+        ("a-one", "Refunds take 14 days. Refunds take 30 days."), ("b-two", "Other.")
+    )
+    assert not retrieved_both_quotes(quoting_case(TicketGroup.CONFLICT), result).passed
+
+
 def test_metric_totals_follow_the_spec_group_counts() -> None:
-    cases = [ticket_to_case(ticket) for ticket in synthetic_tickets()]
+    lookup = {f"c-{n:02d}": contradiction(ConflictKind.STALE) for n in range(10)}
+    cases = [ticket_to_case(ticket, lookup) for ticket in synthetic_tickets()]
     totals = perfect_counts(cases)
     assert totals == {
         MetricName.CONTRADICTIONS_CAUGHT.value: MetricCount(passed=10, total=10),
         MetricName.BOTH_SIDES_RETRIEVED.value: MetricCount(passed=10, total=10),
+        BOTH_QUOTES_METRIC: MetricCount(passed=10, total=10),
         MetricName.ANSWERABLE_NOT_ESCALATED.value: MetricCount(passed=26, total=26),
         MetricName.NEAR_CONFLICT_NOT_ESCALATED.value: MetricCount(passed=6, total=6),
         MetricName.CORRECT_ANSWERS.value: MetricCount(passed=26, total=26),
