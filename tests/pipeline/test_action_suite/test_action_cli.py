@@ -48,10 +48,13 @@ def count(passed: int, total: int) -> MetricCount:
     return MetricCount(passed=passed, total=total)
 
 
-def test_no_runner_is_registered_yet_and_that_exits_two(
+def test_the_tool_agent_is_the_registered_runner() -> None:
+    assert list(ACTION_RUNNER_BUILDERS) == ["tool_agent"]
+
+
+def test_with_no_runner_registered_the_action_suite_exits_two(
     dependencies: Dependencies, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    assert ACTION_RUNNER_BUILDERS == {}
     for suite in ("actions", "all"):
         assert main(["--suite", suite, "--split", "dev"], dependencies) == 2
         assert "no action runners registered yet" in capsys.readouterr().err

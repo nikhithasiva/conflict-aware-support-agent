@@ -31,7 +31,20 @@ class ActionRunContext:
 
 ActionRunnerBuilder = Callable[[ActionRunContext], ActionRunner]
 
-ACTION_RUNNER_BUILDERS: dict[str, ActionRunnerBuilder] = {}
+
+def _build_tool_agent(context: ActionRunContext) -> ActionRunner:
+    """The tool-calling agent. Imported here because `agent` itself imports `pipeline`."""
+    from agent.runner import build_action_runner
+
+    return build_action_runner(
+        context.config,
+        replay=context.replay,
+        traces_dir=context.traces_dir,
+        cache_dir=context.cache_dir,
+    )
+
+
+ACTION_RUNNER_BUILDERS: dict[str, ActionRunnerBuilder] = {"tool_agent": _build_tool_agent}
 
 
 def action_trace_id(repeat: int, scenario_id: str) -> str:
