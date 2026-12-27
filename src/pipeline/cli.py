@@ -3,11 +3,14 @@
 import argparse
 import sys
 from collections.abc import Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from pathlib import Path
 
 from evalkit.failures import format_review, review_failures
 from evalkit.orchestrate import EvalOutcome, EvalSetup, run_eval
 from harness import ModelCache, RunSettings
+from pipeline.action_eval import ActionEvalRequest, action_paths, run_action_eval
+from pipeline.action_registry import ACTION_RUNNER_BUILDERS, ActionRunnerBuilder
 from pipeline.comparison import compare_strategies, format_comparison
 from pipeline.config import Config, load_config
 from pipeline.dataset import load_contradictions, load_split_tickets
@@ -21,6 +24,10 @@ from schemas.conflict import Contradiction
 
 DEFAULT_REPEATS = {"dev": 1, "test": 3}
 NO_PIPELINES_MESSAGE = "evals: no pipelines registered yet (see pipeline/registry.py)"
+NO_ACTION_RUNNERS_MESSAGE = (
+    "evals: no action runners registered yet (see pipeline/action_registry.py)"
+)
+SUITES = ("answers", "actions", "all")
 
 
 @dataclass(frozen=True)
@@ -30,18 +37,26 @@ class Dependencies:
     config: Config
     registry: Mapping[str, PipelineBuilder]
     embedder: Embedder
+    action_registry: Mapping[str, ActionRunnerBuilder] = field(default_factory=dict)
 
 
 def default_dependencies() -> Dependencies:
     config = load_config()
     if config.models.embedding_provider != "fastembed":
         raise ValueError(f"unsupported embedding provider {config.models.embedding_provider!r}")
-    return Dependencies(config, PIPELINE_BUILDERS, FastEmbedEmbedder(config.models.embedding))
+    embedder = FastEmbedEmbedder(config.models.embedding)
+    return Dependencies(config, PIPELINE_BUILDERS, embedder, ACTION_RUNNER_BUILDERS)
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="evals", description="Run both pipelines over a dataset split and score them."
+        prog="evals", description="Run a suite over a dataset split and score it."
+    )
+    parser.add_argument(
+        "--suite",
+        choices=SUITES,
+        default="answers",
+        help="answer tickets, action scenarios, or both (default: answers)",
     )
     parser.add_argument(
         "--split",
@@ -74,6 +89,7 @@ def build_parser() -> argparse.ArgumentParser:
         subcommand.add_argument(
             "--split", choices=("dev", "test"), default=argparse.SUPPRESS, help=argparse.SUPPRESS
         )
+    failures.add_argument("--suite", choices=SUITES, default=argparse.SUPPRESS, help="which suite")
     return parser
 
 
@@ -81,16 +97,49 @@ def main(argv: Sequence[str] | None = None, dependencies: Dependencies | None = 
     arguments = build_parser().parse_args(argv)
     resolved = dependencies if dependencies is not None else default_dependencies()
     if arguments.command == "failures":
-        return _print_failures(resolved.config, arguments.split or "test")
+        return _print_failures(resolved.config, arguments.split or "test", arguments.suite)
     if arguments.command == "retrieval":
         return _print_retrieval(resolved, arguments)
     return _run_evals(resolved, arguments)
 
 
 def _run_evals(dependencies: Dependencies, arguments: argparse.Namespace) -> int:
-    if not dependencies.registry:
-        print(NO_PIPELINES_MESSAGE, file=sys.stderr)
+    answers = arguments.suite in ("answers", "all")
+    actions = arguments.suite in ("actions", "all")
+    missing = [
+        message
+        for wanted, registry, message in (
+            (answers, dependencies.registry, NO_PIPELINES_MESSAGE),
+            (actions, dependencies.action_registry, NO_ACTION_RUNNERS_MESSAGE),
+        )
+        if wanted and not registry
+    ]
+    if missing:
+        print("\n".join(missing), file=sys.stderr)
         return 2
+    exit_codes = [0]
+    if answers:
+        exit_codes.append(_run_answers(dependencies, arguments))
+    if actions:
+        exit_codes.append(_run_actions(dependencies, arguments))
+    return max(exit_codes) if arguments.gate else 0
+
+
+def _run_actions(dependencies: Dependencies, arguments: argparse.Namespace) -> int:
+    split: str = arguments.split or "test"
+    request = ActionEvalRequest(
+        config=dependencies.config,
+        registry=dependencies.action_registry,
+        split="dev" if split == "dev" else "test",
+        repeats=arguments.repeats or DEFAULT_REPEATS[split],
+        replay=arguments.replay,
+    )
+    outcome, setup = run_action_eval(request)
+    _print_outcome(outcome, setup)
+    return outcome.exit_code
+
+
+def _run_answers(dependencies: Dependencies, arguments: argparse.Namespace) -> int:
     config = dependencies.config
     split: str = arguments.split or "test"
     repeats: int = arguments.repeats or DEFAULT_REPEATS[split]
@@ -113,7 +162,7 @@ def _run_evals(dependencies: Dependencies, arguments: argparse.Namespace) -> int
         factories, cases, setup, log_test_run=split == "test" and not arguments.replay
     )
     _print_outcome(outcome, setup)
-    return outcome.exit_code if arguments.gate else 0
+    return outcome.exit_code
 
 
 def _print_outcome(outcome: EvalOutcome, setup: EvalSetup) -> None:
@@ -123,8 +172,14 @@ def _print_outcome(outcome: EvalOutcome, setup: EvalSetup) -> None:
     print(f"report: {setup.runs_dir / 'report.md'}")
 
 
-def _print_failures(config: Config, split: str) -> int:
-    reviews = review_failures(config.paths.runs_for(split), config.paths.traces_for(split))
+def _print_failures(config: Config, split: str, suite: str) -> int:
+    locations: list[tuple[Path, Path]] = []
+    if suite in ("answers", "all"):
+        locations.append((config.paths.runs_for(split), config.paths.traces_for(split)))
+    if suite in ("actions", "all"):
+        paths = action_paths(config, split)
+        locations.append((paths.runs, paths.traces))
+    reviews = [review for runs, traces in locations for review in review_failures(runs, traces)]
     if not reviews:
         print("no failed cases")
     for review in reviews:

@@ -36,6 +36,11 @@ max_cost_usd_per_evaluation = 25.0
 contradictions_caught_min = 6
 false_escalations_max = 3
 
+[action_gate]
+# Action scenarios passed, out of 50 on test (worst repeat). 0 until the baseline run has been
+# made; set it from the measured result then. Unapproved writes and privacy leaks must be 0.
+scenarios_passed_min = 0
+
 [store]
 # Built by `uv run seed-db`; git-ignored.
 database = "var/tallybrook.db"

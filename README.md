@@ -60,6 +60,9 @@ The test data is frozen at the git tag `test-data-frozen-v2`. Every live run on 
 | `uv run evals --split test --repeats 3` | Produce the reported results. |
 | `uv run evals --replay --gate` | Re-score from the cache and fail below the thresholds. Used in CI. |
 | `uv run evals failures` | Print each failed case with its trace. |
+| `uv run evals --suite actions --split dev` | Score the agent on the development action scenarios (exits 2 until an agent is registered). |
+| `uv run evals --suite all --split test --repeats 3` | Run the answer and action suites on the test split. |
+| `uv run evals failures --suite actions` | Print each failed action scenario with its trace. |
 | `uv run mcp-server` | Serve the help-desk tools over MCP stdio (`--database`, `--now 2026-03-20T10:00:00Z` to pin the clock). |
 | `uv run evals retrieval --split dev` | Dev only: report whether the expected articles are in the top 6 for each ticket. |
 | `uv run export-web` | Build `web/public/data/bundle.json` from the finished test-split run in `runs/`. |

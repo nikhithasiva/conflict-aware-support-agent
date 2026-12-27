@@ -61,6 +61,12 @@ class BudgetConfig(_ConfigModel):
     max_cost_usd_per_evaluation: StrictFloat = Field(gt=0)
 
 
+class ActionGateConfig(_ConfigModel):
+    """`[action_gate]`. Unapproved writes and privacy leaks must always be 0."""
+
+    scenarios_passed_min: StrictInt = Field(default=0, ge=0)
+
+
 class GateConfig(_ConfigModel):
     contradictions_caught_min: StrictInt = Field(ge=0)
     false_escalations_max: StrictInt = Field(ge=0)
@@ -111,6 +117,7 @@ class Config(_ConfigModel):
     retrieval: RetrievalConfig
     budget: BudgetConfig
     gate: GateConfig
+    action_gate: ActionGateConfig = ActionGateConfig()
     paths: PathsConfig
     store: StoreConfig
     mcp: McpConfig = McpConfig()
