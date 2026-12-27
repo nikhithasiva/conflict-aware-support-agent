@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1849.207,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Y6Dc7qyNtofpfNKRs5wXJ7",
+        "input": {
+          "idempotency_key": "esc-tk-203-1",
+          "note": "Customer asks if there is a phone app to raise invoices on the go. check_policy returned no_coverage (pc-001). Please confirm mobile app / mobile web availability and reply to the customer.",
+          "reason": "Help centre has no coverage on whether a phone app exists or whether invoices can be raised from a phone."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0028484,
+    "input_tokens": 5202,
+    "output_tokens": 201
+  }
+}

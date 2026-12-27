@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2202.556,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0158F2FgcoZYLsoMSRhuvrMw",
+        "input": {
+          "actions_reported": [],
+          "reply": "You can export your invoices to CSV on any plan. Here's how:\n\n1. Open the Invoices page.\n2. Pick a date range at the top of the page. Only invoices with an issue date inside that range are included.\n3. Select Export, then choose CSV.\n\nThe file has the invoice number, date, customer, total, tax and status for each invoice. Each row is one invoice, so line items aren't listed separately. The file is named after the day you create it, for example invoices-2025-04-09.csv.\n\nIf amounts or accents look odd in your spreadsheet, import the file instead of double-clicking it, and choose UTF-8 as the encoding. Dates are written as year-month-day, and amounts use a full stop as the decimal separator.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0070891999999999995,
+    "input_tokens": 6418,
+    "output_tokens": 329
+  }
+}

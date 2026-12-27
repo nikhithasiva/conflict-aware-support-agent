@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1075.951,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018LUU7TZmbqfzzKwV3NgyoZ",
+        "input": {
+          "question": "Is there a mobile (phone) app, and can customers raise invoices from a phone?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0015892999999999999,
+    "input_tokens": 5071,
+    "output_tokens": 74
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1910.005,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D6N23DN4G2VuMq8dCYDCC6",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-4172-tk-217",
+          "invoice_id": "inv-4172",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of inv-4172 ($17.00), paid 2026-03-16, 6 days before today (2026-03-22); within the 14-day monthly refund window. Full amount, no prior refunds or pending actions."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045858,
+    "input_tokens": 7136,
+    "output_tokens": 251
+  }
+}

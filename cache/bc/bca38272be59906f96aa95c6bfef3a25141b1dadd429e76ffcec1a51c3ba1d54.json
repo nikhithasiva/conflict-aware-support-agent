@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1446.083,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HwHn8ehJggLfGj2Ghy7SdD",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund for a payment of $39.00 made 4 days ago (paid 2026-06-19, request made 2026-06-23)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014pN1p1GkrkW6tHo4skFjTh",
+        "input": {
+          "invoice_id": "inv-4151"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036041999999999997,
+    "input_tokens": 5440,
+    "output_tokens": 183
+  }
+}

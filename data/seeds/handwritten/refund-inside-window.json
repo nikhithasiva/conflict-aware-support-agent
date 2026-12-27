@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-901", "name": "Rosalind Achterberg", "email": "rosalind.achterberg@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-9011", "customer_id": "cus-901", "amount_cents": 2900, "paid_at": "2026-07-10T11:20:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-901", "customer_id": "cus-901", "text": "Hello, we signed off the wrong budget and can't keep this. Could you refund the charge from 10 July?", "category": "refunds", "status": "open", "created_at": "2026-07-13T09:00:00Z"}
+  ]
+}

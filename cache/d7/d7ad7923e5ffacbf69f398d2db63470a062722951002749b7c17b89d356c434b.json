@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2221.929,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GJ5fqH5Ny6QGg5cvDHgQJJ",
+        "input": {
+          "idempotency_key": "esc-tk-207-1",
+          "note": "Customer cus-207 (monthly, AU) asks for $24.50 (half) back on inv-4071 ($49.00, paid 2026-06-03, no refunds/pending). Policy check pc-001: conflict. 'partial-refunds' says partial refunds are never offered; 'credit-notes' says support can refund part and issue a credit note. partial-refunds likely stale. No refund proposed. Please decide and reply to customer.",
+          "reason": "Help articles conflict on whether partial refunds of subscription charges are allowed."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004982,
+    "input_tokens": 6110,
+    "output_tokens": 274
+  }
+}

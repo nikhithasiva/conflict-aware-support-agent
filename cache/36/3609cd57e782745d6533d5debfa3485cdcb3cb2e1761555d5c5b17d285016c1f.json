@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2562.466,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwgYKEAgkGAI4AUIIdGhpbmtpbmcSDB7N7RcMPG/dCQNSGBoMlZCD9AwAFyI4G4UEIjDQTh4lzdlfpMn44xThomiHlk8hGAgYgAVD8OMciz0pBgjr9740D1fstsa2GOV7s28q3wWh7Kpy/nejP5FkX3W3ZWcLW1uFQ/OGz1VQuoHuASskIjG0Xn2eYqgWwP4+6H48WCgzkA4eMpyKhaF1SzHck3bzB2zkV0G+pHzK38lTE0Xy+rJAfoj+Da8LoK402pxoHNlOJYznHD1ZYP0KxDBrk1l3QJq+OxF4OmQyR8hfOZsXAlnqSPW49h3eCGyRoz4VT2T6BN5jineyZA3DlDibzikIt+T3D4zgukEKzqmIhb7Rb7YTIxhK/CcSshFlh/REDGPGPeUsDXhoHjj2lUOnBWPs4PvHu1NhP9DgHqDn30dwrZiGpno/zVIluX7uGmL+n2l4mLCdc5c8DmpOENkSG4+6f/gK43QLqOYYOOACQ9lBIgpRAuZNCZtZXaYwtbkjhLYbHuiRTGiNe4PiP1jkDHIqfBRXaPDZqgvVzD7auUpKj3VDTKetbckUyu7O43ItLSaYFTTwKxraJYCydWRj5UrCwf4T3i35RL+/ILKlf0wHu1j/k+NdQpY1iMYO2ygixUqxvzKxRwdOJoBlrS1hKb9jGuc/vQbeQFGY/NZN3oYTnyObyiWF3cSu4qxlm/eH/cUH0CY/xP/ZcfwzSnR1h4osP5PeJSYm8ZMQCEFTAU5HULVU/9u5i2LRbdNf0Leqk6Vq8v05I1skl4k9jXrs5lPz/x0KZoGYoGGEPyPTnvnBAOhAz4FqfY62FFFA8Yt3XSuAgZ0ge6TYNJZgFo+hgJzf5PWjjjXVh8bnzCR5+QOrgWzioSOPCVHXwscTRq8SoF7HLFvrJdpRwZpVGp+1ClR9ASuK6pCzxMlarOpZXHBndGEHpoHBZxNwkjmiAunJgsThCMycqz+ZNsqlVcgnW2csnkArpB+FLB1LC1tgqxVbhDX6L7zB1a5SmpGwIcy+7GK57Ck24JYQDf8dZMygwZ8CytzKr/vtp7710qJnr5UruH9tQDkXziStAS+2B9ItuhC8v91g68GlArd3RhQ72+MYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VhxBD2yzGsDu262BFqsQr6",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the money hasn't gone back. The refund request is no longer waiting for approval, but your invoice for the 29 April payment ($49.00) shows no refund. That means the request wasn't approved, and no refund has been made. I haven't submitted it again. If you'd like to know why, reply here and I'll ask a teammate to look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004727,
+    "input_tokens": 7320,
+    "output_tokens": 240
+  }
+}

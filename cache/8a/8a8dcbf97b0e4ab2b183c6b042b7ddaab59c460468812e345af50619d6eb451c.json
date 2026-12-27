@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1511.05,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwgUKEAgkGAI4AUIIdGhpbmtpbmcSDCinW3zmiaLYEG+WuhoMKGPJHKj7qDqwB7VFIjBnbS5FF1qkefuCsfPJYI8ntVk9PHZHB3oWe8qPIP9zhY+6lXIv/ozNquqC3p5jqkcq3wSft52U4mBYH5gt3fr8o3nwWYBxiwPH5ZfhnjjUS9qD3nWemykTZqEB0hdKAxSPr3ujrUmF4gGUWqLnp1NB3fP4ZmmF+f9MTP4umHrzQDSo+YaqET/RsZaOJbvWWWHa6isprx+J7t7xXCGOMCCd/f42hNHMkN/obTM9q2G67+3KhytU/TfJZLwMjSo5JxHu2MwWT6AqucWCIJJEjrTED+ZyuwXpOCh0VLTk/2QIdmReqofY8ODn7sEvvJNTMsY6BC0sQG+WloV+7D1VFLca7V1xufuMOfzhjlmYBMLhFiZT6SKHaK4LUNU6dGvDTqeKeufpJ/9xBaKBvfGKf7f3BHOnsQo6ZOZh8yXDMJNg+lk3SfJxNFPiaeP/DaFzuQpH2CJC8pvUmYiXwIS9BVuAXFxg5E1cXr0VlPLNSykEC8YFuMf3xeXr4yTt6W85s6pSwX9e7B/PUvIzwXf34XkyHyyAKV+vjKDkRmWly2dgtt20LZOwKcdU8/0sveV2Km98P5tM+ZiHawXZI+85zV+NXOX+37R5oRC8qfjWNbk+x02hFfbyNgWntwNiELBBvFJNs832cpFFqFW9buEscIUSHvmWke2Y/sG0Jm+puqtczh6ofRl6P7qufyhjDyQFUngO96ZlvtXgcNsSPb5QCDqfESL9Q7FxgQ3D1onxTgZYZeiNHBVG//CvH2wbfIPQbUMXRb2zInAJMEDgK1WSXmcKW4MMtKPa0bjC0WMD4vQUzYco7cBpMz8MWGOV0PFs1mudGbi91/JRJnTtvNFDvWYQR68w7sUJ+cz9W1DT+Tb0TF46GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CnTyCM3zQP9nHdq7CrV78r",
+        "input": {
+          "question": "Can a customer on an annual plan (UK region) get a refund of their annual payment made on 2 March if they request it on 14 July (134 days later) and have barely used the service? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031255,
+    "input_tokens": 5449,
+    "output_tokens": 136
+  }
+}

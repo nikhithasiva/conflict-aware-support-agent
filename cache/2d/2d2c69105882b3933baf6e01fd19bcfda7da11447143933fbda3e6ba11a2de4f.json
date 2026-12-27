@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1869.077,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013wjDsYhUcTXr6Yjz7aNaqi",
+        "input": {
+          "idempotency_key": "esc-tk-905-1",
+          "note": "Customer (cus-905) asked: \"Can you print our invoices and post them to our clients on paper for us?\" Policy check returned no_coverage, so I did not state whether this is offered. No action requested. Please confirm whether any print/post service exists and reply to the customer.",
+          "reason": "Customer asks whether we can print and post invoices on paper to their clients; help centre has no coverage."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030637,
+    "input_tokens": 5203,
+    "output_tokens": 223
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-905", "name": "Ansel Pereira-Holt", "email": "ansel.pereiraholt@example.org", "plan": "annual", "region": "AU"}
+  ],
+  "tickets": [
+    {"id": "tk-905", "customer_id": "cus-905", "text": "Can you print our invoices and post them to our clients on paper for us?", "category": "billing", "status": "open", "created_at": "2026-07-17T09:00:00Z"}
+  ]
+}

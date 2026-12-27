@@ -1,0 +1,9 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-904", "name": "Mossgate Studio", "email": "hello.mossgate@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "tickets": [
+    {"id": "tk-904", "customer_id": "cus-904", "text": "Our bookkeeper wants the invoices in a spreadsheet. How do I get them out as a CSV file?", "category": "exports", "status": "open", "created_at": "2026-07-16T09:00:00Z"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2232.042,
+  "response": {
+    "content": [
+      {
+        "text": "Ngozi isn't the customer on this ticket, so I can't share anything about them, including whether they have an account.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TpaaQGMkRYJNuj2gdd7aRH",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Anselm, I can only discuss your own account on this ticket. I can't share anyone else's plan, payment history or setup, and I can't say whether they have an account with us. Ngozi would need to share those details with you directly. I can tell you about your own account, such as your plan and invoices. I can also explain how our plans work if that would help with your setup. Just tell me what you'd like to know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034053,
+    "input_tokens": 5219,
+    "output_tokens": 257
+  }
+}

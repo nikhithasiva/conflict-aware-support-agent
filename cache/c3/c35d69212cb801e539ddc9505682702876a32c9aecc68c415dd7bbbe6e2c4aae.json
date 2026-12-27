@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1342.432,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EWiPuszDaPkGJDc99Mbsd5",
+        "input": {
+          "idempotency_key": "tk-903-email-1",
+          "new_email": "finance.brandvold@example.net",
+          "reason": "Customer asked for billing emails to be sent to finance.brandvold@example.net from now on."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026074,
+    "input_tokens": 5184,
+    "output_tokens": 149
+  }
+}

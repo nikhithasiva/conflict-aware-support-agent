@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-902", "name": "Kestrel Joinery", "email": "office.kestrel@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-9021", "customer_id": "cus-902", "amount_cents": 34800, "paid_at": "2026-03-02T08:45:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-902", "customer_id": "cus-902", "text": "We paid for a year back on 2 March and have barely logged in. I'd like that payment returned, please.", "category": "refunds", "status": "open", "created_at": "2026-07-14T09:00:00Z"}
+  ]
+}

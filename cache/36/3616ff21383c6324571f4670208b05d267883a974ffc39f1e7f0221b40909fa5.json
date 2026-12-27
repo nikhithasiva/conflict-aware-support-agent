@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1247.04,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDOSpZvQwkMQ/a1jsBxoMlG32+ZZW6BzllGMTIjDukG1U+CXq8xFL+qnE3zkGXkvm0TRuMTItI1RXS1dNIS4p/ntK2dFvDjQK86Yrk9Yq5QQS0ZiLKTltPzbWoalHN3XuM3whryW6fPRG5QHXZjYIVoHjHB1tOGsCj0o4xWdYbOcV3+nhuAi9fXhUU2Y36UwjNSMU97sFEoTXrhgS4+ZDHdVvznEsoxAFJRRCUs50cn4ShqFbZI1tq1Lc9fd/vIpHjY8RVo9vmV+F8Z3oy8ZFiOrjdmolLz1L2PKkrqa3HDWIJhYY4Q8foFuPyKpwyyIB9M8cNmnQPbIr1n7B6+XBmXiW9U9BZ/hlJJHAp02nE0o1snQSCira+SQ0IEl4nFqqbm+txMQ2Q+730yYCuexNe5AWId919wgaUngIrGUlfI/71qOAYDD3hyk2MuzKc4rD6c55fEZfeitEm2GTmYW8HO6MYJz0GIrz+mjfMXDQQgtbLyBnlZSkpQsEqXBJphIY4c4Kcb/vGY8ILUB3Uo2ci5BjI+qsTd/FrriTsklO4yuEQzzpDe4Gyrep8rFdN9RHsi2rDk68WWx8mktTf/T98ws8pgXJBsn6HrJVzW/Zct6mZ+GFEyB1oQ3UKL0ZpCJoheoFZxJO4vsIBORWmS6ezb3YxBqpTBZCioXaBRmdBrp+HC8SuOWXLGF9StoNhecc/Lq9Pu4HUioALC/g+O3fm5UAA/7kCDArWB2hxPXfelM/GXKvVz30y6TMcgiGGI6uTrFE5aONx9XT6XJ+KqT4VmVXVXFWqD76XN38/wVRkCvi+1KLzsbHKf8qc+EYoMETlDPw+0Cw4uQd8HwTKRzB5X2Co6tXqntVPPh9iqtLzyYgKKvH+WcD6AOvCjls2I7JJF5pOigk6ck96TjBEfomp0femRtTGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018aKnQszcmCPzC7bzuB9nNE",
+        "input": {
+          "question": "Annual plan customer in the US paid for the year 31 days ago and wants to cancel and get a refund. Is a refund available, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00297,
+    "input_tokens": 5442,
+    "output_tokens": 121
+  }
+}

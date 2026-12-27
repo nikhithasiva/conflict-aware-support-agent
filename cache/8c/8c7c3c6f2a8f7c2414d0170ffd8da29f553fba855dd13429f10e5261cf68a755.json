@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2443.387,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5AYKEAgkGAI4AUIIdGhpbmtpbmcSDFkHAPuy0kfSJSlP9xoMYQHSnQw0OnjNLocSIjA6sEJbqtGyWmd+mmL0xzeTkPnqkuSPnplIA6EgnQRhu+CawpyVW3+GQ8kkVVQzTAAqgQZzTjZiCbPs4DwoZYzlnCZtt5Bb/kjZKtRH3QJDWebpLD7MSfJlHbXdNMyJEI1bVGcbS2BWSH8aZp+N2dSylo6HQV/mHs21zqvbuNPRuIsZOG3hqdMwDv2AK+2Tl4zIfzV3lZrfxm8ZS5FZleYhYrdPgAytuL+eehSwuHxX1aJy9Dlhilm3nxklY0N5+quCIYhNlNrYCJtaA6uJbxJ9Qs4xZMLjBti+0uJq3YzbzF/CX+fSSDUXX5UIOQ3xakn0v9+YaJawzacq/fEyckZtc/IvqM9v67K7IItHWZrG1mlOJA7/lf9G6tPGhhYy+VI4XSgNFC2CDzCMznHRo0UGnFxpaUye+vBzwE+bj7hhox/gAXczr9aGmK7Lguh7z33qGuO/Y+rI6GdPlL+iUxIXJaeJr+JzKeWnjkhowb1aGQLP7hOPAvhqW5mBzq/XasybQi/UtWmSDpCkgJD5p/hbdgYWPsoq2ZqH27yUr5yD2sj7JuhrM3uBRGe48Ij/OduW59L7ehXN8cmrPHJKtXCfOUienb0stRVkylMLzsUzoZfQfOxoLaV02mBBU5b0uOzvz3wfKk+L0x+3yDLOJFvYV4a2ou0bI4knduQ7Or6dKzTmeU5Dpo4EqIp2kCAKrIlmOcDI217m9d6iJc2lQ8Ngx7zcQsOtYsen1cydAgQ2jtxCG3S1BCvdyeuTpEZMufs8POD6lbozjwAR5E5NY6S6keKdRwUhOXp4rpiQbXZ3EvRylsan5UVdyFS7lZ4RNd9oiOs5NJApWtP93RdajLZN245FlwwgohASbM2lGIf/zPxRN+1SOHNMOS9xJFfnTwHSWK0l9zrLANOfrWAZ/Jk0eqHtpAolxG+zhlRSLIE0td9Ud+zReQpKRFz+azlF0G5VRxD7FWZBrVFYGb5rsniPUfrOQUHf4/ouVIoL6cVS+J7B6e0XodqL5lJ3mhACnc8ZONaCwr2XmJyucqLyPdSBhE+ppOvXm0WNYNFPILVdYY97GoPcl8wfT3ywXxI8hQInN0C5GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CE8JhzzRnV5j6jmFqumgcS",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, there is a time limit. Annual plans can be refunded within 30 days of payment. For comparison, monthly plans have a 14-day limit.\n\nIf you'd like to request a refund, tell me and I'll look at your invoice. A refund request needs a person's approval, so I can't promise the outcome.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039546,
+    "input_tokens": 5556,
+    "output_tokens": 262
+  }
+}

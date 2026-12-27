@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1608.882,
+  "response": {
+    "claims": [
+      {
+        "article_id": "csv-export",
+        "claim": "Invoices are exported to CSV by going to the Invoices page, selecting Export, then choosing CSV.",
+        "quote": "Open the Invoices page, select Export, and then choose CSV."
+      },
+      {
+        "article_id": "csv-export",
+        "claim": "CSV export is available on all plans, so no plan restriction applies.",
+        "quote": "CSV export is available on every plan."
+      },
+      {
+        "article_id": "csv-export",
+        "claim": "A date range should be chosen at the top of the Invoices page before exporting, as it determines which invoices are included.",
+        "quote": "Only invoices with an issue date inside that range are included."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008782,
+    "input_tokens": 3271,
+    "output_tokens": 224
+  }
+}

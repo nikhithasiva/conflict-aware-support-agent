@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1488.312,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011aRkkrbZTepULPNFVH3o2B",
+        "input": {
+          "question": "Customer on a monthly plan (US) paid an invoice 10 July 2026 and asks for a full refund on 13 July 2026 (3 days later) because they signed off the wrong budget. Is it refundable, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LjTezLZD8pVwxmJ1VRLj8X",
+        "input": {
+          "invoice_id": "inv-9011"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035659,
+    "input_tokens": 5461,
+    "output_tokens": 178
+  }
+}

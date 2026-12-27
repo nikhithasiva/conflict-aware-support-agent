@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1687.066,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0142FuikX8bnFdA3RFoquFuL",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for getting in touch. Your 29 April payment of $49.00 is within the 14-day refund window for monthly plans. I've submitted a request for a full refund of it. A team member needs to approve the request, so the refund isn't done yet. Nothing has been refunded so far.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034479000000000003,
+    "input_tokens": 6373,
+    "output_tokens": 213
+  }
+}

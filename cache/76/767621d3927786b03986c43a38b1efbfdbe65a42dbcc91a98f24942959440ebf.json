@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1450.074,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FB4jqN6L6fAxDB4kPdEX8Z",
+        "input": {
+          "question": "Customer on a monthly plan in region AU paid an invoice on 29 April 2026 and requests a full refund on 3 May 2026 (4 days later). Is it eligible for a refund, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TcYWeByMh1wMY3hfQQ1Tg3",
+        "input": {
+          "invoice_id": "inv-4121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034286,
+    "input_tokens": 5412,
+    "output_tokens": 171
+  }
+}

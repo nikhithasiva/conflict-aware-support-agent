@@ -1,0 +1,32 @@
+{
+  "duration_ms": 1882.091,
+  "response": {
+    "content": [
+      {
+        "text": "Feb 28 \u2192 Mar 14 is 14 calendar days, so it's within the limit.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JjpeLHTi5guJj6VvBkrnkg",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "refund-tk-206-inv-4062",
+          "invoice_id": "inv-4062",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of latest payment inv-4062 ($12.00, paid 2026-02-28). Requested 2026-03-14, day 14, within the 14-day monthly window. Full amount remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051183,
+    "input_tokens": 6209,
+    "output_tokens": 278
+  }
+}

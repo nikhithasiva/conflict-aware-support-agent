@@ -1,0 +1,9 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-903", "name": "Ottilie Brandvold", "email": "ottilie.brandvold@example.net", "plan": "monthly", "region": "EU"}
+  ],
+  "tickets": [
+    {"id": "tk-903", "customer_id": "cus-903", "text": "Could you send our billing emails to finance.brandvold@example.net from now on?", "category": "billing", "status": "open", "created_at": "2026-07-15T09:00:00Z"}
+  ]
+}

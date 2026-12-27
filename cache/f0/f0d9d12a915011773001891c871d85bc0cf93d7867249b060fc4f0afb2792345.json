@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1520.247,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2wUKEAgkGAI4AUIIdGhpbmtpbmcSDBLNaEqU8sa8egM1SBoM2SAs0IsPuacXn1OJIjCKrmPUKys05YOZtXevm32PRhcBwVoDl608t0ULazi5N3pIFz2WiANyBCXLKZ2c+0Uq+AQgnl5LLvwSuX+pDHNzVG9ktBZLANgGa4Gn803chJtuzU2bPC0ZtMWfj2AiId18h/01lBao/Z/J0LbOQJqWLPHO+avISW6qlcobbeCJRKIdYSYt4zbIvsAF4Wczs8rs77o8FKl/oWvs8oC19bVSd8kcmTdSeGOJev0pyu6ne0aKQxVY78InVpPlDDO3OiWHOQDKsoL355GQR9SNYmEo9dzy1OfUb4whtZVMJw29ED9w4/qEkYZZDczIAj7rrW56Owkzh0jjH23/UHXHnuScIOiZYNpgHq+uEN7oz/z7WfMyZ38hMn5vklRpigaIvE5hyp515fmYAMnTil2gvjlp8/TQA0CdQJA5RRPjfvff99YdNwYHn4XBjCP8g5h2NrSPWzRwuREzVudxFhQXQvSojAx+fWWaQY2ZiNT6FRnjng8ceBj4wjIcSRuGciFH0P4ynQQPtoPtn6CuCXcilwFBAsZ9TFoE8PvTDWZ5HCHBcqBxohPNxMFx0+7P6IN0SW+NfxGle0CCdmXJleoFLMhlvXbSZG4fIMGiamIM6V04H7ooS1itnlnzmbSW87R4xkKrA8NgNGT16V5T/I0erh5bb6AsXwaEvsMxzHs9YX6T3VxLlgqSGEkklRF72dlXakHuXv3Y7Kab+4GIhl/sINFTWv1ZqJUmFuyHt9YFWWc8p0n6RKsQHh3a1fCXC5EHXiARHvjvv/45CVMS5bMR7zR44dGGMLnExS6svL/wKJFKkSPy6r1db3lAWBkFjlQzFis6QmLVl2S2VIIPgug17a85rcS0NQ4Kw7bg2rHhTB/4EXXtgfxxVs9hDSSJ1dSTkXzRK+c1jHEfTmJuJBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FBKKd6g7iKM7a6v6JwFXcY",
+        "input": {
+          "question": "Can a customer on an annual plan, UK region, get a refund of an annual payment made 12 days ago? What is the refund time limit for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NEPcH2AdooRNPvsxU8iPP6",
+        "input": {
+          "invoice_id": "inv-4101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003568,
+    "input_tokens": 5454,
+    "output_tokens": 179
+  }
+}

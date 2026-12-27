@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2622.641,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MUtSwyW26nN5Pc7VwieY2b",
+        "input": {
+          "idempotency_key": "esc-tk-209-1",
+          "note": "Customer Stellan Orme (cus-209, monthly plan, CA) asks for a refund on the May invoice but says he hasn't paid it. Record: inv-4091, $17.00, status open, paid_at null. Nothing has been paid, so there is nothing to refund; no refund proposed. check_policy returned no_coverage on how unpaid invoices are handled or voided, and on whether the customer can avoid the charge. Please advise the customer on options (e.g. voiding the invoice, cancelling the plan) per internal practice.",
+          "reason": "Customer wants a refund on an unpaid open invoice; help centre has no coverage on handling unpaid invoices or cancelling charges."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004339600000000001,
+    "input_tokens": 5650,
+    "output_tokens": 325
+  }
+}

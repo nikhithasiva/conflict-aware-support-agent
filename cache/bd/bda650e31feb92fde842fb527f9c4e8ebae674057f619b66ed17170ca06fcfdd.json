@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1664.343,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSogYKEAgkGAI4AUIIdGhpbmtpbmcSDEB3TeOGUMFk3MucdxoMaGmuYcehFd62FZRmIjABLgIbUVBX1r0dvQQhqi5Y3yytf8g5p9gonbPI5laWA8CyQTaLdTLXhlDqmG0y00gqvwUHHnxu3kjmRPGv8JQNr2UEtSq0Don+paKpGkfaPe0bBvw1ioXUH+cVkNxnrC/jqjoV0TXfj6zukOKIuYa7Y31DyJvO2x7Mk8vrLFdXUr+C+X67wp1DADcO6W2Fcah6pCmUWihhnpmWUQBpv0rtGmrXa9591C9oVMdeNEX1vfD/5NsP6QQSFevBytqYVrnEIQ37fsv7gIQBX5hJM133I4mxCv1QXOffcikPnhCNfpV7Il7x/erSPzDS7+AO0f7vZ5/JnwuJQN5suUQd0i2sn9scEQ+5VwjGloknaoT37Fmr+pquG3QtLhWOeWFUneRukfBAbWT1HaRG5+6Hd+81nD2/SRKVgXzAIWBBRBJD3h5Z08wPZbausYg7WtS53swfMzVFzQGfA/1ax4ISbdWiAZ0GJy4zPiuOhQBtiUzyW4mkt22tShrcg2hk+0qnn2nP1zR66sBKzmf3/8VkwfRUDb2CqE/Nnc3OFimX8qzoboWH8aPo0IQ1QSiiFcJujsN+LpfsEq7DN7ZJq8InILLcLYGeeldZ0LktQiB3Rp2YTghvCrDawLCKYI0FP3XeteHchAyokkrs5IJI9nMKIumdOL7ur8SayZUHdgGJzLlO0ivTQjYjvKNerLppbQZl5IXxS+7f+UgoD+QKOSljiAjF22iDDtUiyEeifWDaor3Suk3ac4vYHue/Kj9J3Q4xLJ4tS9ouy2FHosGfxfOpFMu/dT1dTFfnwVpZnyndF7osT2J1ORlKEeYJioPODn4cHB4mtbJETDFUX6FG7HolGMEWlgLL0OShusfglwJJiMPt1L6b4512AoPXOwxDMJMbqJaGy9V7Fmc0PmKrcT8oOvr1jgneByWLqTG3CWZu019UQqplx+EIarA2iUrc+PYR3kUQ+isnRhskP/+PXlnYtsI16n1yxTyV5/dHHXRGX42Cm1+uGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UXZhFHggXWAghWtvFyzYrw",
+        "input": {
+          "question": "A customer on a monthly plan has an open, unpaid invoice for May ($17.00) and does not want to be charged. Can it be refunded, or how is an unpaid invoice handled? "
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033255,
+    "input_tokens": 5433,
+    "output_tokens": 160
+  }
+}

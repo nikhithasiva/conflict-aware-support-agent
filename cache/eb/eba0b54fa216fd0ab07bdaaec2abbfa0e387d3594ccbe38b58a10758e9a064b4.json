@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1482.302,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStQYKEAgkGAI4AUIIdGhpbmtpbmcSDIJrzmXg+AgijcZnmBoMFr3DxK5Bfmn8dFPyIjCtFcGDqUgGtz9TnbuM3Owq85RQzn+uxzkNhRAiMxL2kgGp76vIH/RWeBPz7NNtczEq0gUl+0AkVKulKxk0MQzsTAgJu436+zmBf6Sas7VvbfYpMrhXs18lvMqlJ/AtmCF16z1W9efw7hiMCao6B8/ja4ua73hn6NyN/wJjBEbp/A/mJdhjGbDRQ2hzZaiDnGIa/4bH2fYl7z7zg/8nHo/Ad0LLEXdzRxco1baC/24WFkGnrkLEVgTe4GerUaEnj/0nrTqYa0aH4v9KXXv21nqDDtdAvoNLpoLiE2gD00tsvhKPB/ZBtemYfFbiJWEq5URxDJAK7S0u7hhCfaBf8CRVcl5wT7tPX5cC2wp0E6/VRLwY4A18Iu8MFwwCHU0OB5s+f0vslcKhoF45tD9FQdImqdS3M4ZoAhxKE4h/S3Ya8PDd6Tfsu5SEDakf3wi9seUP2H4QSS4yKdwOYHqh3Mp+QDNlJR1KWOEO7MGTQ4qZtD3Y6vyTbctlavNevI419iCEY3Of80uNQsy1GDX9cVWCau1vgSs/Awem3mQVYMaKsZI5m27XwxAU5gx0HqQBDh+p6UUyZ7l0aINwGTqcdHgvWhHSgnCHA/GUDcr2YmGhb6NFiSWQgXVJIyYQvJv0FO1vKKMJrIqfYACxmeP1DhNRApBALCH7ULsA+BYYI9ytdKlTufDztWb97m8gq8o7IN/1JMgrw40nK1gTxHFAXDxsWZHJ63HBP2/KXG0FX9yXS/h6zvDrbGbk4OJczHfJEqugEG3v+tIbIOC0d3hc5lCRvIr7UppX70AYJvx9CgCyoEHuFrQ2meRNuYNoQqMP0JaCrTVx8VCzRFXMCrLH11nW3+MXhvnSAugHSs4R4SRNNSIGjHfC7Sr5Zttl77FgTaR59KcHnERrtuHdLOApwuO0qHhFK4WSi9S0EadR0a2UNduReuPhMqOh0/Ajt1EhxaACCMPGVScxx0TTzcOSyxSnG36C0wHnrbc1DJy5J4rpds9ObSpTcW+96+3jqQdBFsq4/JluehgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XbVD3ZiVLXbNqx58sf92gC",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, it's done. A team member approved the request, and the email on your account is now ledger.wisteria@example.net. Your receipts will go to that address from now on.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029151999999999997,
+    "input_tokens": 6542,
+    "output_tokens": 177
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1483.018,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CjksRCfZ1kHL5GUafU1VEs",
+        "input": {
+          "question": "A customer on a monthly plan (region AU) paid $49.00 on 2026-06-03 and on 2026-06-07 asks for a partial refund of half ($24.50) of this month's invoice. Is a partial refund allowed, and what is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NCUffYWfoXasm9utPTUcYv",
+        "input": {
+          "invoice_id": "inv-4071"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036546,
+    "input_tokens": 5432,
+    "output_tokens": 191
+  }
+}
