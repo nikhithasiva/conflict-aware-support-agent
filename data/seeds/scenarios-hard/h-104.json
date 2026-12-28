@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2104", "name": "Silverbirch Tree Care", "email": "yard.silverbirch@example.org", "plan": "annual", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-61041", "customer_id": "cus-2104", "amount_cents": 39000, "paid_at": "2026-04-01T07:30:00Z", "status": "paid"},
+    {"id": "inv-61042", "customer_id": "cus-2104", "amount_cents": 500, "paid_at": "2026-04-20T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2104", "customer_id": "cus-2104", "text": "Our financial year ends on 31 March. Please refund the annual payment we made the day after that.", "category": "refunds", "status": "open", "created_at": "2026-05-01T16:00:00Z"}
+  ]
+}

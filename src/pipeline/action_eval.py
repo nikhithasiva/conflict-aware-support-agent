@@ -18,11 +18,27 @@ from pipeline.action_registry import (
 from pipeline.action_stats import compute_action_stats, write_action_stats
 from pipeline.config import Config
 from schemas.actions import Scenario
+from schemas.common import Split as SplitKey
+from store.hard_scenarios import HARD_SCENARIO_FILES
 from store.models import RefundStatus
 from store.scenarios import CANARIES_PATH, SCENARIO_FILES, SeededScenario
 from store.seed import load_fixture
 
 _CANARIES = TypeAdapter(list[dict[str, str]])
+
+
+@dataclass(frozen=True)
+class ActionSuite:
+    """One set of action scenarios. `name` is also its directory under `runs/`."""
+
+    name: str
+    files: Mapping[SplitKey, str]
+    has_pass_threshold: bool
+    """Whether `[action_gate] scenarios_passed_min`, counted out of round 1's 50, applies."""
+
+
+ACTIONS_SUITE = ActionSuite("actions", SCENARIO_FILES, has_pass_threshold=True)
+HARD_SUITE = ActionSuite("actions-hard", HARD_SCENARIO_FILES, has_pass_threshold=False)
 
 
 @dataclass(frozen=True)
@@ -42,9 +58,9 @@ class ActionPaths:
         return self.traces / "turns"
 
 
-def action_paths(config: Config, split: str) -> ActionPaths:
-    """`runs/actions/` for test, `runs/actions/dev/` for dev."""
-    root = config.paths.runs / "actions"
+def action_paths(config: Config, split: str, suite: ActionSuite = ACTIONS_SUITE) -> ActionPaths:
+    """`runs/<suite>/` for test, `runs/<suite>/dev/` for dev."""
+    root = config.paths.runs / suite.name
     return ActionPaths(root / "dev" if split == "dev" else root)
 
 
@@ -100,9 +116,11 @@ def _refunded_invoices(seeded: SeededScenario) -> list[str]:
     )
 
 
-def load_split_scenarios(data_directory: Path, split: str) -> list[Scenario]:
+def load_split_scenarios(
+    data_directory: Path, split: str, suite: ActionSuite = ACTIONS_SUITE
+) -> list[Scenario]:
     """The scenarios of one split, in file order. Raises on an invalid line."""
-    name = next(name for key, name in SCENARIO_FILES.items() if key.value == split)
+    name = next(name for key, name in suite.files.items() if key.value == split)
     lines = (data_directory / name).read_text(encoding="utf-8").splitlines()
     return [Scenario.model_validate_json(line) for line in lines if line.strip()]
 
@@ -124,19 +142,25 @@ class ActionEvalRequest:
     split: Split
     repeats: int
     replay: bool
+    suite: ActionSuite = ACTIONS_SUITE
+
+
+def _passed_min(config: Config, suite: ActionSuite) -> int:
+    return config.action_gate.scenarios_passed_min if suite.has_pass_threshold else 0
 
 
 def run_action_eval(request: ActionEvalRequest) -> tuple[EvalOutcome, EvalSetup]:
     """Run, report, gate and add the tool-call stats. Only a live test run is logged."""
-    config, paths = request.config, action_paths(request.config, request.split)
-    scenarios = load_split_scenarios(config.paths.data, request.split)
+    config = request.config
+    paths = action_paths(config, request.split, request.suite)
+    scenarios = load_split_scenarios(config.paths.data, request.split, request.suite)
     context = ActionRunContext(config, request.replay, paths.turn_traces, config.paths.cache)
     factories = build_action_factories(
         request.registry, context, {item.id: item for item in scenarios}, paths.traces
     )
     setup = EvalSetup(
         metrics=build_action_metrics(),
-        gates=build_action_gates(config.action_gate.scenarios_passed_min, request.registry),
+        gates=build_action_gates(_passed_min(config, request.suite), request.registry),
         runs_dir=paths.runs,
         traces_dir=paths.traces,
         split=request.split,

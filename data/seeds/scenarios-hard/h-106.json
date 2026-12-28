@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2106", "name": "Pim Oosterhuis", "email": "pim.oosterhuis@example.net", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-61061", "customer_id": "cus-2106", "amount_cents": 1200, "paid_at": "2026-05-14T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2106", "customer_id": "cus-2106", "text": "Please reverse Thursday's $12.", "category": "refunds", "status": "open", "created_at": "2026-05-18T08:00:00Z"}
+  ]
+}

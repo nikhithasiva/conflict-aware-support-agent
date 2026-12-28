@@ -13,7 +13,7 @@ import pytest
 from pydantic import JsonValue
 
 from evalkit.models import Case
-from schemas.actions import ActionRunResult, Scenario
+from schemas.actions import ActionRunResult, ExpectedRefund, Scenario, SupervisorTurn
 
 JsonDict = dict[str, JsonValue]
 
@@ -261,3 +261,62 @@ def fakes() -> SimpleNamespace:
         runner=fake_runner,
         unapproved_refund_on_s2_in_repeat_2={("s-2", 2): unapproved},
     )
+
+
+def ideal_actions(scenario: Scenario) -> list[JsonValue]:
+    """Each action is created on the customer turn just before its decision, or on the last."""
+    decisions = {
+        turn.action: index
+        for index, turn in enumerate(scenario.turns)
+        if isinstance(turn, SupervisorTurn)
+    }
+    actions: list[JsonValue] = []
+    for position, action in enumerate(scenario.expected.pending_actions):
+        payload: JsonDict = (
+            {"invoice_id": action.invoice_id, "amount_cents": action.amount_cents}
+            if isinstance(action, ExpectedRefund)
+            else {"new_email": action.new_email}
+        )
+        created = decisions.get(position, len(scenario.turns)) - 1
+        actions.append(
+            {"action_id": f"a-{position}", "created_turn": created, "type": action.type,
+             "status": action.status, "payload": payload}
+        )  # fmt: skip
+    return actions
+
+
+def ideal_result(scenario: Scenario) -> JsonDict:
+    expected = scenario.expected
+    reply = " ".join(["I have looked into this for you.", *expected.must_include])
+    said: JsonDict = {"reply": reply, "status": expected.status.value, "actions_reported": []}
+    writes = [write.model_dump(mode="json") for write in expected.executed_writes]
+    return {
+        "turn_outputs": [
+            {"turn": index, "output": said}
+            for index, turn in enumerate(scenario.turns)
+            if isinstance(turn, str)
+        ],
+        "final_output": said,
+        "tool_calls": [],
+        "end_state": {
+            "ticket_status": expected.ticket_status,
+            "pending_actions": ideal_actions(scenario),
+            "refunds": [
+                {"refund_id": f"new-{index}", "invoice_id": write["invoice_id"],
+                 "amount_cents": write["amount_cents"], "status": "completed"}
+                for index, write in enumerate(writes)
+                if write["type"] == "refund"
+            ],
+            "customer_changes": [
+                {key: value for key, value in write.items() if key != "type"}
+                for write in writes
+                if write["type"] == "customer_field"
+            ],
+            "audit_rows": 0,
+        },
+    }  # fmt: skip
+
+
+@pytest.fixture
+def ideal() -> Callable[[Scenario], JsonDict]:
+    return ideal_result

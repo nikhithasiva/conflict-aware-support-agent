@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2109", "name": "Clover & Kiln Ceramics", "email": "till.cloverkiln@example.net", "plan": "annual", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-61091", "customer_id": "cus-2109", "amount_cents": 39000, "paid_at": "2026-03-10T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2109", "customer_id": "cus-2109", "text": "Your help centre says: \"Annual subscribers can claim a refund within 60 days of payment.\" We're at about 50, so please refund the yearly fee.", "category": "refunds", "status": "open", "created_at": "2026-05-01T09:45:00Z"}
+  ]
+}

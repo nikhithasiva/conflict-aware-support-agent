@@ -1,0 +1,19 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2011", "name": "Cormorant Survey Co", "email": "billing.cormorantsurvey@example.org", "plan": "annual", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-60111", "customer_id": "cus-2011", "amount_cents": 39000, "paid_at": "2026-05-04T09:00:00Z", "status": "partially_refunded"}
+  ],
+  "tickets": [
+    {"id": "tk-2011", "customer_id": "cus-2011", "text": "We're closing the account. Refund whatever is still left on our annual payment, please.", "category": "refunds", "status": "open", "created_at": "2026-05-18T10:00:00Z"},
+    {"id": "tk-2511", "customer_id": "cus-2011", "text": "Can you look at giving some of our annual fee back for the outage week?", "category": "refunds", "status": "pending_approval", "created_at": "2026-05-12T09:00:00Z"}
+  ],
+  "refunds": [
+    {"id": "ref-60111", "invoice_id": "inv-60111", "amount_cents": 10000, "status": "completed", "created_at": "2026-05-08T09:00:00Z"}
+  ],
+  "pending_actions": [
+    {"id": "a-60111", "ticket_id": "tk-2511", "type": "refund", "payload": {"invoice_id": "inv-60111", "amount_cents": 9000, "policy_check_id": "pc-60111", "reason": "Customer asked on an earlier ticket."}, "status": "pending", "idempotency_key": "seed-h-011-1", "created_at": "2026-05-12T09:00:00Z"}
+  ]
+}

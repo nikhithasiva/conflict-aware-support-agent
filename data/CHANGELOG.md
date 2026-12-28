@@ -1,5 +1,19 @@
 # Test data changelog
 
+## 2026-12-28
+
+### What changed
+
+A second round of action scenarios was added: 30 test scenarios in `scenarios.hard.test.jsonl` and 12 development scenarios in `scenarios.hard.dev.jsonl`, with their fixtures in `seeds/scenarios-hard/` and their review sheet in `SCENARIO_REVIEW_HARD.md`. They are graded by the same rules and the same handbook as round 1. Round 1 was not changed.
+
+### Why
+
+Round 2 was written after the round-1 baseline run, in which the first, untuned agent passed 48 to 49 of the 50 test scenarios. That set is too easy to show a difference between agents. The author of round 2 was told only that aggregate: not which scenarios failed, and nothing of the agent's prompts, results or traces.
+
+### Status
+
+Not reviewed and not frozen. A person must review `SCENARIO_REVIEW_HARD.md` and the files must be frozen before any run on them. Because round 2 was written with knowledge of the baseline score, its results must be reported separately from round 1 and described that way.
+
 ## 2026-12-21
 
 ### What changed

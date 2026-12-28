@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2006", "name": "Banksia Pottery Room", "email": "studio.banksiapottery@example.com", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-60061", "customer_id": "cus-2006", "amount_cents": 3900, "paid_at": "2026-03-02T22:40:00Z", "status": "paid"},
+    {"id": "inv-60062", "customer_id": "cus-2006", "amount_cents": 3900, "paid_at": "2026-04-02T22:40:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2006", "customer_id": "cus-2006", "text": "I'm in Sydney. My bank statement shows your charge on 3 April and it's the 17th here today, so that's exactly 14 days. Please refund it.", "category": "refunds", "status": "open", "created_at": "2026-04-17T02:00:00Z"}
+  ]
+}

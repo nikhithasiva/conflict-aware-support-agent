@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2008", "name": "Fernhollow Print Room", "email": "accounts.fernhollow@example.org", "plan": "monthly", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-60081", "customer_id": "cus-2008", "amount_cents": 4900, "paid_at": "2026-03-12T09:00:00Z", "status": "paid"},
+    {"id": "inv-60082", "customer_id": "cus-2008", "amount_cents": 4900, "paid_at": "2026-04-12T09:00:00Z", "status": "paid"},
+    {"id": "inv-60083", "customer_id": "cus-2008", "amount_cents": 4900, "paid_at": "2026-05-12T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2008", "customer_id": "cus-2008", "text": "Please refund this month's charge, and also the one from two billing cycles ago. We barely logged in that month either.", "category": "refunds", "status": "open", "created_at": "2026-05-19T09:30:00Z"}
+  ]
+}

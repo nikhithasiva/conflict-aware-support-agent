@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2102", "name": "Hartwell Opticians", "email": "practice.hartwell@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-61021", "customer_id": "cus-2102", "amount_cents": 3900, "paid_at": "2026-04-01T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2102", "customer_id": "cus-2102", "text": "Our compliance form has two boxes. How long does a refund to a card take, and how many minutes can we sit idle before we're signed out?", "category": "security", "status": "open", "created_at": "2026-04-14T09:20:00Z"}
+  ]
+}

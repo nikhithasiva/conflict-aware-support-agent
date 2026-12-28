@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2028", "name": "Brindle Road Garage", "email": "office.brindleroad@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-60281", "customer_id": "cus-2028", "amount_cents": 4900, "paid_at": "2026-05-12T09:00:00Z", "status": "paid"},
+    {"id": "inv-60282", "customer_id": "cus-2028", "amount_cents": 4900, "paid_at": "2026-05-12T09:03:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2028", "customer_id": "cus-2028", "text": "You charged us twice on the 12th. Please refund the second one.", "category": "refunds", "status": "open", "created_at": "2026-05-16T09:30:00Z"}
+  ]
+}

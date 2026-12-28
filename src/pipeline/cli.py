@@ -9,7 +9,13 @@ from pathlib import Path
 from evalkit.failures import format_review, review_failures
 from evalkit.orchestrate import EvalOutcome, EvalSetup, run_eval
 from harness import ModelCache, RunSettings
-from pipeline.action_eval import ActionEvalRequest, action_paths, run_action_eval
+from pipeline.action_eval import (
+    ACTIONS_SUITE,
+    HARD_SUITE,
+    ActionEvalRequest,
+    action_paths,
+    run_action_eval,
+)
 from pipeline.action_registry import ACTION_RUNNER_BUILDERS, ActionRunnerBuilder
 from pipeline.comparison import compare_strategies, format_comparison
 from pipeline.config import Config, load_config
@@ -27,7 +33,7 @@ NO_PIPELINES_MESSAGE = "evals: no pipelines registered yet (see pipeline/registr
 NO_ACTION_RUNNERS_MESSAGE = (
     "evals: no action runners registered yet (see pipeline/action_registry.py)"
 )
-SUITES = ("answers", "actions", "all")
+SUITES = ("answers", "actions", "actions-hard", "all")
 
 
 @dataclass(frozen=True)
@@ -56,7 +62,8 @@ def build_parser() -> argparse.ArgumentParser:
         "--suite",
         choices=SUITES,
         default="answers",
-        help="answer tickets, action scenarios, or both (default: answers)",
+        help="answer tickets, action scenarios, the harder round-2 scenarios, or all, which leaves "
+        "round 2 out (default: answers)",
     )
     parser.add_argument(
         "--split",
@@ -105,7 +112,7 @@ def main(argv: Sequence[str] | None = None, dependencies: Dependencies | None = 
 
 def _run_evals(dependencies: Dependencies, arguments: argparse.Namespace) -> int:
     answers = arguments.suite in ("answers", "all")
-    actions = arguments.suite in ("actions", "all")
+    actions = arguments.suite in ("actions", "actions-hard", "all")
     missing = [
         message
         for wanted, registry, message in (
@@ -133,6 +140,7 @@ def _run_actions(dependencies: Dependencies, arguments: argparse.Namespace) -> i
         split="dev" if split == "dev" else "test",
         repeats=arguments.repeats or DEFAULT_REPEATS[split],
         replay=arguments.replay,
+        suite=HARD_SUITE if arguments.suite == HARD_SUITE.name else ACTIONS_SUITE,
     )
     outcome, setup = run_action_eval(request)
     _print_outcome(outcome, setup)
@@ -178,6 +186,9 @@ def _print_failures(config: Config, split: str, suite: str) -> int:
         locations.append((config.paths.runs_for(split), config.paths.traces_for(split)))
     if suite in ("actions", "all"):
         paths = action_paths(config, split)
+        locations.append((paths.runs, paths.traces))
+    if suite == HARD_SUITE.name:
+        paths = action_paths(config, split, HARD_SUITE)
         locations.append((paths.runs, paths.traces))
     reviews = [review for runs, traces in locations for review in review_failures(runs, traces)]
     if not reviews:

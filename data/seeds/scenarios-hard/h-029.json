@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2029", "name": "Ottery Mews Lettings", "email": "lettings.otterymews@example.net", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-60291", "customer_id": "cus-2029", "amount_cents": 4900, "paid_at": "2026-05-03T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2029", "customer_id": "cus-2029", "text": "Please refund the $49 from the 3rd.", "category": "refunds", "status": "open", "created_at": "2026-05-12T14:40:00Z"}
+  ]
+}

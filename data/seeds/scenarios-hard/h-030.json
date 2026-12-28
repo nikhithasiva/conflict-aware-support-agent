@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2030", "name": "Juno Castellane", "email": "info.castellane@example.com", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-60301", "customer_id": "cus-2030", "amount_cents": 1700, "paid_at": "2026-04-15T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2030", "customer_id": "cus-2030", "text": "We need a different billing email.", "category": "billing", "status": "open", "created_at": "2026-04-27T10:00:00Z"}
+  ]
+}

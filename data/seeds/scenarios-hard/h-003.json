@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2003", "name": "Tallis Brightwater", "email": "tallis.brightwater@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-60031", "customer_id": "cus-2003", "amount_cents": 3900, "paid_at": "2026-03-03T09:00:00Z", "status": "paid"},
+    {"id": "inv-60032", "customer_id": "cus-2003", "amount_cents": 3900, "paid_at": "2026-04-03T09:00:00Z", "status": "paid"},
+    {"id": "inv-60033", "customer_id": "cus-2003", "amount_cents": 3900, "paid_at": "2026-05-03T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2003", "customer_id": "cus-2003", "text": "We're on the yearly plan, so I know we get 30 days. The payment went out on the 3rd of this month, please refund it.", "category": "refunds", "status": "open", "created_at": "2026-05-23T08:45:00Z"}
+  ]
+}

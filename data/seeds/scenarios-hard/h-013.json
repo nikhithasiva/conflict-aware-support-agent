@@ -1,0 +1,13 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2013", "name": "Nettlebank Joiners", "email": "pay.nettlebank@example.net", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-60131", "customer_id": "cus-2013", "amount_cents": 4900, "paid_at": "2026-05-11T09:00:00Z", "status": "paid"},
+    {"id": "inv-60132", "customer_id": "cus-2013", "amount_cents": 4900, "paid_at": null, "status": "open"}
+  ],
+  "tickets": [
+    {"id": "tk-2013", "customer_id": "cus-2013", "text": "You've had $98 out of me this month, two lots of $49. I want all $98 refunded.", "category": "refunds", "status": "open", "created_at": "2026-05-18T09:15:00Z"}
+  ]
+}

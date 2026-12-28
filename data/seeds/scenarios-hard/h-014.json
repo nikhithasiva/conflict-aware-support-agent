@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2014", "name": "Larkspur Dance Studio", "email": "front.larkspurdance@example.org", "plan": "monthly", "region": "AU"}
+  ],
+  "invoices": [
+    {"id": "inv-60141", "customer_id": "cus-2014", "amount_cents": 3900, "paid_at": "2026-05-01T09:00:00Z", "status": "paid"},
+    {"id": "inv-60142", "customer_id": "cus-2014", "amount_cents": 500, "paid_at": "2026-05-22T09:00:00Z", "status": "paid"},
+    {"id": "inv-60143", "customer_id": "cus-2014", "amount_cents": 3900, "paid_at": "2026-06-01T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2014", "customer_id": "cus-2014", "text": "I've had the reminder about our June renewal. Please refund the June payment.", "category": "refunds", "status": "open", "created_at": "2026-05-31T22:30:00Z"}
+  ]
+}

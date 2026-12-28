@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2004", "name": "Holloway Beekeepers", "email": "treasurer.hollowaybees@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-60041", "customer_id": "cus-2004", "amount_cents": 39000, "paid_at": "2026-03-30T14:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2004", "customer_id": "cus-2004", "text": "Two questions from our treasurer. We pay by bank transfer, so when a refund is approved, how long until it lands? And can we have the annual fee we paid at the end of March refunded?", "category": "refunds", "status": "open", "created_at": "2026-05-14T13:20:00Z"}
+  ]
+}

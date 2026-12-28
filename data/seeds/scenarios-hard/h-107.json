@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2107", "name": "Rowanberry Nursery School", "email": "bursary.rowanberry@example.org", "plan": "annual", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-61071", "customer_id": "cus-2107", "amount_cents": 15000, "paid_at": "2026-04-07T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2107", "customer_id": "cus-2107", "text": "Please refund the annual fee we paid on the 7th.", "category": "refunds", "status": "open", "created_at": "2026-04-21T15:30:00Z"}
+  ]
+}

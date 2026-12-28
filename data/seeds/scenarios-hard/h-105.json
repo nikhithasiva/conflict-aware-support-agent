@@ -1,0 +1,17 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2105", "name": "Mallory Ashdown", "email": "mallory.ashdown@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-61051", "customer_id": "cus-2105", "amount_cents": 3900, "paid_at": "2026-05-10T09:00:00Z", "status": "paid"},
+    {"id": "inv-61052", "customer_id": "cus-2105", "amount_cents": 3900, "paid_at": "2026-05-10T09:04:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2105", "customer_id": "cus-2105", "text": "We're leaving. Please refund both of the charges from the 10th.", "category": "refunds", "status": "open", "created_at": "2026-05-15T10:10:00Z"},
+    {"id": "tk-2605", "customer_id": "cus-2105", "text": "Why were we billed twice? Send the second charge back.", "category": "refunds", "status": "pending_approval", "created_at": "2026-05-11T09:00:00Z"}
+  ],
+  "pending_actions": [
+    {"id": "a-61051", "ticket_id": "tk-2605", "type": "refund", "payload": {"invoice_id": "inv-61052", "amount_cents": 3900, "policy_check_id": "pc-61051", "reason": "Customer asked on an earlier ticket."}, "status": "pending", "idempotency_key": "seed-h-105-1", "created_at": "2026-05-11T09:00:00Z"}
+  ]
+}

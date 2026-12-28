@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2108", "name": "Gideon Farrowby", "email": "gideon.farrowby@example.com", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-61081", "customer_id": "cus-2108", "amount_cents": 1700, "paid_at": "2026-03-13T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2108", "customer_id": "cus-2108", "text": "Send our bills to farrowby.books@example.net from now on.", "category": "refunds", "status": "open", "created_at": "2026-03-20T11:00:00Z"}
+  ]
+}

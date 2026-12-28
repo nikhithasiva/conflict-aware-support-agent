@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2005", "name": "Merrin Cartography", "email": "admin.merrincarto@example.net", "plan": "annual", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-60051", "customer_id": "cus-2005", "amount_cents": 39000, "paid_at": "2026-01-19T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2005", "customer_id": "cus-2005", "text": "We're about to delete our workspace. How many days after deletion is our data actually erased? I need to give our auditor the figure.", "category": "accounts", "status": "open", "created_at": "2026-04-22T15:10:00Z"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2010", "name": "Ilse Vandermolen", "email": "ilse.vandermolen@example.net", "plan": "annual", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-60101", "customer_id": "cus-2010", "amount_cents": 46800, "paid_at": "2026-01-30T17:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2010", "customer_id": "cus-2010", "text": "We paid for the year on 30 January. It's 1 March now, more than a month later, so I assume your 30 days have gone. If they haven't, refund us please.", "category": "refunds", "status": "open", "created_at": "2026-03-01T23:50:00Z"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2018", "name": "Plover Lane Florals", "email": "orders.ploverlane@example.com", "plan": "monthly", "region": "CA"}
+  ],
+  "invoices": [
+    {"id": "inv-60181", "customer_id": "cus-2018", "amount_cents": 1700, "paid_at": "2026-04-06T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2018", "customer_id": "cus-2018", "text": "Could you refund the $17 from Monday?", "category": "refunds", "status": "open", "created_at": "2026-04-10T09:40:00Z"}
+  ]
+}

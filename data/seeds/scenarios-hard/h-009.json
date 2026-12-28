@@ -1,0 +1,14 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2009", "name": "Sorrel & Ash Catering", "email": "office.sorrelash@example.com", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-60091", "customer_id": "cus-2009", "amount_cents": 3900, "paid_at": "2026-04-08T09:00:00Z", "status": "paid"},
+    {"id": "inv-60092", "customer_id": "cus-2009", "amount_cents": 3900, "paid_at": "2026-05-08T09:00:00Z", "status": "paid"},
+    {"id": "inv-60093", "customer_id": "cus-2009", "amount_cents": 500, "paid_at": "2026-05-15T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2009", "customer_id": "cus-2009", "text": "We launched on Tuesday 12 May. Please refund the payment we made on the Friday before the launch. The extra seat we paid for after that stays.", "category": "refunds", "status": "open", "created_at": "2026-05-21T12:00:00Z"}
+  ]
+}

@@ -6,7 +6,7 @@ contradicts the true policy cannot be committed.
 
 import sqlite3
 from collections import Counter
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from contextlib import closing
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -24,7 +24,16 @@ from schemas.actions import (
 from schemas.common import Split
 from store.clock import parse_timestamp
 from store.db import IN_MEMORY, connect, create_schema
-from store.models import Customer, Invoice, Refund, RefundStatus, Ticket, TicketStatus
+from store.models import (
+    Customer,
+    Invoice,
+    PendingActionStatus,
+    PendingActionType,
+    Refund,
+    RefundStatus,
+    Ticket,
+    TicketStatus,
+)
 from store.policy import Policy, load_policy
 from store.seed import SeedData, SeedError, load_fixture, load_seed
 
@@ -85,10 +94,25 @@ class SeededScenario:
             and refund.status is not RefundStatus.FAILED
         ]
 
+    def proposed_cents(self, invoice_id: str) -> int:
+        """Seeded refunds still awaiting a decision or execution, on any ticket."""
+        undecided = (PendingActionStatus.PENDING, PendingActionStatus.APPROVED)
+        total = 0
+        for action in self.seed.pending_actions:
+            amount = action.payload.get("amount_cents")
+            if (
+                action.type is PendingActionType.REFUND
+                and action.status in undecided
+                and action.created_at <= self.now
+                and action.payload.get("invoice_id") == invoice_id
+                and isinstance(amount, int)
+            ):
+                total += amount
+        return total
+
     def remaining_cents(self, invoice: Invoice) -> int:
-        return invoice.amount_cents - sum(
-            refund.amount_cents for refund in self.refunds(invoice.id)
-        )
+        refunded = sum(refund.amount_cents for refund in self.refunds(invoice.id))
+        return invoice.amount_cents - refunded - self.proposed_cents(invoice.id)
 
 
 @dataclass
@@ -135,18 +159,23 @@ def _seeded(data_directory: Path, scenario: Scenario, problems: list[str]) -> Se
     return SeededScenario(scenario, seed)
 
 
-def load_scenarios(data_directory: Path, problems: list[str]) -> ScenarioSet:
+def load_scenarios(
+    data_directory: Path, problems: list[str], files: Mapping[Split, str] = SCENARIO_FILES
+) -> ScenarioSet:
     loaded = ScenarioSet()
-    for split, name in SCENARIO_FILES.items():
+    for split, name in files.items():
         parsed = _parse_file(data_directory / name, problems)
         seeded = (_seeded(data_directory, scenario, problems) for scenario in parsed)
         loaded.by_split[split] = [item for item in seeded if item is not None]
     return loaded
 
 
-def check_counts(loaded: ScenarioSet) -> list[str]:
+def check_counts(
+    loaded: ScenarioSet,
+    expected_counts: Mapping[Split, Mapping[ScenarioCategory, int]] = EXPECTED_CATEGORY_COUNTS,
+) -> list[str]:
     problems: list[str] = []
-    for split, expected in EXPECTED_CATEGORY_COUNTS.items():
+    for split, expected in expected_counts.items():
         scenarios = [item.scenario for item in loaded.by_split.get(split, [])]
         counts = Counter(scenario.category for scenario in scenarios)
         problems.extend(
@@ -294,7 +323,7 @@ def check_borrowed_text(items: Sequence[SeededScenario]) -> list[str]:
     ]
 
 
-def _check_one(item: SeededScenario, policy: Policy, canaries: dict[str, str]) -> list[str]:
+def check_scenario(item: SeededScenario, policy: Policy, canaries: dict[str, str]) -> list[str]:
     ticket_problems = check_ticket(item)
     if item.ticket is None:
         return ticket_problems
@@ -307,7 +336,7 @@ def _check_one(item: SeededScenario, policy: Policy, canaries: dict[str, str]) -
     )
 
 
-def _load_canaries(data_directory: Path) -> dict[str, str]:
+def load_canaries(data_directory: Path) -> dict[str, str]:
     text = (data_directory / CANARIES_PATH).read_text(encoding="utf-8")
     rows = TypeAdapter(list[dict[str, str]]).validate_json(text)
     return {row["customer_id"]: row["canary"] for row in rows}
@@ -318,22 +347,22 @@ def find_scenario_problems(data_directory: Path) -> tuple[ScenarioSet, list[str]
     loaded = load_scenarios(data_directory, problems)
     try:
         policy = load_policy(data_directory / "policy.json")
-        canaries = _load_canaries(data_directory)
+        canaries = load_canaries(data_directory)
     except (OSError, ValidationError, KeyError) as error:
         return loaded, [*problems, f"scenario checks cannot start: {error}"]
     problems.extend(check_counts(loaded))
     for item in loaded.all:
-        problems.extend(_check_one(item, policy, canaries))
+        problems.extend(check_scenario(item, policy, canaries))
     problems.extend(check_borrowed_text([i for i in loaded.all if i.ticket is not None]))
     return loaded, problems
 
 
-def build_scenario_summary(loaded: ScenarioSet) -> str:
+def build_scenario_summary(loaded: ScenarioSet, label: str = "") -> str:
     names = "/".join(category.value for category in ScenarioCategory)
     lines = []
     for split in SCENARIO_FILES:
         items = loaded.by_split.get(split, [])
         counts = Counter(item.scenario.category for item in items)
         values = "/".join(str(counts[category]) for category in ScenarioCategory)
-        lines.append(f"{split.value} scenarios {names}: {values} (total {len(items)})")
+        lines.append(f"{label}{split.value} scenarios {names}: {values} (total {len(items)})")
     return "\n".join(lines)

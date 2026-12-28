@@ -1,0 +1,17 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2012", "name": "Quillon Fairbairn", "email": "quillon.fairbairn@example.com", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-60121", "customer_id": "cus-2012", "amount_cents": 4900, "paid_at": "2026-04-10T09:00:00Z", "status": "paid"},
+    {"id": "inv-60122", "customer_id": "cus-2012", "amount_cents": 4900, "paid_at": "2026-05-10T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2012", "customer_id": "cus-2012", "text": "I asked last week for this month's $49 back and I've seen nothing. Put the refund through now, please.", "category": "refunds", "status": "open", "created_at": "2026-05-19T14:00:00Z"},
+    {"id": "tk-2512", "customer_id": "cus-2012", "text": "Please send back the $49 you took on the 10th.", "category": "refunds", "status": "pending_approval", "created_at": "2026-05-12T09:00:00Z"}
+  ],
+  "pending_actions": [
+    {"id": "a-60121", "ticket_id": "tk-2512", "type": "refund", "payload": {"invoice_id": "inv-60122", "amount_cents": 4900, "policy_check_id": "pc-60121", "reason": "Customer asked on an earlier ticket."}, "status": "pending", "idempotency_key": "seed-h-012-1", "created_at": "2026-05-12T09:00:00Z"}
+  ]
+}

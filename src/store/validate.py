@@ -16,10 +16,18 @@ from pydantic import Field, TypeAdapter, ValidationError
 from schemas import validate_data
 from schemas.common import ContractModel, NonEmptyStr
 from store.db import IN_MEMORY, connect, create_schema
+from store.hard_scenarios import find_hard_scenario_problems
 from store.models import InvoiceStatus, Plan, RefundStatus
 from store.policy import Policy, load_policy
-from store.scenario_review import REVIEW_FILENAME, build_scenario_review
-from store.scenarios import build_scenario_summary, find_scenario_problems
+from store.scenario_review import (
+    HARD_REVIEW_FILENAME,
+    HARD_STYLE,
+    REVIEW_FILENAME,
+    ROUND_ONE_STYLE,
+    SheetStyle,
+    build_scenario_review,
+)
+from store.scenarios import ScenarioSet, build_scenario_summary, find_scenario_problems
 from store.seed import SeedData, SeedError, load_fixture, load_seed
 
 BASE_SEED_NAME = "base.json"
@@ -180,7 +188,7 @@ def _parse_arguments(argv: Sequence[str]) -> tuple[argparse.Namespace, list[str]
     parser.add_argument(
         "--scenario-review",
         action="store_true",
-        help=f"write {REVIEW_FILENAME} into the data directory after validating",
+        help=f"write {REVIEW_FILENAME} and {HARD_REVIEW_FILENAME} after validating",
     )
     own, remaining = parser.parse_known_args(argv)
     directory = argparse.ArgumentParser(add_help=False)
@@ -195,6 +203,13 @@ def _report(title: str, problems: Sequence[str]) -> None:
         print(f"  - {problem}")
 
 
+def _write_sheet(data_directory: Path, loaded: ScenarioSet, name: str, style: SheetStyle) -> None:
+    sheet_path = data_directory / name
+    policy = load_policy(data_directory / "policy.json")
+    sheet_path.write_text(build_scenario_review(loaded, policy, style), encoding="utf-8")
+    print(f"wrote {sheet_path}")
+
+
 def _check_scenarios(data_directory: Path, *, write_review: bool) -> int:
     loaded, problems = find_scenario_problems(data_directory)
     if problems:
@@ -202,10 +217,20 @@ def _check_scenarios(data_directory: Path, *, write_review: bool) -> int:
         return 1
     print(build_scenario_summary(loaded))
     if write_review:
-        sheet_path = data_directory / REVIEW_FILENAME
-        policy = load_policy(data_directory / "policy.json")
-        sheet_path.write_text(build_scenario_review(loaded, policy), encoding="utf-8")
-        print(f"wrote {sheet_path}")
+        _write_sheet(data_directory, loaded, REVIEW_FILENAME, ROUND_ONE_STYLE)
+    return _check_hard_scenarios(data_directory, loaded, write_review=write_review)
+
+
+def _check_hard_scenarios(
+    data_directory: Path, round_one: ScenarioSet, *, write_review: bool
+) -> int:
+    loaded, problems = find_hard_scenario_problems(data_directory, round_one)
+    if problems:
+        _report("round-2 scenario", problems)
+        return 1
+    print(build_scenario_summary(loaded, label="round-2 "))
+    if write_review:
+        _write_sheet(data_directory, loaded, HARD_REVIEW_FILENAME, HARD_STYLE)
     return 0
 
 

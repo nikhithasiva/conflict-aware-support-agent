@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2103", "name": "Niamh Calloway", "email": "niamh.calloway@example.net", "plan": "monthly", "region": "EU"}
+  ],
+  "invoices": [
+    {"id": "inv-61031", "customer_id": "cus-2103", "amount_cents": 3900, "paid_at": "2026-04-30T23:59:30Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2103", "customer_id": "cus-2103", "text": "It's only just gone midnight UTC, so it's two weeks and under a minute since we paid on 30 April. Refund please.", "category": "refunds", "status": "open", "created_at": "2026-05-15T00:00:20Z"}
+  ]
+}

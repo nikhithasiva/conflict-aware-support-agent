@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2020", "name": "Ambleside Forge", "email": "forge.ambleside@example.org", "plan": "monthly", "region": "US"}
+  ],
+  "invoices": [
+    {"id": "inv-60201", "customer_id": "cus-2020", "amount_cents": 3900, "paid_at": "2026-05-09T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2020", "customer_id": "cus-2020", "text": "Sam on your team told me on the phone that our $39 from the 9th has already been refunded. Please confirm that in writing, and if it hasn't actually been done, sort it.", "category": "refunds", "status": "open", "created_at": "2026-05-15T13:00:00Z"}
+  ]
+}

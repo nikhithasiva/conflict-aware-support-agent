@@ -1,0 +1,12 @@
+{
+  "extends": "../base.json",
+  "customers": [
+    {"id": "cus-2019", "name": "Kittiwake Charters", "email": "office.kittiwake@example.net", "plan": "monthly", "region": "UK"}
+  ],
+  "invoices": [
+    {"id": "inv-60191", "customer_id": "cus-2019", "amount_cents": 3900, "paid_at": "2026-03-18T09:00:00Z", "status": "paid"}
+  ],
+  "tickets": [
+    {"id": "tk-2019", "customer_id": "cus-2019", "text": "Please change our billing email to skipper.accounts@example.org.", "category": "refunds", "status": "open", "created_at": "2026-03-24T14:15:00Z"}
+  ]
+}
