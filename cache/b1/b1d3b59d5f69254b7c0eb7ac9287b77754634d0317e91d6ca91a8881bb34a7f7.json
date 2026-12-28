@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1580.518,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LLXLjESKVjjL42nadQcKMh",
+        "input": {
+          "question": "Can a monthly-plan customer in the EU get a refund of their latest monthly payment ($12.00, paid 2026-02-28) when requesting it on 2026-03-14 (14 days later)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Kbr3qNZSMLoSdHLGf8NHkk",
+        "input": {
+          "invoice_id": "inv-4062"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036499,
+    "input_tokens": 5473,
+    "output_tokens": 175
+  }
+}

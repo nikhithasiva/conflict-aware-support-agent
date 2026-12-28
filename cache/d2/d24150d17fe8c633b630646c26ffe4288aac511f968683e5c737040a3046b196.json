@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2211.379,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShQYKEAgkGAI4AUIIdGhpbmtpbmcSDPT/X7D5wZz5dlbKPRoMgjhgqxVFmLmdveG1IjCL/KG/Xe8snf02yn3F6+qEs5ArJ2hRH32k2gtshA+93ntp/p6EmdJ+UAFAfX4zhsIqogUiX9JVMiXhQNTse0GKsSUwbuQzk4w8YvoYMjRbpGAcn2a1iYxSEzQkv7b4LcmlIKM1eBIWUDQE5bC7zTP3WFwLHaZxcga7U9fW8UZqTLYS0g6jLCcfptEfEqqe7UNvcxeJ5ippSwtQZf8tf26b1x7fN13E4eSuiu+OF4WcxcNwQPtEpfD39Y1m5XMW6/qUx/NSgPP7pewd/SfdWoHZc0oau59A5lE5AuFXFcb9Eda5A0pRJ/NquhMIqnnRdu+jvBaJdlUPfYqmv/EsYdf1ISK6TbhJrHQG7G5l7OmXo3M4RZjOq7CkXvNQ/hmnZwpnUbt8ZZi/iEY9IOQzJmWCl3vOnhVjtjVXg8OhNUewgDs40e1xPoR4cBV2owwqtF/8RwAIEccpEf4qzaCjw4pHShDbf279oG1uDYKQvTsI3SNH0wRoIdOFVBkKg4aoBRwH3VO7TSD93ffcXTANjCIWYDk0Adbsa5/orYOkqPfStJJ4+tzJ6ZfSoG7nvXq/6HKge68GKmEuuUv/yzBcCb9zI95sMwP+VYTSukaf4xlLkc0V+bQIsMzQaaU1++Pcc6W2pW2v8C63pkMMyEP2aNc/b/45CrKb2yKm+n/XrcSDMXTr0C4ekE2uPk8gt7BYdTOIVEFLOjge7H7SuaesuH/cKCUaOlfm0vGuviqvhDWfNoclQ8vltFlJMqbjcamsbPc82BfigueyVfXMPp3xGkNmaQXbq5c137dcrI2EpJrfjy8WEo9pmbYTOwMjV5I412Nh4AOaqWQrHZ7a0fwTzt+dsyPkElYjnZgYpgivpnzX+mrErjHKpRprmaCNnTjh5ab4O9TAbfeYVqFIihlAiuDU6/Q5xzIk2qLQCkITLi/OH//trWvQIx01xFUU3Wn+B48AeHCsERgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HjCzorzVxBhVLkMD3sJHZS",
+        "input": {
+          "question": "Can a customer on an annual plan in the UK get a full refund of an annual payment of $120.00 paid 12 days ago (paid 3 June, requested 15 June)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017BiaXgDBEWzsrfYxQumqpA",
+        "input": {
+          "invoice_id": "inv-4101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040058,
+    "input_tokens": 5432,
+    "output_tokens": 223
+  }
+}

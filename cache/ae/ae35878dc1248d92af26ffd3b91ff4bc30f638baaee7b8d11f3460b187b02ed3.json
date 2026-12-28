@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2049.634,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018VZ3J7FX6WDncbTxLq6dxK",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Yusra, you're just in time. Your payment of $49.00 on 6 May is on a monthly plan, and refunds are available up to 14 days after payment. Today is day 14. I've sent a refund request for the full $49.00 to a teammate for approval. It isn't refunded yet. The refund only happens once they approve it.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037227,
+    "input_tokens": 6413,
+    "output_tokens": 230
+  }
+}

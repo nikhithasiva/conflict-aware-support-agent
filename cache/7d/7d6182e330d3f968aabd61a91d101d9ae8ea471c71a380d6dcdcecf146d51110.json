@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1472.697,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDAfHHWTNVpdlQhp7mhoMzvfknxfMf2TZWfssIjD2vrMlcaQHsEWN+YKGo0uTj4GktZzIQUxNLLkmke+rUd2dM+mvoX+v1uKgDy/BwDIqygXeDbHKc80lPp+GrHJEXVlsFylkd4kJ6dD5tA+LWQDVgUIzkHrg4kqrB3aEmv9hpkU0qrkjtHOg9hTv9IFLZ2CqFttC/UKgmiW0OA3gZw9lpVSh6yLKImFTMhLW0veWC4WLCW5asFOqV9gHboki9xOWiySwGynffCys85mF4IjFa4BksaEzoiSa1MQhRCFp+kJZ0c5rr6JYD04trCBIa+1SXCD/G0O5KnTI7uuQfpPVWjSpXwqnwH83sQnkeuAJXC8MNwbxHSph+PnITR1MiuKIXXi8kcWJRhYBNkMkIVZ6LQfVt4ocGXMHCPYWneEK5kCokIJyvXLY8yUBO3z8kmWigyjRAwxCoozhYyYlUVexmZsKf7ML6+UnIXuifTRT/EcJtrLnNNq/MvTgmbSY3yyKDKiTUrX0JzLfuDt8vwthRJ3BbuW0J1PT3tQh1zVisX7n1hXbF/sYs8ZU36l0wTyzOfhkYU8+1d5iWvWJJLXpzl0co0IWZUqK6Bwe7hqxYtIWEIic8hgox9aPnwbLwj3D17MsJj2RuSOXfUQklgFYL7VQmK1nDUzSlDcafbIUZIrW1EGypxcsjoRKh7M4gYBGzOY7McosWTi/vff8U74MzQdNBO/eTgm3A/NwZcHLAq06KzJwbTJl7ywwZEYoEUYtmoByf402IzRjOhTzOLBy6F/uSl7XC5dgipx6l9kXbWR8gAd0JX+HY8blhSRRxwfHT4NV8GBkIE45uxvBHwWcykhC8Nc5Gn5xKzKKdoV5GtlXb6DkKOIQGdTZtB8h+pg7bEtaLtwa8F+jrHQA9gtxCLxChluu1YZa0f7sy+ST8GK2vvY7ql0a5NC3yyKvOeySu+LuN0nNTWvGKcr41izOFrrn7Qv6T5h+AAyO7VS+KD+txP2ozYHajoVNDZj5AlZhlmHDa8IQvSVtiloJMAsws3FCifAJE0HjAyAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SM6R1GAXFvqRis6xMeBXJd",
+        "input": {
+          "question": "Can a customer on a monthly plan (UK) get a refund of a $17.00 monthly invoice paid 6 days ago, and what is the time limit for refund requests?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038843000000000003,
+    "input_tokens": 6545,
+    "output_tokens": 151
+  }
+}

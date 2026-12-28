@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2228.023,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Fk9Z9q5v8g44w5fP4eYk99",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Stellan, thanks for getting in touch. I checked your account. Your May invoice (inv-4091, $17.00) is still open and unpaid, so there's no payment to refund. I couldn't confirm from our help articles how to stop an unpaid invoice from being charged. I've passed your ticket to a teammate, who will follow up with you on your options. I haven't made any changes to your account or invoice.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037256999999999998,
+    "input_tokens": 5987,
+    "output_tokens": 230
+  }
+}

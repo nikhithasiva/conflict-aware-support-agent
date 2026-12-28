@@ -1,0 +1,35 @@
+{
+  "duration_ms": 3377.961,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Eics9XzHJFcirKidzZ9f3i",
+        "input": {
+          "invoice_id": "inv-4121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017khqU7F18UUbLyMvUvgRNf",
+        "input": {
+          "question": "Can a customer on a monthly plan in region AU get a refund of a monthly payment of $49.00 made 4 days ago (29 April), requested on 3 May? What is the refund time limit and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027578000000000004,
+    "input_tokens": 5608,
+    "output_tokens": 167
+  }
+}

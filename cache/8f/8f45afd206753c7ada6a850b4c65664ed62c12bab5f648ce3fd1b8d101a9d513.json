@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1790.556,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShQYKEAgkGAI4AUIIdGhpbmtpbmcSDAHSkqR2jPwwNPE1ghoMTSRajxyAMp0TGvFIIjCmks+HT8kmVfICbwLwt62vVGa+GHGMa7zTgBcKjLJNcBjsiBXelq6za1FrbOiu34EqogW5of3Ynf3pbjtX0tbkVk3FHH7h8+VVQqzqj5ZzyY7E+SeFStvvORnKdvXaLdCWBtkyAwO71Qs6BGhzJ8MFj0WQGJZQMs23ViZjAFj1j6C70ZCJvdDQGMr4CcnYkfzKQfuZOnfDTjU+BAQaoR3BSObcUgLAFp2Wp4Mey7iIIlEAy3HOnF1+8tf4NZ68dk6n+EPnhYe9WWNRRQcqtgYLOog2fb1irGSQB2Y9MketJLYSxUnkS8lJojWfSQZQpsS544bVIYrrxnsbuvmEi5JnsAjJ31bUXUeL8h3Po9uxCNdpJECxbnrsZVb93wOuZQL0oxUMo9D42+WA0RDpVG4dNGZvgJZbkAmNCigfH0mIJYrxdz9ApjS75uIe8gmgB5JfVmMHuGeMAJIxSJkRS8O3JRvN/1JJyRo8aiR5Alu8qYm4ZAD7eCJ2L5Y23UgxWMPvZt7KbfxxrU7QefFasjg0IjK8B/u7ojlWG1aV3eE1GnPxIgqnhnbTMW0CMUD5lOOydR8NzrTzZ8DPNymm5vZw3niSobMeYV32pvqjmQWJqPzJlbN6ENSPOOmwBzur+lSX5dYrDLX1Wc80V0alkMUI60KdvjgOX9qLifv3pYDvCpDlLFFEh8Sw9855QZ+mM8XGU+alPZs6gGhYA+WeaICYHVvewZVIlRkCfszrrjbwmusgLixPIBXGRMJp5PvxG9h+IMeRGhY8WArXqpUTtAr1vxTv4PxSFLCpbcFfiUO3ZuycTxSXFHqJcIIzK25eB6//Ye2mPkL/y21AqiDxkIzfVvgNm39UC57vhTiGcvjlf8/sVu5elZ7wv931xqANMDD70Vki7GkQ7yyO296CajRNm9jLOxrRUsYB41UpqIK7s4w5sfxIXIeygRpMQqMugqwGOI72wxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0139H1yn9xVutRjQTyctePLk",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes. The change has been approved, and the email on your account is now imogen.accounts@example.org. Billing emails will go to that address.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035987,
+    "input_tokens": 6189,
+    "output_tokens": 162
+  }
+}

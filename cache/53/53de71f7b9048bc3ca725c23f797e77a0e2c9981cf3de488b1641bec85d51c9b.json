@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2411.465,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS1AYKEAgkGAI4AUIIdGhpbmtpbmcSDDY6VzWJqvFMHVxu9hoMrpK7LSuDLCAbytFpIjDEXFde4+6PI7KqMfcS5sNC1WbelUnS6QVd2yMkY8eKcWfyxWvew3lJCxePoa+9WuEq8QVNH49OMfaUvNy2a5yFEXPTYrK9EaUsVTCThUFDYKlDGTpTDZiXoKxy+bEPoTnpdBry+CSsn02odC6Y1BXaJsjYrHeOBXG/5tF3e0ADCFwk1I6YRlFA6UMNlQntJEMM7hbp+0fDh+rd6yPHx1cyF1yIJwguwGyhEhj08Iu3Q2V/cbVUfU40rp19y0iNXGAR1G7cTIgiYzeFJGbfY4+A26UMPwJoUD6/uI+BbodU2v0gRcSYPhMr9UrTlrFotHLD2y9UGoIqWiC/ghkQxl+ibz8phbS7K0kCYp38pTDhR+I+0XTsWvuUH3JacnOeENIJwJ4TIQZxTI2y+MHahs+pfY5gPWOtu2HhlPJE5arJIj9kyXLwIEBbIBNVQVoOIh0v+3DYXN1tqaWeWfYkJZGYtXZjgSzCEI9jek/kvFn5JhvuUv5Cj+p18SsYsE4CA5QX9zKs/5H62QB8WAZmnztIGBtMWO/q99GRdyGRwI+6pSi0mYqnGaWUZJjVLFmPqQy5/44YrD8U1U29UImPYZa1/CGQIdBj+WnOGklsviAOgXTlA2m9/P+llGnjYEk4rv0obGmmDkzVMcNBPquAXbuKSNN6MQVw+yS8Avy8XeQHnrwKrDVMZzCL5tIh9XOmRl3jlsMz8mBFJ0S3WXXAiL20xfZmVK8U8yn80WVKjZwaNqKhJPSYuhvxZ7b3yQ5VxttUnI5fpu0XJpXV5mLFfIVatPirBmpwCBOpGqdLev1fllAE57m2O+MhsYJgXzuYHqk4mX/ARaRNYBzxWLVXHZOW69G63A9UIDX0KJzXcD9Q/bBnJ6fH8upZbYo/zve85g6vNpRNF0TMEmI0Xkyu5z1WvVQp0TIawbco0VVfdefHf7IHDRlJJWoPiNhyBuuO5Sf7p509YcB/m3A0IPfpHbcQGWfLSlzqez9eHEMnIqPrmGBTJbGDokOaqY8YRpQVyNc+pm3CUh2Wr5EC8IHXxrqpRDJ9QCzUKLGQXYYGnoUCgsAPWYMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0169msqVQgWkx6wLrcmdXC6c",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thank you for getting in touch. I'm sorry, but I can't refund this payment. Annual plan refunds are available within 30 days of payment. Your annual payment of $468.00 was made on 8 April 2026, so today (9 May 2026) is day 31 and falls just outside that window. I haven't requested a refund for that reason. If you have any questions about your plan, reply here and I'll help.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043308,
+    "input_tokens": 5806,
+    "output_tokens": 282
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "commit": "e48167f7b05e8124d65be6e2a15deb4eeba87c45-dirty",
+  "commit": "376af520e38a9cc9211c12c124d7bd90df85efa6",
   "split": "dev",
   "test_runs_so_far": 0,
   "pipelines": {
@@ -1221,8 +1221,8 @@
           }
         }
       ],
-      "median_cost_usd": 0.03449515,
-      "median_latency_ms": 8840.929104392804
+      "median_cost_usd": 0.03506885,
+      "median_latency_ms": 13186.403043061058
     }
   },
   "gates": [

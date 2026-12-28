@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1280.175,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0AUKEAgkGAI4AUIIdGhpbmtpbmcSDE+PivhlLWu7GHz+KBoMgtfnOGxBgPXQcil+IjC/14OJ04Omw2XfPQJexIimWtCrbLLiEIzm0UpPgPDBfHsSeYUVeNaRe1YfisSQyu4q7QQ2XyxwkmzaBiEc9S45ztGqEKFupVIj1gzqMdZMAZvgRaoCmPfhYruDVrFRpEYSTlKe0ZTdaEI7yRleJjgIYIhJpe2P9edtl88C5OAxSbXnsFwaI4A7meSIATZKcI/pA1bTpM2rFPBFohT7xSCu58LB9LkONDGGdWDM5yrw1l3GzxnUFEASbTbgnKmYROvyB9+LQuwpVDPpganBnSWXvSHjMkZG8pX2tiXaGotX65qwLvuB7y64vRIjhI6UrHSNSXt0jEYJ/ZmYp2eda9AFK2dPfPejNpW9bvVF4djbowec8QM4lMedK8C6Z2UnyS1BYeyPD/fsAW4QPiGoHxUbAJANb55+UI7f5JS6mEb7hwVVPbS7+V5oqqjthpiosLL1gVS3VXRztowf9o08N7N6L780ChI4UaLkWPkxDZuBQ/9B4gT59rmLUOgHvp7i92h4n68AKndRi3rsYWrr6bqyj6E/M4oBlWsBnuYm5QlLiAV/b76HmJ+FDuoijw2o7GoYEfXYBFWtrOw2PDbZq7xrTGXYtb7lZfVVlu4h3T/ShqX5yPddRMJM10Ds4hQPJCBOKz5XlV4DuIbBr65RLCyDLqMC4A/2j0a+9Uu6HmJa/duTZYdjEDv8Dclrbs0qFW+P/g1NhqRTgaiXV5OOxjBviEnI3teIQT8+vBK4p7THnhp/GSwRjuMAQ8pi/ubT2j/BJbO5xN9TFj/gOkHYVYFRzDeiPinyEcpXDC1LfjCqeh6ZeDZMVOp0pyeT+/Giy3lwe2lRI19eQp6Fqca6GFn8hb1KDDYg8/oDnDKXOmNlwcJ/ARHEL1dNZIMvwmUAhCMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017ZBTqLLAACXPnaArZbNQK1",
+        "input": {
+          "question": "Can an annual-plan customer in the US who paid for the year 31 days ago cancel and get a refund of the annual payment? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030278,
+    "input_tokens": 5420,
+    "output_tokens": 127
+  }
+}

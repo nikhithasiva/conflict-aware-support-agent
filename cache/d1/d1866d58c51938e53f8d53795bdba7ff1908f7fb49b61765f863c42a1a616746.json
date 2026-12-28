@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2102.304,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDKHdst9MDu2BOQH4FRoMy20ScMZBd/FvPXd5IjCQNWW02jm7QF/CUny3R8DdAu5W6QLCAKWzS6kaPmV1jdFW4hz+m0fgg/5grwewhFoqgQiy/zjsZj7pE9Fe8UXpr1s63QwvPZAHhQBI7IjPX5y6ZBWGdhxMnUAWyIIzTk4n0edhySCLFdrmvmnxzy7RMIzoT+P+m6nwnlvsY9z8t7znn7NsntwwXMCSD7cJCqhEWX+wxZXn63hB8lZr/POX7PIrVL1jW5f5LXqcOossHuksvojSNY4tXkhaLUK/0pBjHBUk9bpsITbeoNsJcPAPNzQkWhXHsk+5frfV/5Y7Eei5IuKjRypzltpa4tbsTDH+5oIr34hlkezDW7HMRyoPXvmx/EpUxPrzs4sSDp+0ax2AyQuHI6snG7knMnTrINTlXchst/upMLqK4bSLcSeISpF25ERPCPdQ+/Uigva4IHvaWbJksnScE+0auSA2rcT4HjW5SBX4hoQ9ELAiVqB882XVy/7BecT7KjJjDl+/LeXBeOzU+kKochoX6jMnT1Vft/r/r0Mpx717T2FnPVtLytuPJJj4rOYpeTsWmYjAI+XJdPX6pSqUkZsM52ieZOZBKMGkOOcTRmt6GyPZGFoIjwmg0dQUpeChCS2r5fpK9coV2oJnzvx5K6e5XMCwi/PlpcByQY23f62K8acIFOaHyshatlpbnc28UwzLl6BbEZuHPkw7xr+DcdVaTilnTDT/ojvQbCgZegzJJxoNa/0kvk23lfXG7AjurS9x60zduBRnKlXijcafUcp6G8kuSlbEDi/a65Zd832uiEEOtHAPUFXIMeQHV9pzqC/bpq5gdaw4vKWiPb011y7j0Qad+6ApTlfbOJgWsK8dv5qRKNAz0NxNaGF5/hP7UJ8vOB0xTdMQS5ZuOvdSjG6g0vFXetlgSi6GiEFp9W9fzZwbsNf8QEI79ghRLlaT6+gOqjT0NQGPMizkmR93c3BB0K+5FaHRNzqhk3H3V3IHGNgTUWAhO4TkwbTKcIvzSUWhT3u9zVQ1Pku1XM4StJQ0AamqGPS720O0egi5jA0Ipqo0S+tlJHhcqtu+NaQ9l2EE55CPtuMCla09RGi0a7EPFVz1CbuiFi3MqWwN9ii6eXZbjeLsUTuCgojwXIzmlPVuM568TJ1u5hy3F26ufYQD/q3uBCEuaLEzSeTyN2TVxNE+5A4Eh7nhDUUCD1a5ln3ZcBvYS+Z9JnbFU5YcovsU/I/VLQMqIm6mAI25w7bbxjT71k+LyVOdBRHUhJQlGprG5pXTf6qIWC5tHBj2hcSZy/AxDyHSOCqmBdftMvljIQXD94byCN+vXm+mzFpoEbdE4gUAzaEF5DSdyT+3aLidFsADJkA/CjplBwS7X30SN1KXnjM6TelRQhDh0/QA3NzWvW3QJyTvp63iysjdidQ7GhgIbAlJMO2doTsgsHWrbL9Vhask+poJRxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QiRnPMyRWA5hS2aTgfnQ8v",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer in the EU region?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034478,
+    "input_tokens": 5332,
+    "output_tokens": 197
+  }
+}

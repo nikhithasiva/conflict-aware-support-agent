@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2502.57,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlQcKEAgkGAI4AUIIdGhpbmtpbmcSDMssGYwwg+UW+ZcnNhoMASZz+r0HYEpJYmicIjDXiqXF4YKsF7tIeQWSE3PyD++rpTSGv/E22LiqTgfkx0zZ1oZclwQWh4Pqa9jZzbIqsgbIMxwIc5Y6wUKUMYoODBdtdfmzobgt+esuACiwt/zs28goaBrD4w3XzRvwqNxEiTQRwMT5sw3BN11cZEKd6VRO4MU9jpsFQy7aWiIG42EsCceUWuorDXb/H95hdU9AWlKKKT1S3AodYNf/xBiO/o77rBngyyhA7MZEG7M5Jm8+vkaBqarGiMF5ujbROs1pXDZQd6HrK5RE6Xc35HjWyWjXf/Ujc0DMDqSwLc+FPY2icFXQD4rlF0hAfuUTOTkcV6cshlHnaidiuvxYRON7t/WvJny+bTXaxqkU2cmkx8UhI3C4UXWXbV9UI8O5HHl8dqN0FwQB9FwQA3Xbt9HsXSSSkB8tEpYuOiSi9e4Y42tc/xhmOeaBlPC7R5UzJcl9753mdPue5JS2f6rq/1TLcpZvH9FefNbax439CgkvnSdfJiSGBiaSjhl12cN9faxe/tj8PySvjPZvUUkhfPaP0ZGmH2HoD/O6DfSpF1fuohXs48ZLcjTSECnYbDBLlz4DItV4PaoR60xCR6+6xDHBuf9uLtAvMaENnPpWZVox23LFrnVWYx9E/wX9/ZU+6E1/NQ2957Mdp5GFlOyf9+nt4mvt5ukUoSK8Xr1f/E36LWBsWvng+jA3z+VZ9b9A6sF2IdP0cr68YGkfNMxkG+zxAnPwibiCbxu00NNArX97RHybwcF9JZG/8b9cDrUqlT0IaEZkK3CJGVR/cuepauX82ySb6JjJxDr+IS1OTvEwlC+k9L5Z/0HiDXHxijYinRctp1R3cB7CZwaVZ1/QX76VangoLL7nGKh/POgsfzBPiq8La9viZZg3Pcp2v9s4TCmV4M/Li1YIJWc4QgKWxIbsOsftEdXHe4GE+ffCEeJ4UvgVO+wK6BW5IWWR+4iakwGrr00V0wNu4z4xNz56en4e65kHrg19rVyTsW3T07aqtCp1f9eMCFn9zjskStajYFQ5V9H43T70yBbPK4tDiTS4dyO+zn0XA6/ZG2nPXO6LA9LZdzTBXtjEjVT6daDOS/+/mbVCMDwcUMLpuuuCtSabYgm6DvYcYvew7NDh903lBbvjHXu4VGzoL/BNrmU3nUqh7/SN9RgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W3WqS4pGPRobXmikGcvocP",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the money hasn't gone back. The refund request I submitted for your 29 April payment of $49.00 is no longer waiting for approval. Your account shows no refund on that payment, so it wasn't approved and nothing has been refunded. The payment is still showing as paid. I can't tell you from here why it wasn't approved, and I haven't submitted the request again. If you'd like to know more, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051,
+    "input_tokens": 7626,
+    "output_tokens": 274
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2439.587,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSgQYKEAgkGAI4AUIIdGhpbmtpbmcSDGNlJ4euhZeZjgrz7hoMN4lBhlsMPQP/nOa7IjD+aJQ2Nf1dGx+f2x5+6z0znpP+JVUZUunDPcrSbXYNOvEd7h2uzgKXIs1z20+fO+0qngX92qrQwNJH0JdlG7oiGcQyHkgQXovKcAl8Bq8XUlDPz3/AX+ezs5ytWq+6sT2yOf5GoJNcrUXqvOVHABp9oEaaLJMWJ/RGrL4QrMrJQn13GKj2xbW2AnMW+pq5MZ3B1fdfubomxDVAWNJ/WtVCVoAfRJ7avoiPAzJzWLdViFC4gB9n/qu0C+JZBcRbJGUoWxbiA1ALHqkCujcaQ1S+Ix2Rjs7RzEAAUWZJQzP4Eaqq8uShdxSmgv45WNobouBlxjCE4nV7fq0cf7R8095311B0PaDj9Da6Uhua5cMmshYKV9u1WSKVx8EZOovaDTHI4mOlPg4sT/WHxs1iTSlpFSD0h2olX30+r6Gd3UY9IoYtl2q02Ig9fLe6sp7ieEXnCdXG7WU6rVkxnfsm8MBM3j4EBCUxEo4snPU1rBvhXmz3i4avqFdT4h06uucxywjHTzUcyVWBVGQG9KrUEXKOSVZHULFtePrrBtqRt6BJX0oJxQFeFtHaMBfD80WEftUsTuESEXjY2GOgCoPBaTMlKASgSKEMmTs4+sm6CSiT+aVQzehEmEv55TMDEQl9RFVJ92BQgvH0GiekmXlWvsiythUANAGWp2TzNYXd9lAzfuQ5f4taxRwX2Oc0mitmbpEFNQKbdA6PLyvZVvreyocYVuH1cgIJuiMWPE5gxWuMkE+6oo9Ce9EB5h/e9qUfAGVOVVGXPnj/8d80vRQ28RmXMNfBDd48wFNnwDhNW9Ltcnpbx9skgSeJMUv00fLYIIRi2fI85oGViqWIwbUshKQ60jSe1r8FaFhlVwI5rUOC0jXGjPYNAC+inKLly7OLPeN+WJdYXlvZqqK5QhOjXXq5GHXzQGC0r8Wn9Mu0ajmuImCblX2HzApb55anHdDTPUlIGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CUGpxfMnQzKz46wx1z7ma5",
+        "input": {
+          "question": "Can a customer on a monthly plan (region AU) get a partial refund of half (50%) of their most recent monthly payment of $49.00, paid 4 days ago, with no stated reason? What are the refund window and rules for partial refunds?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W6Yeq2Pzwc4Qjz3Ha6ieYw",
+        "input": {
+          "invoice_id": "inv-4071"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004162399999999999,
+    "input_tokens": 5410,
+    "output_tokens": 242
+  }
+}

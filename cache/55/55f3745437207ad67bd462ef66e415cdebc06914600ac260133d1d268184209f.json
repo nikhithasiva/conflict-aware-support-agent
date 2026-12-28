@@ -1,0 +1,33 @@
+{
+  "duration_ms": 4296.087,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSiQYKEAgkGAI4AUIIdGhpbmtpbmcSDNPk+2oeX1Yz51YpBxoMiOnBygSaZh6WG70MIjB6XmrdrYwxip3XVeDv8GFS7uQrLBPsCIZeufHpJZA8feP+hSm4ZJi7hAj4EGmbLKUqpgWI8cfCtReqPM+3ilq6Lc3rY3PoSE5I5JsF3uUAyhrdGzhJw1qjOHPRdgGqoOqNli5VbjdCCfibBC6JTEciZNVb2X1bVa++6YTADFhHVAyhMUFXMmrHyjaB+rRYJcMSjGBF+gC6z4OGaFKqZBCxPB6mnoXxzsQM28Oit6W5XTrUSCPXknEJYFA6BldnTS/z4WO+Pc0Kr5NP42td2o1vLBmE7HpPp7/CLTAPEFmod5JakKCWOH4HHeN5kw08IunUtlBsBFQ+wsqJ7GQQrpov4uyuyuk1+jMqPDrqC36L+JnH+FeAP5IoX7O3hd2BMJXsmY1kz8jk0evqQdN7lieEjFUIjDSuw6FafSv3FyIIKonu+dcyDEDD9HuLVZv7gKXL8kaHfMALpfk5J35xS7asDG2A8P4p+IdSMVnCBICtsC539Ix+vFysrMqj8Vsv3kspSU0C1VgYC50fJAEsUtQhoLzPN3hAcm8HVQ5rSQlAg5tsNM3qRzY/1vPSxZRwyfAI608+TGBqA2mL4OJIJXIg/YGZkRvbj+dymQKpzoh4QocNbxK/PcTulHrYy0p9aoLpMgDqajjTBtcI2fGpHEQ8Ymra29C9uHmYHwPmBZd+yXNleC3htIqvR+4/dhRtKDFNyDT7XOjgfdl8YMuMbytN9D8r6f5gPVgROslWzUT7/jnNhlC+hoD+cjb+FtZ4PX7FJUsSeeCNJjsrOAo/yBshn69FUcZjodd2Pj+vd64K1Fn9rH4HK/9vc6KW2CN8fc0bKA+VoozHHRKE1eyyKUUWyzWS1VNXc2dECNZQFLzijF8HRkfuJlG0ceoNz+2VDOB4LxuIjQGsDnRnBdZ7jc7Qun+UPtuSXejHPyUOeeYu1EHa6DCzEMG/a286/FTI1BFKdmQfrr63GH0YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01La5W16hWCNmATSAz3hVGUX",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "refund-tk-206-inv-4062",
+          "invoice_id": "inv-4062",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly-plan customer requested refund of latest payment inv-4062 ($12.00, paid 2026-02-28) on 2026-03-14, which is day 14, within the 14-day window. Full amount remains refundable, no pending refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0053036,
+    "input_tokens": 6154,
+    "output_tokens": 305
+  }
+}

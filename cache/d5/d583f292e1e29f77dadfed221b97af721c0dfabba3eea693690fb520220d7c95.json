@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2376.169,
+  "response": {
+    "content": [
+      {
+        "text": "Help centre doesn't cover it; escalate.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SrSoxYy7taQeuXTaijrhyq",
+        "input": {
+          "idempotency_key": "esc-tk-203-1",
+          "note": "Customer (cus-203) asks if there is a phone app to raise invoices from their van. check_policy returned no_coverage and a search for mobile app/phone found nothing relevant. Please confirm whether a mobile app or mobile-friendly web option exists and reply to the customer.",
+          "reason": "Customer asks whether a phone app exists for raising invoices; help centre has no coverage."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052671,
+    "input_tokens": 6117,
+    "output_tokens": 241
+  }
+}

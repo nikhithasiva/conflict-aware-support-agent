@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2944.148,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDJwXox+GErXuK74eARoMX/I2tfxdTfEZH2NqIjB/Ayo9hSR8lBzCNQDodYkb+s6fWIqUppE+bFBfsb3gPsWN1hbrLA50AIhzqX6A0goqswUoFweHqopk5q2HMtNh3izxyrIe+UDaJijo2TRw/yRhMLEYkHE5rinSRAP9OwwhhPMhztrhVRfWrp0PqVwivgOnsE+kRHV4aoOplxNfWpyMsKQ+KCMP+208hKJHJDfidpjWADf6Buv0tnU1T4zLiNCez/jrP1Y8Z0+xIf+X2b6u+EIBe57QKVwLuDrWzbJCONx2h4cXugzq4qlsL/UTHMxsJegjR8leDBVbb5daPAAPXL1vIIVl6DynErg/8r+xZ80wfrbjRpn3bGDZVR5iOxsNHhuhm0otrgkVCaAXtUIWtRAhCsC1LJb3fbhhTWjgQxeRwHVb8vGZpX85y/bd/pFdn9qchZ1d0kr6ZgQN0oR69NLMUEZHQwQawyO462+pBgPvGhE+Jjm+qYvK+QsQ9VMNXU8vDuVeOwmBbKqcvggjlGHSNpp77rCATQSIeyjuyUOaXDJ7A7LqV0Z5CR8WNhv1+gDIzlQjxXoNiN/onE83ASBcapK4lKGF89Q/fWB0gGUhVQaOJGkDKRLBddP48AmYIpoIdV+nodOv3QYWR3WGwL8vqN0+fB3YHUoLif25OyjrWniqBorCLCYeh+NGuRB9V/MHnwhgGF8XfmrygYPV+vycvR67drNHd5/MIfIk61qEs+tKHK0qtkMhXhFQiMRURVlfb97LBPngx4iDTmtrF5RlJAbYHWyB1/EXi9aMI/zoHJt/1uVXF/X1rhq6rbyu9BVmRBKcbAczOXrbi2HPfM+dJPFpfi/kVizP3l3PZEcJdCLgCaNAcayA1yQnfnMdRBHRs8sdpQS16eqssfF9ST5c2Fj/wxY8zMtnH9pEY7n5+KbxgsJAqK7ayeB+WHw6TNSLgZWdVJcSM2TD7L7i9pZVskraZYGkOs8i7XFY2F8u/cU6BXOsGlyWX3jT+yKITze3GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01N4uRHNs6tBxbEoth42GtDW",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, there is a time limit. On an annual plan, you can get a refund if you ask within 30 days of payment. Monthly plans have a 14-day limit.\n\nYour account is on the annual plan. The invoice shows a payment on 7 April 2026. That puts you 19 days in, and the 30-day window runs to 7 May 2026.\n\nYou haven't asked for a refund yet, so I haven't requested one. If you want one for that invoice, tell me and I'll submit the request. A team member has to approve it, so it won't be confirmed straight away.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004972399999999999,
+    "input_tokens": 5694,
+    "output_tokens": 324
+  }
+}

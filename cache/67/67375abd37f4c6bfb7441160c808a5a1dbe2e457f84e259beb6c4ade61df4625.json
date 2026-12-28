@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1891.154,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDOx0beNP5etDWNwqnhoMoYZKPAEMVMMeFQJoIjB9+ExcnDFwxFb7BL8zzNv8qtbKrlXJfPQ3APReshm2P3akum5MqS/GdNCphSYD4aMq1Qbp4W9Ai2kjSsSmK6Vu4K5Ll03AFf7r47DsNYbNp2Po2PpKe4DRaPJ9m2QqlctoislNDNxkphbouqZYj5MB2W8JG9W95easZ2xnsbXWwYHnYypACmYpxfZSR+nDFn7vlmem8ztRUiythQxSvpTTaHlrNVtK+UOpJimxzieW51WAclqTp0Fcpnp+2n6Wb5BDHXPcWDsceVR+sdhyqAXcDpIZQ//BtLmXoIFTy153sz4tdCXhre2Xq1lDXzXORssT6mNixhunGuSIP3343r1gv8bl7NHDogZBLHez2ROAA/yXAdJeA3OmEEqOTlzKkJtGlUtNW68G6XJjFkSg4EeQF6mLLc0S4EfJz+AqqVVGJABPMFQriHgH0WW5cQVB7c9tn/4Cr7XBZ2xwfDfqHdwhUc7w/TKUn9V3boIKSLE8I4jHDeccmiDkktp6M7N7UcIMJkgjohrNqinX/1s4L9g+z6VFrF1HB2hu/FV3/RuK0oGw4eNq1rd2sTt5ynbm41kmHW2LKFn2AosYAL/zF5zvPF5lxzAnYWV+iiFKu3fAV0esNhPaXm3YEqfSCBrnKxsorN0dH8cUlJA7rXTMywMWObPtnCgGrsXV1CX54uVN4PklAhFzbvgyA7VpCDb7OeJGNIZHEQWr01woT1BlRI9OcLMK6crZnMz4LRlgIrPVcy2o3xZ2AU0z9rUVBszeWYm4fbw+4QHSB6Grgupt2XX8nZmGRJQGPSQ+8GWY+VY1soakWqDVPf5WU5NH2F0EG7vwvTBIwjZjABE06TwaXL1ez6IHNLHUdE/2OT9kbe0zZHG8rpGLfZbpVHHJKm2HWsPIyrjv6Z2g6FX3e9VMWwztRWtEfssRCRdqAQ7jZlEPCLVbG/q0LAlJkjd48RcfxWuX/Vrr9maMeHyhjg+sreTFpP32Xbj2CO5yx2b3dZ3UY2u4uSYuyp2SqBvhXYOr1ckn5ZZlmZugxtakmMiZOAwemvWiEELpqI6EHX27XotfRtYll01pv9d4Ch0oVv9RgAFV44N0Lbup86ao+dHEBrlFzhPNaS91/5VQ4Lt6yob5Ap2LTjGdstOyx3g8Pap17RxOpT1iXaetVFQMfMBfOy0UNGd+DKVswifbTV41ER8x4P2mGVqBEyDoGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SSzvaetFZad5p1LnQp6pvW",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, it's done. The request was approved, and the email on your account now shows ledger.wisteria@example.net. Your receipts will go to that address from now on.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046555,
+    "input_tokens": 7045,
+    "output_tokens": 214
+  }
+}

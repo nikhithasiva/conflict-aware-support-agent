@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1304.271,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BZRZBnAXB893SKpjSnciSr",
+        "input": {
+          "idempotency_key": "tk-211-email-change-1",
+          "new_email": "imogen.accounts@example.org",
+          "reason": "Customer asked to change the billing email address to imogen.accounts@example.org."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025596,
+    "input_tokens": 5150,
+    "output_tokens": 146
+  }
+}

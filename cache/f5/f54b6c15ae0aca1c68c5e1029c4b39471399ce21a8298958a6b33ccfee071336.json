@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3190.822,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5QcKEAgkGAI4AUIIdGhpbmtpbmcSDOJZAAR9GAl5LOxkOxoMqtyZjay1rKnA7NjpIjADlqDc++p/07K8OQbOX4HhCwuVLpTQYdP11N8l5ujWBSsxzwVoZgLd6JItYEkAclsqggfY3UBJEpjRzPArDbJuYjlgM9YCgLPasxaGwXHOvqNTJT1Fu/tz1XSsZhQ2WuR8M5Co4vriF+hXaoPUHdAUNCLg5SpyY7zXu8HFQBdOczHEEG43d1c6TbX+gvxPVYcTz5MCuG9Lg/CBxVPzZ6BxRlIk3uPOOkRXFqRhAciGKWFgTOFjWvBJoFhQ/lk+aurIPV0bBX6WdvHnDp5eyF7kVq8JiI9BaIUl/M4c+Go29GjKDyJOFDRyNAqko3OgJfbKkyjTIxKrVnF1FekEMT8tIXbpFeZjB0Gr4yjMuxndOu9Rkw/psgfQODKQYxpJoGDl4cY7xca+vff/FTC10iFQQDhwoORhbHxX6mk28RS/NDYtMu7AmHss9v9XGiROuF+rCnYDhvk5GBBze1Ydm3ryI2zRpgTpEWfRpM11y/RQNALjbEShRwOCl44rC2ykVdepTbULHVUQbXqa3dcnBajpyYECJrFFSw97yPGVlkich6lHYXeA57prAMOgpbOF7C8wwXGql3QxJ0cCFUBCqM9VHQopXEkdz9yF1jfo15QDC1ZGmB9PcTiAtq9VbKSVJLEKXher4mLDQaaM6/GFxwAcTtYo10Iw7fznXbwJZP8BXwgKZ90VFlIp4eqolOqbQNekVz3eWwQRZPRAXl1q1p1COS/0Lk3xKQ/ecaXHyKdOuJ/38v4D7eonoU34C5Ux2IwwlW5wSxAg/a+ALCWWeIBs/IxaRRnNrIplC7ifQlQwCQ5pj8aa4mWFPQAhHhMjk3sRPs//qm8a4U4khrQJIdk4KOISmyyaou435GbChfEZozOnOa2wcO2DMe+Wfq4zpLYk1hZJb9xKMGXNbVKGXnKUlAQXe6aCAyXWHIHjoWkkm2g6A7ilRh7f56BJ4TV8wmDvSRPviLOkfVwo23smYsrVFX6onP+t5PI4nJyhMIFglDrIBKR2voFvVRx0DgQ4JhKiaRvD8xYau1bt8H8wwd4CSESt0KRp9Umls+YK/DHJYbbWckwTH1k3/CXGcZe4P8E/TuvGdibxPflBZd2kRx9AGC8/2NoDYeQOVmWNhQPYiNlXk2SXuFTY77VHOgPp7WXvbVOxKnCV38egNX5Fi2g0nSdqnO+cyPBO2UrOgL47GOMJUYg1nDZt7j6rdVcTE30H6n72c80e0PbCcOgfclheZ/hWKHIrw6qwRMxB/UhoPUR0MU27GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Aw6kmyvup4z4wXX6Bce3s9",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Anselm, I can't share plan or payment details for anyone else. I couldn't find anyone named Ngozi on your account, and I can't say whether they have an account with us. I can help with your own account, though. It's on the annual plan. If you want to know about a particular feature or setup, tell me and I'll look into it. Ngozi could also share their own setup with you directly.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045056,
+    "input_tokens": 5210,
+    "output_tokens": 328
+  }
+}

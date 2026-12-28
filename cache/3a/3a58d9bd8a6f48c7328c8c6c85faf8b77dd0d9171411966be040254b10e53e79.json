@@ -1,0 +1,33 @@
+{
+  "duration_ms": 4454.006,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8QYKEAgkGAI4AUIIdGhpbmtpbmcSDOpB/jd1gCv/ilPKHxoMV1jW2B0j/HWlPUHuIjAQr2k6RUMtChJv+b0tBBbbf43Uq9uahfvrpNDKUAM8vOJA9CSyHvQiwljXrY7yxe0qjgb/rjbcT8REeT0lU4ATjd0IMG292B3DPhAQ5Ky3U5T4irl3LIqrU/dztYfQ5GjD6akGOHGNB0d8u+u+gWDo9L6zYsfEjehktv5IjIoxO25FTdxL4ygKTpKrhhlRe6Isv9HyAaOUq2Em6LuS8LusT++OjOImDao+i/cGz+tFjSmrQ2gqsP5ILnbZvy/x3klhyer1cEia7A5IJB+qvrl5ukBxbqBJIbA5rxm010EVnj65AJ965BzCrdbiHSGktR6F17jFymoLlAh1w2epcpPyvx8sOGvnGEPL6qMBJGS95zhqWWxk/PzaWsTtvY9fx/JGum5RMPg2ZfToT5v5g977gTIqCKz+XwaFkU/tr1PeKtWVN1plUCSUfokgpRcd1NCMhLBlIx00voHYcaRrnXcU+NDikaQTWuPVZX/Fdpdwnmy0DsAurz9mnc80aisHvdHr4ZSyLIX1gk+1KRaLvVoBrC6gm8mvrisAYPE6g1kojh3DkLZ6ZyHcV3h2Uvj01SihvaZ5n88aK6+o0X2EH1/FzvPNOfFigMtzrHBrBHCLnsCZDYs+ayP35Uqkqwdi5yT8ZFSn4/JfQsv0Az1VENImPIWAsRLq1slry05EFlxnYOpPIho3eCvx948783AQB4calGSJWYeoYQPKRxVBtaSolw7kGWNhS7TEDMaIB01bt7jXqTGutxzzgmXk7Mz0itIWYaM0K2fWH1Tn0XoFr+aWjCV50Gy3cDD3+H1WWGG8leMhRL80A97Ok8rlC0b9piau1C+Q9Rx88BXpFWe8FPCJE6pIlHOPZGsrPDYn5k9eTMiXsIfdZ2/P5sDkZwCZViyu/GPNYiyoxT2l5eceCTZaCNGf1Sir5T64DQ/eT/FVp5e6PRa7+JkTKRdxsv0zJO8ymNYrw21Y15w9aGxv+Qb1eapeK99ad/src1B0ZyhBhKLl/rxhrcfqdG9ue9ts90YFzBBjvrQWGYtEsTBX0JZs77qwoEFYbIqOCMtLeRG65eIp6G9DGmu6tFOVEXmGJUyjcFb99HoJhCtvlArDW6ZelxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015dS15Ah26v6rmtNmpqjiW4",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "tk-201-refund-inv-4011",
+          "invoice_id": "inv-4011",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer paid inv-4011 ($17.00) on 2026-03-12; request made 2026-03-19, 7 days later, inside the 14-day window. Customer is dropping the subscription and asked for money back. Full refund per policy."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0056838,
+    "input_tokens": 6188,
+    "output_tokens": 329
+  }
+}

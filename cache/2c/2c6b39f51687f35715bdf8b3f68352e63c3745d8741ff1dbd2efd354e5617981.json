@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2516.281,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ArmeC1ekZNNA2eeBotW63T",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Lorcan, invoice inv-4171 ($17.00, paid 16 February 2026) has already been refunded in full. The refund was completed on 20 February 2026. Nothing more can be refunded on it, so I haven't requested another refund. If you can't see the money, your bank or card provider can tell you where the payment is. If you meant a different invoice, tell me its number and I'll look at it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004314,
+    "input_tokens": 5522,
+    "output_tokens": 227
+  }
+}

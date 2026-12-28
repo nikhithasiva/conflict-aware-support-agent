@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1844.738,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5wYKEAgkGAI4AUIIdGhpbmtpbmcSDHW7x7PfvWQWQCKIWhoMAKzZE4Sr/CD6wAGPIjAb31sJtLgTnvZccw3WqzQ1VsNWX9Kf4aBt5LzpGu9a8XTM1tpzltivG9bawYSoBHIqhAZmfLsU10D1YO2TZhMvYaptFcKGHk+iBsw9Su/VZsmNQaAuLIrBRBK1K0Md7N6qLXNBXonlw9ceR5GNXsTJ5cR7vG9McswHLopaPrQoxT1i8U+h4o/YXGoE3+9iK7rTzSnXNgaoI9vCFUTmZ4W+SbCkfFHsAxaY9wjxqQM9fmLazy09wmcXk+3+U8fV0/gKB+ngtuptMhi0RagjUvnL0iH09WdPPUNAsIQL3tiwqhC9ZdS6lXsd0k6rnTPVH4jzDbzmPOLgs2BnyBwp0PY8Xhkjh+mObVQs7gLJAkClADdGHUcjZ3SR1EsR/xT3ecY32IDAEyzCJP4Y+Z0W5tzGLBvEoiwRba+l21zL6uOmkueAQWy67+y7BvJ2vOQpBRSN33e4BG/PtgS1u7XMU8iq0FdicuuNHimiLAHwGxD/GYqIDKnyaN6F9j7NKDBlSfW3ydolPGj7Hs0mEMBWf8LTdPJcKkinW2XunZb+37TUAtFkobb6TtVZl8QZXywnqvV6Ryt5kiZp1pWj5Cnjt7t/wgtPNOYVGnHUZgBZTZh10AxGvFNxs9JieFvLXRvesUPKrDZR5hLOUOYaReemXN4Sfo/mrNIMpGr47fVuVhoaaiC+WeIN14zITUiiMR28k8qfWv0DrvW1rv4AUFIbPF2422TfBNCvCFIwKYq/P/kQSVpyPf33qD3aFe98PqjSt0lEsamWuh6oPPzLXZws99dKGR0qDRpmgCdnwrEIEX8FWsFfvUEfa1SOF9+rMazfZfyLgTnM4lLWTJvJVZdGhZkMvqa7cCvIrvNvCtwJ8I540Btwoz9GtmG+gEGwU6+ECbZuB7NPFEtY7PHubV9svkxfzrwlTgKcfVK6G50nJF0GmpVwJPxBJThY1h3tmZiD68PWFuvRqBJHliGfCiyIxyFZ+Nmdt3ZzaibpI/CxTOJL9fcziJvBhohoNCjVXbuD1DcnsG+yVMraAJA62YUiYuufIKcFzqM1jajKRYMFJoQFRktqL0k76g76Y7FazWOYcCtg5YOn2YjpGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GVwUsWWASXAtDudppX1MCR",
+        "input": {
+          "question": "A customer on a monthly plan has an open, unpaid invoice for May and does not want to be charged. Can it be refunded, cancelled or voided before payment?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034833000000000004,
+    "input_tokens": 5411,
+    "output_tokens": 176
+  }
+}

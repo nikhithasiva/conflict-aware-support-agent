@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1779.128,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Em86L4A6MuWQoLKyB3tFji",
+        "input": {
+          "amount_cents": 12000,
+          "idempotency_key": "tk-210-refund-inv-4101",
+          "invoice_id": "inv-4101",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of the annual payment made 3 June 2026; requested 15 June, 12 days after payment, within the 30-day annual limit. Full refund, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046845,
+    "input_tokens": 6135,
+    "output_tokens": 238
+  }
+}
