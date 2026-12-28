@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2437.211,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011sav7YDJvfVjqbBJanHdKC",
+        "input": {
+          "idempotency_key": "esc-tk-110-1",
+          "note": "Customer (cus-110, Saltmarsh Kayak Hire, monthly plan, UK) says service was down most of Saturday (ticket created 2026-06-16) and asks for compensation/account credit. check_policy returned no_coverage (pc-001) for outage compensation/credits. I have not verified the outage itself or promised anything. No refund or credit proposed. Needs a teammate to confirm the outage and decide on any goodwill credit.",
+          "reason": "Customer asks for compensation/credit for an outage; help centre has no coverage of outage compensation."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003381,
+    "input_tokens": 5372,
+    "output_tokens": 284
+  }
+}

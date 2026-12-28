@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1823.887,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDP9n91+IMIWGx09TWxoMpK2GUHY3FpIkIRrNIjADMsnKyM8RYgtJr3TLzOfU8PgOVMrpkqqhVQ8IJwtLd7IToJI9mH7ivPjy4X0pfYAq5QR9Vge+3Gjj4g8Dr3WMwJ8BTPpXccCslDhOLi92Hqb7nas7O8GRQ5RTon9c9klH8Zw2Sek9GsL7M6v/yaAlzyq970aOWtIJP1XmaYkP2RUQxOlnqUytA2UuUMj9Xp2VXEdTZOe2LTnOiw4drmdfd5zWmRz7qRwUdgmliJpVSg9PnSpvOEvdopHAj96lhYK45AYXpzFdNEJ7qe68osBb8kbwLpPsPWc4WM56LcfIx2JNCDc9BVXuF13L9W7OEb0pvoRqunhm8a4hDU8M7rltSIHAmruvA7yEjZgzRIZdiFo+t5BBZVPL35QD6mWhw9hJSsFgqob8i7eTmfMHvdBM0l5GPinJQCNfJwIBj+xq0E9JYZpgpM3jUzPYxkhzj/ybDD87es02wVZycjOlA2L+fIz54igJxvlWfTzhIveTvfn8FMDTjOD2GmWPZ2mZ3GOS3raxpk+1YTTTJIgKx4UnyThI8x0DoV4cK+TRZ/eNqjdViYXPsqbu4ET60ZwWOw3D/vSCN7+i/Z2Xu9ukebzb0ZqS7yQ3AE3Q9kYesnhutPkUxNWZRn7mzV/iHlPZfN1Tr4z0rfUko28wfGzRTaKTIns2MsLJ1JjmwV5jibVuHnBHrIJh0OlP+/ZL5Y4CO8TT17nrknNgr+pzCaKOEdj64IdDFcykdULXsocQNttTCAyXHGgeSBe+NXLIn/e5OGmRq92sY4i01wp/RGlka8TioM7k44YwNfRE/bOk7oqFOrxKl6XXsl3AvyeiNAPOWDKmpIsWL9KtDc32Xng/jaB+cVIQcLoJdJbzT+hwtvlnYx9I+SWxbLolGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Fg5UNPCniwrRcxJyA6CMYS",
+        "input": {
+          "question": "Can a customer on the annual plan (US region, paid $120 by invoice on 2026-02-14) get a refund of the yearly plan, requested on 2026-03-16 (30 days after payment)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PhEq5FospMAhoJ15PPMdMK",
+        "input": {
+          "invoice_id": "inv-3181"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002769,
+    "input_tokens": 5452,
+    "output_tokens": 222
+  }
+}

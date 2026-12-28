@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2259.982,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014S8D6vzpSTSKPzFKAiQP2J",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "tk-135-refund-inv-3351",
+          "invoice_id": "inv-3351",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of the 8 April 2026 payment (inv-3351, $17.00) on 16 April, 8 days after payment, within the 14-day window. Full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048636999999999994,
+    "input_tokens": 6159,
+    "output_tokens": 242
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1574.754,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Bk2Q97TpUCWpaByDYSkWAY",
+        "input": {
+          "idempotency_key": "tk-132-email-1",
+          "new_email": "money.thistledown@example.net",
+          "reason": "Customer requested the billing email be changed to money.thistledown@example.net ahead of upcoming renewal."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020521999999999997,
+    "input_tokens": 5184,
+    "output_tokens": 153
+  }
+}

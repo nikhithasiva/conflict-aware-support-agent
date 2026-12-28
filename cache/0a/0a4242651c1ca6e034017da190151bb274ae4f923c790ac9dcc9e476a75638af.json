@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1724.743,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GRCeEu7nddEM9jEAukqEAs",
+        "input": {
+          "invoice_id": "inv-3121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XXejyTMj5gAGq7zMaLRPeU",
+        "input": {
+          "question": "An annual-plan customer in the US paid $390 for an annual plan 12 days ago, has already received a $100 partial refund, and now wants to cancel and get a refund of the remaining balance. Is a refund of the remainder allowed, and what is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023996,
+    "input_tokens": 5458,
+    "output_tokens": 185
+  }
+}

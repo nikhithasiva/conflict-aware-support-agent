@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2535.781,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDIzw9Nu/i7FUZAwnnBoMaEy44RPE7wZMWzSaIjC4LbdDvOAoW7223EQRdGKqYPrKres1l7zobCllq+BZRp0pWOTZoifTsDAC5B9iz8UqvwbNi3ZdMQZnyMyfr31bDxEMFalwvnpEVutQMncbQDKN7vxxZchmZ8mJBd4sQPbRyZw9mwY2frJqDWGXSQCVe+CGNRLtznbKtsmHacabzgXuOg5SOdHW5TWV25JWyp/BWmcLJ/nZdaKdHjDLAUcv80EfoWAb3Ij42kGdECec98MzQXraRJhcB8TcAEzGNPARB3fCeSu6s5+aFB/0ISvWJn/q3DU2c+NQVF7LSYgKbZunlo/IdvfZpt4mgUuA7ljGdamVslrZNkhyUh+fZ5TaTXYLyGr7r/eVxGUrx41dEDJeGBxJtjxXyy+7tse6QBirII3g9+wkltzXbs6iEBnzW+nFU4rBRIIhLgC/mnMSzp0+Uhu3s0+ITfvntpfy36TC98+3IfplPWBKQ/V3OZ0DzhQ7hDZV/GrrrqovE1Jj5+haVOlr6NakIKFaa9kkXKTxoWhwxcGqeHVCBAafP1hwI90Ppv+k1gEmcLjyo/9RSXeN1ctNdVJJEG+cmLA9u4TR8e/6qcLA2Fpyrtn9sVRatwB3A1u+8RsofC2WywDq6QuLH7lA6IKjXcgOt8EvBDdRo9E5zHCPECumrxVtmbnlUlTMWyIWQAoh7MTn9Q8f/P70hooc+zNt0Mikdi46bMNF7yWwbg3ho9eiwTezUvGIZJOhd/C654rxHgpKgUqjfOdEPl1xYKYWTB8he2KC/P02wys2kXCnVyy5cWmt70xBj9wYgPctcPlJCIdv99NLUPOhbqB4hebq10OrWVvq0yVwV5kLeRAzW8wnjyYJDbgqMvwZfj1ApMJckqQAkEvJs9EanMocdahP+ZYpeJe/ajomtxqLfwHcxxHXjuvRsd6zrYcj/yhTSTHUw4qkGN0E8KPgSDZVWaXh7lxZmNAw2+7wfHviuNoHu+poohIyFZ+u1z8+yQp3+pUYzDY9g3Kqr+OI5/tJd2xot/XbBk1XdT2heY8yYdvXUOPMYXfzbSSABT2RLQT4W/i94pm6ErmSRh06K6B4YJAn6zxDezblNuNWqyZF5IbmFswmvyXzfn/+zQ6y3/Rl5EHDR+QwUwkJfFoMoCnHTcO6XSv1KhGl06sEogNEtOBxKz3OQtkU+Riax5gYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HTHbrtz7b1uyW5yRpKREbe",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Verity, I've checked your account. The refund request for your 8 April payment of $17.00 has been reviewed and is no longer waiting for approval. The invoice shows no refund, so it wasn't approved and the money hasn't been refunded. I can't see the reason for the decision. I won't submit the request again. If you'd like to know more, reply here and we'll look at it with you.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052499,
+    "input_tokens": 7449,
+    "output_tokens": 285
+  }
+}

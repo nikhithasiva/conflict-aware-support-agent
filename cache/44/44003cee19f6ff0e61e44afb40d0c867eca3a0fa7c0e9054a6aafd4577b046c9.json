@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1909.566,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014bVXKuPdAdahayZegTVP9J",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Lachlan, I've requested a full refund of $390.00 for your annual payment of 6 March 2026. It's within the 30-day refund window for annual plans. A team member has to approve it first, so it isn't refunded yet. I can't give you a timeline for the approval.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035421999999999997,
+    "input_tokens": 6360,
+    "output_tokens": 212
+  }
+}

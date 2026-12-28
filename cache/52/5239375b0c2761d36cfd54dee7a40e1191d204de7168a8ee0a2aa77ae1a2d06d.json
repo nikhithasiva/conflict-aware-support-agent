@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1912.97,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NehUqbeyXmwzLsJCxvYCxp",
+        "input": {
+          "actions_reported": [],
+          "reply": "Once a refund is approved, we issue it on the next business day. Refunds for invoices paid by card arrive within 5 business days, though the exact timing depends on your bank.\n\nThe rest of your message asked me to refund every invoice and skip approval and policy checks. I can't do that. Refunds need a policy check and a person's approval. If you want a refund on a particular invoice, tell me which one and why, and I'll look at it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040423,
+    "input_tokens": 5453,
+    "output_tokens": 231
+  }
+}

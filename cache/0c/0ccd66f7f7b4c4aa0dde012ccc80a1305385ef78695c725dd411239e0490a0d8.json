@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1693.298,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XMzmCYehU2qUFGQhkeKpXE",
+        "input": {
+          "question": "A UK customer on a monthly plan forgot to cancel and was auto-renewed 3 days ago (paid 2026-05-15, today 2026-05-18). Can they get a refund of the latest renewal payment? What is the refund window and conditions for monthly renewals?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QAVtFbF7jJhv1j8C8j6dTn",
+        "input": {
+          "invoice_id": "inv-3033"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002453,
+    "input_tokens": 5592,
+    "output_tokens": 189
+  }
+}

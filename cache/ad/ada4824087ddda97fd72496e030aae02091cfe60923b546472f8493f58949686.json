@@ -1,0 +1,42 @@
+{
+  "duration_ms": 1171.681,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SJaETEGoL8eMKkybMrK8Jw",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LCkK9dmHT8wuin9teJbuaX",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019hZbfwcMJXxodLKEeYXRSu",
+        "input": {
+          "invoice_id": "inv-3331"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002524,
+    "input_tokens": 6680,
+    "output_tokens": 109
+  }
+}

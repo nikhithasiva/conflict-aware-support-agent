@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1662.836,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan customers can get a refund within 14 days of payment.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Monthly plan refund requests can be made up to 14 days after payment, matching the refunds policy.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0085,
+    "input_tokens": 3265,
+    "output_tokens": 197
+  }
+}

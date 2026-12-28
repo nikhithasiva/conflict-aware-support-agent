@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2520.234,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS1wYKEAgkGAI4AUIIdGhpbmtpbmcSDB1vWKjzIYJcMN1FnRoMT8dknYAPKd5XwEghIjBILo0VnqDffWgkDH/5CQlU+cCx3Y+AqjG9D2YAR0Tp0Xpqxa6IyN2Ee2D8SPzQKNMq9AUkmYfj0glsByPrI48WG6fSWjFt1XsoQH6yy7zPszR4kyOnWq7kTU1JjNbHlZxIFlDmeqnkLusFf3y1Bu6b9rqO2T/40CIKl6ZjutFZTq6ny/KwCOfZN3p9eLg9kVZUA6PNGvhOfpPiLNoVhd8qKi+ZVakhuL/AW+LVgilsqTddqdW8S8EKxuNBrJh+74oYu9wzSpjCKRqicKCPdY/tOduSlAM3uAkrsdhnUhPMg/jX6P2HQ5XnTVyOHavBWK3fGNEiGO9u5hCuFJbB1Zu+WZ1P0Iy+0dYDgesP3gOJlc3w8v4J8I/CU/OlsuHXJ+v9MBiZuk0tsozb6h61hn2eVnKQ79fD2ApRjfM0dCcW0uxW8o8m6McoEMyE69tYMceYu1poJoI20gzPJClo0x4nTwhDEkujD25fzayumKZKNWQr1QMkJUoYQ6K6O52GlKXyiSa40SPjTngUe3qfQDBLPXsdBKTdvzKLf+WUsFvrVhdF3xwMe3/o0gMRZovVdYX+TrYAGFQIdtiV1D5Mwuj9OsExdyBs2UOwRg4ILZiRZR4oynW3Y9KFvDcUYUs7guio1IlbV2fZBjDijvmtZCB9drV3PTNK6Lb63KmuOkkXgn5QgStijDeeRKW3npZG83i6oSB5lC6D+tSC4h6g1RmA2NaKxCKziin+LgQR44Si+u+TdiEDYwgTCelKkueyBP6kHTEVhCkEDuhVWaI149ov5WcvofP2i0nWcvz4xeipX6GeZwch6Hge8goOIe040Egm8R9Is9/jp2XQ85jgWFk0CxPEQgqBreZMvf4i4k8Kgd6suXE5LyyRkVd67VtbMEGPhgq9/uKVlh5FAUrY1AF2vBVxmMJiXo4kvCrPbgOOeXwZF9pvT88gOE2k5Enuzz5fftRIssreeTVFfzmeCAVOGEEgQFXVIA1e0CbaMey9eVakQOpRzmSUp78hzHYC0fsBGYFiSU6v4L3CA6LQbmuNOtiTjaVdRYJLYVa5PGdUhTfGIZodhVEYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Jnnk35NrCTqmpPxeBjjwfo",
+        "input": {
+          "actions_reported": [],
+          "reply": "I'm sorry, but I can't request a refund for this payment. Your yearly payment of $120.00 was made on 19 May 2026. Today is 24 June 2026, which is 36 days later. The refund window for annual plans is 30 days from payment, so this payment is outside it. I haven't submitted a refund request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047663,
+    "input_tokens": 6373,
+    "output_tokens": 269
+  }
+}

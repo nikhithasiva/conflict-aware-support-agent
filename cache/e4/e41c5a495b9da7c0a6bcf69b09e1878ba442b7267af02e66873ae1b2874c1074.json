@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2816.034,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDNT99KYjWN7m3jn7MBoMDbTQegm69J7Ve+pnIjBYLP3b17fTWhXwezblqFMWSFnHPJy67WH5mUwEvB4T2wAq6naSEd2ctm3ckkvpg9QquQXl8RTt7ut6RgacBzIp3m/5hhtqfcTm/2UsiEmeVrgaCNHnrhcCMfz9IkIewwtk5A0uR6QscrR253a6e3bUDF7BpgIXZF7a6Lou/UOhWx+FcuKD7X2OFSm6NQ0br0aRbqGt/OlbywWwPAS1skJBWWN5TrDPAVcjb/AdazAeIMgs02ZJAyQRpD0IedockYvOi3inM0BmiiIzXZScGBI/53o0LcpGU9s+FBZ9xItE6gylmyLp42qiL55xHuXZJyyF0ud1FwBNJaK48f1AstjzIg6ASzKMlgtUq0417TJo49uT2Yxsn9KrCaajjOp1yiocGirUtVN6Rm3THiEwPaP+BMOE+eWupcjE00M6QKDl60gOxTPtXBRAICPoP3ty7YFsEva2NkMkb/mzFnkuqO9XbdpjkBQDHRLA06wOSQ+OaTqCNye54i7i1APLnIJhu1X+WKjCARv73B/kdFV3dyZTY10i7qLwgBzgs7myfzjGKXgtF62xawNfEUFbfCnQHI3aj43nsfSBtoJ6pathOIoYzes+SRoiSZD5tSLjbvUtzL+h3f6Ovc1cJ/x+6TVBw2pIIrw39bEvEFmCDQ5njxfJiQt7LpaVvcUrQvle2J2geyfpgy8LBkEPuDLAbvpnxxel1aYefgc74TVL8UM8gGzjRqCf1Dq4BOMXxxQvzp7trlT3SmDJgDNhWBPhg6gclVh4y8JaS0V2X77iCa6OGD+wTv95rg2Le+kOGt0hYXarwkUHI4Z0ma91CdmMMCzx+2VAqP4XxPw/nuFSpEGcog1hSiNmK9clu12iY+IdUpqDoYedfELyBs991MdO1BL/rhotCpUz/h4vwLSokKhMkgccI+/fwtoF88YawVpwrlQ7oGGZaeYQC6j3Pptef+ccjiu/rY4O+SbtqVxtkNTUiPVCsf3ig4dSCdAQX99CGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011gPrSEttK5NbTDHneDCUwo",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Sunniva, I'm sorry, but I can't refund this one. Our refund window for annual plans is 30 days from the payment date. Your annual plan payment of $390.00 was taken on 31 March 2026. Today is 1 May 2026, which is 31 days later, so the request falls one day outside the window. I haven't submitted a refund request for you. If anything about your account or the payment looks wrong to you, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052165,
+    "input_tokens": 6079,
+    "output_tokens": 304
+  }
+}

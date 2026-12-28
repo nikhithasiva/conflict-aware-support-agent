@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1462.84,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EtPuB5FbZHrjvKP9x1Pxv2",
+        "input": {
+          "question": "Can a customer on an annual plan in region AU get a full refund of an annual payment of $390 made 7 days ago? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NyDPfPERj9sm45y5gjEVov",
+        "input": {
+          "invoice_id": "inv-3331"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020533,
+    "input_tokens": 5395,
+    "output_tokens": 151
+  }
+}

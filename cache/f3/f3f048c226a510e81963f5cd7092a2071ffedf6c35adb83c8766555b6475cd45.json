@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1659.562,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HXR8FXRkE9CVJkyoMGKc4h",
+        "input": {
+          "question": "Can a US customer on a monthly plan get a full refund of a $39 monthly charge paid 6 days ago because they no longer want the app? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019nfMfDqxmcH8nyofjfTaTm",
+        "input": {
+          "invoice_id": "inv-3011"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032935,
+    "input_tokens": 5429,
+    "output_tokens": 153
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2711.25,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnQYKEAgkGAI4AUIIdGhpbmtpbmcSDBD/4CljVfzPD6wt1xoMuLwiTHfGioPHAI+jIjAw7JkF4A2CTLGNNbFZNNXxKNgP31OAdT/UetH2h5bVDXJRBbEbM7UPUoY69DEJpVsqugXFQGJyO6/pAxkQH+a9Hl4jj/eY7OIiYHMIL18nUBZHNMouXVlQyJyEGV/jTYEwUwqzvTCGgLJH7Xp4XOQRh8vNDJXl+wdqeDt+QB+slLqLjAOZ8la6Ir1/PdhnXlF3mYNKzBgbG+eu6/ZvzIefO8vmoieC0qYOQwX9xXCUholyHCKx/OT/q4SOJZK8mG3wL75RjBPcM8cXwjHfDeH5scKO+ogr8vpQzco8HF3n9e7SgydXItr7UJNxCXGlDlGSE18wPhk4an+QhcW2TfH2z9XIPlJuzq8cN6+zoCR3AuM9PApRg1D5rcVCW4Zo5H07uliXVSWfo/i5Q6kcTUiviuoehHrL6bShNBWWIUIrmMaRFBN+Rhu4Kv9J5oDNQOdH0QMKuMd2wQ7Nk4bpgbquvlF6I938qo/BOnvDqJ79GJGNvNszVBUxkn4HVYhhg3PLttoI/E6Qpd1f9xldLIN5RMmp4MylQz0NZMr8KB7lFjwTx6tRY8p/AVFDZIZVvsVxxwGEynPv/5g2p8mC4b+9lrt+s8ENi03TsfJgFwyw6QB4pNMAPUikVEKXEbnSVCnDF5UjwIrLZ7KZo6GViLJX9dVERZKnAfjZ1nB5R8FxlURpGYbVtm9st4+ZF/0hYhG1kI7z76LZ6cYGtDDOUB5mS4Tb28bO7M/EX6tjo6WMFsZqT5AfRiNHTXN2wju8Oy14Q0XZeToG1evk36F8ARBCjjRP+40vEQPcAP0Usl6LG5hAB9WXxGPf1F8D8vH6cpsp6A+5QWc3r9snifdWAIitmlGcl0f6nIea6VwkA2piQjS9lzdKguYTQoirbNz/DS6nkNdr/z2P9GGC+CSlQt7nhf7B3w0EBN4Bs3xaRlwrN6qVIeSaJXHFk6FqAvIac/B5Ca2OOGZBLo5+qxsvdwZdrZIGkf/dGUBVeHutuRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016qSiz6gh9XB699xgDtHksN",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the new address isn't active. The request to change your billing email to invoices.pallas@example.com is no longer waiting for approval, but your account still shows contact.pallas@example.com. That means the change wasn't approved and hasn't been made. I haven't submitted it again. If you'd like to know more, or still want the change, tell me and I'll see what we can do.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043912,
+    "input_tokens": 6182,
+    "output_tokens": 243
+  }
+}

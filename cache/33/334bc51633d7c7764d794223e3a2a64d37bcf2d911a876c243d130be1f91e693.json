@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2080.219,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan payment is refundable within 14 days, and the charge was paid 6 days ago, so it falls inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day refund window for monthly plans, so a request at 6 days is eligible.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "A subscription charge is refunded in full, so the full $39.00 would be refunded if approved.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.00962,
+    "input_tokens": 3315,
+    "output_tokens": 299
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1017.461,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PfCBZzYF5HpWzq7iASPF9s",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ngk1edfMDWxLLxUDKjhoSG",
+        "input": {
+          "question": "How long does an approved refund take to reach the customer's card?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0014038,
+    "input_tokens": 4962,
+    "output_tokens": 90
+  }
+}

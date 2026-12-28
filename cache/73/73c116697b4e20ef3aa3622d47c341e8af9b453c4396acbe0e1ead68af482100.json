@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1591.175,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Uunia4CiHbM9ZcWM42LLAT",
+        "input": {
+          "question": "Can a customer on an annual plan, in the EU region, paid by invoice on 2026-03-31, get a refund of the annual plan about one month (31 days) after payment? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FtW13yAqgv3CrUb5ThvBrQ",
+        "input": {
+          "invoice_id": "inv-3211"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021765,
+    "input_tokens": 5427,
+    "output_tokens": 163
+  }
+}

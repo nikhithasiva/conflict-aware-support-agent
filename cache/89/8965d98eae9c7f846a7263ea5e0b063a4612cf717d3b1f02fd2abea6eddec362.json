@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1050.519,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PfNDPYXKqS4v1iHfQNjQWC",
+        "input": {
+          "question": "How long does a completed refund take to arrive on the customer's card for a card payment on an annual plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022037,
+    "input_tokens": 7705,
+    "output_tokens": 78
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1485.641,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyQUKEAgkGAI4AUIIdGhpbmtpbmcSDIksljx18EacUzbckBoMiEl7HU6LgD2cMxK+IjDsxm08FviApv97q3zsvifBBlWATxNJ+u7Q/mPn3PxKkOMNezSpVL1IECCQA5RzGLAq5gSq3B7WApZ7OWlK5IHg7k/U5Lui0DDp0UHiqu84nrHu5m5Kx4WAX6Gp+nd4ltN5Md/t58xsW9a9MtTkPjxyFPg8BdSO4QMBzwqk9LyP6E2NZ/XTFRjJNffRmBszr1vW00hbB6uRAM/Zh3aDqN/nAsawLsG9ULpAvATCIbsjImulqR7Lp2UeGcQCfM5m9oV1ZB9T/FfoC4ugeFMPsumZYyUYAQT4HIXZ40gn4f98k8bwo5kLV4bRkjhh4V9kxLzqILXgUrXwhhrM2nS6Jsh4fdkavm7lXAAxF+RuNEbsWqHoSjPSLAvqaLGSJR4PmIslvvAopDkgXl7DSPUzF3z2tmtPxUC5HB2iJ0yg2IrW4vXvlGJEMNoftAwyw+iGDmTRI4URePGuVq8ZQhMAw42bkrPaoYx2CAbtADEdCTSI8iSzHA+fiuauaSWB527V7aAm9YEfXiBkYKkWqcUgkZk1+5Zql6AHoXUDjJWnr+yR9h39017c2xO+fq5iAAikuwttjlFyIhQa0nvXkT9EIu0USX2v1b0PKh6jZ12ng+CsT/QOALrqZ1n4JoUJwgGpeSZWUqKGVjNIe+WW5w6xlcO7jG3ifdSbpUi2+M8gFF4r7IN1iU2f5zbKds5uTCzo3IsJ/fJ0gTCeEPTjgKlJtXbE0pTAEqUpg26NofCWdN2kJR8ALO2gXHwfcBtAWxAMaVzbAvHRRHVpBTAO5ypoSBeB4QtVX3CmqARLMLM8vz5IMAIeVPTb4t1PRAUEIc3qzAiUCmnYRSr+03/TOc/zmN3xfZvWvWYy2KdY7PwvThNW2HtQ/DhKYbKDyxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UAAp2QAh7Akq6J1w5mAhur",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a refund of a paid $17.00 invoice that was paid 92 days ago (paid 2026-02-13, today 2026-05-16)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033366,
+    "input_tokens": 5456,
+    "output_tokens": 146
+  }
+}

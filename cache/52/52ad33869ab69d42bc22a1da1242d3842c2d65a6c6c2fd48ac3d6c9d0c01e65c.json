@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2070.632,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrgYKEAgkGAI4AUIIdGhpbmtpbmcSDDYC7RYBvQEQSwABOhoM/DaSnh0IS5Tyl6zSIjCxiUrPU+9cPvv6avUyQnS6Mt/VVuFQWWaZNT0dXvtxpuzNy2mAuEnqq9JJGoLmD5wqywV+Zl0g2PE9uk9+l0C6mbzRW7scd0nLdE6v53eGwNV7AXH7gdR+xlwPtBq8ji+OG2hTmUkDL6XEtz0y59sl6afrLwV1ePyVOhpgXZQofX7zRCnuhXX64/KpdFMJXkR/bORh/Qh8kCeU2ouni2dJqx8SvZvmLajCu+nIl9V11tfpT7U5LF25KIuAM41z+B2gj67SJJ9G4/mIawd5e+5N7zUGlWH3OlvNS98xfZFh3XedBRYhwOjIrzTgftRgVmIAbL5Gz7CLQ8xM8AGLDaUnq7nv5Wutsiiui+0RR0x+rdorP4RgUuA9JtIBkNrviKpDlutX2OlDb64Dh+OMEVWPj8OZSa3P7+RgGnBWqOpRfyprUZeM7FMd1rAUR5bEwjcZ1mMqT0lWrWu9D/dLaoHNWlYT7dxUC3E/jjBNShaqOwAIzOd5Likxby18Sm7CFlmwjY7Bf7FoavC1/fWR7TAACCvHLTqi9Yl6ks1hBqLejEWI1P0pb5Y27cWrjQerUaOQ8gMzXoI1+XMQDJuetBiYEnn7Yfa6qCD6cZdb2k1j+vNx1QfoUK4SUUxEdMAzz3Cmy0peHRt7hezwd+9+zElUZoklIcwY7SjqWyQkMti2R3q0A0dvlv8+U9FJNgYKlo+bThoXfBV1drV8vyJThRIZjsa8f2AnXlztu0wp33KdUDCOx5geOml0jDn/ruK8mwUisISij0Ou0YjKK7OiecCfoygHQo4Gbn1kfTRt/hZ/YUVVlZ5pjPn9H6AUfO01yt3PCtFIxrASYnGjgit+bjeSwyOKTs9nZE860sg1bLvXpUnYAYoKzs+hEhioNrju11AQstmA+pYVicUWqMtG5rNBNvA1i+5vFj3SdKoNHnt18qixIKc7y0nuVg6zNQE1U9PiV2PT88cpZaTTj5s0dQHRbTcYMu2TqI/uWlYSePW7yETtqxyB/BcZ1dRasAkcGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CsvhpvyRQMmRhHGT8dUYao",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the new address isn't active. A teammate has reviewed the request, but your account still shows contact.pallas@example.com as the billing email. That means the change wasn't approved and hasn't happened. I haven't sent the request again. If you'd like to know more about why, or want to follow up, please reply here.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004274399999999999,
+    "input_tokens": 6194,
+    "output_tokens": 230
+  }
+}

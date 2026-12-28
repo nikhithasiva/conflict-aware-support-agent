@@ -1,0 +1,31 @@
+{
+  "duration_ms": 4174.784,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS1goKEAgkGAI4AUIIdGhpbmtpbmcSDPfhvt9vtGYzUIK2hBoM80dzrmpMh17kZb1FIjApSCVyoCibquYSroB5LR2sCUwlg5XDzAgHQHewKiY8xBkLnOnyomKFzKACVKW5xpkq8wmMKArk2i2AzYhsx60shOHxA7DAwiiqF02AH+rL8lNx9YXsbn2o8ifS+urCBrB52L7YW/T0+9pU3Knr0bogv5tyLz7QvczdVijvKI8+HbQzYt5G3LMlafiE1q4mE62x7NZjGx91Qw4T8sFmftHpuIRcXeIba1b2DDZ+V+iKtj8KEvhUcvp7o9YvEHWwC3Z4XbZpLlV78bis/bwH4KhBMbmhiLcX8rjdxqgMXLrIJcXQJP8snJJGEKCmlDxfSQ7k6z3p0in4YoWSP2C1oQj4eTGoSOOtg0f3q1TW1Np8YfvHCQMnGcWdRbTpBut1BS9I1lmtESsho6tWMNOORk5T9di5fB1rcHWZuAhTA1bIlrjyRmznU3r0Yo/0Itp7A9fPUgPfowCET+1oQwCELQhM4TUIDVp4LnKXjeg07eR+inWyVLB/CkHh4KXSUMj/mYxIdOvau+RYN5YltIxj6CAhacTtvAd1W5/IVXB5xjrjs3mvCE8FJm7d3FjiB4ARwpbReP4aoXKlzgaZHpL+gHFJVhYPY5XbVy3NjJ3qzbipRVG95nlUOZHhOLddLYDL5d/vHZRCvTKfDzHEIrmQMVaWuxJ1YZjTuYgfwiIG/wcfHxcQ5dOx2tApov+0tAUnbS1k3ywLmFoeNDidZyQe5CeK36O0Z93udYi9025FjgX9fPxXHLF7m85biIZNQo/9zOpBAzLjUG/Hhwvrv9S4IINxYj6kJ+TT5BwZ0NXqafhfa4KglFsWLJBhe6e8ts3dfdexRYlb+4Px2JV2nAqRoresAQqNX3dgeP4BVnbewcYwXH/U7Dd4bsGmL6WQIr9sQxQLL4vZv2QKSUjkcl+1uFO12R1vJnmUhj1Cw7pO/984g4fuNvVwOaq5re8l5mjhxhykhBpWzfFYFzoPOlnK0MHgWIkyr4ekJcn/GAgaEMA9qLkOvwF3iVUaH+wl9sw5Zw9Y+ijP03U8lzXo/Hw1u7mAfRqdhFR8erVtVbu3Lo/6G8uca/sj+l9rIQsnrBOhpMQevpxs6WxL8T8bh5IcvrGvmcHwVR0/KAf86LPj1/vRY3ytlwCYnLoSSqUobl5ch0tJyr7HEmBUvmaJqn+B8y4THaMMCQJVfq2ZjuISoP1Oj59omTaRSkhaAu+lJ/jHWYYYPNYY7xq3OEBrS/vDU9p7P1Vli9dsIrKv2mE6TDmy/JJKlQ8hzNqQZ/3+zcGa0rHYdDuL/xzFQQw8iSrh4mgSWbbcQW8dwoyHcnuQFrYZ/j3LoJ5lKmoSRd5/iEaYOeY1+MLrrKYZ30iE5nwLB6Dk5qYnsETdsZYPvN9xUyg2mH113pisoWDSV4Mhsu5dexI2liyDyAKc8mK5OgbHZ6OqSbGW8x9eCfSeLx+qVrlwlhBkrT+1bc5sZs6T9myR6n1/+lDOT9CtZFbMsXpG/MC99wW4ueWabQQNys9kMtfp9AK91teqXbnzaKGvqdAUbbRWpcio5/QNMhHBGHajw5uRxUtICZTc/gufL7vw3J+HT+Z1s6pscEtnAJHXZmNPijjt/tMuTDVKvNcw6TMTPJpmjXCxf/w7biu0AQn8VIogaBxwIJDppzromH65JU2AGQJa9U0XnLgrvpHAlPjSjzHpYfxdYXOMXvSAIPzd5a2Dyw09siYwpGZmDeX9Nnj3V9rtI6BAgiZ9Br5NxKTL7Th5LoJNcv6/GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01M5Yz6jv1JfXqGLVyuKgWAY",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Wendell, thanks for your message. You paid $120.00 for your annual plan on 24 May 2026. That's 16 days ago, so you're inside the 30-day refund window for annual plans.\n\nWe can't refund just the unused part of the year. Subscription charges are refunded in full or not at all. So the choice is a full $120.00 refund or no refund.\n\nCancelling doesn't trigger a refund by itself, so a refund has to be requested separately. I haven't requested anything yet. If you'd like the full $120.00 refund, reply \"yes\" and I'll submit the request for approval. Nothing is refunded until it has been approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0068028,
+    "input_tokens": 6634,
+    "output_tokens": 501
+  }
+}

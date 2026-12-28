@@ -1,0 +1,32 @@
+{
+  "duration_ms": 2129.601,
+  "response": {
+    "content": [
+      {
+        "text": "Paid May 12, today May 13: within window.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NZFSJSAydTpXAbjm8haWXB",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-3142-dup",
+          "invoice_id": "inv-3142",
+          "policy_check_id": "pc-001",
+          "reason": "Duplicate charge: two $39 invoices (inv-3141 at 08:01, inv-3142 at 08:06) paid on 2026-05-12; customer has one workspace. Refunding the second in full per duplicate-charge policy; within 14-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049096,
+    "input_tokens": 6194,
+    "output_tokens": 270
+  }
+}

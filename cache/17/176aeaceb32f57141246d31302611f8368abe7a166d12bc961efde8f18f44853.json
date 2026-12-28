@@ -1,0 +1,28 @@
+{
+  "duration_ms": 11088.529,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual plan can be refunded within 30 days of payment, so a payment made 12 days ago is still inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "This confirms the 30-day limit for annual plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Refunds are full or nothing, so refunding only part of the remaining balance is not offered. The 30-day limit does not change this.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.022082,
+    "input_tokens": 3346,
+    "output_tokens": 1539
+  }
+}

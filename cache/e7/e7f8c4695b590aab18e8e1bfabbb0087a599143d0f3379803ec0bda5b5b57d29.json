@@ -1,0 +1,28 @@
+{
+  "duration_ms": 10506.799,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual-plan payment made 12 days ago is inside the 30-day refund window, so the remaining balance would be refundable.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Refunding only the remaining $290 of the $390 invoice would be a partial refund, which this article says is never offered on any plan.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "conflict": {
+      "explanation": "The refunds policy makes the annual payment refundable within 30 days, while the partial refunds article says refunds of part of a charge are not offered on any plan. Refunding the remaining $290 of the invoice cannot both be allowed and not allowed.",
+      "kind": "policy",
+      "likely_stale": "partial-refunds"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.020688,
+    "input_tokens": 3359,
+    "output_tokens": 1397
+  }
+}

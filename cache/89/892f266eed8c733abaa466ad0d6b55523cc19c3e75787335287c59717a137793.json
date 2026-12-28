@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2105.162,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDEqAQ092InFY5Y9q+hoMguNo8MO1RmrxcgXxIjDCFvQ1meRfgiT5sLlcXfTmYxzzObyzUS7mOI2aCowVY39/En3ALzTyBdjI3ZN5RPwq5AaJYf8VRjDpbyQetTJeNv/1ldgRxYliw+N4plIrduE1GHGPj8c/nlqqC++2p+GHq/RhSY0nJeLLkwYlG9pF6/ey3AoVbjo+dM7JOxvzg1YdFzIKxPJi8Y3Xa2MQi8gStxYMN7p+zKlQujrdqRVv54vWqWb4TXZTKDhGZppRViwZFEIDT8nlEJYXMWaD+KYfz1mn80kjoQBiLs/yUC67iCzQWlw55k4YvmYWH+ctlavT2iu2Hc381FLYzo+vAjja+UTtkN5f21CUII5Qug3zhMcEkWLaK2ccjLeHdC/QUZBuxKlRSLiMm484XmQ2xkYxufEY75x8isDdba0LDO3Jag9GmjM7szJ4HHm9Kc9l5bZLX2jrAONdGO7kNQu0E20SFWBFBeuxx+fcanznjr4jqqHmD7ppe3HXPK7J9CXycpO7ZsgZNMPZAao7eI0wGVB/kceu6KumG710YWRkvQWeLvFtY/O9wl8mf/wBh2PFXnjlzJeHUsN2UthnzSMT1Q2cWLSis2vpnyIIrTOX7k2yWnt22uGQ/oKtxf/rGMQqwRehuByzoz8P4+WXjUIcrZjD1cmfd9ReHYn9N8tRQXeYIE3yE/xDG2fe0zY+RVXWg+DqwNCW3u9R63v/7qztwM+LYJ6w6FD1kLgJ5L+fyRkzl+jrFb1Ypg2iuiPI18vXeAfyUDLBmz48WxYVT/t9RzJsqhQnrwZhtb4RnVrS9+R8ctoSjJNimXKt55Gusv77h0lTvE9nvzZLgjqY98Rw+gkdsbTvpUJdlfDZsYYceA1DjZevC+1/ilroUItUrabpaRgKQXc5Z7lhlgo1NSD0MnpA+FVlzJQmxdNpTAKXKa+tqJ+DixlL0IagP5os3GzKQfQdfcbSkt0Epqr77LFrkfRXw9EP1Ejc8nvBbUSLx3FlIHvRazsP4gCL+eaujXSYL7R7fEJJuBtwPfeVV3zeAaluKk1CT+ozOqZtBERO5thzGew+7p/XTZkdwUaEOTZkE5LtIPE0vFLtE2Gdc2F2hwxGvuaTXW3OpbXdqkIFB9oQaLCD16bjCVVyEOrOthiVKp2G9tjkhgJJNCE4sERxnlKqGy3i6bc0XyXulHPnWT3L47A5mClzScHSqLHV3+oGsCg6Eg8jvGWN690zuDpH1Ozy7EesNCVYGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LN8XN6SxYA29NNcq4QUMJD",
+        "input": {
+          "actions_reported": [],
+          "reply": "Refunds for card payments arrive within 5 business days. Once a refund is approved, we issue it on the next business day, and the card timing applies after that. If it hasn't arrived after that time, message us here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038541,
+    "input_tokens": 7979,
+    "output_tokens": 239
+  }
+}

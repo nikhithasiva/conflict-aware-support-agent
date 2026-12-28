@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2316.566,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7AYKEAgkGAI4AUIIdGhpbmtpbmcSDLHiNx39eY3FPCsPnRoMZtWHoB34bdokpVnkIjAwDozgrQPaVrUPo5uGwyuuuI9JPDhZCaQpjEcXsV+K8EVlS9fWTj5E4ElpqEqM2MMqiQYqtasbS7uwEEoEd29aYDLo7K3wPZ0cnvOnhnQRVoPNsrP5Lz1cIB3H4lZZmMturD+xt+qk2r1Qge+iTyki6Cbj/B+aB5XpP2U0QR0DYUiAg69sMNwrXWWbry62LXZ/Wfjd7pBz8sNUo6DCDSNpGNjIl7cbgRXTb0K23YXuQD4RlCCQCedB/nY0QLqN7sy26sPWP6vxq7NeDzhtNc4t8EpBg8eJ91RAlU5B0ytMnmEjJKhVJF8cdSn4opA1AlxyMmcEjpbWFoXFlJ9rLr1UjuMqUO1ZU2OjRheyAzn6RvbTBUzvX1kY9WQ1urXatFeCAa8KQDR+SgEETodTnMWrrf+Zir442WeRM1aNEFIwbqhldBZqKF66dQ2VCPZbBX5BMHztp+c0A8eCay4qihkFzfHV8hmlHIgEvKDnJEKfkuMJGKEtS7mxHZSk2piM9xTOOrQoo7kTk10Q3P9c5+9r/snFIiqj/K3E4w6kfKltfs1pOPhGLSycRuavwUWRNOS77jAHPDey5BgSrEsSsaTGs7VJJdIqSDQzr/GqPCfT/EoWzhrTfmlauZSHkWNuNy7ZJ+DScrxPftzMivqIpUgVP5eaCuwDHJlp1+6/I/FIxLS4Q2FS9QSfBWmOZw05f9jXxDYAYqk85fkSv1rgxcWZZ3FlbIYNG9TEn5yrFw1VgbyhNsrPAtN2goTZkFAza7mcMvEQuqJ/PT7UoYqpyj8XB4cpiCko1g6KbQXYZJUmt3JdPLcQ7jxrzemU+ZfDKwth+QcnabSMHmmbbGp34lBBU/Aozy3LRNHINMskmzPQtGVIGt1LjndCGKJ4V8/F1gY1UWxVBOyvXyfvZAlErzF0XoV661OTzsXDZjTsZ5Ax1uC44diix1+xpi75RzFGcTyi5NALI8MEkLS75cObmgCjX9rWIj0QLHD5D0eibnJmTyYSg5AFpCAqlt5BuELv8kRXvKwllej6xEFVUPSUd/HNYkZwVJu2sBhHHCL9czx1IrXIBnesEk0nTEph/kJn//mOpdo58Ii7ljeH60AYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PDhH1VWQEC2qUvm1cvzrbQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund of $49.00 for invoice inv-3061 was recorded as completed on 9 June 2026. Refunds for invoices paid by bank transfer arrive within 10 business days. If the money hasn't reached your account after that, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004627,
+    "input_tokens": 5920,
+    "output_tokens": 262
+  }
+}

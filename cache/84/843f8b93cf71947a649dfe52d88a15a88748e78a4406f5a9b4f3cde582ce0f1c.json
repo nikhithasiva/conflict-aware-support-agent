@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1044.011,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qourjw25VEjMihP6h3cp3u",
+        "input": {
+          "question": "Can a customer on the free plan (downgrading from a paid monthly plan) export their invoices to CSV?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020939,
+    "input_tokens": 5237,
+    "output_tokens": 82
+  }
+}

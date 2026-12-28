@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2373.08,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7wYKEAgkGAI4AUIIdGhpbmtpbmcSDHJghyURG2f0nBHsMRoMLANcStdM8XG7+UsoIjDFb2e3TEkZjvnqYT5g11s98DWvO+X+ySKIjHL/7rTlWMAMpMb1L9z3W9UBzwv3AQIqjAb8ljg1bnrjIW8FW/JlvlB2od3eIJic/x/udGzs+oBn3/+SJ4WlYDA1kUY7ARJzH2+D72o7cjiv3flqaIBOu5kTIKy4DE7uOvipR3E/YO8s5bTf/lT2yj0OVdOyJXx1+jgYpIhuOT6tUNibBbsCt5TTzlEo1XNv+478T0bII3IpugkftM6G/MCvu08srRkDdgxM6T9V0MigsEKpVq/cOvOPcr29f08hsSTgk3YaRa4J1FFzI7Hu4ZzFagmKd1kuwdGXj65DrICTftauukZ4vONm1Y1YHMBsyC0EKYDIetf9Cz6+uu77YvV+6qTLenFgWTMc4ZmcgjRjImEpUkGa5KHcCm8qDAJlPkuvo68N0CNILw30kpK0N77cV3Vpn+A1AfueyNtVJjTDqn107PmZVFQJNODFhhQ3vv9CwCssMgcthIN2PjS44CdC4xod0AKHcOMBwUlEr6RqhXnF+OHBjhKdDW6JM3aEX8ad2nXSL4qnAlm5M1OVFfTcIV1UQzGeFvXBAW7E0ubDLe1Ilirae4ihFYQ8JKRWQIwX9wVBmL2Yuqhebr3KbZgZL/EugSiS9XRye7Ax6UFeULu3hfqXGJkEEB2UCnRoCLXn1P4yMaSQoNRO75iFMSjQGLeBub8WiT9Qo+HrzazzdHzU5rtfoq/IoFmxJf52UmQ7j+Cy7cErH2iE7OuUh4UcEnwR/NX6gAr2E+nC8abZx2JwiLNltq4EbsHIMEcgPVzhP7nH4WyZ9jPMpgiJS+tdUyUSgGeXsPsoBIJr+J7Rk+ElzuoCD3Eip0kNZ9cO9CUCEmwom9IUO3IjweXqcIMpQhWJ83fJeJ6pY1elBWkG+ikiBcfuP2WQNSBzWP+ZkXbm0oCTJIn4iGodxmkrgiXH+629JQQuRwT4qA7V43IoetRyxxqoDLn7eyqGHbYTfvYVqIiRLCp+feRRrEH9WXBMXxE//8pgUazp6XgoQ3/oXWFs3laj+CNhfsSljhjbdvM2fhkVi7kQrj0UQ+h4k7sAxkZlJB6B/sMU8OSPjLMXtIKQsnIYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Eo11xwWDQbhvgXTE38poZm",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. To change your billing email, I just need the new email address you want billing sent to. Once I have it, I'll send the change for approval by a teammate. Your billing email won't change until it's approved, and I'll tell you where it stands.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030506,
+    "input_tokens": 5068,
+    "output_tokens": 254
+  }
+}

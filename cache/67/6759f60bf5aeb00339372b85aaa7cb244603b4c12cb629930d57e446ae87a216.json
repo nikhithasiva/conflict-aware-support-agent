@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1580.159,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BryPv7VwPG1ENKLYH8qYKn",
+        "input": {
+          "question": "Can an annual-plan customer in the US who paid $390 nine days ago get a partial refund ($195, half) of the annual invoice while staying on the plan, because they only need half of what they signed up for?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ULXAdjZSnwtWWVDpQEwg6X",
+        "input": {},
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020677,
+    "input_tokens": 5439,
+    "output_tokens": 152
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1708.063,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PHDJJz9HuQasb5tX9C4cem",
+        "input": {
+          "question": "Can a US customer on a monthly plan get a full refund of a $17.00 monthly payment made 8 days ago (April 8, requested April 16)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01S7dopL8NLHqj6LeLfQJHWF",
+        "input": {
+          "invoice_id": "inv-3351"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021536999999999997,
+    "input_tokens": 5399,
+    "output_tokens": 161
+  }
+}

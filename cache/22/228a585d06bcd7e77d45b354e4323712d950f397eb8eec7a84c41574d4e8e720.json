@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1763.409,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qt36qYHRRfKzkW1ZjkDN4f",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-tk-125-inv-3251",
+          "invoice_id": "inv-3251",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of March payment (inv-3251, paid 2026-03-11, 7 days before request). Within 14-day window; full refund of $49.00 including any tax."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048027,
+    "input_tokens": 6205,
+    "output_tokens": 234
+  }
+}

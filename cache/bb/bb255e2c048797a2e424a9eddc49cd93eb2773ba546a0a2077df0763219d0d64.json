@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1742.032,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017KFVqwQU473y1PPS2rnjCH",
+        "input": {
+          "invoice_id": "inv-3142"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SrXm5EQTGMZUkKByBYXaRM",
+        "input": {
+          "question": "A monthly-plan customer was charged $39 twice, minutes apart, on the same day (duplicate charge, one workspace). Can the second duplicate charge be refunded in full, and is there a time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022271,
+    "input_tokens": 5533,
+    "output_tokens": 167
+  }
+}

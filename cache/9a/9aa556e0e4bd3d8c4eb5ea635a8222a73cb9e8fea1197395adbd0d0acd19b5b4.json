@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2296.885,
+  "response": {
+    "content": [
+      {
+        "text": "Conflict; escalate.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01F4A5PBc8jjzmYZCJAoJDed",
+        "input": {
+          "idempotency_key": "esc-tk-123-1",
+          "note": "Customer Marigold Event Styling (cus-123, annual, US) asks for a $195 refund of invoice inv-3231 ($390, paid 2026-04-01, ticket created 2026-04-10) and to stay on the plan. check_policy pc-001 returned a conflict: 'partial-refunds' says partial refunds of subscription charges are not offered; 'credit-notes' says support can refund part of a subscription charge and issue a credit note. Likely stale: partial-refunds. No refund proposed. Please decide the policy and follow up with the customer.",
+          "reason": "Help articles conflict on whether a partial refund of a subscription charge is allowed."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052327,
+    "input_tokens": 6009,
+    "output_tokens": 326
+  }
+}

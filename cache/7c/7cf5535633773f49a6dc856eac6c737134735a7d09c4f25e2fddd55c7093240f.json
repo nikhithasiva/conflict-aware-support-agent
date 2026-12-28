@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1591.681,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016qnMaXbCELK3g9oPesvhx8",
+        "input": {
+          "question": "Refund time limit for a monthly plan customer in the EU who was charged $49 on 2026-04-14 and asks for a refund on 2026-05-25 (41 days later). Is the payment refundable?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RYW6AJRiFkTqKDznL1YhKE",
+        "input": {
+          "invoice_id": "inv-3381"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023844,
+    "input_tokens": 5506,
+    "output_tokens": 183
+  }
+}

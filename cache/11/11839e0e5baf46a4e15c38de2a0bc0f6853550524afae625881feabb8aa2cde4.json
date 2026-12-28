@@ -1,0 +1,32 @@
+{
+  "duration_ms": 3212.266,
+  "response": {
+    "content": [
+      {
+        "text": "Paid May 11, today May 22: 11 days, within 30.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011Ce332TRrYjGa3fLhsaN7n",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-3021-full",
+          "invoice_id": "inv-3021",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requested full refund of inv-3021 ($390) paid 2026-05-11, requested 2026-05-22 (11 days), within the 30-day annual refund window. Full amount remaining refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047853,
+    "input_tokens": 6115,
+    "output_tokens": 261
+  }
+}

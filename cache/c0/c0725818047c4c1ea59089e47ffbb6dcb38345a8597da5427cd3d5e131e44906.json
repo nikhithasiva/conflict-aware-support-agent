@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2343.625,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VG69j1wPPCsUrQfepQ78fj",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Juno, thanks for getting in touch. Annual plans can be refunded within 30 days of payment. Your payment of $120.00 was taken on 14 February, so today is day 30 and you're still inside the window.\n\nI've submitted a refund request for the full $120.00. It's waiting for approval by a teammate, so it isn't refunded yet. If it's approved, your workspace will move to the Free plan straight away.\n\nIf you'd rather keep the yearly plan, let me know before it's approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004366699999999999,
+    "input_tokens": 6593,
+    "output_tokens": 283
+  }
+}

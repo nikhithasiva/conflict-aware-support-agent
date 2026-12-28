@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1924.006,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XnpUGQ7fiTnhrcFPN51HZr",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Good news: you haven't missed the window. Our records show your annual payment of $468.00 was made on 27 April 2026, not in March. Annual plans can be refunded within 30 days of payment, and you're 9 days in.\n\nI've submitted a request to refund the full $468.00. A person has to approve it, so it isn't refunded yet. I can't confirm the refund until it's approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00383,
+    "input_tokens": 6370,
+    "output_tokens": 245
+  }
+}

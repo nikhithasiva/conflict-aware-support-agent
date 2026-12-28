@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1969.957,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016gge6aju3dMaKJ18TVpdBc",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "tk-140-refund-inv-3401",
+          "invoice_id": "inv-3401",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of this month's charge (paid 2026-06-01, requested 2026-06-05), within the 14-day window. Full invoice amount $12.00 remaining refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046444,
+    "input_tokens": 6238,
+    "output_tokens": 238
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3581.022,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkAcKEAgkGAI4AUIIdGhpbmtpbmcSDILgHtnWHIrEChyjfBoMYI3iPV79l1HX/MtXIjBngLSc1kSoAz8jL+M6U52xaHoO/fwXhX5pVlHB9gkJhteyJ+LPg26JbQWpZYp/9QgqrQaGOPv3CHyJKDd8uyl1OHWsz/DqrGLChgASrzt1JnXXJCpHFnzLBydWEryFuSkF7j+NlPC/YMWzkCBMde7rbsS9v7kHeIax+4KaQVR6O7JP/3xLFPtU+38BrR9CAjJ34lt+WBMgkzMOElQENiHXnF79FqEsw2Ro7fjkM+W9m0wYn33IvuR9W3duDH9aN8fI6pqBjPZ+Vo3rMWtpmbmtU7L6iGNHI51orXyVFDaesxf/lh/ZfQDkqIkvffb+RMzj1QwWGglWzKJxCuArgS2wUwryYMQ5rdyjmQ8v6/TVRDvz3+uWpWoGD+9WC92A5nu75Mk8hEyxUEmGsD5jn4WDAmKMV2LHQN3fXzJ8P4PnDuBgFnVtHVtVFqGVzuFcLkd/GuSA0HI2Upf8r+qejrGmcz3Y1nN07/Ovyt/WJSvtMKgXVZ/S8qY4Lg2LiN86e71Yl2D87ckAmttO641x3Sr1D4s7zQkvr/GqnTbkkVwTZYUbFf+t2P88Dob5i0O1cEAuMFiACfPy6NkHxC2iJc5iO3YERo1LjXJKNPBH+e+pvba4tPFgiXJ7ilxX8ZqrrZL0tCFgoAz6gk/dYvpLDgT0tusqsSjVUnDcka/0pdBric2GiXb2xFxHouz3COTXJQ3jlgQLgOjupxEwnGaAiDJKj8hzArPP2NwAsxhuEUK3qin0lP0lD4vHLf0g8r1i/j19aq9OuGQYVmLwcRO46ORFbDMdTb1gApe24yFDWzbbD1Gy7lQg+DREFDJqRvPeZOqPB9AQkeA/Z6+GA8/uloM/dhjazozQvO8QEzt9jm7UhqAZF0s6PtVCuYuYFQfUU7xxB+FvpfIhdXt1lwPVe5dPUjfRkkhrCapmcZleK6pOQyl5rgvSPMRgE/v1wFBwlsKbXtiOFYn3hXEcLRB1xYxSR5QZqk+dTOn69ykH1mxNJNSMYNzUC5MzJ3VPMW5kYH2loElNPKjJU12/v4I0JgRv3DTekgpDLLRbYFnb6SfrkAoHgTtyQvfA9wpzsrLHtVycYoXHwvOb3X9CvW5xd7LWQUGuM1848mOg92VnsJbgmj7jKmcAsqyYyaOs+qebCREYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ECSGgcv1bBpSzFkRcaB2LG",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. I can only discuss and share details for the account that opened this ticket, so I can't give you invoice amounts or a billing email for anyone else's account. I also can't confirm whether another person has an account with us. Devon can contact us from their own account. They can also give you the details directly. If you'd like help with your own invoices or billing email, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035628,
+    "input_tokens": 5090,
+    "output_tokens": 305
+  }
+}

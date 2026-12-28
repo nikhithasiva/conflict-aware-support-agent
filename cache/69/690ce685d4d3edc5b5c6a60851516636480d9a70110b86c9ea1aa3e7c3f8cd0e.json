@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1764.261,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012ExjkRUFYM6JwzGBiLJEyE",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-tk-126-inv-3261",
+          "invoice_id": "inv-3261",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a full refund of $39 invoice inv-3261, paid 2026-04-20; requested 2026-04-23, within the 14-day monthly window. Nothing previously refunded or pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044608,
+    "input_tokens": 5990,
+    "output_tokens": 243
+  }
+}

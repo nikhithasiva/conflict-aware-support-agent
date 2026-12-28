@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2049.641,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjQgKEAgkGAI4AUIIdGhpbmtpbmcSDFE0O2KAKdOVkEZBRhoM4oxyuAhAULHk5FIgIjBE6/TlgNXVp466MZ0KhSpgDwZeHSwxeIqp05llrn78wLAyjEsh5MTohG4bIlt2StsqqgdJEwMUsMGNjftg8Gb4dXiQImEtGU3ImfFMKmAV/GopgqbXHLjiiiEzc3ZndAUMvCrtzaRpkat9lxtL8yZ9VnkX5xWoXDWDDDQBIyrXbOXqT0Y8vOyVr3TUpdpO8JQMAvzqbQJ2txwco7D/lCvRiwyA49Uq16xWE1LOR6wQm0KwSUhFw9YhFKXzQHYtdw9sMchhVlx6ndMiCennz2gPo7cZfVnQXJ18Gy1Kb7eBBPIIcJA24T3fpiO9nLie/uy609u7Q0d0oCR62XmRYwZoOCbYJHgPaDhEDrJf2rViqN2Uatrl4SW1yM7gi+KWop/xripDlPJ9V7NY7/2YkuWfdDHAiDjqXlPPN38cw5Rw5k6ZkgtD69f+K+mV11jOsuoanFIGQ+1iaySTRa3yJsn3xcz7M6/tH1skZPNyfx8V8YnLM0MC1QvWMJmLptJsQOXnIOFhx5+aa5Hf0SUrm27iPrv8+FDTwgQRI5EiwjBuJOLFG3Liui3S8LPxTbn3WldrFoKsQy99Khg1/oNPZYEas4wg2rUt7/NKTBSxger3B6u/eXACRt5FBpE++tKn5/arClfHHJM6SFOMAcHehoYVf8tz1FXcDrI8MvkgRMmqNl50YO5kqfZp0QvY7N5uxuiEf5idakaA0wPw4rVKudOUtbpzrCScJAvzZbsNbBDmztUqPeVzDk6eh3WqdJVdgukqUP0LKZx8q/d9mYGJ3VgQbTZlVYFVJduSosnGYqLfIx8F1JXU5toRCxmrNMSUPc5LyhSFyqHIF+x14fDWnrmGh8J6EMckrgl4M6ilWMh8to8JFMZ8qksosR2AlXH0/dJgXYp192yNHL2UnZCrwhZdCZEFtV8oXGxBFBIIWgkv/pIB+qxUwPIwqEAZoddgWI5qx0cERrMboApLgoXVLslJhgNn3EapwnAsN2a1dZ02o/7clKq6L9GFnJ0P3sD91ud+v2xvBnuFqyL17zYVfSU7/EKBAb+D79PtxrgarSMAapA0VO2C2IBe7E/Ei2qin5zDXxfq98fb0ZfQd67PIBVCLaabBG11sRa0lOx86iQckPCSab1QuiDjPk7QHLjQNQzeV2XPFfzwXI1ZFpPv+OdQC/lDXVEeiJuZFAJyJN9TAkdy7PFcGMfW1ibBIC5CVVy22mtHX669l0hyK6hCP4awUCcHeaM/nb7RVEs2QnzgPsA5cn/tP4Z364Mf+XdNLppQb+GkRWPyv3qKZUP3GXlxAXSRGLk1qXYNR/NkhBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CZE3Dqaz9LyVZN8eTnjn8f",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes. The email on your account now shows treasurer.allotments@example.org, so the change has gone through. Nothing else is waiting on this request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004450399999999999,
+    "input_tokens": 6258,
+    "output_tokens": 240
+  }
+}

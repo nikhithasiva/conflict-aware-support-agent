@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1636.858,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSygUKEAgkGAI4AUIIdGhpbmtpbmcSDFBqJG9+FZCTN+Q9WRoMFsFuyhzc3VihpNG4IjA27jl4U91uZ+rGBmYSUBxnxotjXCrWQFYI5RYT8bsCrMEirUSZFFRke2fmOoE7fFgq5wSXKkstO5xIqQdW6y6TZim3xHiEp0YGy/b2Kde8XVCkhpKUrF80V8TH7hmpNOrFvNiyQiCPk+DQBFvOpAyLV5EjDD/7Z8RDMiW7P5bfERBjuWVKLf7Py0KUwEQmZT4mx07aDuqFCY2ZrQgVzJWY14ApcCthM5YeTjwDKyZwaBEraVUgiyVwEmvZgwxXEg3BLJdOIzmnnnpasVypGEe0we/X8AMTSfLwzAlZcYP+w9ICfwAQJe7mYbfLtihrJdHMr/9TGghV5anEQ/8zip06PFX9hUfQgu7ugGrQXf6PxPG8Xnn5E2JYJu09EwTmjL80EiAluK1J4qO5aONNtS7X5agLyF4Q3w7VtxKpBe2/LljXpOQit//rCYWjCHSkVJrs6vqr0WGIprvH2lLlQoU9mUNaJfday80Ar80XkvNlKgtXFhK5STUg/SwmKuWyRehr8l6xQAHezBGEjrXMQkhOHuUafCcmatG8VGJYlcd5nNbnFk4IvF/H7CgHYvP7C69pGUKdX2xLyHplCvJ1N4lbVE81TlSdmraJi7LsNOIU7rHARN0NsNuySbZX8hJUntFrwWu/pTqTlUBGx9PbXFzf7vBfn3aE/h/xcMVTpa5AoO6DJaivgOfiHQIwvHClbbUh9afAcQTVc39b0B2ueC9aA3yT/9IQYdIk4sD7FxcDfqm0pHciBT6uBR5aDZrRpVmv5qKqJv4UKt9ok0fUKHYre/lXHRk+FaHHNYhZTbIFBSAGKScgmrgDAKSoVNc/XFwOAG3AN/HgKyuZ9gPjW+A3mu39t0mnsavQ0X3yjxpOUHwiih2GtIn0a3oYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QndQupt49FawiJ7t4YrLBM",
+        "input": {
+          "question": "Can a UK customer on an annual plan who paid $468 for the year 21 days ago get a full refund? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UA5y7eSX2NBRbURryzPU4N",
+        "input": {
+          "invoice_id": "inv-3191"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034933000000000004,
+    "input_tokens": 5431,
+    "output_tokens": 172
+  }
+}

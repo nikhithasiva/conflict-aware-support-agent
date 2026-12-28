@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1790.79,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YCAMbf2J5WL5XnhTb2VogC",
+        "input": {
+          "question": "Monthly plan customer in the EU, paid a $17.00 invoice on 2026-04-06, has not used the service and asks for a refund on 2026-05-09 (33 days after payment). Are they eligible for a refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EJuJoEjjgmb4h8oyqunDpd",
+        "input": {
+          "invoice_id": "inv-3041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035136,
+    "input_tokens": 5434,
+    "output_tokens": 174
+  }
+}

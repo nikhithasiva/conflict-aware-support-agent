@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1817.287,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BxYa8mY4CrLm8LQ2k6vHvD",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-3011-full",
+          "invoice_id": "inv-3011",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of the $39 charge paid 2026-04-08, 6 days before the ticket (14-day window). No prior refunds on the invoice."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044691999999999996,
+    "input_tokens": 6094,
+    "output_tokens": 226
+  }
+}

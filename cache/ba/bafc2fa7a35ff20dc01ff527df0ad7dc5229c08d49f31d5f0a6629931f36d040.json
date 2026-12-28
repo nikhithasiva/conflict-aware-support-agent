@@ -1,0 +1,43 @@
+{
+  "duration_ms": 3348.861,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan payment is refundable within 14 days of payment, so a payment made 3 days ago is inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day refund window for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days run from the payment date, not from the start of the billing period.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The customer requests the refund from the Billing area or by writing to support with the invoice number.",
+        "quote": "Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "The refund would be for the full $39 charge, not a partial amount.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Once the refund is approved, the workspace moves to the Free plan immediately.",
+        "quote": "When a refund is approved, your workspace moves to the Free plan straight away."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.011492,
+    "input_tokens": 3291,
+    "output_tokens": 491
+  }
+}

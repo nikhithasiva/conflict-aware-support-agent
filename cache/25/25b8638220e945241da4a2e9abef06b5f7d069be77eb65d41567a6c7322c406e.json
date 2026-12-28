@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1584.997,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013QLeJgArNbrgDu5Ba3vp5d",
+        "input": {
+          "question": "Can a customer on an annual plan, in the EU region, paid by invoice 31 days ago (March 31 to May 1), get a full refund of the annual plan? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012kWvYHU1FhFVdeSkzdPT7f",
+        "input": {
+          "invoice_id": "inv-3211"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021465,
+    "input_tokens": 5427,
+    "output_tokens": 160
+  }
+}

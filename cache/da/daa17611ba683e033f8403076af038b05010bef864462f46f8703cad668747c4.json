@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2197.359,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019DZQK2ssjJV6eSMvZw3i7Y",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Cyrus, yes. I've already requested the full $39.00 refund for invoice inv-3261, and you don't need to ask again. It is still waiting for a teammate to approve it, so it hasn't been issued and no money has moved yet. I can't say when it will be approved. The invoice still shows as paid with no refund recorded. Once it's approved, the refund will appear on the invoice and your workspace will move to the Free plan.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0056574,
+    "input_tokens": 7816,
+    "output_tokens": 264
+  }
+}

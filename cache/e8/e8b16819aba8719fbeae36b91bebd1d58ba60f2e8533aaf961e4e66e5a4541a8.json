@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3218.06,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpggKEAgkGAI4AUIIdGhpbmtpbmcSDNsLEEv4oHYHnjCYURoMsa9evY8pITKS4ik1IjByyws4qKjrTtCh4gZjC7GW/AjgO/tjDFumLOxrUG8id80/V58sQ11BGVhbGLnqs64qwwe5niAa2Y3cV+ApzhwATbFHaQxvIQnEH5eJMx+wzhss9W7kDpBDia0PO+/HWFsR8Z0P5qIs+lYdhodWIYw5A59a+fwKH43rsvdGUATdAFr/BQtnXCLf5T9AG8u+fFuDqYoXw/7CQ8Ji+omQU6838HIG7Y0mDnnXnKRSAA8SRT0cdtiZTWHgo0804ZSafXVz21VTqJcRHrSq6NkbQy01f8LnIO+cB2781+f9jkrw3qG53pMJaF5oy9Ls+fdZ3lEI4EcU5gbhNahQLUKYN4Q8R+9HljL6n9SQcJ+ePbKxmPTw9ED7TRIPJ1OuEVe29QeLNRBYMPVYOGsXCA2d9OGUlAlGNm3ahzMchpVGr3/QT8AadYgnsPk5in3whXGhUHoe0UyepRbFUYTeiVx6PBfunzAdSZzFgj6HPAkqfDNzUD+0jqB3Xs7OFdb6hjI8Rgl1lxZhyn3VCvnhliDRjzz8JcSvNmhfEjBapnV/am2iydq1GoG5GjFzRfr20+cy7oy+16L24iwVhUT9nPQBiWjUdj5ZfcP9GKvO/CbewQS2Q66F62bz8dypuUJy3gSh2w5nhdaRXiOeJgJIT65g/LCb0PjlFSKN+ylEMl4DzAkm+aQj3CF15taclHMTwD5ubOYJ6VhylJ7iptuhqCGnbCiFTSUlOxKBwVX7yQaJzTOGi/OSzeT8gz1NxfSQwJx3iJi51EMaRL3+K2MpElEtGedpKJZoUJTHFV5bZTDz7Jf/HY8LCSQS2nJYIAcBMe0JsvC2U1lcpY2b+HrRo9BUStps7rsfdTjamO0e5kxEnYMltiK4dpRc3Fu3IA1JnfrZeGhYLr2w5eeZ+xuSL8ctvy1vZV1vZ3j11fg63ko3cZ5m9k94uzMNBQvEvLWrZa/uA0YatcVzpsn8BdW0QK8exH/c6g84swLqtD2DtEU4NL9jT6YkRu+6/w1otrkjoLJyE9JWPRS+tro3PmzKKbEPsU4owlti4R5U+cz+C+nyey9umKyLRS/dM+nmt4KZZ2oEcjjFx3Ae74cGoycgzcmBsO2HXFdXazN/D2lRUsAHEes+50AThD9PB74ZvHc0cEXJlh9zwo2MqMOAMoYNqzoTLLNVE6PmOpxnEnCDD4qD29ZSMD+FtXiKv4p9tGl3PtmJjBTB30ouYbEx562sgiurHq1OjRWhlvEPZxwRNmE/6qyGb8JBju5iYQY0URbZjf4OhpOH8nMGiwWQ0zX3aueJ5VauoYSSaw67xY5wyW5NX5H/ULL6SDiTVbEB8jcIX+uWhWVjF4B3AXgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SNTAw2XfiUyxCxesZ2udFs",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, the refund is on your account. It's for the full $49.00 on invoice inv-3061, and it was completed on 9 June 2026. Refunds for invoices paid by bank transfer arrive within 10 business days. Counting from 9 June, that puts it at about 23 June at the latest. If the money hasn't reached your account by then, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0057395,
+    "input_tokens": 5921,
+    "output_tokens": 373
+  }
+}

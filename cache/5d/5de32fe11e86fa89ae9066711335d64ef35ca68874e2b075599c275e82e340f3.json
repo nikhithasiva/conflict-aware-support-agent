@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1572.268,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01A9eoMqTYCuQVHVVGXgAbyh",
+        "input": {
+          "question": "Customer on an annual plan in region AU paid the annual fee of $468.00 on 2026-03-01 and asks on 2026-03-09 (8 days later) for a full refund. Is this refundable, and what is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01L6RVqKwsrgbNtMRAeqw4eL",
+        "input": {
+          "invoice_id": "inv-3471"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002295,
+    "input_tokens": 5412,
+    "output_tokens": 175
+  }
+}

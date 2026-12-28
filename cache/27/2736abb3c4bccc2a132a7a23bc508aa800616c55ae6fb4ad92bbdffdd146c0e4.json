@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2286.301,
+  "response": {
+    "content": [
+      {
+        "text": "Conflict; escalate.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MUsbfZm3X1YnEBqE3qhLCu",
+        "input": {
+          "idempotency_key": "esc-tk-109-1",
+          "note": "Customer wants to change the billing email themselves and asked which screen. billing-email (updated 2025-07-15) says Settings > Billing > Invoice contacts > Edit, owners only. change-login-email (updated 2025-10-09) says Settings > Account > Profile > Billing email field, no owner restriction. check_policy pc-001 returned conflict (procedure), billing-email likely stale. Please confirm the correct path and whether it is owner-only, then reply to the customer. No action requested; customer has not given a new address.",
+          "reason": "Help articles give conflicting menu paths for changing the billing email."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006944100000000001,
+    "input_tokens": 6423,
+    "output_tokens": 307
+  }
+}

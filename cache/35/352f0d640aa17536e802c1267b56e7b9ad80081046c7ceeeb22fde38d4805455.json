@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2753.273,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refund-processing",
+        "claim": "A refund for a card payment arrives within 5 business days, and the plan type does not change this.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "The refund is issued the business day after approval, before the card timing applies.",
+        "quote": "Once a refund is approved, we issue it on the next business day."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010466,
+    "input_tokens": 3263,
+    "output_tokens": 394
+  }
+}

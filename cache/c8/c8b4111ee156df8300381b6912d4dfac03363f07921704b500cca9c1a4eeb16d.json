@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1920.901,
+  "response": {
+    "content": [
+      {
+        "text": "The record shows the refund completed.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AuySRvLZ3cAMKREo7Fakoy",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund has been approved and is completed. The record shows the full $468.00 for your annual fee (paid 1 March 2026) as refunded. I can't tell you how long your bank or card provider will take to show it. Let us know if you need anything else.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044059,
+    "input_tokens": 7421,
+    "output_tokens": 186
+  }
+}

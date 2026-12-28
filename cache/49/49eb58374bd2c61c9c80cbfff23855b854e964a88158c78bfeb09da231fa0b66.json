@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2022.734,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8wUKEAgkGAI4AUIIdGhpbmtpbmcSDMooPqYaIDun0RQk1BoMGPKCBm99+t3sJyvOIjAEUafmpScKUa41MtYQldFvY03UFXqcolHKBaTUNn9tX7JYABe+vcbLSUCKYZrHlQ8qkAXgk1xim8CTlzl/1RUQuUMBkYamub10YxuQrwB1VYRDqlvRRzZvNZzNCIEJaH0QfwE5W82qPFw6RRv0zVKos/9SufVMFr5K4YEvngflQv4T0h+5bBqu9WGoI7RqZEdu0SHBlYfC+mOhmio7UEa2o6o61UQkz7M3W7cr4Nzso5UxUJ6yLnzDPKJtQLDdHKe9ZUg5VlGF7Zf1CmhbfbO+sZK18ZWMjjigsBJb76F43/MzO6IXjqPTAjm313DXG7nWBGVrhR8BPJinwKF4Dv7bVVCJullABtJ4I6hEeb1ekjVJ/LTCLMXGpajHBAzedyWH00bkTLG0HwrFb2LpEu8K9ufiyg1PJnubtveM2Zhz63x4JE1+A32rNRb/Or7LmdbE4uo/WdH4RGtLdudX2e4aroqKgzr3CI1CH/UwA1YQFn2CA7IIhQaTOxUsJgR5H1rMcqJjZvCSyP2XeVrFSCOiEHjbh4obsy39jmkz9qNmI+aj88QOvQUUODCDahSG40q3R7hrUzqXhuFZ5DIIFXEHRLePj30Xfszd4NXvS0QJ1GcWliy3nmRpFIv3n9lxoWEyJAdxupPMU4x5qhuGxBRJ2UWxFcVZ6WVtYb3q2K4RAVQwCOkzjep8OMOGEyjyTsobmpZ5rB8PdBL8HGCC34ewSN+FmF1r0BKFt6uiAyv0NT/mngERnOZlGgmbiEauduxCRo+diy8LZ7jBuJeeG3z5HnZADkGI7LO3Lkv6l7XDEpxnnVFG7UFQF46lqI9PePsKl4yms9T3zwJ9107ZE9SZ51BnPN1TK+j++MXCE18Mok9fsBMKD2o+18Sbfp6+DACfa6n3PzP7xLbWMiGSIKaZSHKBmdp8neuJE7ANZfNAi+cQkRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01N8DV936N7n6mVAoZTGob7U",
+        "input": {
+          "question": "Annual plan customer in region CA paid $120 on 2026-05-24 and cancels on 2026-06-09 (16 days later). Can they get a partial/pro-rata refund of the unused part of the year, or what refund applies to an annual plan cancellation?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KWZCc6YmgkYP9mA5q4N8Ev",
+        "input": {
+          "invoice_id": "inv-3241"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030280999999999997,
+    "input_tokens": 5443,
+    "output_tokens": 248
+  }
+}

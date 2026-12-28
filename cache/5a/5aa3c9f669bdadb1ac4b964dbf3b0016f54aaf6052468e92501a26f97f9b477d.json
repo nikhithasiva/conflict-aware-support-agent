@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2366.544,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VYuaE7uPmVdEJL7cY9xUeX",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Barnaby, I'm sorry this isn't working out for you. I can't refund this payment. Your account shows one payment of $12.00 on 1 June 2026. That was 21 days ago. On a monthly plan, refunds are available within 14 days of payment, and that window has closed. I haven't requested a refund for you. If anything about the payment looks wrong, such as a charge you didn't expect, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046029,
+    "input_tokens": 6083,
+    "output_tokens": 239
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1989.49,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01V9Cb1XjscbiwM411zUW9tz",
+        "input": {
+          "invoice_id": "inv-3061"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JEQrLJBRhRpof6AftzgZ7w",
+        "input": {
+          "question": "How long does a refund take to reach the customer when the invoice was paid by bank transfer?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027918,
+    "input_tokens": 5332,
+    "output_tokens": 129
+  }
+}

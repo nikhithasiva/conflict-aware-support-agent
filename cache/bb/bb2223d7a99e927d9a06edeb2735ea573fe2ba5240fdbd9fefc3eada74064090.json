@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2141.99,
+  "response": {
+    "content": [
+      {
+        "text": "Paid Feb 14; today Mar 16 \u2014 30 days later (Feb has 28 days in 2026: Feb 14\u2192Mar 14 is 28 days, \u2192Mar 16 is 30 days).",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014PsciYdxR8rgznD2f9VzHa",
+        "input": {
+          "question": "Can a customer on the annual plan (US region, paid $120 by invoice on 2026-02-14) get a refund of the yearly plan 30 days after purchase? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003587,
+    "input_tokens": 5452,
+    "output_tokens": 179
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2058.922,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YQadJEF37gJEFv3dtxe48d",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Cyrus, yes. I've submitted your request for a full $39 refund, and it's waiting for a team member to approve it. I can't approve it myself, and the money hasn't been refunded yet. You don't need to ask again, because a second request would only duplicate this one. I can't say when it will be decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004679,
+    "input_tokens": 7320,
+    "output_tokens": 222
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2135.067,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WCDJ2jQWCLViYba14KFwsV",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Ignatius, I've requested a full refund of your $12.00 payment from 24 April (invoice inv-3131). It's within the 14-day refund window for monthly plans. The refund isn't done yet, because a team member has to approve it first.\n\nOnce it's approved, we issue the refund on the next business day. Refunds for card payments then arrive within 5 business days, depending on your bank.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038521999999999996,
+    "input_tokens": 6556,
+    "output_tokens": 248
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1590.591,
+  "response": {
+    "content": [
+      {
+        "text": "Paid 2026-04-29, today 2026-05-20: 21 days.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017t9MrcoX3sXW123K9c8KUu",
+        "input": {
+          "question": "Can a UK customer on an annual plan get a refund of their annual payment made 21 days ago? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011RnapqmGG6meLvXXW9BnS1",
+        "input": {
+          "invoice_id": "inv-3191"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022469,
+    "input_tokens": 5431,
+    "output_tokens": 170
+  }
+}

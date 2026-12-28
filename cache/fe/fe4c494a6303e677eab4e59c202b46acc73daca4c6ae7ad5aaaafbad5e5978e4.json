@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1567.733,
+  "response": {
+    "content": [
+      {
+        "text": "Paid 2026-04-03, today 04-17: 14 days.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012uJPh2uFHbAhbxiVHVwqqa",
+        "input": {
+          "question": "Can a customer on a monthly plan in the UK get a refund of a $39.00 monthly charge paid 14 days ago? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01C5YA9bzqMuwX9H5hSy8mQ1",
+        "input": {
+          "invoice_id": "inv-3151"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022862,
+    "input_tokens": 5424,
+    "output_tokens": 174
+  }
+}

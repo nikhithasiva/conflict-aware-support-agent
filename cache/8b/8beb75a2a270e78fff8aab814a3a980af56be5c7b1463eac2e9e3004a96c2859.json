@@ -1,0 +1,33 @@
+{
+  "duration_ms": 4177.863,
+  "response": {
+    "content": [
+      {
+        "signature": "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",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GxTsFgdc2CsWosXJvWimzh",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "tk-122-refund-inv-3221",
+          "invoice_id": "inv-3221",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of their annual payment. Invoice inv-3221 was paid 2026-04-27, 9 days before the ticket (2026-05-06), within the 30-day annual window. Full amount refundable, nothing previously refunded or pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0076901,
+    "input_tokens": 6111,
+    "output_tokens": 546
+  }
+}

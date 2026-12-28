@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1145.032,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BTr29iKxBAjqA1wsxUnbzb",
+        "input": {
+          "question": "How long does a customer on the annual (yearly) plan, in the EU region, have to ask for a refund after purchase?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0013683000000000002,
+    "input_tokens": 5245,
+    "output_tokens": 84
+  }
+}

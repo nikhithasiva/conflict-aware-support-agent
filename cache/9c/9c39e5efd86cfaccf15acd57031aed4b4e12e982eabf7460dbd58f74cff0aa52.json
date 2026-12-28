@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1810.536,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W5oX9CyWT1mF8ThRYza2zw",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "tk-119-refund-inv-3191",
+          "invoice_id": "inv-3191",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requested refund 21 days after payment (paid 2026-04-29, requested 2026-05-20), within the 30-day window. Full refund of invoice inv-3191, $468.00, including any tax."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048893999999999995,
+    "input_tokens": 6200,
+    "output_tokens": 242
+  }
+}

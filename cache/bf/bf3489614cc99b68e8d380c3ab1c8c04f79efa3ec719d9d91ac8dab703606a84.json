@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1927.089,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmwYKEAgkGAI4AUIIdGhpbmtpbmcSDOzQmK4wLzR8R2Ii4RoMPmVzOJWVmK5XrfZ3IjBya/n7BrdZbBju0KYliUHLC0pFpntVcvA2yto2N4pFSzcTO7YPoHvwLURw5oFgiyYquAVtoPt4qaOtr2jvn2NqOsngtPq+T8Iy+0eIJpMvWdjs3A0VGc/feca/zk791ClsGA9Fe5okvFgGVxxQEH6X0Y/HP6FGXdF9vnRVewYcfzjbFnSmHNJILXkURfbn3XuDzEKSTxnZ95h2aT5WkJjUjCntIe06CsjbM4dWdgwPyCVaAEwK2ZvEd1oTHt3bMPhZvLKrWebv9Vbtx5mBdCkF+xMqUPvMM5YP7tUpt9XY/gt+8aWUV0RECApJq6Ip63CMRfI2wOr++yKaO+i8vckoE3NLWIwc9W8lCZAGi7qbJGQFyg7cqeBk5s+ywHGiv/XzRLZzfpRG5q47vILyW8hkMqlnsY3vvVG5sa6Uie9qO7QEU6MqUJJn3x+PylNtC2a3Yvgnz/Z+DCy/ZWjlOxaZ5zENjU8xoJVEBRchSegk9FWODJrHG4PhEkdy+KW7i5ZVFHnGrQ7LOZFBVSKw/ZDUKMokaEAzhy3z/ho3GpGEYxL+KSy9zD7tQyruvSO0/IIGpVcxSVMfcHM0zI5k5YIYI2Rg67lKaFvaVilrBZ+3CvizGNDSemUySibTRzQKJ8wAhzI5gEFvAerct8dDDddSs8Ooau/AboZrLaelG3HJyMK3WU/WxEs0Cj3MOPhVijzXIVdqbbIEUnV+0fCpYkZR1WCA/m+GFoJk49htsg/vmVvzKS2V+r5YyggFr3oUjz1fkPPZpR+X0LS/X8jtnwyEDq8AgDrWZPHchiJ1JutXGHlkdMOUnuE6g1YzFCj6LHIAkLrqKlzJhXWLIeOlNVY3eTHXWZxIlMMoc3qPuMKACjhSrkxvgF9OLoWnZ+GRTqHbXyUcCT1JOJT5p/GgUQudQ4CkqZbxaD3gB50xF6uuFT3NUL/2/jjdlbxbbY1FdZuLsEvy70agRTMcvykCGbl0BRyCtO3EoYgP39UYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018F9hgfymivyBNmchEJ1ZVq",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a payment made 14 days ago (paid 2026-03-09 23:58 UTC, now 2026-03-24 00:03 UTC)? What is the refund time limit and how is it counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037168,
+    "input_tokens": 5450,
+    "output_tokens": 192
+  }
+}

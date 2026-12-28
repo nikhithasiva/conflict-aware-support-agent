@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1994.167,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDNbCWVN2USYRPw1WExoMARpQ5cKAm48wjhAuIjDCOB9fLWKCueysIJPTYB71XpCfJ+9OIU/DOrFcJ+K6mRc3gT0+LiYY/OFesqDIRWMqxAbZamu++txfY0xntlGogJZ/nXgfg8MMDxvTSkCy7WE2Tmejhbrs+NPZfcvwrXniLH+0mxinYxW9TFW8LYhlvqTMSlYjpvT4PYHO0fhgFU9kCjEyY/PCqAJ4G5hlL4VszdoeEMRBGtfqFQHVPjsNx4E+YMV+94gYjUJMQBwVF1dQf+Q61eeAZ1yuaUMGBAg4k/HK/g0QLpaifJZpEFhuoSRPYKF8zHYEsnJovqb6D56ZzTjXE7d0c2Wmg15nlmMThI0QF/mM+wKCZkPW2incX19dbimqN8d2RsW3L1ZOyEAwDv0gyjbFGay7qRNnsfaK6QXvXUfIt+SLaI4cmfODWkv1W0HlyO8GbBLPi+yT5ggz8LKadJJFu99oPtH2WWTgXgkaxo4wUGTNbhGV2cs9UOr5sL98VIup7VJDi2ZSi1VugaFamNd7Fy1oHx5xsvk//jUK2DJot2ZXzxLx/AXM3yRjNjmZUfNYU6GIbpg2PH3t776ZFmjDiFyZnXh6qReEMaodoeFcq8wJnMpljYiwy80C4Ifb6PeF7STNLpKfuRCUhqIfY+21YKqKZgdVQn/+3os0AYx3Fj2QHAz0ebNPeXzhCwrLEo8/ins4agsJb2sqXoRPKXWYYhb/hslYqR11lzLbo3HgoK7esCM0fg4/7EkVAPLghL7A8wRN6vfhkaPamxKou8+r3jphLNhHPjYmeHToWqVfWTa8VfC/LICohEed+8G2FS45IMhzyriHexdTeyPFTMsZK0paIX7vFnHSl8gyp5lEq1Uwmy1bKQmOIzaXG3EoRrkrss0BCBULKiDFXxT+0019rGH8W/tQM5SVXOItBP4N0GpWoJvNbMNXjNGx4WHYyDEKcINC/RSkuqOIR7vj69nifG22b9KNHwYrXHPlHbKR7tQKg8rFjiCVyMzLfuX6nItHtAfMOGisw4UzUEFGXBeWoVRJ3lbzU3VlOUqdlreHDF/KNBCIjdNJjpJ/1YObHp1A9nEKcn4RvDGergYV0T8+ZyR45xInfeXUH0j75/64dq4OUnJyNxrxV6Kn8q08oHX4TyXO7cpAdApX55fQwhT7nfahqaQE9WC+xDFs//yZ4ZYaUZeqHrgFZnW3iodQUhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012FQLBeWuSLYWpYmMrquJRH",
+        "input": {
+          "question": "Annual plan customer paid $120 on 2026-05-24 and cancels on 2026-06-09 after using the service about two weeks. Within the 30-day window, is the refund the full payment or only a prorated amount for the unused part of the year? Can a partial/prorated refund be given?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043831,
+    "input_tokens": 6165,
+    "output_tokens": 203
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1542.408,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyQUKEAgkGAI4AUIIdGhpbmtpbmcSDElgBPrzyPJokzhFpRoMdomG6CeJ1nqn0KhSIjASh956SVrC/f4ud2GiEndVTXkL65T13NnngQQ2ho/qsDuAoW6ZqmxPScEpBIBWCR8q5gSPXySQ8nO9uWtMVP9lnf3914cv4QYmKCaZk8XOgxrfJcRrv1yBpDODzk8hUI3QZDvQGnzErP7OhoUzmIi1j/TY8FoVobHXo64wKlc8rtjfRhUTqfF6j5AW6l/d4mWQMyOSFgzh0B374zFa1kHl3qxlQFv/r6gWw0ZZkkRSnlMgh10plikC9Rfo84MB5yYtxT9h81DQVa/z8jI7yjQYeiE13MeufIbw24lNvympA2JbhLx5R04wcdg6Ry4FYzoJQ1R06UJV4/LNr7556E2IBKCMtN1um5JU+d0MwRl1SsVrr9+qUBQBbgtR3u3QxqIY5Wqhtpdpl9tY6qxDo5eSn4WEh+wjNsf0K9BgPpBnUJaeNTlwzZ84gTueE5PmTPdKSJfShfOKbX4znnRH4hIxey+w+5an61dURDGvK6dsmrraxTSDMFQTNJ6y6yo1iUir4kFiQmVzR3CTO0p1GUKcHyGFzlgqMfSz13N82SNYBTGy4WZyDROio684zzVWqHkxZ+f8/vq0rrKNBIu940g87r9SWdOxO3OKM605FRe38r6cfFczp+TGku7CvLCmLeAV+TWXeRtyOJE0XeVytR7pHLJ25SIm4k7QZBVh5mlav2yklLlWbRS4M1foy5mJ7udhebQnc1juPkbLOg3ofeoxADYt/pGVKBflw0Z5OuDCjl51/Yb+pnpC+HJb+hxP9Nl/wIcQZUdMMGGEKXg5Q6TeelEHNnbOhbx/3ItUoITYCr2AX6C7IFd5Df+xKSSTSKdl3r7IcmzXE3mpZpCd+1q3iXD2JZ8cl3m9YkKEF1OEhzIYjcrBAFrAHBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DasxWiAZ7GC5kfTStg1Bj8",
+        "input": {
+          "question": "Can a UK customer on a monthly plan get a refund of their payment of $12.00 made 21 days ago because the product is not for them? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ji3zj5aAH3wCjkGbxhgDeN",
+        "input": {
+          "invoice_id": "inv-3201"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023254,
+    "input_tokens": 5416,
+    "output_tokens": 178
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2368.025,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XJLGdzNu4oyDnXsbQTXw2A",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Verity, thanks for your message. Your payment of $17.00 on 8 April is within the 14-day refund window for monthly plans. I've sent a request for a full refund of that payment to a teammate for approval. It hasn't been refunded yet. The refund will only go through once it's approved. Any tax on the payment is returned with it.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036747,
+    "input_tokens": 6457,
+    "output_tokens": 231
+  }
+}

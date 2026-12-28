@@ -1,0 +1,38 @@
+{
+  "duration_ms": 5390.109,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plans have a 14-day refund window from payment, so a payment made 8 days ago is inside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days run from the payment date (2026-03-19), so the window is still open on 2026-03-27.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund applies to both new subscriptions and renewals, and covers the subscription charge only.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ also gives 14 days for monthly plans, which agrees with the refunds policy.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The customer requests the refund from the Billing area, or by writing to support with the invoice number.",
+        "quote": "Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.014306,
+    "input_tokens": 3298,
+    "output_tokens": 771
+  }
+}

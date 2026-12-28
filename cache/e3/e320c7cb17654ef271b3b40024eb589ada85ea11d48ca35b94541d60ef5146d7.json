@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2069.61,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AvREoPx9Zu7TJhHPSRQXEr",
+        "input": {
+          "idempotency_key": "esc-tk-108-csv",
+          "note": "Customer (cus-108, monthly, AU) asks if they can still export invoices to CSV after downgrading to Free next month. plan-pricing says \"CSV export is available on paid plans only\"; csv-export says \"CSV export is available on every plan.\" check_policy flagged conflict (pc-001), csv-export likely stale. Please confirm the correct answer, fix the articles, and reply to the customer. No action requested by the customer.",
+          "reason": "Help articles conflict on whether CSV invoice export is available on the Free plan."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041425,
+    "input_tokens": 5599,
+    "output_tokens": 271
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "duration_ms": 5311.3,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Annual plans can be refunded up to 30 days after payment, so a request 30 days after the 2026-02-14 payment is inside the window.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refunds policy gives the same 30-day window for annual plans.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The window runs from the payment date, which for this customer is 2026-02-14.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The customer asks for the refund through the Billing area or by writing to support with the invoice number, and a teammate reviews each request.",
+        "quote": "Open the Billing area and select Request refund next to the payment, or write to support and quote the invoice number."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Cancelling does not trigger a refund, so the customer must request one separately.",
+        "quote": "Cancelling does not by itself trigger a refund, so request one separately if you believe you are owed money."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.014608,
+    "input_tokens": 3304,
+    "output_tokens": 800
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1698.901,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSuQcKEAgkGAI4AUIIdGhpbmtpbmcSDGXVAV6eGCOyrVNYuxoMhbGbzVcoSLD5k4m1IjD/tjcJBGSs5bZ6x8vxZ+A6k+hKQsod2k/Pzi68PgejQPchE6GQVQ0YWNEKmlfdiwkq1gYHGr0fBLBGHZCcpFZ6q9oh653ad8nk5bpTz6VANGkExg9PzVUAbIeW1qqW9XHQxApR94OBJZxfbUtzoojFQr0e2f0W79EbFNEcCN+ZWxhu/qdbirLJsw4LKqbWDGM0kg5cVTsXl4TCE3hz/QLD9H/3F1S6QW+Zw9I+v0gmrMuNBl5aUtzSpHtlGQN6xUQfTXxEAZU//ElfPDW9Wdj5p2fHK+0QYZgC2YWZ4rzx9FnBcpJ8+MEJnTYrnhXPhRcSTmQcw7Uj5L1Ukz9nunLF1FELkYDeXkFWHRCdArFTmMH3Xk7noVdV+Srf46BMoONJ8ORhjlKVXkCZWscXEc90BdP4eUn/N/hhUWn7VO54rIN9w4a/wPKYJH/lkCnLOAUKy6R7weI1hRxBrzUTZPI+CDPkUB9VbVOAxpR+zgwoZgoWrI1n5kQVPNtTKwWDrUVz84oigKIMSx2JxisDsqqGOm/AZ552zrwGeRIDGfdcaLCXd/L0FbFYdivVn/eY51BZR/8tRmrxDkq4kNT5GKH+pkUU/fshoqImg5V3PuaqPVaYU9gBsbQ2dFN2BAyMLWFYnQENvSuv17CKJsi8vv5b/RKIOjCqxARCWwaJk6CaYr2CfGozVFZOCd69dMeXypWr06GZuX5eri3haCdLMwyK68XzpWhZ/LI6s3JWsiMD+DKZ3Unjis6Bbd9qIqYPKjFmnGqtYyk/ABA/lAN8SdxmDMJ6LYXyybqIZ/yVGp7BLRKPwdxL/os+91s7HXHl53E65W6c7SGs8XSbJzbWx9rA8EkDu8gA+bRb0KLrl04zrLDlQdWf/kgcvqG25yetLNgBF90GKmFwKdQZHlSHf6SKgvl2uAGIjkRLLSIKS5zNIy0DlAoRaqtKTP7sA3TkUpoatIfVluOi1jxUQoGkKCNU/zgVQhYQgq2tRF5XG+U7QMK1biDQgPEBuik/6ot0aGNRvuleDG+q1ExyZVXfQ7tKOzsZE/pJmEjSxyoVLkwnqcVjtuqVTEts3+HRGlS8JjGzgBA76LuNg/lQi5D4KowNaCID4hU6E1OEczywDBEPOatsSa+zEApHybNeWHXmU9tNiWbEnKaHpEu78bOs6asbIxW2Zb1NBEZVR0fmxqDD8A1OmDH5lNa7ghgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QcE9CfGJ4DsjoY5NMLbusF",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a paid $17.00 invoice paid 3 days ago (paid 2026-05-13, requested 2026-05-16)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042138,
+    "input_tokens": 6896,
+    "output_tokens": 179
+  }
+}

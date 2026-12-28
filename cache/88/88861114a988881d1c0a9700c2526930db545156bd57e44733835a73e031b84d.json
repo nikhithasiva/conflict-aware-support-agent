@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3181.503,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrAcKEAgkGAI4AUIIdGhpbmtpbmcSDAdv43seSCxZmf6V0RoMLTLMl/B0WyWpm7U+IjAkg6OCXKxWNka+UBHa4CC4DA8n+3+x1IUwFWZ2ur1Lt7jsbXEtBROK8MqfW1gtAWsqyQYaJ6WrEhn8Jw+/c0Bs9CcIcXGUsBrwEbSCX7GCECqdRkNh96Ic8W46Wd1Up3RtXltLgfZ9k8HFd9PH4obwTA3wgha3DmP3Xixo7kpRj+1TcvvqxlvWNfQJEnawIJ2fIzowPmW/muFaRH6+1B2FuGgAkA6Vx3HE2SfdEbHqSIHGSwN8CXKKMwevNaAl5kf8kJ9L4WinMNrkPgV3Es99qPQt2p+fO8biXzUCY1hgG0pyMB0kDmbpey2MEZIhJx8O/OGc59LzCr3gmVqvtFlyt5KVFos1EO0IfZA/JjGX+c2hQcSJ8DhOf4ifqlkHYT4V6P6JoIiz6hUQLNMNkWULQ751t0AnQBGuwJIxHbvWXwpnlkTt9kcJxrLHD9LA204cWFKPfV3GLpe146I/zFfxuiq53n7b7h3LCZXP3aUoAeD5fhOpCt7ZDFjaj/0Rq2uU//rlbxaA9+aLpvPotvXv0YhNEVHBZQGdsunOMqpfZh/7GP4yWv1US8MOTzqMgpqOFXwkaC9bl4QTarFqA3TZhqKePHpoX43MY8t/aH6Wyvjlu1gCjGkJDxZvXzf5nzZQ6PHT6TmZl7WdUJpFw2DosRVffsHS5HRYyKXEEw3CDz1e7tZMA/flBvuGmQmyyfHdzEk/NbzCLEFuQ23sEp/LZ0bmLzxPVGWrbu64+F3PVdQmbXdNfuoE+pp5sebbgnsriUiYTfqmiiy4+8vl4P05rrXCmwSQCkqaTAGuhPdyMB7aW3y38PNVm3/vuiAxJdWRM9r3dZc9WXPE2joKGB5bPj+W0vVVyAwiE3pSlg+wzdx2f5NenCbmeFJtHi1AVx/wBlF1U+WlKmOWCEzoG7IkcywD0EKRECbsEW8dALQ4wcZ+z71BIFbq3lGFpftCFetUIn57Q9UpKeC2zhwhLyHJjylCrAODl/m+SQ6LOhLPCPtrbso+HSKzKFOAnQcIgPV5IGhdbWmZNEFMSyqVRQwZv2ZYFlvsfwKJGuDnIFMs0pL1yX4lgl5W+TXb9NfZb6FeNGrRdAbSyIgJeKP86jqfugy9TbE08mmHZg3mMutEZBpdwuowzdnagOVBz8ykZe0qVZKz+337VzM5Lw08KuTYXeTrUgc2w+rz5M9AGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UNhPGMX9qqBQ1NPPhzzQ9P",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Sunniva, I'm sorry, but I can't refund this payment. Annual plans can be refunded within 30 days of payment. Your annual plan payment of $390.00 was made on 31 March 2026. The 30 days ended on 30 April, and today is 1 May, so the request is just outside the window. I haven't requested a refund. If something else is going on, such as a billing error or a problem with the service, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0056065,
+    "input_tokens": 6015,
+    "output_tokens": 359
+  }
+}

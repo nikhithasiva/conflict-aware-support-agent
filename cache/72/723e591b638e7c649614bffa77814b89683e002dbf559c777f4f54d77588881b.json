@@ -1,0 +1,32 @@
+{
+  "duration_ms": 2211.016,
+  "response": {
+    "content": [
+      {
+        "text": "Paid 2026-03-06, today 03-13: 7 days, within 30.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015rDpdZiKM1k6E6LZJdT1ij",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-3331-1",
+          "invoice_id": "inv-3331",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan requested refund of annual payment inv-3331 ($390.00) paid 2026-03-06, 7 days before request; within the 30-day annual refund window. Full refund, nothing previously refunded or pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048408,
+    "input_tokens": 6034,
+    "output_tokens": 270
+  }
+}

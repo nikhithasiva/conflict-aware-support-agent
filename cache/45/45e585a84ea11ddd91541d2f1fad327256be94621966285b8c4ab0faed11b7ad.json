@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1834.237,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RneVR17tVXtLvayrxXos7E",
+        "input": {
+          "idempotency_key": "esc-tk-111-1",
+          "note": "Customer says they are a registered charity and asks whether a non-profit discounted rate exists and how to get it. Policy check returned no_coverage. No action requested. Please confirm whether a discount exists and the process, and reply to the customer.",
+          "reason": "Help centre has no coverage on non-profit/charity discounts."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003346,
+    "input_tokens": 5258,
+    "output_tokens": 201
+  }
+}

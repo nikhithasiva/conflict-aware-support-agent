@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1748.333,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Hi2HNanySL6kkkDqsAgNBT",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-3151-1",
+          "invoice_id": "inv-3151",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested refund of full invoice inv-3151 ($39.00), paid 2026-04-03, requested 2026-04-17 (14 days, within the 14-day window counted from payment date)."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045462,
+    "input_tokens": 6080,
+    "output_tokens": 236
+  }
+}

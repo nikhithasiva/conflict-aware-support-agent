@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2268.742,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YKiGQuLmYGkvUgojQyWYz6",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Ottoline, I'm sorry to hear you're leaving. On your annual payment of $390, I can see the $100 refund that was completed on June 1. $290 of it is still on the invoice. Our help articles give conflicting answers on whether the remainder can be refunded after a partial refund, so I can't confirm that or request the refund yet. I've passed your ticket to a teammate to decide. They will follow up with you about the refund and your cancellation. Nothing has been refunded or changed beyond the $100 so far.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043119,
+    "input_tokens": 6637,
+    "output_tokens": 267
+  }
+}

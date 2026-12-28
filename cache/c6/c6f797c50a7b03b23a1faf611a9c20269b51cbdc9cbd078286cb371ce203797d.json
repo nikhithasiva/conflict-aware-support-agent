@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2203.863,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSuQYKEAgkGAI4AUIIdGhpbmtpbmcSDE2+89uj4a+eoueOYxoMweYlcjBS73FQBZF1IjCS+zRgxYz9ITgNQwxQKF21aJINOoJTRmhMmRn31SXPhm6vSC1NbXKqSIKURLlWhcUq1gVrxdQ7G4IqwOxIcnE8LgZwMfv5prA/mCzaouVksRUMtUxWcyUTWQqzsacK6uIOuNuHr5vtiZS731OD2xT6dsr3E+/x896bBtnvkzq030d5BOGrPBHSBb3F3sNa4GXbLDa1oNGp/quRuK4p7PmaFLI1ji9qPNqzCcpHqHHiVBv5jmPMvTUR1zX8A94JV64RtttHdp5dk0A2OCMKATEu4Mbyo/9atFFKEgiLdQKa8v0c6I/3If6yL9cWvtxXV3366R3c140RLh9n3MIQj6vIbVgey3VcD+mu3pRxHGFGtLaYrShkq/oyEO8gO9lfLI5BcZVQ5/xVWwSPigba0VsllXQ0+lpgRTPHKk7RVCUkyhXOOTUbBY050sIsF/9uBnKsNmTUZNPwJRa9P486lf1k/Of/7gT7bsgIArvdPkvzP+xlQw2WshzHGrNe3EIW0FkalXBWtU3EB2KcK5epqBdsH2KGs9MnoXvx85krj3OsapcRyxBKklI8WKJ6/BJ0Xi41SFJ1mYXqRs8iDC++NYOP6d34Ao3vWQ1cj98nLAEfM4Qdiv3FwgjOFXCvF8xv1dn+hINJkjn3FJXXbO/+6XojVehak6cvG0110urKuYcP447RgyT04O9MK9pFs9mqIU/AyEnsOdhRxlpvuXPHFEhPa3fnFK8GCSaTQUAyO4+jru4iBYSy5r/WkxbQfqZ5DVpDBgq3HpidDwOiBS547+NVBh42PtXLY5U5FeBm10H1mpqIIsztsS/l1Z8U/WlsxeL0c+Hgrjbr7/ZfJuqJuV0kLLKF2NRd2RtbY9CTVkNlZ4y1bswYhDmdZOgPMXbS+t5wNrEH56J7PWARSv+sn42yh1cduMnFGCcOrHYxmb6UPAw7Z8ifa8RL6MRKHXdaNC57Pq8AZeBGbtb32njDdYpyF2WKRfb4UwCnKuP0tg6zeEmfR/GOeeHV3pxCex3X5WKNpuHg2ilb5coYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ByDDxjkboBBErdFj4pNQo4",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund has been approved and is now complete. Our records show the full $39.00 for your 12 June payment as refunded. It goes back to your original payment method, and you should get an email confirming it. I can't see when it will show in your account, so I can't give you a date for that. Is there anything else I can help with?",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048116999999999995,
+    "input_tokens": 7519,
+    "output_tokens": 222
+  }
+}

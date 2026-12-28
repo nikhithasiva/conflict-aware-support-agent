@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2932.65,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan payment is refundable within 14 days of payment, so a payment made 5 days ago is eligible.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day limit for monthly plans, matching the refunds policy.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "A card refund arrives within 5 business days, depending on the bank.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "After approval the refund is issued on the next business day.",
+        "quote": "Once a refund is approved, we issue it on the next business day."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009898,
+    "input_tokens": 3294,
+    "output_tokens": 331
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3305.952,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDJTghh3uCHIQj2TuYxoMztCprbgUjNZKryb8IjCVh7B7huxLeno9c/VNF27GW/yG2odegZtnTEQMd8NthgCMrDGNCQ3cqT3QAq3n9SMqxAYbF0c1LPMVnJFiSpMY4sZkOpG5EvJBhMd+mZjQyEi/7CM4D2HSWE3vVhvpJBO5S+UiBlvxUg26fCTz/E4EXnZssx9KH8eiHNM5jT0WjRP4q8ArGFVIUauV/K9zMjIMnXcL00z9CfnB3fFgv2j4Fcv8xyLujsf1U9VhfpM8LFfYGE+m3Wme8b+zVtppA3TKvNIVcQ3QcNkt3DmkAy9yiLjY3nenyEFr6Jt7XuvJHswaPAmRzi7BtRPKFY8xeAARA/zv1KhAWSS/Mhs1Znj+BSO8mUQFmm9R/67f5x8KGAqiYBCOXByRHeBtKz4+1SjS3hbThyDm/JKXXv14FKH7xsvt7NTPq82YZ5xUmBJcXzWmtopygJlpurIhT8Xd+9uwprwpR7kG8Icq7ridA1Ofu6IMMld/lbaPHBxP3OjX/ANr+wIjjxzpDurcznVtV0p7KlE37l4tpdnAQsihNukYuR35rj0ARL+gusAvnJfeeeAqsoZtPaG0xtr+RfazV92w5U4bRG6T82SaW0lS9dMJ/2atv1nqE7GqIn/4ybWHLUvSW+jwueM6o/heoOmhj3RxyTG4x1GGWyog347Au72+mq4LtUhngRkyAPpte8AttDmPSWi5LJv1CXCClcsWcdnaErPKWrCMrQ9pV5gUgxNxcIDluhTakUmbPV2IOiPgjuFc2o6kTZ4dFHb3gCpqumnNk+wtPfVTpgiF23RkK1OKKxH8+fThH6OvSmXCJPDT4X54o+wJubKwh5dNgTAYJ7ncY1t42fFnLEGp5LpzxF/udwNd5ktKZheVQsroqItwyarzUVPsgRxlMI5zDXCK4VbKLCBtJ4rrtM1vsijptN2tcbMj4qRrEETHeJq+tQaVJJI/WZ8MlnegVjm9PzaO6JW1XcSUpV+NDpclQg0utz5hsj29ztxMv27HtKPqbYmKAxUcH8V3LgnoF/DCcVC+Pi3FviIE/8GGp5zl34RBWLtmx8T9Gqx+/oa06YS+d0O+loILFGc4yfAFReFFSlnXRfipgvprELi8kVdux7fynCVzCcqnhgozVnV8R4ZkAMU2V3VhTl62KpK2VSB5PF9wK+xQz/mWAPhRg9H47q7AOk+bf6ROSGy1+xgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Huoo4ryxEyWTaunHruVwcQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Sunniva, I'm sorry, but I can't refund this one. Your annual plan payment of $390.00 was taken on 31 March 2026. Annual plans can be refunded within 30 days of the payment date, and today, 1 May, is 31 days after payment, so it's just outside the window. Refunds are also all-or-nothing, so I can't offer a partial refund. I know that's not the answer you wanted. If there's anything else I can help with on your account, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006189,
+    "input_tokens": 6172,
+    "output_tokens": 378
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1519.665,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Mh9QY3H5kSmPLu4BhUuYxy",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "I've sent a request to change your billing email to books.brel-atelier@example.net. A team member has to approve it first, so the change hasn't been made yet. Until it's approved, your billing email stays as it is.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029448,
+    "input_tokens": 5366,
+    "output_tokens": 191
+  }
+}

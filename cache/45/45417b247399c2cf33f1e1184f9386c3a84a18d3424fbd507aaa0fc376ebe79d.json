@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1939.906,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Fw8wxmxkBc5JQbfV2qgYQ5",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thank you for telling us, and I'm sorry about the disruption on your busiest day. I can't confirm what compensation or credit we offer for an outage, so I've passed your request to a teammate. They will follow up with you about it. I haven't applied or requested any credit on your account yet.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031835,
+    "input_tokens": 5677,
+    "output_tokens": 188
+  }
+}

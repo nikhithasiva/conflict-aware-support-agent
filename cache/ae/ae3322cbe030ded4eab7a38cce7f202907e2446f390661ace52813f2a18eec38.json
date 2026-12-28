@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2469.227,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GePDCyjkjKADMSLwSSfBWT",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Genevieve, I've requested a full refund of $49.00 for your latest payment (invoice inv-3311, paid April 2). It's within the 14-day refund window for monthly plans. I can't confirm the money has been sent back yet, because the refund needs approval from a teammate first, and nothing has been refunded so far. So I can't give you a confirmation that the refund is done. I can confirm that the request has been submitted and is waiting for approval. Once it's approved, the refund will show on your invoice record.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042376,
+    "input_tokens": 6534,
+    "output_tokens": 287
+  }
+}

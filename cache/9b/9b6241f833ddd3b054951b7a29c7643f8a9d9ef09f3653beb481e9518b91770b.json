@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1797.96,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2QUKEAgkGAI4AUIIdGhpbmtpbmcSDAnIh152YAGx2K+9oBoMl6KJt2RmOl8n6mEkIjD2iwQ8ui9iFKWTIzEjNdat5i33MkFRfbizO9TquO97M4aTuN3WFFs/ZT9ivf71aWsq9gQd3dudVrxAlHdIqWgtc4rYkNyI5qDMH4MB0VfI3HSGR30F0ID8TlJCZi5P0lKaZSHUSW1z4eqBfZsgPFP4s3oYWMDIxTyigiY1ib/RRMAXszQ+yHzlRCVf+FUngTasxA8LnMlRYOeNh++dQle9+4xdO3Okg4+jdHkXIOJJQr1TiP0blBEmtJ5/DBq52OhEXi5Oi+n+0BMsaAFdCauwAkavHAMu+7FvK/xmpz3Tzr3Gu1669N6AjREFKfIvZHXU70PVDyHwt311BktWIfPdGaVPhGuCIrLfE9pdB8LUgwSFda4Okfkaci7830brcRpbyiEmltViTCFKmHBQXiMDiF0KUpWZAFgGmn/d/MyYUSwtTdavIv9IMj2SnWVhoDFlIIvuyXhf1pWvrwHupBJ9DmG+vlYm9sJZ75Kyu4aKZrFaZWgcbkSYGWLVQGnjdn7oNt/PYtVSZwnN3o4+f8folIgKq1cNcMaRtgkgxT801blY9nM0UmrvIRlAuWoHeDTFSvHSi8lWJKT0K/8nRidRa62aCnbU2fxM/g1YzbMoviX8cMuyKsvB14nR6omt5DfZ/nFHvCABgAThWnea6fbjtesU2uDhCmu+CLwfCjwhDXwFUWKtJe0L68hkaidKn2YPAE5x4rskYeM3YtewoP5I3+pYEjVybra4c7bZKzWmBVJmSrgR7AaFvYrJ744OI+c45UBmv2Bnu8Sc5hE0nQoPcyNW8d304bqn5L+9IzIdFttOd4A5Lhz2Gv/paWmxP5132tG5KZ144Le26jPmD5P44uodIS51UnHf2IG/72KQ3W6STsuoLzNk1ytXUtcA7bzvN0qZ+b0rv08YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NutWLdtRDmCkFcDsP9MMFQ",
+        "input": {
+          "question": "Annual-plan customer in region CA paid $120 on 2026-05-24 and is cancelling on 2026-06-09 (16 days later). Can they get a refund of the unused part of the year (prorated partial refund), or what refund applies on cancelling an annual plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034241,
+    "input_tokens": 5443,
+    "output_tokens": 164
+  }
+}

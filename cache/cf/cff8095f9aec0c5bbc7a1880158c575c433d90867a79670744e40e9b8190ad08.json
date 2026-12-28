@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2155.366,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01714uminp5SVdMknyaxJHHK",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks, Ambrose. Invoice inv-3463 was a $17.00 payment made on 13 May 2026. That's within the 14-day refund window for monthly plans. I've submitted a request for a full $17.00 refund, and it now needs a person to approve it. The refund isn't done yet, and I'll only know it's done once it has been approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038545999999999997,
+    "input_tokens": 7708,
+    "output_tokens": 236
+  }
+}

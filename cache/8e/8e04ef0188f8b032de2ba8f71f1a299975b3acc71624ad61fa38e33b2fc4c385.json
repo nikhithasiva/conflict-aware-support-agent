@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2151.687,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7wUKEAgkGAI4AUIIdGhpbmtpbmcSDOGFO5O4YsTpfGKzlBoMwUZB3cR+tU5GJjwpIjCfOQHo9HHp+Mts1lrQ1E8kO7i+Oi10CMZAnBm0j9qkuxEef+QWSn6MLcdE2e6+KQYqjAX0P38WULbSs2SsyydltTWeR+uGOfEbFnSIUymwm18il1vQxRh7rhjlwS4r8M6FIMoDss3og553uaFmn2TKTnLHdLM8wtGg3tj8CuQOu9v61CWqj4Gu7zBJ3Li6hcf5IPCXT/zN4COv1MJsedQ+kJf55sr/ziNLlmIrfr5uupcQHBDs/IOGimPfQq6E7gU99JxGW93aMchm3GEhSn1yzfsqYGsFtXUSHsaCHnPl8Nw/gvsw9BIfw9y0YYblssdWpUKg6FepJOj7CuWkpJ/Y5RzXI1nTkIGrs6rap37muYDl/dmfBU1a3I9zC4P//crhCWzbS0mNJmFvFND2zEn53R6TgeUrbBMyYNbVtGaJZKXPK2ECUBBBLzIv9oiMnGjyUCVM/Mq7gQD+VesZaaplzash8PY9383A93ibbIkw7c7YlwzrT//Hi7zitIgKpj6foaSJMyrJgW3QnqVO9+EBCrot1997Wozh3bpwdnoHQDTg92dd4rR5mZsiDK04rDwscRq7xSv4EtZjo0QlW80+hXz/zIzxE4Ug0lzjdg6ZwxEwnBHV/FDmmq3ELPW/FlSjQYXYkTgpG7dPwgSCxcjKjNf9cP2y6cIruQ7WGHFkKussiU5S/vmR4CgKjUMEMghrNtmQbp+WEIh+ARZReK0Ke1y/Q116Qdu6d/RCcnz9J84H4UxdgMRVIJFbqRfTNNma4agBNnglt54SYRvGiNY/H594RnCfOlugdlvQsSwaR91we0pdmcqJsc5s6+HaXApAJSa7JluNwoX+1c+Q+Ru//4fHFbWnQHx2WrxLONyIrLO3A/6V3XEApVC4PRVDWnPXw0FArewL4Gt6B32p103dutnSCdcstkCL18w1iuWVGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01B2jF9AYMbJruB2cM6YabkD",
+        "input": {
+          "question": "Can a customer on a monthly plan in region AU get a refund of a $49 monthly payment made 15 days ago because they have stopped using the product? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013ryKAnbSNc2XJWQRLvFmvY",
+        "input": {
+          "invoice_id": "inv-3162"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039726,
+    "input_tokens": 5484,
+    "output_tokens": 205
+  }
+}

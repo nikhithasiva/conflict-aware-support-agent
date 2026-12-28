@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1806.419,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmAYKEAgkGAI4AUIIdGhpbmtpbmcSDD9WKWz4SvCAzxluXBoMNqQs5bu/XJqeGqRgIjDzX8e80f+PWDjq0O8UIeUMIT7SH6b+bkPFmjZu9EtQV7KW34pCj1143B24hBjZT8wqtQWiVsAIMGqV3njcH1lJWuX6I47QXP/a4HWY7brJ2ewBhmQBFwn2pXP3nQ6GI/7RwIxoXD+krRnWyBH9JmfFqGfTaVbGRb+qaN5KEdS84VnfhE0HfstIzmURJQIlVpcHPg4bTImIKiFUi987mp+tBe1iRkdqGzJetAO2eBCDAwpQdDzibYY/5SKfXc8JRRFNwj8dJGmrHcgklDtS17UIbzOX1o/iO2DIv7YxddkbZkRrSEJ9rIUg82XXU8UZVV9FxOwnGb0LkAwDm46re8mLFdGLmw7w4JQYidPvri7+y3a9vpCXoVFzk8WLERob2nir9z88A94u+AjY1P/OaGSTOtKluoHtvBOge03pO0V72/qEJtUEHZ4OtOdLuQ2K6cwvE890OkWpR+UlkMVzArT3NODNOzVXvua1oTxD4kShlO2RYfU/oqil+TNs7V5TTS0W4Kpn3aXNXGDloc8mG7gom0uatHkIQp8JRyhnT0s32DSXA4y7GFmC+jlaf7nPJ8uY6Jx124AYCrywwZzU1OlI03Kjqs7hjTrslWVeyn1BShxC09OiAT+MNPo8ebt8UWyT0zDrI7y8GabRK+pizJNoJRHHDRkSNiJFUV5U5tqCicTpbb01Ke2Ic0usrUbFAy9VRSTRNg7Hz/ygfpIqTXehq5u99BPsnMpVzX7C099E6tUef2YXrkUIXPv77V1vREWRISBJdGlgEMJw4pYbKLHlUXnh/rl232n3lJ8q7pocdXeR/u2gJPM1SvvMmRdn61UE8FTrfDIKSzYK89hF0Fx0jON2lAzcnrxQsKvi0aRJkKLS2byAoI6y48wSfQE0GS1jXASqCeZd35TpepzMVoqRD3Faa8F9uS4bPIo2nHkCcvV7l+pHj5BixMcs2XQ/YIKBmDFYKgQ1wwT222+6hEiMM5VI4+n9EvMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GLzrv9o5KJNQe3EGhQbrMZ",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU get a refund for a monthly payment, and what is the time limit for requesting it (e.g. 14 days from payment)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XVffC6EcoZBH8YUTFYaiaZ",
+        "input": {
+          "invoice_id": "inv-3171"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027488,
+    "input_tokens": 5450,
+    "output_tokens": 220
+  }
+}

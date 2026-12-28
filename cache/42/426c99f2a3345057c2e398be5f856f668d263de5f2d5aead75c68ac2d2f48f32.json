@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1552.597,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FEPEHhNGhzHzuXw1CKCARe",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks for letting us know. I've requested a change of your billing email to accounts.oseiarchitects@example.org. A teammate has to approve it, so it isn't changed yet. Until it's approved, invoices and receipts will keep going to your current address.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032142,
+    "input_tokens": 5452,
+    "output_tokens": 207
+  }
+}

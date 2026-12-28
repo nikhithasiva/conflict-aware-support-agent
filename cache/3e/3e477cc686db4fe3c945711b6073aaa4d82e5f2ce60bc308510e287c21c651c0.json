@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1687.154,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "On a monthly plan the refund window is 14 days from payment, so a payment made 92 days ago falls outside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ also gives 14 days on a monthly plan, which agrees with the refunds policy.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008718,
+    "input_tokens": 3284,
+    "output_tokens": 215
+  }
+}

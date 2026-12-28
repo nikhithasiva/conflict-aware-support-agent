@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1944.867,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016HoidvQ4s2oZTzbMdYivSs",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Cyrus, I've found your $39 payment from 20 April. Monthly plan payments can be refunded within 14 days of payment, so you're within the window. I've submitted a request for a full $39 refund. A teammate still has to approve it, so it isn't refunded yet. I can't give you a date for the decision.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036006999999999996,
+    "input_tokens": 6365,
+    "output_tokens": 225
+  }
+}

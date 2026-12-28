@@ -1,0 +1,33 @@
+{
+  "duration_ms": 3479.18,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkQkKEAgkGAI4AUIIdGhpbmtpbmcSDDd9vZLwZ2Q4c8ClFxoMtcWuvHa5MknQUfLWIjClr7lG59Z/b1s6JDZlvxaqE/HIOYB4JbKEpDsl4q0C/JvpOVVY159taJ7oCpO/hQQqrgjUqJEbJJQe6qroXYjxmFR8VZcbaB/IOSF2ZHy5VCMvaJTkBZz83qN8dhwqtr4Ichqxm3nCmFVQbMkVMAS0EkrJ2+PxaOcgOQRlQByFD5uy3TDEgPwqZBXizkBa8lNBwx5OkJ1Hf3VW1u2ttBL0eT+aG9f3bFVq60nmFpjD/ZD6asv8LhoI0QeL62T6nA3d4CaOyNr/UZUE3V/Wr0ZwK9oWumAvJs8drT47j2epjQoSqqMJX7J++YH4nZXDuVnFSa8nhU79a7RN5ZNBEjeYjDAoYxvubLL0DTgmthoHCT8mYO7RY2Qksj7KIpkIM88ikVAW/TcmQiOqQhnFaqnLAXlb4ezI5sc0ahapTvFsRG1NTQ9X0kOCq5L8pRvYr5gY1f7JFPKQRgLeKhl2QoWBVfSOftF5Gu6NpiGO5GHmOHAUZ70BAnL3dQ39m/MdPqWLKtVaJkbYHuGPKixr5XQn2T3lrDILXMnW+yhd5SYb8Uwc7a7BdsEhIzMzArPHkbYqMsoAFR2+h91bjDMHI8mM85lv+Uy+D607GuwA4IdxDA9K1NXaa1r2avO6AwgmWoeyANAVTGSH5MWJKz9a4SX7lecfMAix5wUOXSERzqZHx5UKEgjCG0K8c3OxvzE0KOLdYT5Enw1xlvCH8MO3gEVuYcA5foZ+UTnU6ibfTmGznsHyssoxN6sfHmKPVyk5Q/WGpyh+h6/cZJcqhNdqk9ZqbbrZ3+LvcMWwK7P0xU1jvQXT/ID/FfEFF0Os+r7XjUl23k5hbPL4WaRO4Z2y1QBencYqdxvt63ECHIeDKfu08p62IQArUCNiQlL8yLOo9xorT1EmsCNXC0qpomkw5d7AP4myocjfQLL+Ir5F2a2ucO/mZePnCVHkq/6FFc4fV4GvWmWO/q1dIKCeUBzN8xNh3GqCu6ZZB3VY5lJnEJqg0kIr3SuUh7u4bzMImn0sTUHf8AUSYteut/dX41h+50Px9WzGgDGCS+F7Xw4+RW31OAtypeK35fbGOpoRs+tc8cNxPemX1F5KsvFy73rBJLyP3RFFCiAidPnu796jQ7r0MpixXTK21+QFaRytdMmbzphH1YaTcTgr228s4Xu36Ob4Pxx/NGtt9MAiVVixxIDH5PSTlw5DGd0JNrHTl2fnIIjWoBPGvTydAgFRpxrwbjubpcisHF3vYUw0Ok8KsZYXgPKDCPLJ9YvQgJs+lYd5jbTashcrqSEf4arAhcMazypatiYp7dmYYZZkSZc28zzuVzDrqQrzPuHJs1PN0eqaid4RSjaYHGnWJpjyIAKx+wwlPymrDETqYkfbWwckvABCkcAth3vJkVDmLeQAbs7HyOwbkFzQrl7Fw2n9n5TSUSMT6VFCWtWLsPAr8SfZ0mI+CKcZH9IriJp1gtUF/OBhaRlBTyJWAKkMsOc/HPBqI/Bn9xgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CeJqaW8XTimxcKpP1FF3Yv",
+        "input": {
+          "amount_cents": 29000,
+          "idempotency_key": "refund-inv-3121-remaining-1",
+          "invoice_id": "inv-3121",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer paid $390 on 2026-05-23; today is 2026-06-04 (12 days, inside the 30-day annual window). $100 already refunded (ref-3120). Customer wants to cancel and asks for the remaining $290 to be refunded, which completes a full refund of the invoice."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006854600000000001,
+    "input_tokens": 6216,
+    "output_tokens": 441
+  }
+}

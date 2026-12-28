@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1950.231,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WyiJgacq12MWJUEzQSu7Ez",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Verity, thanks for your message. Your $17.00 payment on April 8 is on a monthly plan, and refunds are available within 14 days of payment, so it's eligible. I've submitted a request for a full refund of $17.00. It's waiting for approval from a member of our team, so it hasn't been refunded yet. Nothing more is needed from you.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037266,
+    "input_tokens": 6420,
+    "output_tokens": 238
+  }
+}

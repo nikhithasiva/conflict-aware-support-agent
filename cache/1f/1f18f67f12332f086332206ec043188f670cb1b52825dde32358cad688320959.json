@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1909.45,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01M1vJP2XTi19MzJrH6C7cLq",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for checking before you switch. Our help articles give conflicting answers on whether CSV export is available on the Free plan, so I can't confirm it yet. I've passed your question to a teammate, who will follow up with a confirmed answer. Please hold off on downgrading until you've heard from us.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032685,
+    "input_tokens": 5907,
+    "output_tokens": 193
+  }
+}

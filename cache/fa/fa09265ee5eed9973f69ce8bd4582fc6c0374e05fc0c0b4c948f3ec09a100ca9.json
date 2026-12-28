@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1724.526,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Hund4shEC5Du9tdn9Srgfa",
+        "input": {
+          "invoice_id": "inv-3121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CV3Au3Rbkr9rj7B3CeHsH1",
+        "input": {
+          "question": "Annual-plan customer in the US paid $390 for an annual plan 12 days ago, already received a $100 partial refund, and now wants to cancel and get a refund of the remaining balance. Is a refund of the remainder allowed, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036371999999999997,
+    "input_tokens": 5458,
+    "output_tokens": 183
+  }
+}

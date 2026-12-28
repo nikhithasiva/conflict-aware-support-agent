@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2065.126,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSowgKEAgkGAI4AUIIdGhpbmtpbmcSDBS+yLla+WQd53YfLhoMDxebIUuwbCf1EIksIjDGZsBCLa+8HaXMpNP93pDDiQbO+HVNHAf9UkVWJCHWe/yKSWBPWBIKDkGuCM/uROkqwAcFA/9d7938kJvAagPIUYLCFzpDjOIdcZhaDxUz+LCc/N6UTMovmJyC9avR2Qyj9yEA+CArbSFzIPbndeBg248wI0FY0p/p8Ox8NefhN7N6SJ+hGuxEnhtnJthMKAHhBwNV7XiUKTdFW9amwAiDS8Z2lBrkFrIU0YqeZjZqMW3T0LspFqC/DGgii6JymdA1tKzKJeAQeV8ytyQ7Y6BtSlb8eQx0tP9nD83+6yIMKWzjDF75Z9C4RcQFmKy3zw+97z2zNjy1mwvxwBJQcdmgpmOLX7YZfZGn6wqpYC1fWLyqUx5/6UWKsRpIFSzHgIGjlcFTJRzYcQzaRPNgTUD6JTbhrRiu+1K4iCuK9L0envO9Z7UTrGo7U5QOqVZo4nj/uPKJrYddoxF16zCsHX+Q2Mz81W0R5smZO1lxmPGD+Tm+zR8TqaGCa1oq4x2mJm1ncd7LsvDgVk6KcifRxiJpoMWdTB5kPGoQ0pPjW2mx5PryVThGOj09vLvCiyQYX/n/T+fm7nRiJ9+pGguHEO9P+i02DJaH1iI6dMQxOra3yymtRvduxzlxr/uib4RyXe2L1z4ciR/zMzGvKLz5M3LsYaHOEZsudH6UQfKQhRALGtMLLCKbk6SocKLY8kDA1TJ8olAWuGhg9TmMVvvEN0besYvJaU7gA3e1a5uAj0hyEiJ6KNuA1CJhLDy4r3ImM9Vam0Nb6g0M3he9KOoqAvnjuRH4bS1/9lREzSZdEdIH7uEI8MEl4q0Y97kODuooJX2RNjTV5IWxzKyFLENrhsiC8QkduJYmi+5nkTx/0uxf1NghYWZdMFugaKimWWC2IU1Lr7EewhbJQMS0FXovq8J08PgyWm6qjbPfDVESuXUxnzLmrXrC7Y0IaX+uITaAJ++I4gJs7tO7SPShf4ezn/xW/jA52lnBYhm1POgAoUqxBPkABKRgKUkHFQBLG07+hGYgVJ/ZpxgzttOTwaDy5kHwWQxuIVY+1G9Zc9WI3CACK6jPkcPKe1FFrxTUdg7VwAdEm6+722c0v8Xfl0rKkp7L+NfawQHBq6/MqQY0qeFU+8htUkeL3/vQhBxEFFT/p+AZ+jMuIdGqLE7atvpCjF94FCk//6y2boxIwYOupbUIfphWtFoPOxaPOLu/DvhwNtiNNpErDNhK+cChpCtpzY3HdvOp78I7PtUcPqy0H2oE2EkdS//c7cLLQEFTaqhYENBR3wJzvVL6KUz2IrSLBuwmXe21xAyz2yJYJPxgupCkMr1CmtByrFJNq5JT97jRfDQnUREYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GX3SsfdhSRNmpVUDH8GdzX",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a paid $17.00 invoice that was paid 3 days ago (paid 2026-05-13, today 2026-05-16)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003593,
+    "input_tokens": 6476,
+    "output_tokens": 226
+  }
+}

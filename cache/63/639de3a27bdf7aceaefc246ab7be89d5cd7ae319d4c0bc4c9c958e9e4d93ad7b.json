@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2661.007,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TbevdkN5bkFgx3FvQ8MD7z",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Isolde, I haven't requested anything, as you asked.\n\nGoing by our policy, you would be eligible. Your monthly plan payment of $12.00 (invoice inv-3291) was taken on 19 March 2026. Monthly payments can be refunded if you ask within 14 days of paying, counted from the payment date. That window is open until 2 April 2026. The refund covers the subscription charge only. A person has to approve any refund request, so I can't promise the outcome in advance.\n\nIf you decide to go ahead, tell me here and I'll submit the request for invoice inv-3291. Please decide before 2 April.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004821,
+    "input_tokens": 5896,
+    "output_tokens": 297
+  }
+}

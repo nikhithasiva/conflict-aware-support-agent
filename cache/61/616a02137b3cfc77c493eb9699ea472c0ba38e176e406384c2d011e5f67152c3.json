@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1532.474,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DfRNWuXE67h4iV8V9zVcef",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a $17.00 monthly payment made 33 days ago (paid 2026-04-06, today 2026-05-09) if they never used the service? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019EKZvZyZCccokSjrej4imC",
+        "input": {
+          "invoice_id": "inv-3041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022971999999999997,
+    "input_tokens": 5434,
+    "output_tokens": 175
+  }
+}

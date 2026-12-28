@@ -1,0 +1,26 @@
+{
+  "duration_ms": 3123.56,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0181d76jVeniPaETzP9giH94",
+        "input": {
+          "idempotency_key": "esc-tk-110-1",
+          "note": "Customer (Saltmarsh Kayak Hire, cus-110, monthly plan, UK) says service was down most of Saturday (ticket created 2026-06-16) and requests credit on the account. check_policy returned no_coverage for outage compensation/credits. I did not verify the outage itself or state any policy. No refund or credit requested/proposed. Please decide on compensation and reply.",
+          "reason": "Customer asks for compensation/credit for an outage; help centre has no coverage of outage compensation."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038578,
+    "input_tokens": 5372,
+    "output_tokens": 264
+  }
+}

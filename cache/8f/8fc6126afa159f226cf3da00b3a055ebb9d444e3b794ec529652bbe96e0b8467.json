@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2149.147,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2gUKEAgkGAI4AUIIdGhpbmtpbmcSDEvFk/tbTTO6LNw4kxoMy2w2xgiQulJdw+IdIjCAjB493VeKyrFYCRAK0yFV1EgDCj3HeYBbbJrAyAeRYf3zwfvvgG3eF2futZ0uNmcq9wQQa/H6MalLPJSDZJxjNGhoYOEavOds14nQD/a1ajCV/A8QrwmNh4h6K4aLW4Ui3uqRTIDjnhnPi02HhMBSx9yOfGbOftz3YcetXhkVRQBCFVXYOVRV9ffNoDosTWQwcMK+2QLqmwhvhKDlYkWkdFqiDJTrLTsDhkmQ4nzgU4UrvQvcj6u4Dtani4WR7IiSeSYtYo30dup03kyWNp3d1TzBgOEkZhWRWQ8UJgAmgQ0g//VDw+AkEICN4hI9hBbjEfl2ezToMxcQJ2kwzBmv0AJ+OwQtwHGCKWUTVpQXveuVaeP1hcaeKcHPtusIcj2Sv6XGTCOKtmThTd1/VH6Nj/x7ITvxF2V+eBI1X/r2GJaDsdGvzq2h1EpgkEVxMioY6v9qjUw2thYYubEGmCTyXQS2PO6As5GIOwA8ftf7JWMz9kdcA4RLTOVJwy03jr83bEya8AJ7jEJuVJNrk9/YW5CDPln8If9ZtQyIKIJO9aGCULc16ybDRA3YZPSIwvUedsIX2zeMQ4+LazJ8oKwb8mZlHgdH6pBSoNA7ze/Nv5Vdcd+NE5ieEmepsbbKxWU2EM6EXVHbRQrkVIZWKXPgelCoLQF3ZrLZxJIP4XUyr41lbVyeSmxMHWD4bOZF5rsdqYd9UJN4gnjYXHReSA2cYgkAk6miTlFBGEqb6+UZLvgaR9OOlUnnbZnlLQXe6vUe2HxpOV7jSdaHEWteR/uJuDkuq2UTDrAOcqRwiDv30XN7tRmFRJf5q6Q6wLCapMGyeOBT1DflCHmZrBb31BvaBklHUEAIfDNkpxGRWND+ba+bOgOk9QMeIjaMKw/ri18MSaka5X9i/IrvGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LhLTQjzPnaCVD3xRoczEke",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-134-refund-inv-3341",
+          "invoice_id": "inv-3341",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of invoice inv-3341 ($39.00), paid 2026-06-12, 6 days before the request on 2026-06-18; within the 14-day monthly refund window. Full amount still refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005433899999999999,
+    "input_tokens": 6277,
+    "output_tokens": 270
+  }
+}

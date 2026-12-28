@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2083.852,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-email",
+        "claim": "The billing email is changed under Settings > Billing > Invoice contacts, and only owners can open the Billing area.",
+        "quote": "To change the billing email, go to Settings > Billing > Invoice contacts and select Edit."
+      },
+      {
+        "article_id": "change-login-email",
+        "claim": "The billing email is changed under Settings > Account > Profile in the Billing email field.",
+        "quote": "To change the billing email, open Settings > Account > Profile and edit the Billing email field."
+      }
+    ],
+    "conflict": {
+      "explanation": "The two articles give different menu paths for changing the same billing email, and nothing in the passages or the ticket indicates a condition that would make both paths valid for this customer.",
+      "kind": "procedure",
+      "likely_stale": "billing-email"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.009128,
+    "input_tokens": 3219,
+    "output_tokens": 269
+  }
+}

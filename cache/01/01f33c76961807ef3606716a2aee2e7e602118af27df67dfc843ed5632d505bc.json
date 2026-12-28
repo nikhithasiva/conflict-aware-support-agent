@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1789.474,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QsiKV5ssdph5YHsJpBQnEU",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. Our help articles currently give two different answers about where to change the billing email. I don't want to send you to the wrong screen, so I've passed your question to a teammate. They will confirm the right place, and whether it depends on your role, and then follow up with you.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033361,
+    "input_tokens": 6771,
+    "output_tokens": 182
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1710.411,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refund-processing",
+        "claim": "Card refunds arrive within 5 business days, which applies to this customer who paid by card.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "The 10 business day timing applies only to bank transfer payments, so it does not apply to this card-paying customer.",
+        "quote": "Refunds for invoices paid by bank transfer arrive within 10 business days."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008334,
+    "input_tokens": 3277,
+    "output_tokens": 178
+  }
+}

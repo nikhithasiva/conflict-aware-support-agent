@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1799.543,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Px6S1uA3vjrKJ1N2er85Ss",
+        "input": {
+          "question": "A customer on an annual plan, paid $390 nine days ago (invoice paid 2026-04-01, today 2026-04-10), wants a partial refund of $195 (half) while staying on the plan because they only use half of it. Is a partial refund without cancelling allowed?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015zJs3SX1GrVnwgXFJc21Fc",
+        "input": {
+          "invoice_id": "inv-3231"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036713,
+    "input_tokens": 5439,
+    "output_tokens": 189
+  }
+}

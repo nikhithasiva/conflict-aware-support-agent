@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1631.12,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01B46yTroQTmnpw8ci7GF3Cx",
+        "input": {
+          "question": "Customer on a monthly plan in region CA paid this month's invoice 4 days ago (June 1, today June 5) and wants to cancel and get a refund of the charge. Is it refundable?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Mt5w136gSYWbhy8cscfVmn",
+        "input": {
+          "invoice_id": "inv-3401"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037374,
+    "input_tokens": 5556,
+    "output_tokens": 163
+  }
+}

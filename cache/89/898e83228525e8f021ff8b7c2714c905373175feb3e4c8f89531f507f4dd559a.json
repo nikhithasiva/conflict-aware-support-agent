@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2941.709,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T615PB64S6Z9jbzEjKYnPa",
+        "input": {
+          "idempotency_key": "esc-tk-112-1",
+          "note": "Customer Ottoline Vance (cus-112, annual, US) paid $390 on inv-3121 on 2026-05-23; $100 already refunded (ref-3120, completed 2026-06-01). Ticket 2026-06-04: she wants to cancel and refund the rest (remaining refundable 29000 cents; nothing pending). check_policy pc-001 returned a conflict: 'partial-refunds' says subscription charges are refunded in full or not at all; 'credit-notes' says support can refund part of a subscription charge. 'partial-refunds' is likely stale. No refund proposed. Please decide the policy, whether the $290 refund applies, and process the cancellation.",
+          "reason": "Help articles conflict on whether a remaining balance can be refunded after a partial refund on a subscription charge."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006132100000000001,
+    "input_tokens": 6231,
+    "output_tokens": 365
+  }
+}

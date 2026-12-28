@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2205.945,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SfY4wj6jhxCzYwgXVRUpr1",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thank you for your message. Your $390 annual plan payment was made on 11 May 2026. Annual plans can be refunded within 30 days of payment, so you're inside that window. I've submitted a request for a full $390 refund. A teammate still has to approve it, so it isn't refunded yet. Refunds are for the full payment, and this one covers the whole amount. Cancelling doesn't trigger a refund by itself, which is why the request was needed.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040081,
+    "input_tokens": 6503,
+    "output_tokens": 267
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1324.665,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Peexo3HPM63GdJMCXb8GGo",
+        "input": {
+          "question": "Where in the settings can a customer change the billing email address that receives invoices, and can they do it themselves?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UFXHb7ySQGc7rF5G26jXEb",
+        "input": {
+          "query": "change billing email settings screen"
+        },
+        "name": "search_articles",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018215999999999998,
+    "input_tokens": 5078,
+    "output_tokens": 131
+  }
+}

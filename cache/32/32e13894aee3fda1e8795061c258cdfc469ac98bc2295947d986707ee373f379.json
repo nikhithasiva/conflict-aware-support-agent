@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3265.639,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund limit for monthly plans is 14 days from payment, so a payment made 21 days ago is outside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days are counted from the payment date, which was 21 days ago.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ gives the same 14-day limit for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.011908,
+    "input_tokens": 3309,
+    "output_tokens": 529
+  }
+}

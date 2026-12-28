@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1163.891,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LkSr2J8uuTwtZkVDJKXGYy",
+        "input": {
+          "question": "How long do customers on a monthly plan (UK region) have to request a refund of a subscription payment?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020101,
+    "input_tokens": 5207,
+    "output_tokens": 78
+  }
+}

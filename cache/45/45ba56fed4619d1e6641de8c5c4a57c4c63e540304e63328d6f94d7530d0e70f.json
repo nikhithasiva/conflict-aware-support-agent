@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1923.505,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EFZJEuKrKKAWtk4nn3p9rL",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-tk-131-inv-3311",
+          "invoice_id": "inv-3311",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requested refund of latest payment (inv-3311, $49.00, paid 2026-04-02) on monthly plan; 5 days after payment, within 14-day window. Full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046992,
+    "input_tokens": 6134,
+    "output_tokens": 239
+  }
+}

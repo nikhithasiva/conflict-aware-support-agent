@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1582.521,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qvipx8g6bbA9VjEVomMLYT",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "No, the money hasn't been sent yet. Your refund request for $390.00 is still waiting for a team member to approve it. Nothing has been refunded, so you won't see anything in your bank yet. I can't say when it will be decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004887,
+    "input_tokens": 7556,
+    "output_tokens": 197
+  }
+}

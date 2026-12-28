@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1722.044,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0wUKEAgkGAI4AUIIdGhpbmtpbmcSDIO6eUoLT9RNHrDsMBoMh/zyrncBG5hXBMQNIjBREC5XiF2ikpOWqqIyIAXh6hDSeiCJl720y/Qckw/Frk+B733V5V1n1JIfBAYZ+8Eq8ARPrJAcYidFu7oh7Ev0DdAqF/wWH/jYDVm8yyZMO5NMnzcpWgQ/K3CkysUbDOFTPKmBW9Fndf4nvjjxvrNDa6HyedfzeY1cLjWiSI0aoEc0nZ12w7RP30Wpl91QYP8bzDghENGqsc/NP+Xoy+SzHsFGdGqbxxZOFrlpCSt++O+sSlLJAgKO7VstqAOHO1hFYw79EuO7ZdKYjJDZqFYNgnlReheoRcY05op6g4Pw/Wd05RRzieV+lG4HeJOPI2PoaxuJNfzX2TiNn4nJL8Cuju3aomGGIMy/dwktGIM3B6OtmHzWdwNzJ5uFBO6ZGl5EpgaXuvbdltE9gVMs5RLIXtsuuEw9XUhE/jZY6X+ziR+gxX7HmWgYKw8Li54nCrUFdslknE/jZjp4D71LFZWfKMEf9G4Jrdr7tzLWR5fHJHYrFqwPXtjKUL0CK8CB1tyr5mB11MS8xAEdV/2mT0jRRVJLyo+KrEqQMM3P1PSN+okcn/GNSylu7aOM44oAbDAX69RIwHC/gp6TqWQWnwb4mAJUalIkL2m+EIhZ85YaCkylSitXTtm7hHE+UchuaGzg834YVPYgySWX/fQi+17UagTwjgTFy3x7psgWuyXVJEvKXySpbo7ucIOnSPWp9/YDIDUoCQhYLzIkYGT+ncItPk7rsFzs/W+4q+5oHCm0lEd5R8QvB27cxAMZJ+nQidqp2qhhILbDvdrYpbmea/zNaOVSotI54QzeGchlCxJTQWvH3Glr9eWjIFR5ckrtwon2TTcESK8jhQF2V0rOu4IBPyuGevGGrXZcH62nz8OkZCtuLwKvr1fbpXA4Cza1KnkWs4sYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LVnDdVJuNomvLC2ZofVmV5",
+        "input": {
+          "question": "Can a customer on an annual plan in region CA get a refund of their annual payment (paid 9 days ago, on 2026-04-27)? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018775999999999999,
+    "input_tokens": 5438,
+    "output_tokens": 133
+  }
+}

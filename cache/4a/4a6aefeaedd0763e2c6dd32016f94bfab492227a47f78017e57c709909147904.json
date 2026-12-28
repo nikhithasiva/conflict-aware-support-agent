@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1872.395,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7gUKEAgkGAI4AUIIdGhpbmtpbmcSDGH5HFsIuW92iM/I9hoM/c/aBIir64inf/7SIjC+CvdrpcPWuwsW7FZaiX5xzcbWXFTKtUBD18g0dWpIECiqE4Rgmt5Fjn0w7/pk4/EqiwV5Utr6cfw6KAO1pXts892FIpOdoVTUU+AlvejFql/q2XNkx/udttl9Q2eAto8DmQvdyv59waBdc1+4mvNNHqPayjjpmSYLmb58Q2sTVMnIwrQBKA0+0AWoDFHrx8g34DUvOjXCQHyCWH2DH/AO90yBTEqLNUxHVHdnBN/UhAM3OIF5vEXPwtNRyTs1itrJIpDX13tdewyCvfEubnUTY1xRXa4bl8D2jsvHBppmj6FeLaKj+Wq3oCzsKNKjfYl3cM1/4zIeRukE6F1F7hkclIHW3YlFFtsCW2JtnVJvcSLZmkJX1zLRA5zadzfLHWHro7GHF/WYMyzOYzlpYmxoTBVJ2M1BWz+QdPaORWT4ePHZUq3k9t1h+1+tZtdyu74s7D46piqrYAseIBCleBqIqPwdwvLUPZyz1JTaRxXqEXq0TKbWfSQWC3AhHG/v2bEi+R78o2ciFYpBGqDckCcPZCHc26zGfxHvRCs5mX7yp4rc7hQKEHmGgBS4usMocJ9is8XDWpkGZQl3o129gL8TvO/dhuBb0lPlBpdNeJC630jaNhVQtv18P60ThQd0W3ZBKaIHEHiX49jipEL+u/eU6o6Yj3bg5sWM7g/6pI/7zh2xYZxHt+rTvMIXN4D3R12afzqWSpZIXpPOyDZ2Zwh/xLMe9af0NtBTrfS/pittefEtE15BL0qPRr8rPN/Ui/+XOdryOZZ17paJVj7EdAjBALi4hSSgVDF43/ffUr3oh6722J0VEuQuWaqa4ayg7FoVUg/vcLftzcZqGLXlx1qaQRsbGisYqZ1UGgRgwYotjYmOq8JxPULKowo9Z5IsLIw3i/4RZIumXwv+4662EDysn/7WNOJZ1/jxMj5/2vwYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01U7HZwxoFJtH7TqydKW8q76",
+        "input": {
+          "question": "Annual plan customer in region CA, paid $120 on 2026-05-24, cancelling on 2026-06-09 (16 days later). Can they get a prorated refund of the unused part of the year, or what refund applies on cancellation?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FqW6jucJQejgAnjjqEmDgF",
+        "input": {
+          "invoice_id": "inv-3241"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027281,
+    "input_tokens": 5443,
+    "output_tokens": 218
+  }
+}

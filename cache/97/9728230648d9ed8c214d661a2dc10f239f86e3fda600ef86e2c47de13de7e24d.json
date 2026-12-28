@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1735.426,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D8732Q2eNLQbmRFREmgagi",
+        "input": {
+          "question": "Customer on a monthly plan in region CA paid this month's invoice 4 days ago (June 1) and wants a refund and to stop continuing. Is the monthly charge refundable, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01G1qn4cKNryd21tuc7hNWhm",
+        "input": {
+          "invoice_id": "inv-3401"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024894,
+    "input_tokens": 5556,
+    "output_tokens": 193
+  }
+}

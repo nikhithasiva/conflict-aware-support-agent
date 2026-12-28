@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2291.996,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStgcKEAgkGAI4AUIIdGhpbmtpbmcSDGTu/hDJ6FEdS+jC6hoMMfGF5qAndghCyax1IjDZLeacx1PZvHeBkMvdwLPmWiDfETRQph8kn1vK6+JxnP7tOFV7dIG3PAQbjZDacE8q0wb63QToeQNYEj73btst9kSwpWXprZ/UEdYXT4Upr/KEG0KQB2QBy00KqiJq6PZaK7QUZHwFb91FMdKaGcc1IUqVV6TSpCPvzng7bjeuzsGp1wT22Fs5SyH1Iam8fpvQjZtth/mGOH0JOu1jcHXOytarmrWuRNBM7CRRBSKq/fFFiEIuTwg7q4RyZ3mhZKcOUAciSkhehutInstt7rV+/njADF/UsV0LURjdP6jqkKtVWYyIhWaT4AZUAw8/RtJvAslq9e13E2Klu7ev7wJ6PLOmn9MWFyhen/lBxBH26pXKJTyJay/m71NNG9KFXmuXw6qWfH8obKJhxE2JzsEPTWKa4k+KP3FDKWNWsnEWjtVS12UHZu5DwSfN7gJR5A+TBQgAGa3pcQc3Jb3TpgQVd5L6DAN008V/rI59IXdKys6iE6xwAYibkgj5YXk132SQqlb24AIqgS5bTV/6JUI86JcgRcJ5GMXYAtoIiZSbI4iCieCTAZw22PC5OLJJQr1143MditnVnKkBiTWxta7HACoAjIhYSOCsWsBLIjs4cBaYk5V3SClBeM5vPlq8TDPgbUdqgfKxJ9es550fUdUN172KTfv5Tkga6I+JKhkwcfcCTnyKXfTDVaXl8kLF8Z3vLw3h0LzlyApS/PF6U6L8i2W9ydNyAksHgnLS+/i+Jm0mnu6ylkD4Ox84kQ0fkoobtQuXqEKDnziV8Plt0x1vGlwsqE1LixzPMMBM8jh77y6FXvWpuaDNcUnGo6sEFgLv1AkbvNsPz45dYsTexPeHjGljuoBcrak9fbaDRsWumDmVPbQGiIlhrsbroh84h34/v6imnZOPCOdMI5Ig25z+vy4dYrpIb0DA8kqIQexOonpjZqoaEARimhxo6Cvz0DpdiEeAdD0rsbgGR/Ntgeed+z3QfDKqOQOGoP6v0LSvXMwSDHb14k7phID4Abyq1QrLXIzypI2Puw8pr89goIVaQigeGHgGupsE6aLxaPjKb7aIc2h5gl3msVbIQBS3LH3saDlSl/3LxYthX4wjSradm8X6isPYSaedKQBlh/oQeoeGJd1nBfI2jh2UD0PHxu5gGsd0MTuDKGVuHw2I+tZLaSSJibFzxDeI9uoeWefCXTwgpDKBdBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ta9kBsDhJtMj49MW1emSbu",
+        "input": {
+          "actions_reported": [],
+          "reply": "Our help centre says refunds on card payments arrive within 5 business days. It also says an approved refund is issued on the next business day. Yours was approved on 9 March 2026. I can't give you an exact arrival date. If it hasn't arrived after that time, contact us and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039905999999999995,
+    "input_tokens": 7976,
+    "output_tokens": 251
+  }
+}

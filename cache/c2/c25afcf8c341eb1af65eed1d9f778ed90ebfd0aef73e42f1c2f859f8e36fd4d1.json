@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2047.628,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EvG4QVDHP7KhvAZawQYLck",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for your message. Your $39.00 charge from 24 March (invoice inv-3391) is on a monthly plan and was paid 6 days ago. That is inside the 14-day refund window. I've submitted a refund request for the full $39.00, and it now needs approval from a team member. The refund isn't done yet. Please note that once a refund is approved, your workspace moves to the Free plan straight away.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038927,
+    "input_tokens": 6605,
+    "output_tokens": 253
+  }
+}

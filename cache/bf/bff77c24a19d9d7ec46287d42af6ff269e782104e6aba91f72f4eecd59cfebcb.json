@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1658.17,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CNMcDhmzE7KQQFGUg26Aus",
+        "input": {
+          "question": "Customer on a monthly plan, US region, paid by card, paid invoice 5 days ago ($12.00) and asks for a refund of this month's payment because they won't use the service. Is it refundable, and how long does a card refund take to reach the customer after approval?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CTNhFStW1WjeYRuCRq2wYW",
+        "input": {
+          "invoice_id": "inv-3131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025489,
+    "input_tokens": 5451,
+    "output_tokens": 200
+  }
+}

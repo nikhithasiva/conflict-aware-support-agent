@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1821.994,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSiAYKEAgkGAI4AUIIdGhpbmtpbmcSDGrrCLxioom7lbxjxxoM4LcVoOGF7ScSnFZAIjADUd+rsLiHt3NfhwtmmU/vtzqPp7//9yss60w6tOz63WPabr3/7SiGmiXKjIplQawqpQUpnxWCMnO4Tb5PEG9MDb11qU1CipZ3IoaCTSpLWNoxn5icngcC/nwdsu/z0ZImVlidi/XtOFd1Ien9HZ/wvWWEuBITIx99gTroSEOzrLgBDi3n+9u90ODpcXHLEo6qC9q1YJ7/zJmBGH0eGHH3TghjgiybNVHDB6jfvcWh/tC+MQ4+0v+JA9biT7mX95TxIreQ5aZwawzwKWPh7Pjrj8RT1vZxn+euEQypwTKyL3RqTkwp39wWMLEwBOP5ZMKyYXpPXWIjV3vqEZW66FHU4rrzsR+z7hvAxeIL6qHkgAIF9idNPJsoGHzP6nMlNLldfpkrOaYp81XI/7VoilGP2XO+XPilDlIw4Zb+ngUgYMIllh0EldxOylCnuIPCo7pG4Ph1wfbzCacqAKxLwH1eXHOgbMXN5QJ+04wZZZaYWtMAzistaNPso/a/6RK5n1GF1V6TUDFd/ZGCZla14BKhoaw34AJYd2yL77WotdUylnblnTqdQJnnkgw9K2AKPf3mjhioTOHUXcyiOArM6ofDbNoKvyG5G0ydgHNj0KG3NFNHBHwiWYkIDE9TyJO+QR5HL21PZrCCgDst7cBBVJ52OdEw1YqvkhfSRU4hFAihdjudZ/+4hksMT33JbjCXF98TYJpL7bWJFOQ1pkg+3hz83t2KW/KCEFeiDGujwn9XQQs3rMjzwaA9OTZ4XV3ADS0eJ3O3wk5GZ05b9bpwYeZIl5urFgscNJfbeg+Eq46kvveTYqAivhc5M85G7pq8LZZuqhr3eytw3RWkRXGoURDsJVusrg0cB4EcZ1au4/0tfyvwXB2YZ00cqtbzOMv+5vGW1TgDJYrzGy9UY1EZgubCmi3NHuaGP6WQA/JurbE1qjP/bH2DKgL8iYjz9JFxZj5dOwIubG44QxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01E1byUUovM3nTxX1bzJsZpa",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU get a refund of a payment made 14 days ago? What is the refund time limit and how is it counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015bsnJx7pmX5rRW28jLxzGX",
+        "input": {
+          "invoice_id": "inv-3171"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026288,
+    "input_tokens": 5450,
+    "output_tokens": 208
+  }
+}

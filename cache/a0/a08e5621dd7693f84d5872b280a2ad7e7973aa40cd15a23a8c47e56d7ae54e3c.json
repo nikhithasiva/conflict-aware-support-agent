@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1851.004,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Bp19kJeBTyFoXwfEACFbpF",
+        "input": {
+          "idempotency_key": "tk-136-email-change-1",
+          "new_email": "invoices.pallas@example.com",
+          "reason": "Customer requested in ticket tk-136 that the billing email be changed to invoices.pallas@example.com."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020788,
+    "input_tokens": 5150,
+    "output_tokens": 156
+  }
+}

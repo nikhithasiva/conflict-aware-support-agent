@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2141.797,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0135UCgoN6i6BwybdekxfLjp",
+        "input": {
+          "idempotency_key": "esc-tk-110-1",
+          "note": "Saltmarsh Kayak Hire (cus-110, monthly, UK) says service was down most of Saturday (ticket created 2026-06-16) and asks for compensation/credit. check_policy returned no_coverage (pc-001). No refund or credit requested in specific amount. Please confirm outage details and decide on any goodwill credit, then reply to customer.",
+          "reason": "Customer asks for compensation/credit for an outage; help centre has no coverage of outage compensation."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034258,
+    "input_tokens": 5380,
+    "output_tokens": 256
+  }
+}

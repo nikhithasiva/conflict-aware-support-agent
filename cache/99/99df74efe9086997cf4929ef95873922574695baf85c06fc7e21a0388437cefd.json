@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2274.539,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NpJVRsGqzKxEkUFwrizHDZ",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-3463-tk-146",
+          "invoice_id": "inv-3463",
+          "policy_check_id": "pc-002",
+          "reason": "Customer on monthly plan requested a refund of inv-3463 ($17.00), paid 2026-05-13 and requested 2026-05-16, 3 days after payment and inside the 14-day window. Full amount refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044134,
+    "input_tokens": 7408,
+    "output_tokens": 244
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1210.842,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D4mgWeKahJ99sMkXbcv5d3",
+        "input": {
+          "question": "How long does a customer on the annual (yearly) plan have to request a refund? Customer is in the EU region."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0013383000000000002,
+    "input_tokens": 5245,
+    "output_tokens": 81
+  }
+}

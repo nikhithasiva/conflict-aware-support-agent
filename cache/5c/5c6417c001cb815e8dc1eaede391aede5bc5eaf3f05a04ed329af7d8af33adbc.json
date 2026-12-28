@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1497.691,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015pu7ygS8fLWe9P78RDQM4W",
+        "input": {
+          "question": "Monthly-plan customer in the EU paid $49 on 2026-04-14 and asks on 2026-05-25 for a refund of that payment. What is the refund policy and time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MMKzYT3VAZQvsZkYcYhsM7",
+        "input": {
+          "invoice_id": "inv-3381"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034748,
+    "input_tokens": 5506,
+    "output_tokens": 161
+  }
+}

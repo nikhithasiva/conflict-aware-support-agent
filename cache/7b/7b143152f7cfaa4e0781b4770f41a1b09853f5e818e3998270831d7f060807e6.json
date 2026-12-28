@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1414.12,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NTmcJZmmuHEzec1TH5aUKb",
+        "input": {
+          "question": "Monthly plan customer in the UK, paid $12.00 invoice on 2026-03-19, asks on 2026-03-27 (8 days later) for a refund of this month's payment. Is it refundable?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.001681,
+    "input_tokens": 5372,
+    "output_tokens": 114
+  }
+}

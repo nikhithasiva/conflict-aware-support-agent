@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1438.824,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LRUbi5unb3mJ9Pb8KqErWP",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a payment made 41 days ago (paid 2026-04-14, today 2026-05-25)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Tttq3qu7rpAXm7cVxHGJVF",
+        "input": {
+          "invoice_id": "inv-3381"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021844,
+    "input_tokens": 5506,
+    "output_tokens": 163
+  }
+}

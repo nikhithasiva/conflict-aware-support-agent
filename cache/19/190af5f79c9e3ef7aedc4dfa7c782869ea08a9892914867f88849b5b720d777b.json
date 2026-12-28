@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1461.735,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01L1wPn59jVhArfg1RyhCzfp",
+        "input": {
+          "idempotency_key": "tk-148-email-change-1",
+          "new_email": "marisol.books@example.com",
+          "reason": "Customer asked to change the email their invoices are sent to, and supplied this new address."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00308,
+    "input_tokens": 5750,
+    "output_tokens": 145
+  }
+}

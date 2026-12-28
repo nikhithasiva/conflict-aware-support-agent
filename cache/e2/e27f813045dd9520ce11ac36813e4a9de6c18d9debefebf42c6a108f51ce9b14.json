@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1964.139,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS4wUKEAgkGAI4AUIIdGhpbmtpbmcSDLimPb943w3XbQoIIRoMAKlEbJbjdZIRUsNPIjAm+z4im/8ptQhWLCTDKPWSr4X2AcUfW/8OvgShe77jGwGuXDJGJl5gza1Y7H7X3HkqgAVvOFfnbLGQrC+HcZ446fBKAlnbOPlT2kwHlUQd7u3GhIuppF4TLemJKQLWYhzh3EGspHR5+c6VRHR122fg2AtgZyO2DMlEcWNtmLeOjEjWQGMGjJ0LQJBSefZEIMwCeqIHW8YGYLTmeCWMbd4zW1zwIPsjlQYv+PSZ3Z5vuL5jVh2+Q1oWCojBhNnDevE23lLfhVnmIWJeD4WxkqWYGeb6Tl+WAzrc5qcLxpJ9W06YHCtj//oS47hUp3auW8YSBF1Oky9jSCk7w3OdJlDzNRCJLdsP5xjGw009JVKPcw+4MtpMHG+tkVx0G186Ths8EDB/2yT3ndOThTj5CZddKd+2k6nbOOhr518VtlKent3INd1x0rIH902LLnjfUV/FjomAxNAuo7MYTcG/rlBVuDOH3AUGho5IndlPYdmkosOeMx1azBp2CdtoZ+09Kfx0wS1PO7FOBLIfzvmojHD9gwzdHzdRAPeIDADxGUtfnSMhYun1VnnwcrxHbhNo6hpnC4ITumHzQocNkMNzKRuD+WuQFyqCG2MSUWUHplQIms7pQCxTKwgUj69awCxtNDKqx3f6olnexYdPC3D/6Et0wB51hg+xQoqtmogxGvFDP8xJqH3OvelxcGTP6D1ivVWDFQr1Q92cNlzopwuK7ZNqIYWDMlLlFBmCbUOG8n3nBllRue3wzd5xRQ78gh+9L+PnueX6RPmSLgHvWsXLLcHS5IsSokmFQOfnG6PMJ+0gOmAe+reB3f/I1x7AfBndw/H9t8JHSR2+cBoTYi2TPYbFkYP0jj1Xs72+HdYP8ytYjHcQewrg9S+9dzFLCC/xxqF2kWK56ypIiEkyivhC9xB9Qz1WGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0115vCjbAGXqhrCmbJgrVgva",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, we can request that. What email address would you like your invoices sent to? Once I have it, I'll submit the change for approval by a teammate. The address won't change until that's approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026964000000000003,
+    "input_tokens": 5034,
+    "output_tokens": 187
+  }
+}
