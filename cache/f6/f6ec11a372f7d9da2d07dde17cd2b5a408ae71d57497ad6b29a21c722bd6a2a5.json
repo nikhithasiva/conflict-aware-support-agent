@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2609.791,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan payments are refundable within 14 days of payment, so a payment made 6 days ago is within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day refund window for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund applies to renewals as well as new subscriptions, and covers the subscription charge only.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Approved refunds return to the original payment method with an email confirmation.",
+        "quote": "Approved refunds go back to the original payment method, and you will get an email when the refund has been issued."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010174,
+    "input_tokens": 3312,
+    "output_tokens": 355
+  }
+}

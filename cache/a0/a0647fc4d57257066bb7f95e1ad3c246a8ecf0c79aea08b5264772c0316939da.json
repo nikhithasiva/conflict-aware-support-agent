@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1795.284,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window for monthly plans is 14 days from the date of payment.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms a monthly plan refund can be requested up to 14 days after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008426,
+    "input_tokens": 3258,
+    "output_tokens": 191
+  }
+}

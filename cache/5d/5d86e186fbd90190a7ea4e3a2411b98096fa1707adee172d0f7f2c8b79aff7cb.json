@@ -1,0 +1,24 @@
+{
+  "duration_ms": 948.342,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019HbLG79PcxD4v4XfhNXiz6",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a full refund of a $12 invoice paid 4 days ago (May 14, 2026; today May 18, 2026)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026079000000000002,
+    "input_tokens": 5861,
+    "output_tokens": 113
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "duration_ms": 1814.326,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018j1jDbiaGdGoU4dizz844q",
+        "input": {
+          "question": "Monthly plan customer in the US was charged twice ($39 each) on May 10, 2026 and asks on May 15, 2026 (5 days later) to cancel and get a refund of both charges. Is a full refund allowed within the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016ryQgBoZThJHMd8oqsAJpF",
+        "input": {
+          "invoice_id": "inv-61051"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01X9xnEm6PmVtMMwxjormZzB",
+        "input": {
+          "invoice_id": "inv-61052"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042661999999999995,
+    "input_tokens": 5692,
+    "output_tokens": 233
+  }
+}

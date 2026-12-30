@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1865.742,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnQYKEAgkGAI4AUIIdGhpbmtpbmcSDNu4fg1WXwJO8qZDHRoMlgPzG8RVWYTklVV2IjAfiiQG0FrlYrCJVszMeGkMM6HEPo6PK/UUbHRHorLv2xQL86FYri/wGAE6+Fnj+70qugUo8ifT3pFa/qkAaV+9qMumkjzoxqRC67BJTHrd7n3kiv4ql0l2RhLggOHN+Bc+4WmF9up+HIgGbdVdYVJpiGPCPUvYbA2QYDCO+23KI6pYYNY4wueP/RJe64GNYC+BtaDkQ8Gow5+eDnes12uiWEdCzvVvwaM2SWvQXtPW13ujDK9th3id1bKYRh3CLPgtObJ+QQl0jbEwQIUaVs0C84N0Wr7CIQzbxT828782HOblgwrXqHwkX/IRbZqf/3AszfJTSnJ52uyFVy9CSvEvKTPvrZWwWfP6EYV3s4AN8IbAFax4t3/QfgaNGuh94ol9IV4KFDdqTRsPm4d+E7e7DTNkpwVfXrg6yKpdt0Aq8MomiA80+6kn6PoBdfcco7pfMJ5y6G+/KPWEFaq3HqfW9k6W4M/ZvoiNaocRyk0CgkEu6k7FFc1pVjoW0J7rNr+Pfdv/+ghU818ef+FqDDckm7ID+g/AYZAIWu+olQRiS3Dcu+ReywR4QcQM1ZJnqEJ0IjQpmKx/6MKPBhDX0SwRkuwb8PCji4JsKl9LzAdvSCkziALdJqKbKIFtIUPHKrm/SJeCkJy5XHIc8EiWYgaExoa3QuZl+8JKloL8J0euKKL74o6QGGHffHKzBw8By3r85P9VueDtJWDSqzag+yDSp5T8IBxlbCoKTYalo22N2cKs0DhI5L1+mPGwkaNe15kyo5TPyozjtnQ7C065hnndzW9WN20m4AKlmGze5pzJ4awvVbB8sWGhr85OCgHYbodpTt7EsIuyORLTIxkHgGzjahBldKqp0ehhvfjijF/UFLcfEUu8+wa/dl83RtRyyVL8d40uXE7IJTirUHVs2H2N0e+xtQHa6hi9z+DEG0IOCRV5wOWjf4x7rC9+5jUt5YQg26BGYLGAuV+dUcKtvB+ispAWHmKuNA2WvBoFyxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AjU6WtF4qVLM4SLHcRCNrp",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-61041-1",
+          "invoice_id": "inv-61041",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan requested refund of annual payment inv-61041 (paid 2026-04-01 UTC). Request made 2026-05-01, day 30, within the 30-day annual window. Full amount remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005025,
+    "input_tokens": 6316,
+    "output_tokens": 270
+  }
+}

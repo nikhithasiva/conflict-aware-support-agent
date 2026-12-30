@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2837.011,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2gYKEAgkGAI4AUIIdGhpbmtpbmcSDMcaV2BT4jAYZNfgGBoM9Pbf509MVVtOqyjGIjA6xF08nzyOZ9ZZ5jqjHMs4gMarbA41Y6WBS1oGeUtga3EtssSFhGWrnkzkomtzmKEq9wXnSalY59DP7Ec9hSGR1gQLyzRrM/t6rZsDy6tnmnNZRv2otH/dBgkRGz1oYzQcRRWIc66VOpDgCJZkRtLeWvyZdFz5ORLuU66Edqt0cYMNMhC/SsP9mH9v6+g3CmqacfS0sM0BuUFilQfjeV33PniDdoTG4yUOt5DrFBvC9wiOsdAdo5HO+y2p9tYTuapfGZL6LkmaAmn4lwl5GkplVOsAcrkIo5OdSnvZfBr1mYVeDdSeOD4MLvozT/UHRd2VtCx/A+0RbC5Pa4eEyRJJtceOViS7fks6CJtjuI8wVBtxDXk9iVbreIANUtbc1fFIRyETSF03wUmSYWLtWRT7TbDwD5XenZ2vUmivXuJ54DCbdJJBK8bYvieea84pMOWrWdFz8sWhWuMUWnscIOC+BpqsJ1627wRvabwlobs/HfzAjPIImQKSJyReUK6HVimuY0dwRBu5HVyWv0DFqpx7yA+WOjWfEfqwe5/2eCitfo/+OFe6H6MgZU2RS77WdonlkoyO2m9+fzuEOMGsMAmPwRgQ1ZcjuyfTiveUE7uGM70ZnYH0WERmGh8Y75hjyOHxcJ0UwMKo56xwJHbJCYToepBFLffdEP0mcOASzZD9FCyYmmb/tzrUYEPrJR5+Bm7zZMzyfcZDleiS1Tc3C43TF4Inr+IBTTVPqYefMQSzIY56kviPHXWqCaMHbb0c5NiazEJEfcO6Z/BXS9q9ZOwtgKNK56SA27yffr91fkWKicd12J794VTVNVINXCLK2OvsqJAv7SmIOlrcmH11ftIB77yG1JV+x2iFfykmfpb+vURS8oC813uTsaIrk+6eaMv9i5Okl8K5T3gHoB+xDnTpF5dkdAG1zAGfF7vK7CbhfAKFBTEcuS4M+z/z07opDgdoBnCxefTvxkoyrgnmo/9RArbWxlCQfIZFAX9F9oCVQ2CKgJzQoLKoLyhLK9KxQx/mug65TnfnLli6cZxCiYVgXS6rnKgNAZIqIP166uc+4glI9IIKVUiG9TcYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014nsCE5rWg65YadwAcuHYEv",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Niamh, I'm sorry, but I can't request a refund for this payment. Refunds on monthly plans are available within 14 days of payment. We count days by UTC calendar date, not by the elapsed hours and minutes. Your payment of $39.00 was taken on 30 April (23:59 UTC), and today is 15 May in UTC. That is 15 days after payment, so it falls one day outside the 14-day window, even though only about 50 seconds into the new day have passed. Because of that I haven't submitted a refund request. If anything else about your account or billing is wrong, let me know and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006100100000000001,
+    "input_tokens": 6483,
+    "output_tokens": 348
+  }
+}

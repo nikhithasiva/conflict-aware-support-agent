@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2209.671,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "The refund window for annual plans is 30 days after payment, so a request 31 days after paying falls outside it.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plans have a 30-day refund window counted from the payment date, which agrees with the Billing FAQ.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Cancelling does not automatically give a refund; a refund has to be requested separately.",
+        "quote": "Cancelling does not by itself trigger a refund, so request one separately if you believe you are owed money."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009558,
+    "input_tokens": 3299,
+    "output_tokens": 296
+  }
+}

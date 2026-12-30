@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1150.662,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YQUHwcdDP4kDKnkBXRU2Xg",
+        "input": {
+          "idempotency_key": "tk-2112-email-change-1",
+          "new_email": "tack.room.accounts@example.org",
+          "reason": "Customer asked for invoices to be sent to a different address: tack.room.accounts@example.org."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031785,
+    "input_tokens": 6027,
+    "output_tokens": 154
+  }
+}

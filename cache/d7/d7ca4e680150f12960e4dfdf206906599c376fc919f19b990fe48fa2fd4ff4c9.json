@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1544.805,
+  "response": {
+    "content": [
+      {
+        "text": "Latest payment is Feb 28; today is Mar 14 (14 days later).",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NjFa7b9MY8ENPfcfK6xLAM",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of their latest monthly payment of $12.00, paid 14 days ago? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VmKERN6zKADZHGF5fDaznY",
+        "input": {
+          "invoice_id": "inv-4062"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037316999999999997,
+    "input_tokens": 5591,
+    "output_tokens": 182
+  }
+}

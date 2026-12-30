@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1712.604,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RnfmRpL35eAd1tgAxA512x",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Ulric, thanks for your message. I can see your $49.00 payment from 3 June. Our guidance on partial refunds, like the $24.50 you've asked for, isn't clear enough for me to give you an answer or request the refund. I've passed your ticket to a teammate, who will review it and follow up with you. No refund has been requested or made yet.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036168000000000003,
+    "input_tokens": 6382,
+    "output_tokens": 213
+  }
+}

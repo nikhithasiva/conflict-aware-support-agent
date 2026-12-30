@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1501.836,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7QUKEAgkGAI4AUIIdGhpbmtpbmcSDCXGjsxdJQEeGe4CThoMu55e7kxppJGo6PlIIjBmj9oRw5kGNF87NzS8JL2RldPu44PH4MeJAmwtdsWOPikDV4Y3o86dl0dIDQDVbnAqigU+8iks5HW4x1o+mM8RaFpcDFAQwyys8zqoQ9xQIdnLUNmpkM9OcaqkstlDNejsksAP4n7N5/Ej6ZmgNlRqLZl2nqRX3oSQY/3d5lKL7W6filRjNm9eR66CbhoQuULqQXaDOAtXNw6rl8htxML2PtGNB6lvC9BR7gnJCA/6enLQTG2nliwK6XJ8sWcwVFykrl07inC2TxT3pVK8HQ0qXCt986aV+LTBkYLXS242ux2c55hAA20yM3W1rRnTH+s/+VxWne76mbu2d4CEMABg79xNtDGmrNnERQ9E1jGq7m+lM/f4zPd3GatLOpMRKjb6Gpvc3c9xmUZp3e0UVABS/VpLDfuYHEBO1cUsfv1Yu58SbbFWKS+N5a7uknf/+qP/qU9EWCVsiTtynl5POO4mRHIsoTw0EUkJngKsbG+4dQFo4Ndsq3pOTXVbLXrUyjDdeaUK084atyfFcHbUiV7HpRHUgBGR1DDFswwgzGVlhvTPVGIopC6C7mgJJyM8joG9D/XsZnfFaL4rlN5xuiv1V8dH4iKmeEX8toSKKodMrcVoA1lLXMwEq5D/k5ix/l232AZZ4diy98lU59QpzuSlpCVRvQXGJrsl05wji74Y6Bz6qdl+UiUUrrTBhir22pupaILUlKRJ9UPTV2fe8EnFQGKWGB1Yyunn/vDwHRMk6qokvKnr99bPCI9/nYbRABlbGxLapraf1eRFzR25nr9ywu3Qs0gt8gHsfK9HV+Au8dvF8ppxbSHmrq2HJ1FuDNfF6iAuYOZzqH5RG4eNPLZvBOeg4dWlMVkDSKnBWil0HUXzLntCU1bGeOr1O3wcgUXTmc99Tvcwe0yl5IasG2kg1wV6GQ3WpFGB+fqMVBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TsThVgdbSzc9aDTAmkLRun",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of an annual payment of $390 made 30 days ago (paid 2026-04-01, request on 2026-05-01)? What is the refund window and how are days counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018iECVXoA5yo8Sn3rncyBhH",
+        "input": {
+          "invoice_id": "inv-61041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004079800000000001,
+    "input_tokens": 5612,
+    "output_tokens": 213
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2424.74,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0wYKEAgkGAI4AUIIdGhpbmtpbmcSDClHhka++oddtj1pyRoMo3bVas7BizxIKZuVIjAHq2DUBWLYS8OiuZ2QOjd/a5Zmkr+DnpVqJyefEzY31El45qVhkfDhaK524yRDpnQq8AUXabc2IRisgHGW3pW65Rcv7hu1FnXn7nkEhg4ywL/QWRm/LSbjeJNPy9s6cbtu65j1Xe95+J3CwaPmcjYUmPN+zYZhNympLUVT5IfjzA5nFmZEtddotx91xcdHN149yzSJ4m3/8T6p0FPthlJLLUMrQbduA1V9lIUUFEQkDfd68J+L0nd9wFzpj0XuyLA+vK4oyP2ijiUMsKb/88cZvrYJ0aRW+3v4J0ahUOvt8JAWRN7eNXrkNn0PJfWyJcfL9Dqya0LUkwlagQ/nHou07+AqFtuHS+f+3OBvJZLAZB3PNZNH7YZB+0K9mos8mGKdHpeAo1e4YpjNw7aW5+lfOmYoRDVEeXfd+WpwecAJGgw4GWNFNUCM1w+KpFhX/+P4SrF9yKEUJAzbQQgzjKwGObUrwJi79YsECrVg2JBOmTtF9fLAJKNJdbW9Wv+9JwobUFHx92HRqaSdGmDt4v/6ipjrQD7CCO4t58K7BuXs5f3gwc9q0fO48EoswOqah4bE5vhSXEo9lKnf/kPYkFk0vMsBRWRmeWnmN29+KWS6Jsg7JzKTQuhrgDg0tPNGJQiTt/Yap8Dlu1DFvz/AmJDJ8JRhBiZTA7vqYbQnGkbIEgFHuNnXi7qKbhaa4k4meYHlLdmDm0ywfsYG5ktsagIlbE5URsj1mmoJGPqC3oLLn4Mu45kaAe14AgSlD9vz1MRqg7nSZU94x32+9AcZr0ZPw51hJ6eIoGtJfZrlOiDq5JcGQnupHJPtkGGOvBHh/yR5JbspGNu0qKPhL3y9/fApbJpclvxIKdasxD8NzdmOZFh+d5bREJY01+0q4u0KC4s4XsCobAgtd5NtQqcTjBD0IqzCedSvxTLky0QSlVzD9TZVp+QICONtooHqwn+Zqp1IndvDT3PXzkKHgmey3uUa2NvcghGVWBBMvNPYXEjj5xzjqql2tliawNHZqariUE7zxAhcKrDG9eDBWQU9gJT0CX7sT88wuLgLDTSqtrPCZlqWYhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013JttoR5HE83iLTJXPjGwAQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I can't refund the yearly fee, and I'm sorry about that. Our current help centre says annual-plan refunds are available within 30 days of payment, not 60. I wasn't able to find the 60-day wording you quoted in the articles I checked.\n\nYour annual payment of $390.00 (invoice inv-61091) was made on 10 March 2026. Today, 1 May 2026, is 52 days later, so it's outside the 30-day window. I haven't requested a refund for it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047028,
+    "input_tokens": 6114,
+    "output_tokens": 307
+  }
+}

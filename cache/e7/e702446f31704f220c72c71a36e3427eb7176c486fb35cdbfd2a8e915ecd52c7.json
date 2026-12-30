@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1741.326,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0gYKEAgkGAI4AUIIdGhpbmtpbmcSDOQom1sWWZeJHWiYlRoM1IjPEKBqjjqKIOoyIjCrdFYnHV7hLH3GahU6n4sDZpytQXj1cirW29WTtlh/yT7oeDNK/lv+kTcrwVRQUiMq7wVvKlnirwsgNpwXoAL4uv9VE0VyUlQKfZI/bFL1zWiN9lQocyEt+zqtymyZX+6RxVDy7TO0ss88RbZ9CYtrazzWkiUMVCUKWURvFn3Y/PcFNk6oLc7Cka2ZHP4c1+wkdibP/Bj0yBqSP9T0kvRj/J0KgpPFs7NwDZiaEBF/fZDMbR8joSlkZefEA2sBL+b4KivNDC6LsfogPyXsIdiwZhMAGSi0YVhK9s+y1hWFhuNl5kC0WLfdEVleF4Vy57qMCQK7hNlJNwxeGoEHd/bgOBnKVvda1mTtQgICLlwlaDUXNTsS5jeFMp1nz1l3uSIDA2ws4Apy+hZzeBe21Gb9AGPMPFkSxfdodVhLzzo4eY+vsW/GKJyQAJBX7pLtMfYeHoDmvf4czvv31NUWRYBWOHVsB/7E2P6NT6sOKvf2fmx/3o45NMvc+vCyouJUWb5pK54Vo4V64fvwyhRLsKLbjtwFBjC33oYDTzhK37zGq1/2jtc16LzMeGFHNi0FKxsyo+AeX1m3GjGDPYlhbMKOhUN2iSIF30osmg50u8kkgonKsceb+R0ezFLakoJJpULIjjturljDQNE52yjczpUXpc3Vv1BcAoUkLwX2BsHH1FWEaKbMC3H3LZ844su11brKy9kpCT7KeyOKXyP5d7J5+54t8yM9h9M+R/rPPNfLipJoHpESvkeiYQmSsOEhzOz5mY+rsbGWvsl1Y5QnzluiPTV5ZROM1DoJGSWw95AhCvBONhSvfCoOnVlyZofzFw/61VQ31iFX6NAMxhxeBRxF6feju0AU84jDDbdm4VetwAxL6YceCJq7z+piZAo2H5iIQ6lhySr6jJ0uUHn40HTRSaKMZr5PfBYm8Ms/bVsutJNgPq7yCaK7xJYb6RSwn8Rdxp+VmSNUGu+JnWzpXYC7ZUdC/fbUBiAyzpNmp/x8SZ94B+7N4VbYTaZrKCl08lwZjSr4h2JAT0x3zvLDRsWM4s8rIkzUmGOuz7BvM6W4E37pGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016tLjMmhCR2567GHK146GaA",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with this. Please tell us the new email address you'd like receipts sent to. Once we have it, we'll submit the change request for approval. The change won't take effect until it has been approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031008000000000003,
+    "input_tokens": 5154,
+    "output_tokens": 226
+  }
+}

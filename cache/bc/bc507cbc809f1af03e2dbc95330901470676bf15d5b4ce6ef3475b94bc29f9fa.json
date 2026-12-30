@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2434.702,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5wYKEAgkGAI4AUIIdGhpbmtpbmcSDNrWAH8J4k6W1+lx4RoMVlxQ1i5gLMCeA6knIjC/XYXnp6EJYgCFBH0bWYyxJP8NIw98VYGWAMhODNbTW6f4qONXIq7GmZ/zNp+TGZAqhAYHA8hRmVlwL50/2Z+GtSPQCG8eKa+DC/TtgU37/FoxwUT9V/d8Rlp6FGX8YFB9DV0VSrm4SMHkJ2NmlBTfIriP1h8IOszF9Pz5GiV//gk6cS6u14iDEcQvx3eDEQwYOoavaVBD1P3haq66T9TL05bKiFhtfMLNyj2L+ZuZRmOmQJjAX8ZTWAAwdyG6/duFeSRL/fhzlqJ8UAA8BNkmb7kM9p60ESKHTTR4PuURyKLPC4BO5R4TI8wq8srictuyViCBWf5m/IUvtp/tn3R24MyhfZqfL0xayrhtPTUMf7pjaDdr5ualO4uoeL5S25f1VZLxh5AEeQz5f3rtm69NqfyPDQyCryDZP1puEk0ZUPHumYPHkLxkrsceifo0GR12nUXKhfdWzs5RUKnxu+PYTbRIrWKFdrvpec5Vfuao9WCwZZ1p0Q2XT/HAMY50O4kGuUmJ7f+HxzaPqa6EH1X5lNb1ynWz4vLZdVagPJspxaSAJcku6zUdiVHLJAbcGeF+kdBLoOnjTs66ZgFfP/cVaYQshhSGi1rH8tl1jJQWvV1uSR2Q8AR8aWK1KO+GtXPmoTOkcEg7ZA+ISF5k0+otq0zCerchh61MZsYiDc6IqHFAKogJYCcxXKrQ3M7wqEq0PybLX/tmPjMohWkrg+ArW8edTT2uEzTbKFdA50+xu0AbDmWx9p7YlamCDE202nUvtATyrE8trFLDYRblI0zXDC6diR0v96woAbFutq4Ef+qszb07fodQaIfBJeyukLlrpB0f8YZz5kfFawNtc1ArH4qv+ISuhLF3xvxYhzgI/fSKNBA1f2gpI6Hmj0IQpD4MeTIVw0KKwxDpDc9UuclfJfkaQJD/XbpBRgCuFRhXVWUqPtg7VCxxOLzgNVP0KqrMN0B+Fkl8qUBM8RXBRv86hyrIPzR1hhElnNjj1ofDAl+4aeTxCjL1iREkE+rr976w82FV5+wIMSImlvgzQ1uUyGW1/4WvzfiK9AmoVKmNv+kHIefB5JLekMUN8DHsXmVo+Jktvn94GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GMEDtfwCmDApTTkyZf67z9",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I'm sorry, but I can't request a refund of this yearly fee. Our help centre says annual plans can be refunded within 30 days of payment, not 60. I couldn't find the 60-day wording you quoted. The 30 days are counted from the payment date. Your annual payment of $390.00 was taken on 10 March 2026. Today is 1 May 2026, which is 52 days later, so it falls outside the window. If anything else about your account or billing looks wrong, let me know and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005538100000000001,
+    "input_tokens": 6275,
+    "output_tokens": 327
+  }
+}

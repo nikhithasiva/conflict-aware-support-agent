@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2408.286,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8gYKEAgkGAI4AUIIdGhpbmtpbmcSDD2FQ9nhyDIPQSuHLhoM8QmK0650VvVlnZw5IjDeuQZ5WTH3C60EpKmACdnwr5/p1siEbs/q5s4eb7Ja2Bdgi4dJKQIYdnqpaP4BV0kqjwZ5+7wFBHcnL30pRqlVxXUerxh7YRrOpCAtrVXDdxgMjBWJ0PhILnaWm9D8/UrenrPgnleRJMkEvRtjqN0lUbAh9ELc0iboVD54f4cp3KoUQCJcvpiiI2nC0Zeosx4OX+mn4Z/LcpwS9b3XD+w7l7gRNje/swuVVNUijQfRX5Hh9s32N26LEzUZjqVOu2RSr+MMEzallbQnkbZM6YxfG4BDy2KQ1tC8/h58LZGXtxGbapfj+drqZAC8h9BT8GskPq3SO+qtBGBY/7q0eOVO/NpbEzAJOlRtEEJY5yghu7DdCk3zMg5n5qgKdbd3mo5dKMuKui68bE1AqguPvDWvrui4YegKnRry94K4G4SuM6QgTq51l0Pe531PKGH216U/eMM/oy1WeI8PQa19Tc5DCHYq8jzPzpnHO5eh1tEYv7Edm85mmplTQoWHPak6sV+/iKnIB/qNoUwC02skWGioYgZuKo7jLJWXAdnO9mCJqZWE12gUZmF7Wf5+7KCwOYAbMYNxSp45snKVl5Qlz+B/gt90BLHBFeo1EUWC98/2FJNRh+/UZKax4lyBWwaXmYyyPFViZDSHuq57b/nSYRSqHIzoDEwiladbAqpvnQE8rsiqKjJc7w2BHFXNm1aqAYXrkbGDOWtEyfp828bevwGcvJpKNqR6MuiIKoPAxcWettp4gNU5W0FgFOWXhxSgdN9l/YNXi1fkWVv4U3eo5wReFWkx9wjEWU238mvjgV2EyX1dWHu+HAbc060c4Q3RWVkBilbtagNnYSRahL/7uAZefTn13JdVAlndfQH802bUYEBULFWCme6C5mHLavjKxdQ192xLICZLxm+1P/p4raAlfm2Leqg2P5swrSD/kqeDVvcEh5FDjDZRxIgISRWh1WMWXcE/gVMriUGBfzf8sh5cGJksJ7MyV5cew+oSVOwKE1dwcnQs5JeeNbFlnuRP7etUb9zYkabtobdzXJmtIoUHzpg6jYn1X3BWgz9Wp0EhvBt932Su4Qg728gBGOEiNu9UHqA2geADqQdY8soFYapDqdAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011fGoDWYsetGfPQQPUbaSX6",
+        "input": {
+          "actions_reported": [],
+          "reply": "I checked, and the request to change your billing email to tack.room.accounts@example.org is no longer pending. A teammate has decided on it. Your account still shows the old billing email, so the change was not approved and has not happened. Invoices will keep going to the current address. I can't send the same request again. If you'd like to know more, or have a different address or extra details to give us, reply here and a teammate can follow up.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005273399999999999,
+    "input_tokens": 7296,
+    "output_tokens": 268
+  }
+}

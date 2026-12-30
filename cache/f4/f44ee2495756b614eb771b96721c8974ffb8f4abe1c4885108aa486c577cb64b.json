@@ -1,0 +1,28 @@
+{
+  "duration_ms": 5172.81,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window on a monthly plan is 14 days from payment, so both payments made 5 days earlier are inside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "This confirms the 14-day window for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "A duplicate charge is refunded in full, which supports refunding both invoices when the customer writes to support with the invoice numbers.",
+        "quote": "Duplicate charges are always refunded in full, and a teammate will confirm the outcome by email."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.013832,
+    "input_tokens": 3351,
+    "output_tokens": 713
+  }
+}

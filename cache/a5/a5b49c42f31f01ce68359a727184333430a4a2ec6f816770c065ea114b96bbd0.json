@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1151.022,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PymeSn8F9EYr7uL5okbHK1",
+        "input": {
+          "question": "Customer on a monthly plan (EU region) paid a $17 invoice 7 days ago (including an extra seat) and wants to cancel and get a full refund. Is it refundable, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01X6DcH58E6atKen1YJEF1KA",
+        "input": {
+          "invoice_id": "inv-4011"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034883,
+    "input_tokens": 5665,
+    "output_tokens": 167
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2256.472,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSqAcKEAgkGAI4AUIIdGhpbmtpbmcSDGIJb+JM/Zzmf1CRRxoMwl81rVU01YW/GXCtIjDhH3TUD3qLmFQYuiP/bsEq0ScNBnHqxNMPzDxRrW0uPbZVogNI/QvB23eMf5bqGhAqxQb0KS3d0eM754VJcOJal+MpZaljqHnIZ46GkmgLjmwCptlWgBGty1cGSW2afEAAIAZG8HEZnwZRTFSJczD+NxGgTmLNuCE11KcYZONr+bWfc/7rgpajewncRwkNbcgf5h2K3E/aEDeqNdPYU0TbGXfshH7S1WNRx03TlsGwhx8/lDGm7ANrqtuCwo8N4BYxXIacaZ8F0/ntOMsLY8FpYT3bCumLN5k8alTnhHw7PoVexXhf/7TAAhzWxdYHxvXEPIzSrcTc1iUdL+d0IGdLjDXeyKtkzjQF40qTBHqEff8ee4NCjOOZVEAoHw8o/uALc0bNxx8fmDPQRFWWeyr2ReAVDik8DCdqAIonUjOF2B3LLUGUkgeFUodtaEC05JNWKosHEIiyMZGbyARQLh1R1G2KiA0q/i+eqqkzEs33LM6VNya+krjGb5DmiyC9Jzrz7K6JCxtaauREWsb2w3mDSIF8CFKv4yDGXM3EnNqfOD96dSwSAGCTLyc1iWwrpSA0LyO5LFEid776VTcYTze5jpAekce9moH0RjltY51eLLmNyNaQOgQxCNw15KtTk8f0L01K/poEFK1+pdvOB9yVrueA+3BCuuciRZ3OBz9mNBsUJwHji9WP03ZzHcnL3bUjV4Qd+22lZ5tWonyT9Fu2JSALc8iJU3e+ta/QB/3I4isaDD/BlLlqNFhycHt5XikS6bbg8z6ZGQyPaBmb6IqD8NY1zCSerLwD6MA1mdV322u/XwIn6Y0cwu5qafZFQF5ckmxMNwZy/PaNYw8T3QK46ZAIK56aoyYIt1oeAHRuYeOJlg9lLW4gRxEY7jJq7i8rK9sQja5DaX6CVkzLEu1DZwR6C8UNHLTVZaqFtyvHZ9z7ND8Gsl5VeAWnMrNOBMbqnB9W2aFBvCNPFnUbcWWXKv6p1vFm+179u58brYitHelpbSvmjeuIZsRV7fZzNbTwfCMSAB7cvASwAsEKof/Nqt2SqOC9EIQqSJtdfkz+09lwtGDyv3yyDiUfS58p02XK9h5PM6ooZo4K5vMFoGwH01u+mEQPqFoELq7jAuOGuYbhn0fr62Tx7W9xB5DQOkpTq5vEHyn+mx6koqp6lsrWMaVbUrpTT6IYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CkzraxJWLzHYRdtbmTRnGp",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Pim, this is the same request I've already submitted, so I haven't opened a second one. The refund request for your $12 payment from 14 May is waiting for a teammate to approve it. Nothing has been refunded yet. I can't confirm how or when the money will reach your card until it's approved. I'll update you once it's been decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052836,
+    "input_tokens": 7542,
+    "output_tokens": 280
+  }
+}

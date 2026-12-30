@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1675.048,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HyBwTBqhuhhXzx7VjoM2Tt",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "refund-inv-4161-full",
+          "invoice_id": "inv-4161",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan requested a full refund of inv-4161, paid 2026-04-07; requested 2026-04-26 (day 19), within the 30-day annual refund window. Full amount remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049547,
+    "input_tokens": 6997,
+    "output_tokens": 236
+  }
+}

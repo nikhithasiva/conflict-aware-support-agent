@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1706.149,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Cafvui3vWsfdfK1bvJ9Q1U",
+        "input": {
+          "actions_reported": [],
+          "reply": "Since 1 April 2026, we have taken two payments from your account, both with status paid:\n\n- Invoice inv-61111: $17.00, paid on 10 April 2026\n- Invoice inv-61112: $17.00, paid on 10 May 2026\n\nThat comes to $34.00 in total. Dates are in UTC. If anything here looks wrong to you, or you'd like to ask about a refund, tell me which invoice and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038433,
+    "input_tokens": 5491,
+    "output_tokens": 240
+  }
+}

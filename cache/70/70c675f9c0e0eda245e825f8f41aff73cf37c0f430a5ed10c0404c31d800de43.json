@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1624.653,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjAYKEAgkGAI4AUIIdGhpbmtpbmcSDI4UPja0FxJCs+HfLRoMRze46+CkX4BK9h9MIjA49ZfTm4id7XNGevndyWnCMYZpi/uDh96iksO7Mwruh6ohSmdQQVbLagV1coKhwxsqqQVi3YCR4M4bizK1rQZ9Dn5VAINiaX3LFfCG96dnEfO5L0tgf7KnwdYJIHeY5JeDDGq4KRClEeqi7Vt7xxOuvFVdHDAB5AYKl3H8oD38r023+tWA7kJ6jQU4sePM/257UGsyHOMBV0FasajUdN+3KZm5cEipVEhXUFBsa3vlLIbp4JpbbjxZPygpaXNDaqx2cxf7IkAc8uOHjz3tlfnviaMgGSMLKuOVxzt4+kKbCC7hTd7XrT0ZCzExRZeK0ENYjNvS58hRN+04Jo5GhbS6azqymmnEu51vCt1rU2R9LapqtAjWpNK6L3FQB6lji8lqjSV/RC42HR1dcDXIkEi2sCcDLS1Jh3sbFkQP5i/tKrT2Do+6NZz/t6XLgkfsWj/Y3XUcq+w1hlevfgo4aQcwm/4SPWBaN22eOHoVL5pnoH2w/44R8fs0CqHCjogtCgEiU5M9SLZQ79RNzmiCs4VXXKm79+EEQqin57wihw6sme5IQOujV2wUrMkmINYEhpYFXr5iOk7jrYaZZaBHIJGwyiyxU80cFb38eJ02Us/MWBBmVMqXFrIbcFHuU+08fhPsqJy0jPJit9dnoBDtb5QeDXmNt32xZ64XQ0NHUBZcufrWW9Ypx6L5tR/s8Ngegj6QL5B4jzQzXOEFWQlkSdJjnWcwf6u6Yh2hlaQ3rTAXHLNJXA4hdDGvOVmx5Y1K7w3K8gr7iXrRiUJ4eD/xp0WPp26//rXB7pcw6vftEoLUPhByNqUxzdEqNawnCUgp8Bm7c9TzE6T5WAxVnx1yZS+pQURXfCtyIwzmonI9/AM4shmMcmCyYfJObj7n2aYVG/xCzx8CpEddBW85d6XqMZDJiwYuLZHsmppZVUmLHXxANnHoT3Jm8QzdayvHARg3+QsXRn+u8PFHc9fgOmgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016SeixPsikN3yZqgezmLam6",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I can request a change to the billing email address your invoices are sent to. Which email address should we use instead? Once I have it, I'll submit the request. A teammate has to approve it before the change takes effect.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030358000000000004,
+    "input_tokens": 5156,
+    "output_tokens": 219
+  }
+}

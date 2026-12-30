@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2350.652,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSogYKEAgkGAI4AUIIdGhpbmtpbmcSDN5CZnQu2AM2gic69RoM0JQnsBQ6cdskqKzhIjBifmlhrHKj/tNwQju4KZFgpdhw/1p+4GWq5y/0O2se0b0A7ecSYlnQdwxwMMAGQCUqvwXTZbOEeCOPmLth2wHXqf/zMU8bgyav6LiQSR7vQsEdxUCwWu0Q4xwqtqcoHq1Yv5P4IGqQKHkDG/FdBYlyI9RqrmTnqrg9E61JmVCfsauYrWRnsBdf3d8pFUGP75j3IdePfQoPHFBsdPep+p1gkiSJo5ozkD9NGrQ3Dug6XandDXSEzMfxAAFnGwvN+Too8dpNH95bUy4ZljyFg/7Cj34vx+N1DHOFJ5v0bftXURH6rFHN5iNSZloSHK84ZZVXVHbAIop4QqZquV2SQPP6uln23cC6nouoQhmTDmpettv4qjr75tCR1zQ2Xc+KK/swsaVlgcaOVXaPJxfMJAqXavtH/aICnqXMb4MXU/IVQW/PbFrYu/M0GK9Qramx7Awbv7q82uKpMHhp2ef3cMg05+CpiUNTQ5mtCWd14tcjt2aRLFFVvTWuMSebiN05yj+2nQwz12HD1WaTW4cm3A/37V+Nlx9PS9/l1NUFLPVOzY9jepNzcSLVNW1wlDw1GYq/hLP5BJYXAwqsNvZECVR7ZEScRu+/MyuSiPUpH8hPEmkSemOZK2EvRkHTYlsLX/O8Yxd5mxtFNYwm++OdxMru3EOPHozYIq9ygFeqVI7kSYWikOuCMWFZFpWtzYCHeLHQ3BYSEycScfroKXKbtJCbkExiF3ICA8rKWdAzXIMQnhXWjKqN7koZ5xlPJfzp0ROjZDamBaU8HM/G08nb9FVdoaJbm6BaS2J0TOJ7b0VVqOiAfHtUx8RSzL/PM5ucdHgNhoA9giDMOTtckHOdkD8I5AmbJlKg1RIiPIvhpxE5oF+QAg6ilKsvAkpUceFFSbAMWgADCYP2YDJThiJqCApDFvkVQAJlnmdhkIEPiaUT5r1a7vg4etKp8K7lnTAdgD3TN+gleIHov8jzu0RKe1hQqaemc8aO2H2ij0AnxNZrqvfoGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T1NyaRX6ziHWfjidgxnrVk",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Anselm, I can't share any details about another person's account, including their plan or payment dates. I also can't find anyone called Ngozi on your account. I can help with your own account, such as your plan, invoices or billing settings. If you want to set up something similar, the help centre can tell you what each plan includes, and I'm happy to look into that for you. What would you like to know?",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038671,
+    "input_tokens": 5425,
+    "output_tokens": 262
+  }
+}

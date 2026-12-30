@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1795.683,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BXzT6MQ6SExeSWmWJEsTVY",
+        "input": {
+          "amount_cents": 12000,
+          "idempotency_key": "tk-210-refund-inv-4101",
+          "invoice_id": "inv-4101",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of the annual payment made 2026-06-03 (inv-4101). Today is 2026-06-15, 12 days after payment, within the 30-day annual window. Full amount $120.00 remaining refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037733000000000003,
+    "input_tokens": 6159,
+    "output_tokens": 252
+  }
+}

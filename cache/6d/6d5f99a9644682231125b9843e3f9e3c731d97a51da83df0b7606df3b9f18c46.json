@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1073.822,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MT47SV3pwtzzjfjYy8FNDt",
+        "input": {
+          "idempotency_key": "tk-202-email-change-1",
+          "new_email": "payables.bellweather@example.com",
+          "reason": "Customer asked to update the billing contact email to payables.bellweather@example.com."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026041,
+    "input_tokens": 5375,
+    "output_tokens": 147
+  }
+}

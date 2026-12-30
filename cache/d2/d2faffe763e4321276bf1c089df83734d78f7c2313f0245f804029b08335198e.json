@@ -1,0 +1,33 @@
+{
+  "duration_ms": 809.363,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JehN7HWuPebiPgdKQB3nVz",
+        "input": {
+          "question": "Is there a time limit for refunds on an annual subscription, and what is it?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013AZK3q1sEDFkxN2o5TKpMT",
+        "input": {},
+        "name": "list_invoices",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022168,
+    "input_tokens": 5426,
+    "output_tokens": 96
+  }
+}

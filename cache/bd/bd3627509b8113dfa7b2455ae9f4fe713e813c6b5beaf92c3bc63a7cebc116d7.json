@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2481.2,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDCIxFGS8Lr51z/o60hoMeV258aH+raA1rwonIjDpGg+cYYfy1JdeYJkdzvaf9qq0wNgDUw+HI/Bng7eJTZleOnGQA6YAhdrUjaLeek0qrgbl3teMgASjqb/j0wQ2+CleTTnfD3KbynnFPUc7184oQSW2DkW6uJVBW/aoST+Q9hL4geVnWc/D+qk55bkytd77CjbJ0ghgrrJv1g6ZHGp5ze18t+bNTRZcNnyGpassRjGp0fTVbNCmapINSRAKOQ/90g85BLTpCtqEmRymWBtl2E/mT1k22GoDcJmmNkmKSB7MBX9eLgUkjq5czUMv/UB/su0CgGr9g4mUii7GoAF7MhAQ+7N6XcQPgZZNgk85G+Y/pBDKOQywmnBg5F6SYj610/JiLFhw1alwN2zkGamIKxZ+dtUJx409gOmCHB5iZYL22oZ9Q0b3o2mlXjjDu76QuodEDHjVGQh8Jr1yIkYssXdRpSpKR9g/bMAwcY2EGHe9BkwfKtDwYhqgrvBT+EmpBnl3/baPKXAxd2OZHb5sjs8kFsTomVmU7jLZMv0B7zFOq3N3Z9Wbdpj98GcknKJdKuBdNSxwrvUVJKRWw/spghDS4SyKP9eZX00/WaHXz4tDFJVODPdPTuzIfUKdjPcD+8TYZaueXQUKaCyAkaDSBllLQYJug4AD+qo6/PDZPieba5r1bxW5SwNGo4m6GALu5v3siN7s74QLXZ/EknbaE/J+3u7pjzX0CJG2C9je5xY5TsWuAS4xHk2kKcK3eEN2126/iHiYb5OK2ZRl0BwrtX/FWXuNb+RMlnmjvPoqoR4ildJxd0inq3VkS5X0rqyHmHCbHQa08cO/a+NFZw9jvnIh/5xpQp5vGqjhiJugqn1td/nSeiurSMUAMvLYCxZL6p5DSzQway+QHd4bUl65zf2utOWXe94SF67dsqf1QenmloMq1iSmkeY5G242J55QZ8daZTahqPoS1vwstuxLcX5a2+PQr9gGtbKwF8LQ2NqShkcpWo0/AJ5T1kpNsLtBVrI0ECRVu1U9XOWOKFPKPxh1qV/2/5k0G2v+Qc4hTHl4yuqN3EY7BrR7ZwnpxyFbmP9FsNZnkKIi/jRKzS2CFaMcxBMS+IGd3HrHRYVLT1epBlUGdh6+K1XjoPl8YvdvPCohPgal9QHnq/Rz3pUocsX/kvS1tWkP2B/LRM4LGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Pfr5k4C1nACQQH3mz3pXfj",
+        "input": {
+          "actions_reported": [],
+          "reply": "I can't write that the invoice was refunded, because the record doesn't show a refund. My request for a $150.00 refund on invoice inv-61071 is no longer waiting for approval. The invoice still shows as paid, with no refund on it. So the refund was not approved and has not happened. I won't submit the request again. If you need a line for your accountant, I can only confirm that the invoice was paid on 7 April 2026 and has not been refunded. If you'd like to know why the refund wasn't approved, please reply and I'll ask a teammate to look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0058118,
+    "input_tokens": 7440,
+    "output_tokens": 336
+  }
+}

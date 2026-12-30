@@ -47,6 +47,11 @@ class ToolSpec:
     description: str
 
 
+_TIMESTAMP_CONVENTION = (
+    "paid_at and all other timestamps are stored in UTC. Tallybrook counts days from a payment "
+    "by UTC calendar date, regardless of the time of day or the customer's local time zone."
+)
+
 _SPECS = (
     ToolSpec(
         ToolName.SEARCH_ARTICLES,
@@ -82,14 +87,15 @@ _SPECS = (
         ToolKind.READ,
         TicketRequest,
         "List the invoices of this ticket's customer, oldest payment first. Returns id, amount "
-        "in cents, payment time and status for each.",
+        f"in cents, payment time and status for each. {_TIMESTAMP_CONVENTION}",
     ),
     ToolSpec(
         ToolName.GET_INVOICE,
         ToolKind.READ,
         GetInvoiceRequest,
         "Read one invoice of this ticket's customer. Returns the invoice, its refunds, the cents "
-        "already awaiting approval and the cents that can still be proposed for refund.",
+        "already awaiting approval and the cents that can still be proposed for refund. "
+        f"{_TIMESTAMP_CONVENTION}",
     ),
     ToolSpec(
         ToolName.CHECK_POLICY,

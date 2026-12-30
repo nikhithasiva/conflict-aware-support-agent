@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1913.279,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjQcKEAgkGAI4AUIIdGhpbmtpbmcSDHSDuMv9RACs0AnFMhoMBZwHdIPn4fzlwnWnIjCU8z4ieNf+fktyLdd1dEI09P+cAmxmrOWSxha5ph7tna1ASRiAMMXEicE4MZzs+dEqqgYs4ms8uaAmnnFEGs41P3ZqAAjhjCRb9oWVXVZhSZS7MunSzrcardVkmNyYOETJlF1e05c5QoObO3FAdyOOfsdMgHbH7OoGWeAJRkAHfTX5kz/vaUpSudUsb1IUiwM4F+hbSLHQUSWwnZ3w3lol2mfOrL1C14F44uqP5q6BLtkiUi4cvp/fyFCuSiXWAjJWI7cqT1Nq9awLvCV8+N+Qd2Fan0chNgBFnu2FdPOMo/OZWgxCrK/dg9DZTOBGQ2kzoM8UPjgFNJy8SWtkQxGYKZAUK9aPv+mgTyxwhlumypauqYOZyUCSpeuk/mFL06kT0VcZiXQb0V9JmAWiujCMa7mKg1q8bKEB2eQUDpRSBspq36V8c1RzAmSB2Gdq4gKuQMOibjg4cfgFxRfZWDNa4kjP9rxqX0+dOW1Fse+eIrT78u9IST0kYRgomOjhfnQ2XchTN96AfBbZDg+dmYOJz7PclErxORx7eFTGq0oZVKFHIz9JCWH7wFKoElI5jfFzZt8reLP61ir3ZHKTmWDAhuYR/6mCHJ4FXE1S7BWsyaMtGqFVEfi28zZBxY21vXQnmPiVmHz5fyIgPLabbpzKIOVedl2RPSFInWiD+xO8lsJTacG/xW6aDMg2fYpZUywugOncq2TYOKkt6w3zK52eAj2F/NnfEnmeyqsdBhH98YQr9hRBAorsNCBqFh15FXrN+yNGslSY6u2VrERVXzFubwF0LMqe7H78uZjVmoaQ11oz/XNYwi3Rn/UFml8jUkE3XUd6fNpLF4eLrZkL2/jsLvlNtSFRV9POm/hcXqmzigXF2P8rrStAueOJa/LlIQFFi8PSEg5MWFzROvvqZoCvPMP+9zcTRjqoi5iLXoINFdFeGVhR23Z2lJKHb5f+INtNZSEmFefPJ2O5mjFGs14lY3Zdya20/FiqezQf4H92Mc7tFiY1S4f9ArtdkcORZ3I32/nkbqSAgqTLEQcf6d0K2cBjQnc+XZBBRvJp0zM3C7fokZCwrI+oG71i5Elr9Y9OGhE6uq/D1tGdnBLTKErQvUcoxVqjE7vHGHf6ixczPrWq0c0AQg1O4E9Ex4oYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Mdxgj9j3zjBY2ZAASCAcp1",
+        "input": {
+          "actions_reported": [],
+          "reply": "I checked your account. The earlier request to change your billing email to tack.room.accounts@example.org is no longer waiting for approval, and a teammate has reviewed it. Your billing email on file is still stables.hollinvale@example.net, so the change was not approved and has not happened. I can't see the reason, and I won't submit the same request again. If you'd like to know more, please reply and tell us, and a teammate can follow up.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0053577,
+    "input_tokens": 7219,
+    "output_tokens": 270
+  }
+}

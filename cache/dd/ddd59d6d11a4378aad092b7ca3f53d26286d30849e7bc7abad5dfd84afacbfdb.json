@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1715.86,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012XZXsqwJpTTTeDeTyAXibg",
+        "input": {
+          "question": "How long does a refund to a card take to arrive?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DhjGzQrxQgW7Wg95S5eFmU",
+        "input": {
+          "question": "How many minutes can a user sit idle before being automatically signed out (session idle timeout)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022784000000000003,
+    "input_tokens": 5310,
+    "output_tokens": 135
+  }
+}

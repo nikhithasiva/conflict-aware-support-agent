@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1540.075,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EujEEpBzpiJqNhSJPZnLfs",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-4121-full",
+          "invoice_id": "inv-4121",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of 29 April payment (inv-4121, $49.00) on 3 May 2026, 4 days after payment, within the 14-day window. No prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004344300000000001,
+    "input_tokens": 6189,
+    "output_tokens": 232
+  }
+}

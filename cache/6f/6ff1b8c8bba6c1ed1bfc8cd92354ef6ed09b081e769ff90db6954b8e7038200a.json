@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1640.416,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01J5zf7gzZJbjvKbDedz5gsU",
+        "input": {
+          "amount_cents": 15000,
+          "idempotency_key": "refund-inv-61071-1",
+          "invoice_id": "inv-61071",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of the annual fee paid 2026-04-07. Requested 2026-04-21 (day 14), within the 30-day annual window. Full invoice amount of $150.00 is refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044936,
+    "input_tokens": 6226,
+    "output_tokens": 242
+  }
+}

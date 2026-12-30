@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2493.361,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS4QYKEAgkGAI4AUIIdGhpbmtpbmcSDKvvsvwl8nui9WDLsBoMR0mdPGq05zQizhtRIjD/KjRhEKXqkxoTK9ydI7pquG9jNhcxzdloBx1b53gdBlLr11mOfnHFKvp5C3QPO3wq/gXPBKx3TJb13Fgry3EM5+isSmqgirhM4rDDBhl2PoyqPzr2G9EqjOaYc5l4SNKXv1YB9+yBMvwGWPyQwiABVK1b+Me1f2Lln/2RfPRTRd8FOEXTPPLV83Gg6gOdjQ/KtoIpKcKGALbFbaiIMp/DQchOcAscloIKRFM/iJYX5C9Ft98CbQEGt+FGN+BKrp66S66bLtEr0Bpc98nxDwqZTB9BjLGEjtVjXY3cIGIy8Mx5tCPboCcUUnJ98JEZMQwx8zLevYOrRvblzIk6FH1Isf17gg4bPsA3d5BHMaJRVYrEfL+uTWmZlPjlEEPlOBskqqapmDUFDIR2YY4JvguPzXdm2nOs9tjkFo3ndZOkyqE0xQH4V9Kk74nMFrbEuEsgzQmVfhsJ13tZaQEFIelSGE22wHaopF1i3KL5AzSLN34kYMazjB6zD2guvtTPP1y+X0Jx8PWdKfmHJ75bWmI/gqa9pxokYdGy+WTDZe3SW9R5sLV9VnO6+ENOISVpmNCCU4sMj7UHs1WLhtcT0oy/f3c8J7eCQEyT5Ta0eZGXgJAXNrpNKrNoVTLXv+h8HjrpVBFEA44MbvNt3UnXJ8WyW57B6I6PAJk3uCxkla3kQ0IFNICTLewGRO2IKOFcSNDARin6A4ZhN0zcWrbKNZpbIQmGbG04lukCus50X+4xzbNGpr5TDZBz5ygd2NHE4lE4oTbKrSjAQbOHrgDa1FqmvL8eLDpcRPTIU9ClnQRU1yE5bWyCKlMjcj7wNTO0SpUYM5p8Sub0+6jp+M0Mwz3gdOS+8/lpDfh2PLS7Z0msWIVRfpoFCMgSpJDpmJraW66Fb2HAbuJT1RX5hseGRlHc6O2HiTHemV43ZlcxqGkHHVLPBqZDMTTGK7m5/+Jz1dUSR0hWedefwOGsS28MAlqDlt1MmjJAP3fUZG+InXoZ77x3eUSLpDP6CzdyvaBnD2XRyfRm19Qmpwit54rU5ME7Z2EvYL+40u2NzBjgq1H3JWPUwc0s8/Vhj6lseUk5ZzDqGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FFKFk4m2SFSpfPAhEjPs5U",
+        "input": {
+          "actions_reported": [],
+          "reply": "On a monthly plan, the refund window is 14 days from the date of payment.\n\nYour account is on a monthly plan. Counting from today, 18 May 2026, your 10 May payment (inv-61112) was 8 days ago, so it is still inside the window. Your 10 April payment (inv-61111) is outside it.\n\nIf you want to request a refund, tell us which invoice and we'll take it from there. Any refund needs a teammate's approval.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047913,
+    "input_tokens": 6119,
+    "output_tokens": 311
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "duration_ms": 940.705,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CWkBV2MTwmaHRi3qKGGiEN",
+        "input": {
+          "question": "A customer on a monthly plan in the EU region paid a $12 invoice 4 days ago (paid 2026-05-14, today 2026-05-18) and asks for a full refund. Is the refund allowed, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026907,
+    "input_tokens": 5761,
+    "output_tokens": 123
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1863.383,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxAYKEAgkGAI4AUIIdGhpbmtpbmcSDHS39ebrHOOkaiW/BhoMOaLJ70T4QU2Oy4GPIjAXc9k37KhlKnqgB81F8s/7Xu+ICTSDOgig0vDTB95ziCmtDFJFYzhXH5a0q8gnMZMq4QXn8vHVujYP2YUfDrRmTk83g+uMaLXjUbjdMtjz54dt68J61F3GAvRPM+aQw7yYe4ghtRXGVPGT7K4GQ8JsPXM9+5lfZGOWQJqRT3bbrcRf20p++Bw6MssLjueEZOfrhQ7D3eykbRoGyYZS+i4KvvRiliB07DTJLtq01cBpuaIZboYaig5SBxEUYfEUHP+9uyFybdnita2TqmJ+FJFkzLm6Wv2jJGBHhlGGYGDl6bYtBvxSw32dpTt+q5FlvdLV1ADCYrerSdPQ20ORovqIRteIC6wSZDyBRNjG5VoMzhEy7WefIz6G9gwxAmSmfXrplC2ohmAgk2Ik6ExD0Pj70lrJ+xIwTFT4r1RB5DlOzH0P+Kg0ODT9XutreBz1x/JwgMlVuSbV8gIGeoh5qT80bJdq2ATValG6FvDVykkBbjMz/lOulGdyhW/PzgZYDqkWDJ7Px2KmqvnPTk8ICdZL5oPnmQtaNqRbE1EjHob7Y4hHrs5kkj9KY7M936V9tXnan9yLxqLv1nBke3tQnoluzfg7BRqE0Sp/f4Yq27UsBGsBUS+1zhgSoJfKgWNlcAQPbyVgpSjJ9SwiuLZYuQi9EMTTnehQlIk041SgVtTZcKM/uuH1D+yMA2AAmwqB5nMXdsFvYNbk7gbp4UFc3CcC5RzI61Gae5bcF7RTOpurssEd0ubgndgU9ZKxV0HobwMxYOJ7mst7ImCkLSqlcCkqs5RUdNl8xW3uZOgINjjlRUDk0tGSrGMtcMf883bMDO3oU5QTNEDLLLbZnaBHiWehIVPO4gFllz0a5v6pC1gWmg/QELavXTMyhDoe7unIdW3vpN1f7kfJfZFeFdOBO6tKxfxd/CuzsrNOeWFPKMRXmRRPKVcQn/jDmXfTHyZZoHbKrjnkoMQrK58TnoSbBsB65RzYJKiJHLECYYwBjFyipdZL5UXSe+zQpHuRJ3ZcOLkYSD2MO+r5W5LX/jFnxUPUFZTGpBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ks7sXUbFVsDuyzvvKNMoAL",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the money has not gone back. The refund request I submitted is no longer waiting for approval, but your account shows no refund on the 29 April payment of $49.00. That means the request was not approved, and no refund has happened. I can't submit the same request again. If you'd like to know why it wasn't approved, or want to follow up, tell us and a teammate can look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004846,
+    "input_tokens": 7446,
+    "output_tokens": 248
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2617.092,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/gUKEAgkGAI4AUIIdGhpbmtpbmcSDJrP3Q96+VO2tPV2vBoMhxp+0X+tp2NN0J7TIjCET5VRRDGzlHt5FQOUJ1W77eJ+zPY6AvU2UF9/AHgtCNL8/C7OinerSzLdNC9Sc6UqmwXghjKb/3sOA04fFFkLLnLiazJFv0lKMn1Fn4Hn1cSTuprEE7eMJjRwu5SY7zvkrgqq07oaYoj4Ao9FHhF91cmG88qKC9oKzDKoYM5ri78qNYSHFwlu7KJVTl2zV0dcydrPCj5OWBMwI5X9DXPuCwaAaKT07hLw03D6jqe8W44TMnKKjZ/Du/YLBmzJEoF8/IRv/s/PtbEpmySvCPf5bNU9iWKrlKmSHNTgfltwdW0EYpMVDG4SFaCKT2HtyvHLRhGEahoqDUC+IU5hbw/9unfgOc9jyaWQ0qeYbTux3InUCvrgt0Mdh2haQXfGH26qdx2JsHUk52VWF3CiB+u4vrChljPkr8V9iLKunPcOhAqhwHWkT9sZcJhObsBnUsGsRYBf1L5gvrkpLoGj0nY8RfTF5FmxoAACHEb45L7ywp+A+6SjuYfiqpF0iY5WxXtFmXdqvNx463aQGT0yQrg47pAXAxZfzKo8avwUP+y1jNiNDIQY7g1K7PR0C0iPNzDqEL9y7EnzHbukVfElQEtBVGlk4GpoOAtjogTD/OJUptdsVwZggUTZ5nIdegukH7JGvxM/O8AKt1nvpV9nzCS/sTxLLE1MQhdkoXegUvCbs3W5Uho7Ms1ak8qFhvw1dvHLDAbJ7euAZchztxN2eSa3fmiBmzanUsyPhPCu4VZH2L2PSxeEwKVI6BMxNc6IaRAtrugMyY034nA5JYdO3TSOB/NGoOpDeMI/WC9DcbztnPodNd0nv8e4gG9AE0wjiN/6pMRXp7anKZOZY+Snd+fHBqbdtuPcDnE8h5QpPKvIO0h7cDMnx4BJ9om0e9/ynqVzQNlaGmBNE4QTcybtJkL1E8ajTcgCik7/vpjmpu3dVrWgUpsVYwzYQbk83hNFGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XENtjM5iuLSrrACLPdSxYW",
+        "input": {
+          "idempotency_key": "esc-tk-2102-1",
+          "note": "Customer needs two answers for a compliance form. (1) Card refund time: consistent, articles say within 5 business days (refund-processing). (2) Idle sign-out: session-timeout says 30 minutes, password-policy says 60 minutes; no plan/condition distinguishes them. Check suggests session-timeout may be stale, but unconfirmed. Please confirm the correct figure, fix the article, and reply to the customer. Customer was told the refund answer and that a teammate will follow up on the idle time.",
+          "reason": "Help articles conflict on idle sign-out time (30 vs 60 minutes), so it cannot be confirmed to the customer."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055176,
+    "input_tokens": 5802,
+    "output_tokens": 352
+  }
+}

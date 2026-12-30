@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2107.569,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjwcKEAgkGAI4AUIIdGhpbmtpbmcSDLcawrCyHHcL6UOonxoMiYmemCU8Aya8JlYbIjCeLz0W/QoERDDbUNwDqFgbLSJkVT/uoC3RGT4H2cfM5v0pnqFB1GaH0ivS3VPcSZUqrAY3yY57Cb/mEhcoWLnLfv9BCzT8oHYpsj2I6qIvlI8OSuavCrWysdDOAeqNDlPJi1s53DYLVSVMry4fhKR+q8NuyAtE40HUxQcIDvW0zSUHpfqwwL5QA3ROuiDxp3gV4QNHszRQnF/Xi6/7tpRrv3R8g5kv/rgIvqnvzbvjDSbb1/oy6CPgt3au/i45lTWjrmM4Ke9aPLRZr52o9+6wC8UdiTaN32RVippO2IXT25qp7zztJKSo+4H5jRzKPKKTDVFi3+/D/wEKITMtQl4eXyi6M6bSasGkSm9xdN4rgb4OB5l0azDdTrHzFtCQyNvQHbFUuW/rv55B6zOA2pT3ds0pR7ycBF51JEjyrl2CkTra6dx//E+Vvo3gpswrj0i79xlMxAo57uzb92rM8sEKeYaKe36IP0UI2qvkgZQOWgm8Mrte7et6mSdqllm8eEerrK5o9+6llsmScRjeEnOvXeFgQNDzt13BH7oqoeT8NsktWUwtEbpwrlrhL62oyhXJEz8UNLb+60j4xOHFnVgqHVk27J8KtjyV3X5nwA7wubQmCTDVGt4M5zAdTJJhpNuMVfy9Pw5m80AQ2zlDAw0h9BgTotXDsBmE4tWcXupnuZxa+1TNgolechZpejVuUq/vhpjblyPQCzo69/2ARmVW+9BZHtLPVJuB9Shndiv1kYhQc51zP/WX/BNQq2qWrx0nd99+qOjyZnppKQVG7UHUCx2C1e4ETnGlDchEE4hADgwOOdc82OaBEftnMHK+OcXqKIs/IfSpoGgN141UUqau3WihfmsIKnl/lUlTYiVC64K0o2U5RWVlSIssT2OhiIyqxbCA7NA3wim9V2/ksG27ApXykTUA4qcflDCtGX+35q8vvyVbke+ARXdlaTopZOV+qnkNPuQCABx4xPVJZGUebKFoqyYg/dA5cz5gGhSGPA47mcpwDuF9Drk9LOFPhKba1x3IHXw/wq2z0BsH62H97jATNHv3N2DCaD0mBLGZjjTxoi0n5f5GvK+YJZpuV2pLL142+9AoFBSIQct4Fm0u2EDvkNVvrpuOSYqYcIbj3/V+zPFCI8Fg9Xv6yhoFiBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DZbr4qPXKw5eePAD65YVWJ",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-4011-full",
+          "invoice_id": "inv-4011",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer paid $17 on 2026-03-12 and requested a full refund on 2026-03-19 (7 days later, inside the 14-day window) as they are dropping the subscription."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055153,
+    "input_tokens": 6335,
+    "output_tokens": 327
+  }
+}

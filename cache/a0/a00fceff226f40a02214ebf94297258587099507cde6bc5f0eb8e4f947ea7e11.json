@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1097.091,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Rfxn8LuRfcDVcqzgZe4r3x",
+        "input": {
+          "idempotency_key": "tk-2108-email-1",
+          "new_email": "farrowby.books@example.net",
+          "reason": "Customer asked for bills to be sent to farrowby.books@example.net from now on."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025886,
+    "input_tokens": 5368,
+    "output_tokens": 146
+  }
+}

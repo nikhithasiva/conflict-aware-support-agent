@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2202.455,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxQcKEAgkGAI4AUIIdGhpbmtpbmcSDNGJ2Nr0LtQPXTOONxoMvto3ZSpLCpHFCnRpIjAPDh89o7I9B+rbgSKwOTXqiUJ0adTsVbJMwGcRZoQ6MOepvw+oRZABuNALW80ejw0q4gbe2MDIGW3bCPDTc43m4yswRpYkW0gnigRZ+7h2h4ajoI29PtnjH50AT53AQdZp3565dSjEU61CVQNxGITUiyXLHL9KwI2SmFuNQvnE2u2ef/0aW+2KrN/okw6v2+OL+zLAHS8L5BPy+IJaQGqcJpPdr6ENM0zhfkIpSVj6/NaX+M4d1VsQwheQOE/XXRWNs6XFRz9rartEY7w3Rfz4mMXOS6Is8hXgD4MThbKYLq2TYEfS8scWPzvAea4D5Q5j1yBqvgS2qRn8N/83bRvMf3q+Oh6+3NJ7v6kz3BalOvxntYJAg4pgy1RfnC+WytfHmihZO4uemNjBDVrJDiA94Yewmeat4/dr15Tasw8MY3XF3UMXzd7LlroL0UPGsxGmJYPWagtWC7n5l4NGez3pXCi0uMqB3sPmRphRiJFX3S7+NlHRcwicyv5Q+W8l5OJekPWgsYgIuZrDBCYvN+OSS7f/vCmmXwQm9hFa6Htr3I9baXoIBselGWZ0bjhPrs2eVBloGJXBQtB4Qm37KX1TKAOQK2Mc1WOfKm6cvVhx6jiYB40Q0M4zw2ZLFFdKQ9wPFjVGMLdzorZFXn2XRkYGd1CM/yfSj8+ad80rhh2iO7PJk0k/6PVwv9os2MilMNPpljwMHBG7QI2pqq389ms5liO/cJVc5GPVnj0TuGhVsb2mmDZPkfZEDwO7rUjzl4EjZlxq6hGzaEBmIeVTtGO7okJvDf6l34NSwr7eAFtmmt+Yb4siBsOQjRSOcM4FXrHsnMoFpWH61OKYCzpqU/w7R6urxQcWydF8q+EGTHcg1Bz9Ia+ybhQATH6wMWfi0Hw1axUmdf8mgSJPuI7CwFsGwV2UnSDLeXl89iEXCMmsaTfQnatN2BqHEibW347QYdZRd+dQiRugg+GdSkre6xCHSzCoaI7MnH5vs27SeJFqqePKwMzOcaQBks3z273ovV3/sYhs7+Iosc2sHcPRC1Cftp7QJ55K9JiSMSnAiyhnm1ozypjqOnVAtCNE3BRsq7PCh1/yYaLxN1yWKugNZhi+n7oUhdQHdVlKqMLl94/D85aZVGTvSIKCFdcZwZn/5DymKXnzw+zSZADpul/KtEfPgkndGvFciI5EP0G/L6Gr5XMOHEcolVzA0aOrDRgu+oXFMxUsexgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P2pYzDvaAz48prTobd1AgD",
+        "input": {
+          "amount_cents": 12000,
+          "idempotency_key": "tk-210-refund-inv-4101",
+          "invoice_id": "inv-4101",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requests refund of annual payment inv-4101 paid 2026-06-03; ticket date 2026-06-15 is 12 days later, within the 30-day annual window. Full amount of 12000 cents, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0054685,
+    "input_tokens": 6307,
+    "output_tokens": 325
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1724.945,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EK4vqj9iTro1KxK7UVfVmG",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            },
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "I found your $17 payment from March 13. Monthly plans can be refunded within 14 days of payment, and this one is 7 days old, so it's eligible. I've sent a request to refund the full $17, but a teammate has to approve it first, so it hasn't been refunded yet. Your billing email change request is also still waiting for approval.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040392,
+    "input_tokens": 7598,
+    "output_tokens": 257
+  }
+}

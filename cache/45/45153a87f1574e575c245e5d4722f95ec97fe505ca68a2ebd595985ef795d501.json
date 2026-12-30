@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1777.319,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015N5ijye1Mxu7T2iHanQeQY",
+        "input": {
+          "question": "Refund eligibility time limit for a monthly plan customer in the EU requesting a refund of their latest payment, paid 2026-02-28, requested 2026-03-14 (14 days later)."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JFZkyPxwa7KZW99CT6pxQj",
+        "input": {
+          "invoice_id": "inv-4062"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035514,
+    "input_tokens": 5688,
+    "output_tokens": 163
+  }
+}

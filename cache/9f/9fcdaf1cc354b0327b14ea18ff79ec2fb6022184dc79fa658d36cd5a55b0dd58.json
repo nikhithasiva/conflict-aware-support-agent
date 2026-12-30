@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1367.7,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MPbmE8kZLc8owGUaTuY6ZH",
+        "input": {
+          "question": "Can a customer on an annual plan in the UK get a refund of the annual fee 14 days after payment (paid 2026-04-07, requested 2026-04-21)? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Pe694ESi1bEq4tH3vibMn7",
+        "input": {
+          "invoice_id": "inv-61071"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034409,
+    "input_tokens": 5623,
+    "output_tokens": 167
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2862.853,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDAe8npwlY9bv0JADthoMaR5tHMJ3m//mUd+rIjAi5rrBQLE+kDvUXg9YkEEfgZnNSlpetRb31GgMG95vQ22fLtp4SJwx61woqxP7yHgqwwiviEap8EeyicmGYsZ0GbpZp0++fYsnKJxoJ88pmnNNGC/ZGW+9zn/ZCEDCB49R19168DzSyaCT6igzhOW8XJEjcWoQCce3OtfXFxFvl+sSKkyw+dFZX1+TEL0U5DfTM+NR+YBB/XnXQ3fpWk+6T/WyK162wyVyJbp5C/5OrDQE6BRxFNEGW8RQ5ezTjNhRkK9meR2eJcntjNLMyeCLjhVLKGtpiB3XKVfb95o/idDOWnosAEjCSwXpmTFd6oD2frpPoBU7VIQAmpcQtrDTSYKiOBd7ZZ7ARwEpxbgqGcm0tvc2ZfoHxKK/dO/mdqDpvfWMx2N+mn9qgp6klLbCPggZmePyVnG9G/ixSch9ZIe8pstd4PWfwNEX9nTahrSGP6lwEMfBa7b+8RSjLqFhsT2I75yI8i6X4UkKc/4J95CqgCpax0UVgL+oFsqtvSY5KfXfzqiJhr/ATtd5Job9cVdxt19eMKOn2yBDARbygfsi4LMlVtfpeLne9KWyQKZ98piTs2DDQ8ZirIF/0rZCZDCoU9+xBzFi3D6ZYYVWZvxADBh85+LT8iWwMTXE47vHKTpZes3PG4MXeivG3foMX2/PoB22nPx2QI100iyisuwxK2Ng+D32qPju7dD13vlejKYOlI4nw2nwMPRunDQcxopHeNfb7Y8qhZmMbWxnIHyeeYmFXDh8EuWqvY/C5bYdk0D3JDZ4Rg0stECOe1Oev7m79vx36Z88euI6SzNIMI7oAc7SIydRZ6+noNaNeuUEv3JbsMrS62PTVPSdLbbt2k07BAdFY+62XACoRrJy8rjnBDGmp3AwzUXQWbRICDZIpYXBHND+3kEznFoVYOsfc3yfIlsTCqiG0xm9IVggm7VTkfwCdUrEXay78QWgbMrVZXMdRQU7AjlzZfJZ6K6eVXcp59CIMz8c4o/MbAmOth+iX3WcLYNpLs3xpPRjinj8NBjpkedRQ6aH2eaohxxlyRp4T+Ouv+/w4JY78fqlLcCG929bGHcuEbn2HKLdjpAWlDVeAnlEUpqPpc0Ty3phOLkzrzDarbz3l15c7N2KjU9bcSFJlIUVGCgehJ5PajdK1gn5YsYBkUunkMmpRndzWU6b58V6zkq/c+VW2IAEDvKYIVlKs0cGr4N4chNOkVmnrVV80Dk1TkiEefSlQRIZ+k3GnPh0Xt/HlXEL8bFG02H1KixIuHh/y3D78qwZ4HFxnS9BtgE+dHs5FL7+ZlU/hEbDaVYiN+iWu+UOo7Rbi5G/tUhFJkM6Vv8x5d3cxNxBn5LH3rCnFAkpK4FQD6XMEwHY/rNVL7yDtPHea+rjZ6ZFcwVUpq5o5McOBiiV9GgchoyqfVIGBRzyHiWbbiFPtmJAbnpl6AdmiANmYqjNkeS4EWUIdLNs6F1+mhuh4PPaPjdfLlOVCk/fN22OJ1Pjwc0iOrSxMgltt7VLwq4hgPMw9riolRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AkRUUBEQTrztzhpdjE9PRX",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Stellan, I checked your account. The May invoice (inv-4091, $17.00) is still open and unpaid, so no payment has been taken. That means there is nothing to refund, and I haven't requested a refund. I can't tell you from the help centre how to cancel or void an unpaid invoice, so I can't say what will happen to it. If you want to stop this invoice or your subscription, tell me which one and I'll pass it to a teammate.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005372399999999999,
+    "input_tokens": 5918,
+    "output_tokens": 380
+  }
+}

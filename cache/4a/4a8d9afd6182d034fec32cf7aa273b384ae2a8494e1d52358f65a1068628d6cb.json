@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1978.478,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjgYKEAgkGAI4AUIIdGhpbmtpbmcSDPsnCrapyEIsKLRJPBoMyosgJVASRtCaTxFdIjCdcMqvRMr5HsOA4u2rIbXOUSgTLV4PuLWlG3jwOe6tQ+g1933rWe5McZV5vnSGqPgqqwWHYlWQAR4PHJ3zBlfLDlIr/YuujMAIN7xfPOkN483Iy4skH95hjOpk44YiRuXmT3/u3y3FLR1VILxk+TXteKJXH090Lx/38D/6cYLp6Wyycoiqv36BJ67iDNJ1s6R4UaltBJGUFAGRdZ2PXzyK0HvXKWFWGFoM5hV/DIyVHliGS969/Yw+tRvRJP1TTyWPa7Tg6aMV/5sAbJGHQKtc1y++ChM+ae9+NzFdcAb58ClADwsiTYc684GoW4Ke958qA/j3U7EYoiLIVZObd1t8sbMIW/IvqwIwgLiXZXWP8fFnj0TrTteDp5NgPVBolSb0Oq39yfM0BpK0I2oEQye4R7Hk/lxsxlBOpAL2u4lAtCgtQ6Ljx0eTPkooEb7C28lWsiOtPO8+g9nGilaxFeB4Go/RHrbwJ+BTY7fXDfG5Ebmw8dkreLnDW9c/rrPynaCw3uHMtuROa3vyQQMF95E+9epjKoR0RGZgBZbKwbk/aRW+wPKCq1mR/gQ9LGmSGN0cCL61o0Uxy8ZrllMRscqU/MmrF8oCshKCWEcpzqCIPktYPCL/7H9jLOcvkAejw4Lb8UekEu2to1Rg6pscPqoueSHTHAiZl4l6TOkHf0Yfk72OI9Ayk7r8MVaZqvfYR6u4TFh4GXO1mS+sfC9EymTeAncTWoulVTIEJ4juLoe3sjA3tNwxOp8jvpnX/REuhEWyt52PPCvAd1HELa1WVFU/M6ca5a/Zj36WVPx1i527dUDsXvrLkQq/zssukCnwBp42LdFspnJDkJRoVH/4QAeRvyyRs+7CAbOsUihkBpuSSaCySXg1r7IFb4CEcOvUZuMd+PfmMiEs457wKgwhDhBJ6FoBZtAlg/TKxNVbe1j/QS/adfYXpcqNafwlxKmBxY9HKmu9JZOeF8Z4W8WI8BgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VuD7HD2WFtTstEh6yyWuUX",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes. Annual plans can be refunded within 30 days of payment, counted by calendar date (UTC) from the payment date. Your annual invoice (inv-4161, $468.00) was paid on 7 April 2026, so the window runs until 7 May 2026. You're currently inside it. I haven't requested anything yet. If you'd like a refund, tell me and I'll submit the request for approval.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044414,
+    "input_tokens": 5888,
+    "output_tokens": 274
+  }
+}

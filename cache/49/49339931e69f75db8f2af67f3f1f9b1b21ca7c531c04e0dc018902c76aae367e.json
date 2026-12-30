@@ -1,0 +1,51 @@
+{
+  "duration_ms": 984.926,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Hf5sLwakL3kETm5dKtMjU7",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016w4HWsd51FtnjeV5p8Z3re",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WoUsqutECMrEMN7ipctsLf",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W4hycEt2WU1sQhtxSHjc7t",
+        "input": {
+          "question": "What is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.014008,
+    "input_tokens": 5060,
+    "output_tokens": 136
+  }
+}

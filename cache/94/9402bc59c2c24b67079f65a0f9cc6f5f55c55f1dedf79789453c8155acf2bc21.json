@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1786.624,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS4gUKEAgkGAI4AUIIdGhpbmtpbmcSDGR+VjwrD9Gi58sYlhoM6GnYJE3cCUOOj0ZWIjCAwLqikyelvBDvP5S+U3IUh7qcIWhYiG+zmFX02WWB6HHmJfk1XhajKcxGNU1WObMq/wT4yilwkSna4SOhlbZ/vLKOA/bQwdSKG1k3b2vjPWUfkAawhbK5GNLMH7Doen/AJRImJjjexdzQWf5o6akSGv0M0OmwGJXq7B39MBP5hKLa/6PI8yF2rq3oMX0Vqq8LhNcTRK6Wwlw7Wov2E0gY16HB5YSBF+RsTW+/KqwL5+71fn2vxGP/8tdwpxtd4TybuGrAvqWdqBgFTLX+tWZh1YHO3iG+pDwiG7hzK7pe3uKqZkbeEvyFts5NKX4ZVW+lmVY6Ojfa8Zt2Kv9fW0+99uSyHGmWDBDhO47Uj1aZET8X97Lc4cJSobDhLlzSf1vNz7E0dRXCQnlG7mlgekya0zvaTUQxFu1+0o7tNw1xTvmsocVunLrt0gzbAjCYodDpXlPh4Pc+wPKVw/ARNZ24UxiAXWZdOGdpztdOvv9d5nfNWzjwgkbQQWBt+N2lDCIhM8U/XAI+TqG+Jvyfulm9QQEbRAZD6/lbWGp/D61cwSnDJPtXHGap/zIyaICiQsUGUBNcoSjUPyotOsOiBTmKCbSjn7+gsHB/UtMlljiT7TJSU7C+QP1wefKJ9Qt6ya5gUFCFZJDT20WhQzeqzce+OV37IV3KkC3JHbM3KntMp4mfBueqy6HqcVsimguKVTnRlYY9Oy00Mb9onqQxE6Lr/7C129Be68FvmOc4MtPJvJftz6dC3slolSfb+bLTCLMRrwDyA8DNs28uHz9nVXRTOeGwnjHQeHy2GD4QP1ImzQkfJiDka1wFyc9zZ5mZ4t6a1rh7gYjPd9Fl52/7yP3BKjgTQ+BCwdSNPbrlrA7UZJOQIb+ikDEvnJhS+OVRC0LvP4MEY7Yauy6g/XtIOzL3xPMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BgnRXFaWDwStVL1D5y5Mfw",
+        "input": {
+          "question": "Annual plan customer paid an annual invoice and requests a full refund; what is the refund window and conditions for annual plan payments (days counted from payment date)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Hapja2vBdv4MUJk2rfAXqA",
+        "input": {
+          "invoice_id": "inv-61041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038495,
+    "input_tokens": 5709,
+    "output_tokens": 189
+  }
+}

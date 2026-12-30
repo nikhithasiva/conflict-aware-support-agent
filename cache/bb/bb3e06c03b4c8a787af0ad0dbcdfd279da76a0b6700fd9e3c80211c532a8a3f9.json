@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1876.637,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Md9xDcnvdyVe5W267d8Myh",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "refund-inv-61061-1",
+          "invoice_id": "inv-61061",
+          "policy_check_id": "pc-001",
+          "reason": "Customer asked to reverse Thursday's $12 charge (inv-61061, paid 2026-05-14 UTC). Monthly plan, 4 days after payment, within 14-day window; full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041249,
+    "input_tokens": 6311,
+    "output_tokens": 241
+  }
+}

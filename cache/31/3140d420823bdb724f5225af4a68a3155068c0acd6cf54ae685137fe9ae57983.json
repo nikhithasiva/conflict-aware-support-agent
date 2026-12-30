@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2478.703,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9QYKEAgkGAI4AUIIdGhpbmtpbmcSDPKqd2WLA0rv++B8dhoMYkxd/vVx6+7Yqo3DIjBBg0DwTesthoalY3sFACcWMHoKFken6JIbz6CwlloF1il4SrcNiE+ULvJCEwGZxrMqkgbIB0QG7tNs1WxNGXUqlJhuDXvo09eosdtrironQ3j4QZYze95Nk5Y1NAY0qPfTxB3gUXtF8npE/dFCo6VGC1yF3wF9Rxo2qU8/YPwhv992LzASat2S20Qxp8dVluVq0ImWEe7eG4CvJp7jaEY/V5N14gBw/4YA+Sb02uTNVD+wlO1mqnKmxxEoWUnZkjgHaIKVjzT37v88OPUnN/o3MOzsUvMYLMnKzDswPCY8cXLm9aewKA6Tl0LRKBfQq5DuGfydebhj61Ae+dLpQLR1cDq71N8WnBl+Pmp5baerRTbnBTJ8zP/XvZJS/xrXHT+nCrRQuYp2FYRMUPYgrEX6nNL+A0z6JSmayP2dAjZQS5X4jHid/gPXreUZVAR8MDEdlU++ky3xxuTOfz8girezYqO1BO/aAxnG+I+w+2bY8tLcdVBLUwtoLYyBSMLTYzWk53fXbr1+IMLx7tFuepkwV2ctIOlSBy9qiHn6gnpmVAOlROJ1AT3VqymG6gFcaw1fpB17jvB5PbWQQWPuaeONG1+b51EHwkZWNVWGNLC9713nMZcYQCrloeUDH2/AjOaDh0Ij5SCDOAUthKwmFOR7nxBX2Gc1idiuO1vjiMyhHzOARFOn8CarOpR+kLkozfQzBHShbp22zB+3HnKLNyyC0nTk/rtY1k/E3SpnJq4zc06g6/DaTQjHc7TdHBn9IoqVdnBBiF7m4WHxvv+07DYodrvB+JHh9+sgsFeNNeQ4Ak+lkTLp+RbCiKnr4Bz6P4ZWMEJdXyPhXlnBnRvQYzCFp/M5yxuLoJaMLg8/u8ZMHO5ZXEssLlu+SzzGWVH2HIzigfLZZp2wJJQ9h+Jfaz09rCJPu8pG0/0R1mPRA4iq7YFHZX0yTGWSLz5YP/5xpDdVWOx2Ie6bEm7L1mKQ+U8OUuOih/hGApo5v/N0uG8dyraTDnJUPGE4I5SPi5DIJ2ZajQUUP3fzJk2JzJWxtythyYkWM4pZnPnhoqmOwSKj9dEuMqb4B4HmgBSdV1xLf+uGQ6iQhbC5nc46OsSvIUuNPpJbn2YYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Q4gKqmEQ2A3qCkpgzMPfHt",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I'm sorry, but we can't refund this payment. Annual plans can be refunded up to 30 days after payment. Your annual payment of $468.00 was made on 8 April 2026, and today is 9 May 2026, which is day 31, so it is just outside the window. I haven't requested a refund. I also haven't covered cancelling here. If you'd like to talk about cancelling, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004865100000000001,
+    "input_tokens": 5917,
+    "output_tokens": 336
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1244.823,
+  "response": {
+    "content": [
+      {
+        "text": "Invoice paid 3/13, today 3/20: 7 days. Check policy.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WTmjyUGa2Ddy7Z86KXRj3v",
+        "input": {
+          "question": "Can a customer on a monthly plan get a full refund of a $17 invoice paid 7 days ago (paid 2026-03-13, requested 2026-03-20)? What is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042161,
+    "input_tokens": 6631,
+    "output_tokens": 143
+  }
+}

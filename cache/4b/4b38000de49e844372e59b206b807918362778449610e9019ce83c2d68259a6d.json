@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2173.406,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxAcKEAgkGAI4AUIIdGhpbmtpbmcSDOtO3AG/5ULYmqchAxoMOMmlY05uSLpZJem9IjDUDR+kLrxoFDbMaipfZkeuUuHWovZccvpuNOfY0T6xwkktc1yBs1byBCuymZ0Dd4wq4QbJI5XwzLrlCwHHZfkXOVgoJYduDfC+TjVRtHsl/xj93mX2+E8536TDo6eIahlv5f2uffDyv1QircG85Oq4v748+W5w7VsoOHMsnywU/SbzbKJiupXqtea0O/77N02mbpFWAmh4R0T6yZJSr6BglivrQ4K6+aQM2Ukn3+BYDsEUPTMdzZbLZ+wZcu/UxAhkuzWi8adcUa/+q6wu5oiBh3e6NmV4xR63VGQMjbGObWskg38dWTnKFwsKkwc/PLQi9cga36lI4ai7FKydKQjIswx6KUU8evCoyCVjyHC16j90oI9qGgmR25INFNEnh4orRFQUnRZfbLw6Idq2Dm7JXmE12/8NEyU1eoJFFyqTSzw5/r3Jj12iZhMpA+PgBYFq4vDI+ez0hzKutlODmYLDpFGlk2u57KpS9S5BPiwEAJySdECq66ITBp/0YynVmMCpPtmoDl3uM8knuNDFT3ex977JdgRF+yXwLmJeEyY7k73ktO7Ep21mWu7GQLxAj0bFKP8FUDJ0Hx+hn77sOwEV8MB91dQ5rmFrKysnXqF7ipxQ3VG8SrjSWMPdOofanNBkoWtQJ6cnRrhe/gOsYQ8baAUhN0bllMgxznbdniMS9pUsnlHvb3vhFOlp9GtETSLP8RmElNBnBaWizU3HBeHW3TE4iwBGHcyg9bIVzHIoIThnfIbGtnvFAXs7FaIJ28oStC2/Lis8t266ZWJqf8KclrOGNjj5x13JViyuUjDt7yKm5YmjQ3BQ8rUCDFyudLmlJHX2LmxwM6wfG74FIv/ULd2QqDHdP6kt6WrCzIFminiAyO1yTdHiOYmXfg98R+A1vv2npCXosaMINco3cFl5X4IRM/WjVc4gX7d5Ng5ktTyP/2yEsoaT+cxfHINJnTZBCx1veSf8ueLHciafxevpswDiCLMb9YJl4jf3FqDEeSOMa4nzNIA+G6vQg8ywop0s7qsy8ek8RWeZlNN8yU/4+me/0E7/f17ajXHpxbHi4r3bPKL7WDDG4XrlULMiBIwiGTnfw5hOfJ9+d4A94vbv4qIC/zVSB2uB01nHSDnmw1Oegqvoozb0vrUW0N5bKS4gkCfS2OYLctWwuKM1Uj/wBRufNRG1716WVaZ0aao4ibkIsJdeZS5m5xO2K1tIGCEArIZ3GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01E6ENvjSARV8VSca9ND7EwJ",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Not yet. The approval you were notified about was your billing email change. Your account now shows farrowby.books@example.net as the billing email. The $17.00 refund is still waiting for a teammate to approve it. No refund has been issued yet, so your money isn't on its way. I'll only be able to say it's approved once that happens.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006744399999999999,
+    "input_tokens": 9202,
+    "output_tokens": 283
+  }
+}

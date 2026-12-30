@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2535.826,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDN9u9+Ric0oc3Xf7sBoM2nFkhevdJ/Kq/ytIIjDT+It0/b6BCslgAUFTno729CuPKZcB1+M29p5kBCtWDHvKfyvP/5Y0GT/GDS7DfBIq9gWT9Qi18fMLVk1oUIr7Bl2ihTw+IdZrN2hOfBntJtm9CPaJ29sYU3MeLUQi2OlFW/HxhESbc34P/odGpjMD3lw1fhtvxOyx6so9wihoMU9h+ANgEwZuA9MGooFVU2J13/DC0ZkFQiczXix+SdrJnjGtyib8UYX60chCWfUuD/58/2/crQOfgG8FKr+Cv1KvVSE4zZd0pymosVmLoBAhKjrICg7sOE3ROjuJ04O+8Kw0q+dA3ngFxr7+ZyhO9yoxIq0kec1Tr08t6EzF1XWfvmLFrCOKoPq2irDqkBwbYKKEXwz9Ql8xHRQuAPGXKyzS+FWJ7rnveQ4mW9Rsa+0zjYDSAx9FLUrTvJ/TCMNb5owwk/pZPv12E9UlOPMe7CSE+JmdX9UdM7C+jxa6VA723GlEBOt3eZiqdlWHYavbHKC7orwsCDBDOyMHopkCWjiJF2vTp3mfDXvCf9PHoNhildN6EonroVs6XNytLxoNM6X7yvsBsm/G+w+rQ4VKPIgd0gzlWmrjsmT+4wJ/ZtWwbqQF9a3tVBIpomCW9lyawXrosp4AXuBSdQ1eWrqVNxqMOiKEZ/QrG7X3O35kNd9DSd2gd6csZlxCA+14CiCzBQ0uukz2HNqofF6W8ePclb0LY5ET/Du+58ahwoWGC+FC41zTKsReMHV4UOdinYFBnzBEhgoyB7nmBz5/gSdV5tfsj7F0Vni1C4Cup/lkOfzY6M0AEk2ohZCBxYbMWgU9/FBAq0Yh1J4LHZsywXzbfu/dJxhByUS8Y+I8f9FguSARnek9sMA/jDFKUzDc1JkWkdCzC3Aa2+VpKWVSQEe4ZHa/E5LXwoB3fAARq6DCmzJvQRMR5UnR4k3w1LsK1f7O6zG1GidNjrMAcSSLMBABhWJ0a6P5uUKjDafi57AQh9RCLZEpMomlAi9xx7f3YSNMGZgDGGkqRQHWqKr2i3vs1Kopl/O7Nkmao6TlZUj/NZYZ3i8NS6DWNVhBWjNtGJyEaU/o/STZW2GswBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WASHuwEazqBfhZhHBE74Wg",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Niamh, I'm sorry, but I can't request a refund for this payment. Your payment of $39.00 was taken on 30 April at 23:59 UTC. Monthly plans can be refunded within 14 days of payment, and we count days by UTC calendar date, not by the hour or minute. The 14 days ended on 14 May. Your request arrived on 15 May UTC, which is day 15, so it falls just outside the window. Because we count by date, the extra seconds don't change that. If there's anything else I can help with, please let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055904,
+    "input_tokens": 6282,
+    "output_tokens": 324
+  }
+}

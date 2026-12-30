@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1701.185,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WPXpTzu3y7QcdWai8b3dLj",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-61112-full",
+          "invoice_id": "inv-61112",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of invoice inv-61112, paid 2026-05-10; requested 2026-05-18 (8 days), within the 14-day monthly refund window. Full amount $17.00, nothing previously refunded."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039714,
+    "input_tokens": 6984,
+    "output_tokens": 247
+  }
+}

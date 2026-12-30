@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1574.705,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016rMkZdzQt5MPVWuGTxCw9v",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-4081-1",
+          "invoice_id": "inv-4081",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requested refund of April charge. Monthly plan, paid 2026-04-01, requested 2026-04-04 (3 days), within the 14-day window. Full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033805,
+    "input_tokens": 6247,
+    "output_tokens": 232
+  }
+}

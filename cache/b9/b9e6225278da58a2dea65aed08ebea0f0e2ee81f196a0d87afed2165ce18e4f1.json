@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1524.165,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/gUKEAgkGAI4AUIIdGhpbmtpbmcSDO9E3v/2bwsp3uNAvxoMWrB8DQhe0FnMSgg0IjDuZs0YOFDmNylSzoPnuJ80LjAQYDteio9FShzjluT9xyPXt8GZMZmZKW6sDm61fWkqmwXT58IYpbzVr2kpjw26/knJjBk+CV9Gyy6SbBmsSPthRXwHIOa50OpNTfHaUVU5v636rZjzja8ghWPSoqMDhfY0blLHXmj9QwnNXWxgzL8nzZQuyD9hZ6dQq05tOiyWRrByecFYMfIZAGF80AqIsqYh3lzi3ECqXr8ZTki0CSqHihIplYF+B0NwjC6mdtI7YlNGcaKuTp4Y8ashqxSPf0a+GUpEJ977gMlRlnyt03tw+QtOJNEDVtCzIftEs7hOaO+6ddjZKx76jp89m/Z/70ybMYn73h/Eg+fEKxJTpj1ra/0Nfr2EhT+esCKfj3tOWneGOLzTwCoLj6nP1i0VdvrFPY75wD5KGXSpRmS5h1om3Lr5Bvg6aEuRqVcZ2Xj/QnA3FofNc03IwiD5fgqYBeQgFIMjT6LQH7YsjS9D7XAIYIzAdZD6T1NtNbIwzKh2E3sgFjy+srQ9HVYF1XmC7VmsH67UyjRCPUWmg46ptZ7unZsr7fJ6wExX2+zj+5Om2FJ9rZ/EB3QLaNzdrCGWCyRK3EF9kW9j5CgsSrm0aFRH5LJ+Uo5U7B1yOAR4SO3AuD/VNoU2y5m0p1D17hEIMfkFCYl87efyp/kRrt8QQ0FT3/HMW7nIaKKZAH+eWK07foJRqf8Q8JnzB1TpQUTHCWxwyMtlcv77HUn8/QdRYvrXxOAD9MM+jvijAIfRNjAqX4gWCNzxec3iKfR1emqnynrTfNt/wkfqFzgge5vZreSoOaVfBWuwLVWB9wmwjIvIXBunO3YK1dB90/RjXERKjnncNa4aWVCS1jIbNv3oI63bu4UTPDPxnfEWmcseMVOReaQkAZN2C/FgOK9WUF50jXThg7APuw+5QRcyyUR/+RGM6m5QBm7JQ2Upqiv5GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014tbJkQpf9X5VpWRrjxRGzx",
+        "input": {
+          "question": "Can an annual-plan subscriber get a refund of the yearly fee within 60 days of payment? What is the refund window and conditions for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017TfkjRYVedEC4SXfdm9hA9",
+        "input": {
+          "invoice_id": "inv-61091"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038695,
+    "input_tokens": 5593,
+    "output_tokens": 202
+  }
+}

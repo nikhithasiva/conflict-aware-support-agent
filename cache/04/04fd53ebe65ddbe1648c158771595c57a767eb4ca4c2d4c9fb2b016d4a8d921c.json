@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2234.028,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5gYKEAgkGAI4AUIIdGhpbmtpbmcSDNuZP26UjIy1looEgRoMho2FWDiGCgIQZz/IIjAeqQJhAfdQIfwaIyotjnh7S7c1Jj43Pi3Zu1LXf0OJ83Pqs/OIDW5p6E4zEnOzpe0qgwYBLxDpecgST4L+vf5iz8An65jOpmbLMOXvN28X50xpGkTafekh2coyhqiwdYMFSo847Z6UeoRlZ8JPRyvCTpJD9EEPlk0AqIJKFgPOdy7ky7v0Xc3RuBtshhJ28annQApJYyvz8nw1gIHPYJJhxrOLAOZmJ9C5fanUcAxE2BKkioAPCrPEDBiz1IOu5flN0j7e3/OkyNzwCMBknugRSDKoxfoVU+Lb/T1dcfhgdS1jTn2Ndx9/DNQ2kQ7cgRFtjZsqwJW/DIp62sQKaUwew28f304k9igmnlW1Fi67Gqg42eSUEw2mveApXpp9rXUpRAfIhgaiUiLq4o9f1KjqaAOPTnzpi1daN2WByyX7dAZCJ0UiLt4tr04BARsBAECejC7iPLhh9/vzCVs5M7fdU9Zr9G4tcMgh3E+YMWuj/eFd2/daXyv5hvH7O0TmQKixXAjRZr3uFDx7jqIvKJpztoVZ7zDZjpow2itrwztI+c/1OAUHlbDedI3zcrO1WqEUk/HZLdyQorvsx6sLo26dzoyAyFFi110XoE5vx5fqKQgcnY90TSJ6fYEwZXItjgPtQz/BrlHv2GvYqm50AggytyCkKCn4bP8W6S8lOLzL0ev5SexBjyvFRjLo87onyOE0VRIhsNtUqZas5RUpE3KCYnRJmkm5JS4l8iB6tN8QdXVqT/r3pfsmykKR+waqqJxNdSQudwfnBe4hvCFeqLbnSxHZk2VsibOL3zCWYWdqBrE+/BtwUsjhX0s2kbWpyoh7XywZRVO1jhJyqYpbmMXDRleNOuOJPinubutSGzM6SJ+W5hQaCBuzDL+y46sdmIhcdNBhLlzoiVtAv5qnKEjaONq8xK0wrftIql72BmfOZ59OLfl4vkyp3CRSKgZNvCev7/0Zk0x/jaQxYAHB5lhKsYGBmDdBs2WR6IvGlvVuntymePOQmNrLoF8qusT80xsP/LdZnlbfR6hwAtAUHNBwKRRkUNOq382Ox5S55RHAxDqnhpoiMKhT9Y256tAyHvFVRaX96lMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UxA3B4PRWF9ZejfHHZVJ7a",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-61041-1",
+          "invoice_id": "inv-61041",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of the annual payment inv-61041 (paid 2026-04-01 UTC). Today is 2026-05-01, day 30 from payment, within the 30-day annual window. Full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055046999999999995,
+    "input_tokens": 6429,
+    "output_tokens": 313
+  }
+}

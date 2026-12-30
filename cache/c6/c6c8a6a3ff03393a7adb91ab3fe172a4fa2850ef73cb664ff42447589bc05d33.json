@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1619.102,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PBLnZ86wSe4L57unGmjGc4",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "I've submitted a request for a full refund of invoice inv-4161 ($468.00). The payment was made 19 days ago, which is inside the 30-day window for annual plans. The refund is not done yet. A team member has to approve the request first. Nothing has been refunded until then.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035335,
+    "input_tokens": 7289,
+    "output_tokens": 210
+  }
+}

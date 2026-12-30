@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1634.129,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ku1Vv7m9X4e32K8rgyjS8D",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your question. Here are answers for your two boxes.\n\n1. Card refunds: refunds for invoices paid by card arrive within 5 business days.\n\n2. Idle sign-out: I can't give you a reliable number yet. Our help articles currently give two different idle times, and I don't want you to put the wrong one on a compliance form. I've passed this to a teammate. They will confirm the correct figure and follow up with you.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039065,
+    "input_tokens": 6195,
+    "output_tokens": 234
+  }
+}

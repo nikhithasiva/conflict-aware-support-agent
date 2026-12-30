@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1219.725,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2wUKEAgkGAI4AUIIdGhpbmtpbmcSDJDBFnsuxazGJY5jrBoMei0n2iEAReBaVR1fIjBkLcHtW0d9dJ2zfaRzheTg6CESOw3VAlP3VhBZE6K8MMGYmKbItXjnIEl+DhxiDZkq+AQMFGJBO6wBlJfGNRJTpdisg2daqlJAIDJUVhQvF/vOsNfk8V+4Codg7e5eRNFfDQTtgt3/nGHOeMUUlwwS9enOe4m+o2X6dL2/S3IVzOvmQyQ90cGDRzJYbbXJYRj1TXYUmWftaN3T+8H7tmKqT4CRKJ7ZsMBTYxLBKzSAdSKcbYYcKqUxaivOXn2Xk1utS/o7NZfEvhaGJZBAXzwF5SqzLdIs4HWrD/NHF+QiQQ1qKILyOMJ8PX1Gu3g86OcjIpsqOWoqhkg+f0y7imB5FbKBS2DBTIJoiKIQuGATGnwz0kmDx0+MyTRM8AZ5/dNZrkbwIMFTF7dszg75MtxeIIMWXeuynI9MdM5xNtzjqTlavrlEKhLovSKfUJp982ewz/PDNw3YZz9Bj8MvxV5X5BrKLY5iJn8xS0h3zqT6dzbIztYM3HFjRB/NDN+Wzv4QzC+fFqyghkiFE/k2k1bxaJbibbIzERvrXujFf3jwkyARmSrqbuVW3JUGpykuWomaPxeHt6n4as3V6geRNrp/3yyts+lJEIjesKil4pCv9Oc76IfdFgccd2VqHCnSIjiO5X8yT1d12dBjNoKIZ1Njf7P99ED2Q9L7R47ZMBBIgp05+BZTzrf/4/i0/ikFISM80cGyLXQ8lQbiS+5Tn6dC9BPvn26hoh+sYDZrhaJntrDhUhJdlSsvVCuaAbstdr0ZKbzTidId0sqt+GrWW5aKplRVnm+vUxxEdGpuV282wZU+9Vd7+Ik9Caii5A71bRYcFm3Xt7Shw0iOlEbtYVZOHz7QcAXh5dT/5hQNxoYW6Hfe3CYJzmqW/BAvBr/p3lbSrC1O4sIBU4FZuBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KnMKr1divhgLNK6Lg6RbB2",
+        "input": {
+          "question": "Can a customer on an annual plan get a full refund of their annual payment 12 days after paying? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WitnCwWkp1bEubSnGC6BBr",
+        "input": {
+          "invoice_id": "inv-4101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035473,
+    "input_tokens": 5647,
+    "output_tokens": 175
+  }
+}

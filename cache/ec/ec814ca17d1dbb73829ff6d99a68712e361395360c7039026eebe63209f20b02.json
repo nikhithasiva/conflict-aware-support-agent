@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2116.636,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9AUKEAgkGAI4AUIIdGhpbmtpbmcSDJ/18cpydfn7HYCTcxoMlsiT8C8SckKIETTkIjDqO/+wPQjwy9jr4SkUYKEP0tDrH0mjJL0ec3eMd6/tw6rftSYKNwxdtFSf5F77uZEqkQXZcmrHgioxrvzqXnFXDnF5UdXTK9BpFZ9DRpqwVVSTksiuTm/BJl1Ik2EzZWywqUEInoD/GEqOtwQGGZQHA59gdAKbpLrBe2/ugeiRDNSYXI8NrDAckKfVWdX3UUItqTu7/z+mUGLhIQfDt2dig4/xd4HbzubnWRxPWundTZBLvmiXYjspKZ8X3FJPDZ0ETG/3jyQJofbGYsB/Rs6HzsebwG/Celfm4Y7cBR7ovBoXhh8nH7ciB0Noj9X7099iycMIv87rsDOoeNqSYkhE+6KQk0QNUbUBITDXKViqbknEdwd239+N1nkyyaWEKXesMnAY9h0BOXa8NxRRJgbclZdCOkkKGOFH1uYnEmSmJ6B5ZutWFGUpw3iS2v2jukLqct+9XZ68baC3WZ1hJ5knViYY4v3GkyBqeM5PST21sfvBgijDF2qog3gd+BMZUTMITr12DUHop86UzyJVRPWtctpTbfCRXGptCc/MQlkliCDxSOqw7JgZYe76/fKOZDcRPwCelxffMYxOK6KtBd+cV2xgDz0VI2kuam+Q0NO8exdJLgf4yKLB26/WGgm03uQFV8L4URGHy6WNbGPSsj2sWZLcsq0BenaGPD8h1qIwnS2+o5GWmvjmc6XsPo7g11Y0AG97ByI7gva1b0Yfp8db+RF9+Ppm9lU/yuwO42rhE9AovbfgAnKSh7kzpJoZCj59ZEdcZr6QcOXCCf7Lt9JGZkWVkXEzDYwkZAMBiy9Y44tMtq24OBFAWYJkaASA+jESJ/51V8S/XlGDKFIqgmwR/9Bh/mBWlnkhMVYG8B0gCmkRyCAunhVNN9QOEmvjf0awom8QfizQ1+k4+pW6xb3KHMse3i6dvcZgI6DZ+cftgNrHiAAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UaCrBz9iqDa2Fozy8VXvrQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Anselm, I couldn't find anyone named Ngozi on your account. I can only share details about your own account, so I can't give you another person's plan or payment history. If you'd like to know about your own plan or invoices, I'm happy to help with that. If you want to set up something like another person's setup, tell me which features or settings you're after and I'll look into what's available for you.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037374,
+    "input_tokens": 5328,
+    "output_tokens": 250
+  }
+}

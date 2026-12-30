@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1260.585,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016QPuaSxKogchqumzDUfaq2",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of the latest monthly payment of $39, paid 6 days ago (2026-05-07, today is 2026-05-13)? What is the time limit and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YGJjUVez16Bx8j9g2hKTup",
+        "input": {
+          "invoice_id": "inv-61102"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037175999999999997,
+    "input_tokens": 5746,
+    "output_tokens": 168
+  }
+}

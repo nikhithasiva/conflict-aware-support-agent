@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2410.129,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShwcKEAgkGAI4AUIIdGhpbmtpbmcSDI5RaRtvBWM8MBM3vxoM2LcMLA9ywGvDSBXJIjDCewkONxOZc1SvrgYJi1GOtvjnZ+xz0+3rTr3CC+XupJ3SFXGAoKTcwkAjmV8Q37EqpAYHV5XnG1px/+40fVWZQ928Jcbvefz2u/0ZWcP0Y5GEaFHU/wdCymsB48HEfw8irQhgdlg3R1XEOVpofgD0Is9cKvrwjfKvKzyLaru+XB0uGplW2G9AFjssTmhL6uDHYUGDs0EF68LwhzEey7s1YebJsiIqbVxl7E59HWIrO5wn7m/hgSrTOsQdzNVMFNg1i/7vdyGoqLgMmbzN7C1XWgauOBZ9/0g/9CWbHOfZ40i+2lImc7GZ7ycjLzjfoTYvmEuv9Ex4zvmWq/0tjK31FTiecg4bmOInOf1+9hSNIqHBwIiD6V1YybR99Dy0LB1IN7tmnlK0NHP4gqXVaQe9EG8cINXUJ91QE8VzsTZZdsNsp/wIVO0f9QFYVW/w8KnNUGKvPGMBiaW1FtvLaLlJux/qLHGbocafQgNstt3lLXY0jqGmO3UZzLQ3pxZOtrKxVBR2pNsU4feASHU3Y6kZjxLM2h8j76gb5oNRyKDoSwhw4Kwg4SZy1SCXCAkh4h2yZKco+L/DxPfEYl8e32dJUiKldl8kUA52Qc4l7vWzCZRDh1tFp3NN2LJ3POajIiseX3A0FsFt2B4KeaIlOY5h79FbjKGg2c8xTl0GP+fbKliUV7Q3xzj7vK65QThtJxu0UE++Wf1DuNNrPeqkijYR5DK0xHUlVD9bLwm/7l0SFdQ3qwg3txIPsFQcjLhsqn+Qz7nOOrEZ1bwNTP47aJC9jIRyOiUgKEIr5FfCZhR1xDSLlYSDcOkKayQCQUQF3/Dm5yUlWWVQEAD/yw6G46t9g/yfbPTjnEtNCv1fQlJ3JHm1fIvlIyVKJKE7AAJWHofsTjcOke65wf0FL8z+9+6oW7j3Lkntr6Mv8iYe6mj4Fkn9RpGloXUsiLbccj4eGM1gcBvbgzy1Ekg2gpMpxhytosDQxqH4QTx/hvGBnSKPPO+R7Q2KXB6OiUv3tzAs9RN0FLR6tJtnCxEu0Xv+sAFYNP6Y4HOgaokqN7MWmcFwWWVhqv/7NcmgAG8qhdkXGqOjn2syVlNn5TxDz5q9bhOIXJe8Lu4razh6bfp7sUhboQDGsyptHyIYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017Xqkw7kiGHR2z83t9gcExM",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-61051-tk-2105",
+          "invoice_id": "inv-61051",
+          "policy_check_id": "pc-001",
+          "reason": "Customer asked to refund both $39 charges from May 10, 2026. Monthly plan, request on May 15 is within the 14-day window. Full amount of this invoice."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0061205,
+    "input_tokens": 6647,
+    "output_tokens": 316
+  }
+}

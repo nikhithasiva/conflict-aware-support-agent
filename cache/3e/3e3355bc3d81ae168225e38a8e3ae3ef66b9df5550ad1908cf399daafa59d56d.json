@@ -1,0 +1,33 @@
+{
+  "duration_ms": 4458.334,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan payment is refundable within 14 days, so a request 5 days after the May 10 charges falls inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day refund window for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "The duplicate charge is refunded in full.",
+        "quote": "Duplicate charges are always refunded in full, and a teammate will confirm the outcome by email."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Refunds are all-or-nothing per payment, so an approved refund of each charge is the full amount.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.013774,
+    "input_tokens": 3342,
+    "output_tokens": 709
+  }
+}

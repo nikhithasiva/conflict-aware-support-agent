@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1459.215,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDKibACgYnyDvThMhtBoMMRhFvbyjRAn6Fg+5IjD4xlGh/DEuWLOcr1AWT1ya4hDj8hTOXopsFnt3JTs3R4ecfiMZ4Te4SkDAXPzMvjYquQXgaAvzrZDDpEsJ1OfsXXgGo0991quxdWCgvIY7qP4qC7DgEbD2R3yTuRANUaev6mIKDc1iqIaTvz+RbdqHqOP59QMrzTFDugDAgwxqEO4dSqR3gUzF7PGhrQ0UzZY+klKfyh0HYv5DELv8L3ALG0GWZ/YBs7apF8ybAgp2FLMrT/AeCP7QUzGeYK2mKi8rFeF7JZjPRmVBWdRGo8P6ybHn0htxqY1xGuZ3+BTyOh2cqJo50l+QG3wQrh1vqP/hYBNuKasd5D0LFHQiMA24P+eAl2fILgNdbN+ZYi+K/oDQr4ThOixULFhfv0Y5Rw7OqIIS5KjLQvcbVnqG+cWnex9bhQUFdoLgvZF26MJPjst4WuWBVCX9OOaNtcvsxpUR7mZpl5vC1mvxocPOrZdvcDW95cKMXx4ucj41FuY4Ehaclh2wqHUMc0DHSEHSTOL5IlZmEyAnSbPpcUCd4B5IJX+FN4qt5OP0p3ML9UmgcXyaRr2l9MB7T0is+oTyI1URhjf7gny1LHwQ5b9YWsHiqg5eS0a8E6CpMm4829HO/IKVrwDMMB3r8W8/P4xbrCPD5BUeL345qKmbXnzgcwCnp20mpRqkuJWGGFWoys/RtDEnmMnNkygjWjVjAWd9xlyydDVN4WxZhIRf8/3mgtkA+JI+smakY+00L9+0Vh47WIGjWKBVmR3q0eDJ9aXDx0zF4yBMaSX9wGKm5ukrcygHH4cveQhJEhDMcQN9+GcqA2L1pxt4Dd443OC9oFm/UYlx9U+o4tDvHrteoN/O+mrGNpEjb3ZnTPIURfm5QL/OLvVX+85PApJZYkJKDGASv84e8pZyMYUpeKNjomCiDydjC/L4Lq95R91UBpQa0yQHJ16F2qd+06QE4ga/RaZ4QZ3HYMRW9ArI2RipvyszHE46qd7DJrQx1wSZzsHgGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T62KFwXzxR4jygcB6drPho",
+        "input": {
+          "question": "Can an annual-plan subscriber get a refund of the yearly fee, and what is the time limit after payment? Customer paid 52 days ago."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035191999999999997,
+    "input_tokens": 5690,
+    "output_tokens": 166
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2796.739,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSvwYKEAgkGAI4AUIIdGhpbmtpbmcSDIJ9NXbLeGmdH6bG6hoMkPYo3YiPgpNsCOYuIjCeP8PgTC6xe54pa+SidWgcX2x+Ov4pI6p5YG/vddSUijfcpGUyJWvDmJZmDy+1vdEq3AWCnqVho72ACSvBEEmWDB/VOkO9yq5lbNwcY4rXPg6aMbndS3qaxD/DpSIBTGsPKedOOQAzGqHDZC5u10PSoy0fvQEKSqLYHBWTw41R+qTpw4zkLrk4uTEPpQJZW2KpV1/4k1YnZiS9KXg6+hbw9oj5KT68XcxE74qC1YDNIqVI7XlrKdbCrZi4Y0yVtHSi7QTj8NGfcodnNsF85ofu71695Ll0+nI3zuRNLq1rMnZvsknDzS+44M1bl3t8zpAbQ4H1PRdEmF4EoZhhNck8k1QcXNG9XoBRS3nJfM8/1CL+GxWEEZ2G8mJA5UiIyxSNiY8aT0UO//9JsUviD1aV4zvQS4ng9ZEwK541oT/ugwArIWeqKPdgflQlStp5znjWKqkUqpR7+7m38Fh0oNFGJR5Xo1xKr571cDeB9uHLHc9igOLLVZx67Vta9x2yjmTu3EqTRGG45wSO3v1S06T0vUKUrvG4afBtN9aiyvERjeExODj53sy48ruckHy1rAlBepYG8RTb4J8SsDxfdB9jnts+EudjXHbHXLh6xXg4eka9nihBw9hmr/COb/L+tbd4mn0OHiWtsEyVzOnQfEYCii8GdWrJ6hQNNzA333is+btQYyso2zkJIQtrDyccoj4fLPZU6ZG54006dRbpokr7nLx52vQH9bSSmz5evjLO/y+pLxuVTCbFCWNOyekr9l496cyYAm6S6jWG4wmCPhMSMGjHY9SgmypAo6kNP2iPkCtsNxabrVzHOUGvrCGG5i3P/keJg7V1o5XJvkIsoWuAAXTlvY634yiH9WGBbi2BBtS8a7bccLuf8emNx8w9wK6HN/UKlNVJv91Rh7uke4/stMP43jHPe+Ukjvprpocoov/rA2IV7nXvF7BxZonY+hIevmXjHAy1IMa75Ww4wxVNSs+V2ZM+gTVJ2vjlutXzIqNatV6gXcdTxlRSBq8OMHr7BxeEZCB1SwyudzgJg9gYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012SjU6bE4r3WWaUpZd5tok6",
+        "input": {
+          "question": "A monthly-plan customer has an open, unpaid invoice for May and does not want to be charged. Can it be refunded, cancelled or voided before payment, and what should the customer do?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033650999999999998,
+    "input_tokens": 5529,
+    "output_tokens": 163
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1283.621,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VW1mTvgznLUds5JU6BiVot",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks. We've submitted a request to change your billing email to ledger.wisteria@example.net. It's waiting for approval by a team member, so the change hasn't been made yet. Receipts will keep going to your current address until it's approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031357,
+    "input_tokens": 6107,
+    "output_tokens": 201
+  }
+}

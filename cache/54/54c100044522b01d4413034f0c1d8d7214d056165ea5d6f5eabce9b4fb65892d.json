@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1342.136,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzwUKEAgkGAI4AUIIdGhpbmtpbmcSDB+Ic3UeOvez+4kaXBoMUwquMZmFSmq3vk19IjAaGjbgl+SUHd5woR3UafmLYGE8g5Jm95xrsJ9p+JmJZpFu+8BsqYLZ+rYnFFkrEtsq7AR5mT94sBHLUuuKn9q9QfSmvVYv2vCG+imU2YtgnQ1OCb9Bw2wYAPJfv4fCkxxRO6hIiQOqvdjaZGyqGM1RsA0C/jPyFYYCn2IiXZJWKgP7VhEhqeK01f4ZylcTrCjTMChRla928iutDcDnXQqtBc0y7HVHoirSvBrfNBs0Q/D3m7VpF+dC2LIdNW7qd9huO7YrFfbWobBcugLG9oDU6zzBUzmMIhLLEsHGMNe56iUUvKkB8hxWvwTTE0XnQ7xvjE3owIaHkQqndWBo/j7MLDFm//Cgk/ag2rXfVU0gy4ciD9tO9z00uLwsmcGrIr66Qrtb48eVNK6jdznxJ9kVPBC/csqRGRWGFbOJNk9zD+xf9nGjiF+NZD87vC/PzSYTZenNveJKLskkXqsBGiQW6u4m3ArqNAkonefnZFqy5ydaOg7pcZbr82DeSb4FAFWf14M8aamRYeq7ijXFORQoEjf+FS/Wk0Y706S0jfisS2WB4R9tjIE2JcWW/16rc+tIr7UA+lavHVduQ/w+eVIXCkd+7qJuTbRewx2xnZd6YFZI97/QY6vr2CsIp7tupjcAwU3E7bNEcnc/ziFfxQGf4fzvQ6bap/Z9+XtlMSHCLrZPPjYTuDQEV5nQM0m3Z9h/BZKmacbETLntMwPDWgGEgTNV84P/guZ8T8fgwpVwZ5+MsVBHdTZA4SENxQg9V+67WTGOsxj+YYARN8zZYWRL4MizwsC2eaNtE7Hmi/SDu+ZtydHwRJqCt5jCnPNmSCk9LP0Zdf5HGfzMsSXiwzgLVEabHwuNpbmIFtozYSZQB25ybPf3eZE9//mGXfX2/RgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01R2v1m3zJbSLGHiaiYLiC5D",
+        "input": {
+          "question": "Customer on a monthly plan (UK) asks for a full refund of a $49 payment made 14 days ago (paid 2026-05-06 UTC, request on 2026-05-20 UTC). Is it eligible under the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033361,
+    "input_tokens": 5619,
+    "output_tokens": 158
+  }
+}

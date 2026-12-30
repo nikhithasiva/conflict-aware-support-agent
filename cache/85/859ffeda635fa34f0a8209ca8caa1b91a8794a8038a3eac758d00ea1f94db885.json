@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2211.1,
+  "response": {
+    "claims": [
+      {
+        "article_id": "partial-refunds",
+        "claim": "Partial refunds of subscription charges are not offered on any plan.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "credit-notes",
+        "claim": "Support can refund part of a subscription charge and issue a credit note.",
+        "quote": "Support can refund part of a subscription charge, and you will receive a credit note for the amount."
+      }
+    ],
+    "conflict": {
+      "explanation": "One article says partial refunds of subscription charges are never offered, while the other says support can refund part of a subscription charge, so a half refund of the $49.00 invoice cannot both be allowed and not allowed. Nothing in the passages or ticket distinguishes the two rules by plan or situation.",
+      "kind": "policy",
+      "likely_stale": "partial-refunds"
+    },
+    "verdict": "conflict"
+  },
+  "usage": {
+    "cost_usd": 0.009556,
+    "input_tokens": 3318,
+    "output_tokens": 292
+  }
+}

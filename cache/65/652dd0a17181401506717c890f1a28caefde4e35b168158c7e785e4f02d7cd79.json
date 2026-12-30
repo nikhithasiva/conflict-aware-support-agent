@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1578.538,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShAYKEAgkGAI4AUIIdGhpbmtpbmcSDE6Hobrl2B6GVJv/IRoMO3TKeJIycoj4pFUAIjDK+624kM/TTcn9AUndKKIfkfTAhf+lFBJRayuF+S5eTUeytwCsyNufk2GnhJFJUgAqoQXHnWeIP9Zwt4zmhmBuydWMblaGE8yUCPqP1BtCyrAKN1QfeIKDdOGYf+9j+PnAZeK3szayZ0YKUo88dIpH1ahyHoh5sVcYpW/UDiA/UGIDzRPxylxUtikgSZzR818C8ANFZHkZDLef3gl//P4m2nfphQ2oZnca9wBYGoMdxfWoqjmdqv6ox47Id/jCb6+8YL5998Fp5BetPml23npvYYXpoImcjmjn7sW3+fjB0bDxZ5GxzbOABC1ye4U65RwXttmLOrbQxefbPp67M8rgnTztNSI82zan1E97OB7PxZdxOBqiWGMHyJVy5gVLvB1Tw9owcvescuS9FaOxDl/kxvmoE/oFFKwTErfKJpXe+V5Tg6CSDtvryAr2NcwcHtESFCu0os09yTVd0/C0FtqjRI0nKSlkazIFm8t8UhKsizdSSyw3w3c8hVCqY+f9NkFWB7HVzqr6R1tt+6gbPxTUOYiMd2Cr+RS8PFoeY37JqMh+fahSPOlYJjQOnJIBRFm9+IAbt0RlbLtELDLEC8ycKFrN2rlJyIwluWF8Jm/Y71XuQ5SzoXFZK5ZwpQ7Fw64MBc5IKz/6JTtiFj6AL5HPmAkwQ8P1ToWxNadmd0IuAbZMKztNioLDznFmzN97j/I26YvgyVV1VSsfhNrUCeiFy3cSw2hMgKMCnJQsifZQheT6E7sd90EVgBDS+k7Ac+bj+Axi1tFl2g6loWZlDoSI0I4Nk72j7gMiDdYDe82hgkmkhwdDnPpUom8vaH6Eu0UnivRUensjwLVnM2DRUrJ+SFadOZ0eSG4llqrh0l4flR6pP3wqwmO+81IbSuKBQIuiUAoSBZTyo965Qoa9OD7vd41teloLBFYcnB5AAF509ht8+nnx1SEWd3LCIruxnCStNAMVGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TH2pgF4S4h1fPxqq2BvfCN",
+        "input": {
+          "question": "A customer on a monthly plan paid $49.00 four days ago (UTC date) and asks for a partial refund of half ($24.50) of the monthly invoice. Is a partial refund of part of a monthly payment allowed, and what is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036141999999999997,
+    "input_tokens": 5528,
+    "output_tokens": 186
+  }
+}

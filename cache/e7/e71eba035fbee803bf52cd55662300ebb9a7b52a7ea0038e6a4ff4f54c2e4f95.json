@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1464.371,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+gUKEAgkGAI4AUIIdGhpbmtpbmcSDC17S4gVMf6GJf938xoMdE0gKS/0RhwaKBvZIjBoUaM8nz+gaX131dxmbSrHwv8Vzikp675iqLXKH3Voi/HASlthXQsOs6Uefg3vW/kqlwVuQs1rdkLbBVq4Mm4ce/lwpAfbePqkUUBPw2gur/VJXO9BjhaxFXFEr3mSmS2jca6472fp0yU4BP70id2IF4/QoZ6umUf+0plJHzs4G4edW5Y4LYIQ8FyR267XObwg/PCJCBLayIU9Ba1rX81gnogEpndn0QCG1WA8gKS14T9Z7bh9fmVeXfh1jK8CrDldkJg1aDn6oKxqnI4NtrOW1GO0Rw8NKIYGoL38rQZhHXJ6MW5RuerE6w1LJkHqg1/lz51nAEK2PqqZm13cYVeCecIjl6jwE81vkUIn6iv1V9DxH7ny3LjzDCuJfsaoPudJQAGd1c2BeWhg2NkXtdKEiKMwjuImpSizcQB2juHQqOUsdZqBEmoH+b7WTogeMN+Mua3siNRlL4fV5bOypZLrpw1xyXnITvdO3rUx1ubt17/oumBG4C4EcYy0Bblm4Qpj2wstrSm5Bq/FmH6jm3OQCItLj8MomwJqjPHVavOMBgqYWPDi/Df6t5n6Y+E9YrIhmkpBVolFzMIbQ7FrhHfQu77LCQp8QtI6IWBg0VHkbnWsDBaF5DyU/ymjesjdSaHKT3fDaSVz8T58v7cqQQJQyrGjXUvJ3quD+AYvZsJ/VGP16KDesMNSEwWbKdSV7NWSKMGsD8J5BBkMDjx8Oeolcl1TRRwEO+fi7it3oH3RiMuCO4ugjg1V59FXlIp0I01dYdj3uQmoiATjsWYzfiJd1M3H0ry7l7Qs42nFC5hYIqlNK14AHA2pplpF5UhQAFV8CZ4VqIyCejRz2sOpFK3UUYHLTUS76SDkI3xSAULzV3sMHCCbt4rSatHEguf0No72NaUdvo8g1Iv39ifEAi8gMMSMVnbMAcG/mqn8aIEhDYj+JeEvlyORH4oYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Mpez4ooC46DUiAPjNnTc8q",
+        "input": {
+          "question": "Can an annual-plan customer get a refund of an annual payment made 22 days ago (paid 2026-04-28, request on 2026-05-20)? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032783,
+    "input_tokens": 5565,
+    "output_tokens": 147
+  }
+}

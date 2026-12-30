@@ -1,0 +1,38 @@
+{
+  "duration_ms": 1631.737,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSsgcKEAgkGAI4AUIIdGhpbmtpbmcSDPBHAa29QkV/fdQmShoMxeu22B+nnpSIqbhgIjBFTVFNjzGCS4CL2UAP19DJrVXfU/jFYeaTnKZyb8YluAshWQUyNSc2duOvRnSMd+MqzwZKtkaS2z1XFeSHG0ClLuCCdcbcGmpmeWJSIauKvkYpEle6CRz2DYczQ7P8MwKXRekOKhG9sN4DVSxgI4eEHJvbWnTlGWckpciW/LqFrME1dYmaFGvpoezL+MqJtkTOIFKmVu8Abdm5cu2cPTR87KEM63r8sO+4NZGKdlaIFlm5tAe/b0i/sedemS+5Nlua5pBSycMk6VE5B0bacMI9sR1eIDn8lNCWuqN5ysQIMAxAx7WA8zpIoDDhIRQAeo2RLT/uBObwaeybGq25fTXN8+VulY9v3lWq0UyjbGFfFHee6aH804pa0cnSU6rXm8lq7ob6rxBU8aGqojMG06lrkIkcoQXhElBoE87+affNnVuk1cklNP1IHmab85QpVgyWYrAkHI4Zzk7HhmaJTuaAigBgXLbG4Gojw5Zimpi70KeD7GLkjMQAuAF5UQe6+I917fx5e0w7RwjgGMX8KVzcuwvaZcXmcFs/DaF55QpQX5Bgt/2rEaGIow61TCpcWgryUr5LLzaeRulZ9YtAvMNaP+FzpP0fkY2OSUM3pW5N/8NRBWV9Kk4+gDnBxw51HDfHYDzY9Oy2iEJGGJLYwSGY56/wYzgbT4ySGI+Hmlgvqxf5U+SWWdM1RhFs0klk3bqqGbHPrXMdVD+HfBJ36+bQ2fGmD0NYL5bQOFubzb6Y9JYXHZNXxa8J2wuurwVH9pMhudbCO1NXXX8r2xPgLTDlMrGv2muj0Yy8ZELfSO9Nfn/w9+3HgpTPHP4wooQOq8JnhNaN/TOKbizJfPWGpYq6yaNjaOtG8hM8wLOdK6UWvdxjlEBGK+7e7YT8Kf3dnRmmXSV1JPViLOor+1nxXXiN6Zw0qaADSaAoY2FTZK7KuPlE4IWDnrbYVxxNut1t2WVGrC5a6aZclsZ8T11mYJttyw20BH4OfMcDjDxGauenL7T3GV+CTu0PuazV5InAp7yROM8TB+voKWkd3vBWh5DAnEXvjD0byevOA+93JbW9UQC7A4knuB3jpno4bVM2u6ePYOT3WuXWkQ8l8hneFa5zt6IVw1/tvVtcHDYyFvZMzwmjzgqhKVMXThl2W6Ix+JozveJyg3bGOnNVLfA9luZnHLqoNIw9bJGXIQvtDn3bBJ15GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016Uuvnm6TX351SvV3TNXftV",
+        "input": {
+          "question": "A customer has an open, unpaid invoice for May and does not want to be charged. Can a refund be given on an unpaid invoice, and what can they do to avoid being charged?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Xur8ff9eb5bCe42TUm5CLM",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037773000000000004,
+    "input_tokens": 5511,
+    "output_tokens": 232
+  }
+}

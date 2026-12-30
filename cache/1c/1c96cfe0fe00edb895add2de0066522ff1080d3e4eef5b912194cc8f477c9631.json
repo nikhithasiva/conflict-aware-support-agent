@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1100.029,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LD5QMUV8SS15DY4gws2LCT",
+        "input": {
+          "idempotency_key": "tk-218-email-change-1",
+          "new_email": "ledger.wisteria@example.net",
+          "reason": "Customer asked for receipts to be sent to a different address: ledger.wisteria@example.net."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003172,
+    "input_tokens": 5894,
+    "output_tokens": 153
+  }
+}

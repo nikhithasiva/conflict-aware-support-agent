@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1133.189,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDMbvkf3DljawLtdpaRoMqCA5bGlt8x5OGkCTIjCB543gQauQMUZ0s24Vc9Tky7EZ9zyyG71RFpEpEkNBErNjUbm4Qvz2H/VuOafeJ4EqsQVuCdD9wCAPS541J7wXp4N6CgKDcNtJJviR1YrNP0tPtU5dxmO4ZTqpID6LQ++Bwq5D1S11knIO1BFvSENoitoEwhLgJ0OAuIFKAyc6F407cCzB80rGq+hOX2f8M2SH2kN0NelgHWYMmxZkQjxooI3YkqrVUff/kTZ2L7vViKf9bXUd3rcj/gAXk5SfmxWt03ZX6e4SW5+skb+fts4BEjpOHSFhDh5FhPHMKcBykMWwDxub1AQ7QBMFV0IL9xcJlIfGQKC2W4cyoh6Cvi+vN9cHamuXffdRaXYncsXaI4f414QEhETAbmMdwpOXkJs18p9SFbQM40ZaOPeq1HnGvwVi4ONJ1oLTTKqK0uEYjO86HDzSFds827Q6S7cPsnKLeng6rJFU7z15ETbVts9sEC/cWW9rs+7RtxHq8Mq6fFTRQJNBDGi3PAR/1QZ7wBso8hEa3h16kw866hsy7HkvdjZyZjrfy9MWB50JExwre90XfQEfZoOctiVfxF5Pa8BDfa0wrBRbhgIuIUDBDxidcRW5wCzDaBrGJyTMOIgXk8WidsXtHW0+PLKR57hTq26MRNxjlpNPzRpb4TykOd8AV6/Cqpg+qnq4oOIy7VeKFi/IfP686Gx0kImUdDT91QEwR4jhh6obWneExYxw2oRg6INY+sWLvbkGsIe7cb+1OqiJIv1A/ccoFFZOdVaby2gqLRcsy0u/WJsoYREX1fcxJ0q3mSm4pJy9aHWSLwBk98rbIWKLM2+bjN/YLf2Ppl6D+pobtGg+xdr0hhoYEZOV3iKNJ/zsrQwLLxsnPhsGVvyTcZinLWT3HBsdQNGbHVJtyhNVmMY90HdWkRqG2ahdyvpsKcUqYRtFZGu/fU6U2R8BVyoToMcDdmqF7iFu/KcUKS/h7ZP2Uvp2Sle0QSKiHO33VhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EUyShyQxdjY4hKA5624xs1",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of a monthly invoice paid 6 days ago? What is the refund time limit and conditions for monthly plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037708000000000004,
+    "input_tokens": 6710,
+    "output_tokens": 144
+  }
+}

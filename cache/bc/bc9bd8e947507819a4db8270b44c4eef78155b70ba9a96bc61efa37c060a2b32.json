@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3797.206,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly-plan customers can get a refund if they ask within 14 days of payment.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ gives the same 14-day limit for monthly plans, so the two articles agree.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund applies to subscription invoices, both new and renewal.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.012042,
+    "input_tokens": 3276,
+    "output_tokens": 549
+  }
+}

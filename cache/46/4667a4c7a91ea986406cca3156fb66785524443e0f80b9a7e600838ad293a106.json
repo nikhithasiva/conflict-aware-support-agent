@@ -1,0 +1,23 @@
+{
+  "duration_ms": 2061.548,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plans are refundable only within 30 days of payment, so a request made 31 days after payment falls outside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The annual-plan refund limit is 30 days after payment, which agrees with the refunds policy, so the 31-day request is too late.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008864,
+    "input_tokens": 3322,
+    "output_tokens": 222
+  }
+}

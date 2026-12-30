@@ -1,0 +1,33 @@
+{
+  "duration_ms": 931.993,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019UMMrta1FVoDDKfNxd2n9p",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JdJoauW8RQNXjg5Dy4M34E",
+        "input": {
+          "invoice_id": "inv-61112"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024322,
+    "input_tokens": 6510,
+    "output_tokens": 84
+  }
+}

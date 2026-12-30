@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2393.16,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmwgKEAgkGAI4AUIIdGhpbmtpbmcSDEOLhLCzkgJ1Nzz0JBoM4Jf8td1tBddO4ES7IjBDNU+ZuyOAj/9QHFoP/0Ix1fWLpUPu1HxvV/1lbLry6NSoGUVOjjBWU8rUB6Jv6IoquAdZtEdWCkj60iCt7ATcq5SuyfXuQcAFe341P18Tx1lK12FbdnboPmtA4QuvEoQN/3+BPTS/fvycBAt0TJfOd8DlKUKOC75QX3GGR7fkje655SrHe5JfFJJmnIFP3UoRZ89Nv89U/TwlwrEH1eBN4Sg9xiTwE0w6kjMhv17agO5vQ9UyQK1uArz/yCbsvAI/vMBa6+errwUF4maFJ0WzsHU4JMeYzfr9Sz40J4epyJdA/bYxRAOakGpKIiy/pHW2Wx1sUO6xYvCRvVLirkxuI6eNPwvs5YEghegsL3grF5U5klaqjuCuoVh8+KQttJ/5MRbhw4MxpAY0J+MP/qnjeakQxBSwmFg2pQgaR6W1DeBKTTrxQgjndT/7Rr1V59tMHy4R3+8exBFVU5RBkHwxDLr6+2PvrVo1ql8Z+oGsPvTp3KYniE2XWimdyAgxKz7WQz5JkBW/pYrWhLqVPL+oQyhVvdFwy+SfdEv2lrhmAd2lQAoPrDbTAwDzXnZpPFBjYL51J24grBvl52538ATPBV1u9Ez+cPdlBxm/B0XAIfJRrP8BfmH5OOzBWm5Eow7LzNlClAW+wljw6IchkFnc9zMlPMd/KuSRdeDWm1ukzEH7skGmrhnZKR+OOGsGnuIp8tJjSInX5pZIveSnzVOAW8xfgSU5A1t+1XFWUM3sbolCID0jU/A0Uywxu6EXZcNVdGbKY6aoqAfa111tuyNe/tKtmm8eqL2cGcOllWRlJJxxmXPU/0Q6Mnu41HbUnCe+tRqx0Q3uzg/0wx4ZwfBjCBUvmEuBbFtb1Yp23z0goMqCFeH8ArMF/FiBpYkhlIaJUS1ReTniElb1s/zo1+Z9qZT6mJ3NYtPU3x4Fo03gNY6MwfF8VmZDeVJS3t8HjNqL6Gf/GJLgz0Gy5aduiKdfhxhxE490bTdFV8hf1UeUxClW2sOsnweXB3ZIQX10Q5JT0IEvC2+DXuhZvyV/Rr8Ghduw6ZJ+dp77vc6voIR/SVj3SZ3ibxBTL8/P/zYXtp/c8bbvxTQ7qKtH7iicph7EIkivUWs4m6XT3YJKEsb+wQ1rI7FvWhdFkK1xUOXfAw4J4cnXOj7ZrtC33L7pqMxPLca7g/P0oe4Rs6jHqwy+WlIjKuNCkauv2U3+RCI1/NwnxVrspIrQB6ebbbN4Qc72tD/s7h24Er5IaQO/rTp5uj0CqqBzNtpYy+AeFNt18TuMUPIC+GzSm0DNRM6n0khE1Fb4QT9dQM20/w2VoY4VUDV8E/9SCBF17v5eGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UjDYymz5vn5eLWqdEk1RsQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes. The change has been approved, and the email on your account now shows ledger.wisteria@example.net. Receipts will go to that address from now on. Is there anything else I can help with?",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048792,
+    "input_tokens": 7146,
+    "output_tokens": 232
+  }
+}

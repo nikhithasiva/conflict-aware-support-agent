@@ -1,0 +1,33 @@
+{
+  "duration_ms": 772.808,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UEC5jFn2yYxfMRiAjAVZNU",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TDdAXcfU23hLDZyBDroy85",
+        "input": {
+          "question": "How many days is the refund window for a monthly plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021197,
+    "input_tokens": 5677,
+    "output_tokens": 87
+  }
+}

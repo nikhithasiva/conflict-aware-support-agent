@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1331.935,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GXXwNvRFPrvLnP3qzRWMq3",
+        "input": {
+          "question": "Customer on a monthly plan paid an invoice of $39.00 on 2026-06-19 and asks for a refund on 2026-06-23 (4 days later). Is it eligible for a full refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DPtSb1GjauTD5BHeFW61yZ",
+        "input": {
+          "invoice_id": "inv-4151"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034438000000000003,
+    "input_tokens": 5536,
+    "output_tokens": 166
+  }
+}

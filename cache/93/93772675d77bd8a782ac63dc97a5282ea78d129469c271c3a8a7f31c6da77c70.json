@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1960.209,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmQYKEAgkGAI4AUIIdGhpbmtpbmcSDDvpyVRS+k0TJyuqUxoMBl8l84hez/ZhHzkMIjApvpordCmLeMmRcAdZctoh66OgSpExE/KS3x8Oa1xq/loCbrtG6bob5K3aikVDyYIqtgVmbiRN1zKngfWirRif/eU+ERi7s6RjwqeNgftCY/zKCZiJMQBGsoYy+FUm20LKf48i6t+fIU0BzuzByngY8wU+UJALAQcHQM+INKL3Tj2D0lmT+1N7LyswvJUFenndMQc3OKLZNa35OcK+NW3nB5Yk/+vNaxTbfG5ZriT/ItMZcmuoBCy0MSbrKnl85EILAkk56w/sEYrd60i+ilL1OlS9DT1tWgREg/x4osLRUvZJfrIaADvKeEekhwirGfJQVVclT+SWPCtgoBIdI+uUjYJK4IvuKoCN1FRfvZvPSxl54Q8uibswRGkBlpUZCimgd2PjY4RxbCnk5PdYAh6pChHz5iwCPu7cX+XH3fElmBdNy1t3HN75BgIvJU6Ia8uXFPXEe/GNZLK5hPyUuPKhkTTc1VlmWPvX6STaztKDe3o1rdNmh5Ec6Bm0gjeLNTcWVqcnzjQuu94P17qFojm/UvgAl99LlvPwbMrPxP7Eq+yLG2OjbBfllFSIx9DoSr5oIxiAQx3W7RQjcpHgLaigD8qEXGrCBz3vkaV4of53vUCXswDLxrT0du4rkWUG/+JVGWoWnNyLDDE1tdrUR1yM2GHEzeKGB32rLbGhFWyhfuy1nsa4B8Z5UtDGN7RcWjW91TU5Wpa6z/Dv9GkcyD5QNuu/OSteT0mukYziNwK69iHOh86WFy8Qakih9S1NZEpSCqyFTLzE2FuFfvkOUqlKBKsOGgb1I9sojmMhOvoXIvHo0GbnW4G2v3PBEg43GtvKh2tnPdfMUb9XIVlM1IxmTwq6/yhrd7nszFiYazKRdbLOKOOgCMGwiJM0pXF0PIZWaW5MNvgBk8SsTsXOn4MfTzisXJMP8UBOBvxQyExsRRPY9TgutJ8VexuZrtuKPvXg4PYnUhSp8cNSwTbr02rmC2PUexoatgB/GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DN3KTkMQa1H4KQrxzZEqB1",
+        "input": {
+          "idempotency_key": "esc-tk-203-mobile-app",
+          "note": "Customer asks if there is a phone app so they can raise invoices from their van. check_policy returned no_coverage (pc-001). Please confirm mobile app availability or mobile browser use and reply to the customer.",
+          "reason": "Help centre has no coverage on whether a phone app exists or whether invoices can be raised from a phone."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003438,
+    "input_tokens": 5298,
+    "output_tokens": 259
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1487.689,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+AUKEAgkGAI4AUIIdGhpbmtpbmcSDLyVbmNfFxmZqQ+9rBoMISq1DoZK+GVdvvoDIjBghp+h32Wt3XNPPOCoumGVJFVvFzZCFPnHIhVzG68iRngM6K9nCbDEQZLdGg/l+x4qlQXdgf19HyKLQ4m4KBd71b+uYNyrU9UwWNZmpnSxWcGPJ3PmpP3/lrk/LdpVjSCyAUcZxJ2IPEvkl4eHqvpeH1fyTv21bevW2QPkvHFRnfMsBNWWm3i3U35xh3MItI7ArkbxAh1alBDjFTK88Vk4tL/3Z7LU1ZGE8XRgOSyFbHG1XNHH6lPPTlbrfkiLuC4YjUhim8/wnIYwaWoVjxPsGSDckgABCfJLWl4uM02Tr1MAJBkLWSW/GwNdHep6p6wCpwo3gBVy0q56Yb3JfduD4rcutpcbAoXFjIMm5anMBUBPifhdiUlLZfBKgGh9gRRx+LIiZL1524fNLfQOjBCTOdk0iQwevenhRJZ/2akMDiUK1tyUldX9FRLTBkjX1SGsPsJC5qE8Rjla4JKx6Wq6ipKC/482EOkoObIUlZSkokUd+Ct7w/V/bV30y4NaJiHcdJVl5eS4f3jaHLuVx0rQopl7POAFopZEru+NJJQUwILACgHZI1jKvGVJxo6WW4YfjHPkmC6jgPbbwusUJuSa3d9cYomrmwdljg83r1GfFqynS/7ky9tmWaE3y+i081k4Zqe5PvefviRw1DW0mEh63ogTKxi6+UnP1sdlKvztO+NP5VKjstb3wcALSu4oJjpcGmtdz4plNrBSjAqbrtSbRIVaUV15pZFgnmehJEahwZ+c/MJzSb4fXKx2d45BWDjJkL4jbaAM0ixsWuFZrG6BZHmXhrMyph+r2y6gP/zf8PAywgzXHoqTsX4x+wMOacuO3OYma1mJ6SYJxGAuRpJtmavbQbWwOe/2C/qbZXVZKCo7ONAFnGqEpQmgRZDIBqZqeN0ALRldaA8yyjcMujJCQWOIZJWBEWK4c3rEhPZplNZVICFhOjB4GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YMxKsaZG771u65CC7vffVC",
+        "input": {
+          "question": "Customer on a monthly plan (US) was charged twice, two $39.00 invoices paid on 2026-05-10, and is cancelling and asks for a refund of both on 2026-05-15 (5 days after payment). Are both refundable, and what is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036865,
+    "input_tokens": 5595,
+    "output_tokens": 176
+  }
+}

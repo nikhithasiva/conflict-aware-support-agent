@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1645.145,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3AUKEAgkGAI4AUIIdGhpbmtpbmcSDDG7VV18xpi/zmcYuBoMOVUmsZSOyNuFF8WWIjC2DQEs6PZFlLEwGRTLBe9kU2x3Ve8LDUi3MVJ5ul5U2EFjRC7I7H71DmZXe+phul4q+QSN5wbQvbah0/Dq8Yc9dHTSY5bKqPimcBDp4oQKUrKNGUPC/SN/jcVTFSz9IFe8PEsaE2EFal7waaN4YZh9WhnNrU2wDhIrULeOTfRzP7XLSS25QdMqqTAudg09jisa74BunkNigCIPpU8Zu8SmFv7OY3Xmh9QT0X2kmhnOyOISe0cwUuoqWwJITtzEDiGpspf2/+kemwD7lD2Zy46DluZuybvuRgpjfaEn1d+tC5faPnt3mu9KzEuIcfVTfLyFQVShqkMAZb71MR+RWojaQU7CC9FJ+QAfwHjNTvmv1YuYs7gsWC4pBixHeTHKvBKd8rT2UpFM5rp3q6TyWUwcdR7NHtkqZXiSHuMhWP/TaTFvQHiRazFo9BR5zyr0aLH8sPjp5fHQ2XEy7ZV/zrBJGuOEtsG2u1U+ybqVBSDFtbzWAZ225JNPmnmkTNctXTUnPIrRZZbEYrSGS1ZlRZ5okpMV7S7/0DcCTc9wygUdomrkANRWzKbRXP6nGbYH498SMI5KrvpnO1HqGG54yXDUGtNCCi1PK1/Xkf0SUO6o7A5V6pGWWS4MX5CuYGdK9oyxrmVYPDG8HjWRNmBBGfeFjlPAMkhRO0UpS9Qq+ft11evgUlK2bm/MrCXfcwRMzNvAeX7hyB3Xb+Kku8pCcmt/SbvSd1OgybO3mS6dX5BC23VnASSLNnspVjc/ps4KjvNsOXg/r1derd0lQ2qaUd+V8npPQEI5xkyYt0oG9ctv1BIkhlmTzPm21LHESr2VPf1Gf152+lzi+Z96HzT0AspsGjJBI3FM2FrB88Pvb4hJAxjmcD1nHRm4yKgHBp3qQ9lDtHdcQG6MT6nHCaMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QNML2ZxX5JcR3FH3aznVYY",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. We can request a change to the billing email address where your receipts are sent. Please tell us the new email address you'd like to use. Once we have it, we'll submit the change for approval by a teammate.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030655,
+    "input_tokens": 5353,
+    "output_tokens": 196
+  }
+}

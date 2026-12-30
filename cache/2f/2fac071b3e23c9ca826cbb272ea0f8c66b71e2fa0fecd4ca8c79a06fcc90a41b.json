@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2611.822,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8gUKEAgkGAI4AUIIdGhpbmtpbmcSDBXmJg33xQrLdqx4thoMhB/a8fm4BVg2NbFXIjDjaytnUafMPSrad4Vs7wNEZmmzo2Mf4CcxmSmtOleDsS6dtTZAzhJJ/Gv6KKNmvc0qjwUUYLvrdwSzqaUfeFzt1pmZHA2OcOqa4ZKSUlKYPaLy/sp3P1m9S/PwASAxwfTqIuhftetYEhYccVH8gTDc1ECwEAK3txj5B+g985sDRCVXowcYW7gC15j/4pt9f2DU4i1sCCTOq8/yt6c09QUwvQ+69RvG1pEwtKC0yBbZijhfFMKI/sYp1WDhfkn8/ViAdv3DHGhrKNdo8T7cVLnhFjhcqxOM6eLGjH4waX0wdUZDceS36gIuQ9iYJHbVIZO72n+47khGZJr70UtDSPChwgWL+vTaxEEciwQ9lKqrEo61+ROBcXL9HRxQE1wp9DCxXsitxL7mIlbMfHDZqE3+tWppi/GTVP4TMddjuiEc57sy4E/aQO9ZtG1N1reEzTwYQ6m+zUFnjRD3lZh0Gs1O27G5qKsd7q5nqW0C6P214X3O8sZVIKlsKKeyW15gXfU/m6E+iAchU19ACyEkD8oEW0D/zh2EXY3agSR7N5KuC9B1r3C3yzJ6iO5tL5C1GAfnVGLF44PJfqIyfDKyoPUOR6ukIxiuC98DeHCJAT8IY9ZnqwWQn98XZhoEeIbChBnD0SFTlQn1W2GiOWts5jgqYo6pHJvBrObYAEokA+1Q311TPoycsQGLYEkP2udtyTTpbPqZ5zmXHF3CXYaNoqmtBJzCF5OG195OucMcZM+uwPiiH9qLx7crcf1XetlSzmZdaM0tS9eg4F+IwQfEc1L2K24UXD5OV1d4ModIwc2//bFpzNMG53cVB7qdaEVsKMrjCNUFsNPzxmN39OVXsnojHJ4CNCQ5NYh6O7jYOY/OqsHNE1jfa9iDn3X7C9FVMbElG/qNYNQK9E/i1NmGAVS8yXX0x244sCLxOtpmK2jk0+euGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019RHS2bTKTeFrbYbVvX1bge",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. Your annual payment of $468.00 was made on 8 April 2026. Today is 9 May 2026, which is 31 days later. Refunds on annual plans are available within 30 days of payment, so this payment is one day outside the window and I can't request a refund for it.\n\nYou can still cancel. Cancelling doesn't trigger a refund by itself, and in this case it wouldn't result in one. If you'd like to cancel anyway, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045823,
+    "input_tokens": 6073,
+    "output_tokens": 292
+  }
+}

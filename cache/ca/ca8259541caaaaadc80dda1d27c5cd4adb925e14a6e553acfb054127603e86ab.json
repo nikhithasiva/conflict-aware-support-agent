@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1739.893,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzAUKEAgkGAI4AUIIdGhpbmtpbmcSDJNt7DgCeT9Xn6w+ARoMjJbRpVReh2c75D3JIjAIbhHbUfc1wH0y4ObNTMqWWT+Y76ozbKxyLs8kk29ap6OSAAcJg1owVMLBONUnMmwq6QTbHHRoelnwrdux4MDjGV3JyEOABN1Vcp1ylcajGP8l0gZfczeLeEZ+i5m3bIHigRf0NuSrGZuaSlnk0s23KnqiOzRSIdNq7dhJ1G0WGWjNiv14FD3YiZEaY36pBSmz00xQPyChYWuBmpH9lCwyTCsHJM1DzZtgHnCQ80s2LVq3brJxCfMmyuXW/H65p12J52z3YYgDFBJQmL9Jy36h9YuiSikflarVFMCN8u9vzfotIPrMW+g4qMF9l2C6IkTtRgXvOCdDiVbMpc4Coq1b+crtWTQo2Q3JHrImz9ZR7MfBheByI9WiAosBGimWG/HaIJ4E+YGa/fEa0nzHFVjJB9wE3lAMUbfgUrGV8dtYy0KF7hlaax2EQ3/kZO5eL18V5Ly7eWVbkATXbqvJ8KXEnaPDKpfbPgOO8YaRwPUSyKrFkbWxfJT6XyTjtKDPPqQLoEX9F9wGPlVaUlHPp1+/KnI9hsH8KkZDERhLFiv/1DL+SNB6l9raHy5fmMJkQaCG9RL0DSUD1s14BJfSrDaeIaHWOyFWgbPWqo2LPfexZdBvOyk19WShmJWiuk/MnCZwDme1Y0zgGKH73zNJuDFScEsDrUBjk3bvbQqY5dPdVx2TCRToJ0ZK2mDR6m9ufICJEkAcCrQ881wxZQu9DCtr6VLc5qlhndSaVHYsY/A+wN/p8IdUiJC88w5sohs2Rg7rXE3ur3cyecM+g+IumF8l99o5fjxd1c8BPIL8Qt8CVMtiFSBNgBQYL/r9v7gZD3x/pBgKNwWgf6SHAfNdhVpRCbjxY/80Xr57VqopfQ3Q5WM6P5W6608XzrMWFBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CYyzVy2ZypgkBgEmLXQV78",
+        "input": {
+          "question": "Can a customer on a monthly plan get a partial refund (half of the $49.00 monthly invoice) 4 days after payment, and what is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P6YJzs9mSQa8gosxUsmjY1",
+        "input": {
+          "invoice_id": "inv-4071"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035239,
+    "input_tokens": 5625,
+    "output_tokens": 176
+  }
+}

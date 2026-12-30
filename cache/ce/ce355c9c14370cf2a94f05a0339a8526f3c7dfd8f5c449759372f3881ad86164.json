@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2156.16,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+AkKEAgkGAI4AUIIdGhpbmtpbmcSDLqVYjkFsSh+ebUXkhoMzIX12pXo7LkR+A8IIjBfA044PMF7AjOwQyce+gVTxkadRtFLe1w1XOFdeTuIswF5j5NjHUWU0TPb+gUBun0qlQkCKSTRZw29zyZHwJwHSSHH/xCJRxknZEeahM5ETxTMdFTao0L3eyIv7VD64rq4p3FnZKtS2e+AQ1x55oq11oQJbh+7nMXT6IU6k+vuP1FrucnOlV6+gf3hgldFqqK2bNc5uo/QljnCJuSrsyHlIQveRNC4vG+dxnPVr4Drp6aO0xwfYiytMCTesxtCk9bIR/lT7JvorBhi+LOi89QPzShk7/H6RN9U+W3Xq2FxgrXQ7a0xV7Zq+2QFOnWlwMdYPQpKJ+Xd0T7xFpqT0aaIKIU4KsBfQX3IIntk9JbMMClG7WsrBjoAolXbebRZGU3YKZZOAUkNXDz+vWnF7Lor74V0QNVNDW5vDfuB3LUEyDf34M6A1vnDTtTDJ9pUULLM7ewbe3cze5tDTbYEVuD7b0uUJuGDHItLp4+M/Eboe1WtMMnTxD6s++PcI+Tq1+cyEF738A+4m40Lh5XVxJSvYQ2pT+d0EVZgeqIEpUPyXvpfB1nI8CttwzU8xVQ55gikIXlYPLy50VG53ylez8ZyInpGF+KPd/z5jyAXor5gMVmJG7DtFj0WeC5Zi1O+6reZLdkfj4UplqfIxXGG8xPrF3Veur/DwDhMLbWWTtmxUHPXTj6uxNG5LtxHkuoIs70Z53Hvw37U5OkMfIFlH/1Xv5OQZmaQskOqkmHpYL0CoF4J2wviyT27cRcUEXrsTrSxiwakUjKQ0THsu09fk52CtGJlVSRQ4xlzKyWFS0W14aq/1dm1MyuaLKWBOL3jJbgHXG/k9WsZd4ZJ7ofM530CwquZqQ+X7nDTwc4fTbnFsshQ/XoLPe/5Hi7QSl+XcUVmOKx89amiuygU/wU7/wVNk+yueTByeLyDD3/5uwMPzGXRVIfp1WvR18mKqtmlaQ4vDqBVIhKcbZ99ktTNrPUapgI/CNqnIqU8lN6RBKA8EnnCQlKl6HPT9ceOR/r3s645KqamHkPBZ7XKLGz1xnn8smcMCNSgOaxcZGReC1U9YcQvV1TIHmsWoIHzVoWWc0pVUXkjLkrQhhPss3Jg3N51RRhdzOzeDmWRz0u2bYCbQqt11E9uPAChup+zKrb3FceUAd7wQfKoiIwpivb9QgunRoFprJRLFOqQGQIjgaaX8qPzYlXB3bZp+yzw9pIb0mmBmK5vxC3a6io/7mvy6vO99SvC1A8Ar98AjyBqdhg3hWnmfVyy6rqCsnvg/UCQNBtJNW0nlAxVmGAcBPZaIElx5iIOXNKufUmjQg8bfbMHVwNhgjuCQWrNR3mglAH9b7knFJyCSY+EtkFqpaShraJxb6QhI2oTIC7VYZfW+ROUEJD9zfl9E2uKXi88gord3CB6EDSHGO14bBJ+4guT3wIuAudYj8k6Sm9tbtEo1gdtjfPOuGjW0Ze50rT3Ew8733JZmiqp9eEN9NpPgoNaql9u/sHC5hxPDHziewnIAeptZRm/kznyFfCfPtofc6SC6bvXmdoapI0VZ8CvnbD+FTXTJ8R+iOYurOmhe2TKzlKezyMUvvXht6VMYvnpSmGKVYSkGBhJk9LZDOPxPS5EYqtHsp5VceXqCyUYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WzGFk9LhCSCSkxRuxivGTK",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer (region EU)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040393,
+    "input_tokens": 5547,
+    "output_tokens": 254
+  }
+}

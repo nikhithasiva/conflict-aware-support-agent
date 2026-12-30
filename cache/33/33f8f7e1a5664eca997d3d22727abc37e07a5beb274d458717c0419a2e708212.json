@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2123.238,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjgYKEAgkGAI4AUIIdGhpbmtpbmcSDGppZ+ufvNCyT644XxoM2OExWon2iUk+/KigIjD+i4KuSYSfG7XcbyvsDVXmVLSLkNvaWrDs7crq9nYYNAv48VWo3U233b3gE0qKbQUqqwUgcSHrZ8PeN2C13Zr5n0bPe7LbsaAKxIybj+3KcVlf0nLwX9nsCUZ8h8u7an/UUS24kRgXW8PVTwtDJcFLxmJIccpVXYEFL1yQwK1SfoB6Ns35aNrPZjCKMTz3u81WqsFWeXavgEYZiNCcWLY6EBpU0r9P7r8Nbwm3cSmPp5/TBjk1moVhR9W3KUskUo/cKpT5APPKijZYZVK2/bRumkdgm/a5Ag21XbSPlYNY9801JLmuq4hbdywvnoDatYRITKrPR3mnhidKAJMfotqClz/BJY6Q2nlVny9hDJ+nQVf3O6ezcsB12CLAzyhCMemiCeiMRTnYArpkeJA/f0Ux0KpCHKbr5fVgGxpPBj3oLs25qfTXz3znsRh5eWUHgZAIPrh9rUecAl7iTGOgzLsozHkRyI0q8Le/rGvfX3wX3b12ValcQcX70WwtiqI5FlGKYzcJGMsGzT5qskyDaSO6chG8jcNwpOgdbIKXkNsnQJgavvuLzZBE1v25v5glkseJqIj2kRowTTfzS7DzdCRKFEVtz+HGqXxh7d9P2O3Ic39723IHS35MKUiR2fF5LdDNlZK5Hn4KOjeN6ztAQ15MhZzDcg4aHYSN5F3FMFe7daE/MulLlwHb12j/Ijl8TLRu1Q5eTjR/Rdia/sgJP5Z54eHd5Vjn5USoTqtYkE94Iv3YEIgVFOvHY/C4YRS14hG66EA81lattBkOwjqzJl+xPiWOhYip7iAl1E4AdDek9cxdA2up5tbjXIaqdOFKPfIcQxaLC8dZg1SigN++tV3NxR848zMHUAHZ4KUfCfzbYQjJsXRTgkob2vlfoRtTWWUGK3ETxa9RKZPXe7WDIj3I9SNTZsVFOAvBTlSxpx+GfT24BxxNlxAf0OeAideoP9xeJsGB+E2EtmDS4CJLxRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T9JrPQnHCDDL8PqCsrsd6N",
+        "input": {
+          "idempotency_key": "esc-tk-203-1",
+          "note": "Customer (cus-203) asks whether there is a mobile app to raise invoices on the go. check_policy returned no_coverage and searches only found unrelated articles (2FA, SSO, reminders, webhooks, PDF export). Please confirm whether a mobile app or mobile-friendly web option exists and reply to the customer.",
+          "reason": "Customer asks if a phone app exists for raising invoices; help centre has no coverage."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0060802,
+    "input_tokens": 6360,
+    "output_tokens": 281
+  }
+}

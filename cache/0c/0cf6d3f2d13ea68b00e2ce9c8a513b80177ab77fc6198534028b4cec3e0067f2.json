@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2584.118,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0AYKEAgkGAI4AUIIdGhpbmtpbmcSDNgNu0MrCcK4iVxIVRoMju9QtJbU4hDqQM7FIjAuZ7KZ0mPYKL3Xrxl7GbEEsem/exxKDppM00O5A0+UM4RrviO/U/HNLcsSLjIfKpkq7QUtYM+NqG6B+X0v5xUPv5GwV7BSwGUQwSNNtiVo2nfuwWPwqwDgyxXCwGmRR5lnbvOApHlAjDWCf9DM7Rg5tuK/FH9G6M4/xmAZdqeyD6O4Yb1RrfoiHAtdzGI7AYkLomxnNoVXJ+5fiprSMyLYMBc99HRMjdb1KPtgxNQ5wVP7I96tq0wH6qFDzMBsWwyw+UTU6s4y1szz/sRwYh/QtgJxhEFQmQF4MIt+DpYGdHf/H2xHo9SrHgsw/wUNeoYBVM2xdlC9jVVx9KynapD7tqrDHKRTdNMeC7PorY+2/cfJC5ZQ6asfMbRhgbJ/Zq6HxRE3uJxQQU7kkJsfg6s4G+6PLV1dKqffbRH1Gb4l5nmv/L/naHwBY2NgNN9e5EQfwwiNerWQvivSPjkE/EfhjDs13e4pAM1yTqa7Q15LJI/4G75YXo5cApp+v0htOFJ1Fck1Nsq5DJDS5zKujrYIVMQbYvnJlJgsIjqdJE4JG1ECsrPj0dqrc9Mcy+QHkUJiTgTNE9FAIItGJ1BuY4rMGMCG3QOExF1WTDlsK25/CvkgZVcIBblJQgtpeeFsx3Qkss3zLfA2zc8bvMULz5HT0mo+I5dAg9YwVBvE1WsZI64N7l4eLQqZDhCLnoNLPfSoxq51qx9xBUIv4tWAU6WeR+CRbavEyU4F9GWVouLKSwdxPVCaNOU2Iob6Ju77zrqW0CqdchkcQkpJheaaRLrXOeC3CGz5LHoquivJCBz1g0JYIF9CZEoIfAo8BFRvsxHAtePID2pXSk6t01Du58Yfh5GabWEBcaCUeE7g5juOc1rsPZ/N/8Jlhmpqdt1YsFMqYHWXL14KRixD16yuK+iCvrqAuglfyx8Z7F4Wsh90kTbbG2d5VSW5S8Qrqu6oeiRUWX1bdq3LkQjFLs/Pb1YyItCbPRwmAzZx0xM0NTSz5fkdUWCvL78xam94hhx02THLncsHhiKJWkFJSkCpM84OuF3Gr2cgCQhm3WiNTagK/RgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MqEqTF6amsxBzsEkGfUEmt",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, there is a time limit. On an annual plan, refunds are available within 30 days of payment. (Monthly plans have 14 days.)\n\nYour account is on the annual plan. Your latest payment, invoice inv-4161 for $468.00, was made on 7 April 2026. Today is 26 April, so you are 19 days after payment and still inside the 30-day window. We count days by UTC calendar date. The window runs to 7 May 2026.\n\nI haven't requested anything yet. If you want a refund on that invoice, tell me and I'll submit the request. A team member has to approve it before anything is refunded.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043478,
+    "input_tokens": 5800,
+    "output_tokens": 338
+  }
+}

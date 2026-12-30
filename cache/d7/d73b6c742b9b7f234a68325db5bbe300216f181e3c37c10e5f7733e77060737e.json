@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1869.129,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9AUKEAgkGAI4AUIIdGhpbmtpbmcSDNkAlO7MIzFIC04zIxoM9WAtqFOx00Gugs3rIjAcwS9R7N8yJVQFUCZ4IkeG5WWSbv6BYxUIK3dYh0bvlt/rxSqItbiy9CgOZElDrWgqkQUpgHsr+bsuMOIwuJ7hr4Pixnb8cqUuCcOTHhaS7bPTphakG5eZOH9yvj1wkOf6rEcHIx2WU3dX4J8qUrxpe0eE2vmhG83jY/qq2eX26500q1GNCIEMCjnTLryG0qZC1hO7jr0wbCd4X8xHZeCSWOlOR2k9PquDfRS7zczxLar4h7FB9Nfot2dHY9LjpcB6K41mLmMtWe9xlrFuyUarAag0ELi3+Jz0/k8q7v2Teso+cdhkO/ebUcO41Cp7LC7TWvXsXozVKLvBPdSh9w3nFwxFULB1QKMZRpE34L79D99762YL2qgaa6ZlD5rNok3T7byOfbjms052GMePC3M/JhXZ695MLrLPtFwnQ2eQ3VFcbg65t77Q9z4m+pniytC2lYpCTmH3d6Y67xvce0x+8PFVjsTOe3KWHEUyZrH6qfS7FqIN4f7aEmsoyzp+ERNyb2woa18Rw/RrPdsjDppwLmEzjuKGs49LrYluNw5rLlWtvWfYDrDLvZOetCmJrQhxN3TsB93dN4yEB4nCImBw1NI4sLCFJXe6MDj3JQnMzykHu0jHmezWsZPQxqgHTaRr+/ZqEhpZsD0z5LdgyEu0pNGcYnoOHRaANOv6Yai/cLaXQQBK0KRV6ppj5vVUAwJzwV35AlQhyHI4GPlMVWndD2Vqh1vlYGzNj+MqffAp83gwVmny72o0WFgz6sEAaMtQ3k3qfpbZAtnnFM1vyr73Sn06qmIvdBwPATG1bL0JoFynnutWOvH0e+C+TVl3DGjCwXT31DtedbmWywKXe8BNE6RyyqUBJeRlMBocn0AElJhUAoN4DOcCjEnz43b6dChadMD52YvZ+oWxFfUjrM94Ec2/Q8W/MvW5vozUz7EqoXroaMEYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W5P3Tqcsia8u3fPoPyrFzL",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer's payment, and how are days counted? Can a monthly plan invoice be refunded in full within that window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LMBYHpQJHd8CAb6G4gx3Qv",
+        "input": {
+          "invoice_id": "inv-61031"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037981,
+    "input_tokens": 5663,
+    "output_tokens": 198
+  }
+}

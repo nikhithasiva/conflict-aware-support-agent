@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1557.559,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSggYKEAgkGAI4AUIIdGhpbmtpbmcSDPlVAIo/kA3dfmBoXRoMftrHks/wJlD5ArNFIjDXNvJgIK1b2hefosrnSEK8y7HoNHzh4VJtdUali0RZx7UGLJZLM+W0xk9VFZYz00MqnwXrrN1iuMU2MLt2WzbbQg6R5aXAQzGBWC8qo57x1WNHSnBAWbpjXd/jA37O8/QzUcti/TxyceqmHdCkMxQwTd7fW21lz/gmB33o2wu30bOgW3SOvedooAFIdUQHmbPjdN+3knvYxcE9mTVsdBSvJgxnxZ0ziDtuv8wk4Tzv1+MumOElkKfxZpnLoJofEymgikk9hZcZ0Q4GReVMrb9pg6Ab+vbli+I0U03TM2DbgvApSgplp5STuWrmyy+Dua0Xe++nQry6bokahZHhWmIaHgNr27GUj4jwBNGDCE1th7a1s69KWx6dS2BCO1sG9J6PxKhLvY4mxPXL0puPXBZtBkxwoV38kuGmAJ9jf59M1JVIM6WoE+I3j31x7xpmFCgdyBB9+BMvjAAW0WvxIxSflGhj8h7wXegtN6j+9EPB3WE0kBZT+GPfcAxp4gR4HkIZvcO7H6P6Edbcu106KodQiamLvCkgYoAlU7ERx+xBWaNyZB8PtCrDe0XmRJdrBq0mCtjkGYnavscbC3oJ8WUTqkBKRbWCXeAL09As1XiIpE1YYjzdGKb6gXDkODRxnKVcSWANt8xpoot7Luofbwhd7585RLas9fO4BWokq34n3bnDAzR4RSxez0C6NV8P54VDncebP2OUfa2ahbFyZm7vr11z02qFHmPfHYMdbSdOgEWmUHdkDDK9hxE8l79Z720Nwa/ZtzcJ/Zm9zQa3WxslO/vFsP5f7lN3XdAbAEhSzXcUFyhKgZmPpyEl9qPHDltjwUIg2pHhX6LNJZ6BNGq9PDXy/zNSKpIIdPpprIJ1BmJYpjmqWolJNlNLA0UF4P/vzaR5W1IN/5s+Ql4RRLaUrvNN5AM0pYVP6fiiJnaMKoX+1ARyjUVMsZck8hHq/HFRLhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01B3Lg26uuzatqbeP2g9VVGy",
+        "input": {
+          "question": "Annual plan customer paid an invoice 22 days ago (UTC calendar days). Is a full refund of the payment allowed, and what is the refund time limit for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003288,
+    "input_tokens": 5662,
+    "output_tokens": 147
+  }
+}

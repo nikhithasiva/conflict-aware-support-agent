@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1821.892,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmQYKEAgkGAI4AUIIdGhpbmtpbmcSDIexnmHUmjk3rbAsZxoMUSLAT2vGw87VKNW7IjCPSy1deXBEJrFeFkkfKUPg3QMjejvBKxX0Tv6vMgE3N8TxlvdnJ3MwPydWaQ6+UaYqtgUBLd31w0Nux4IOaR8d4lkht26XrF9zRbIJ3MydgOFT/pQq8Hklwc5TVE5SEoOtxzX8kWlnlncmFD6wox+fcP0YYnfThsZ4axh/oLnMBMIK4C4fv0+X4RsWT7THQbvvaFcDWEmounslZTTfLKbGTDOMEPVQJNNfqbRsEL3oaaZfGMFMdQdiwHG3ZNmj+n/huWyRZrMaf27FGK7sV6B+LPVRPU+hxY/2WdUnDT2kMBdfM4VYKX4m3fYHvEHEyPjM6SrE37FJvByiAYwiBWKkajBGgtQweWvSmMgCcXczvEJVWbgppfgj+UtNE3YElL/FI/rBn2fQEYVucQLzKXQ0eCj5Yrv+U8o5PmBSRdESwJ9g1MRnAlbNHkhegMdX/6UyS0eUO5FGJrRZXZpVZCjI+UJzxCnpq4qf79fkoYfGAVvB5TItRh06b15xahSsfX8zHCP9WxAFGDFTycC89FeLrxu3o1sI4dBqUKwyPEKNjOj+coIJHLaNLXdSY54ANKOL+4jbejIFYQp/HnelA3QvgP0qHMAG0eF1qe85trIwDl4Ix81pHtmdXgwmn53namDQY7KRJw2neyw1/2NW/LJiqt33raRIBA2tf76RtihTez2rigKVUC/lCNnuqTOIprfOtCIqvrbh+cY+V9IN4dSmfNTnmpsb7su4s06RpluzzWeolI688qc53OHqUE1s/BDMp/X5iLi87ZrnkT+c486ygCt/LcgDzDtGPaBIXwMIKN7Ym4EQazqqnt/kzzdudF21CWEKddKCP7PJVoxDS216ck+vG/WhtNJ3lB5SexZHARF5psOsEPPPJzfxnsLkgq6beiPkA6Rf5MpGJ978sd6FT6lRa3JQUwW1RH1kZxI6SkKntR5i7/PgJVzZhzoqAJ7qhYWsFQZ3L7ZPr40VP+ef/ZvRndyX0wo7GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WMWRUhHHyGj7vownnqH3gB",
+        "input": {
+          "question": "Customer on a monthly plan (EU region) paid an invoice of $39.00 on 30 April and asks for a full refund on 15 May, 15 days by UTC calendar date later. What is the refund window for monthly plans, and how are days counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Rj6uyqmL6QyTTifnPpoXQo",
+        "input": {
+          "invoice_id": "inv-61031"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042384,
+    "input_tokens": 5566,
+    "output_tokens": 243
+  }
+}
