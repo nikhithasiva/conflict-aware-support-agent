@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2763.089,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDFcBI2EKGA/GIbkUqBoMhwFfoCXtjQciePoTIjB/+8JOawSxIFmBPwaFIjoQSY8xmB7whThYFCn96lSG/APHd2vc4ZDn9QR97w+M8/Mq0QZRZrIAPR2VJAIjdmBmRwTkO/3v99hKbn+JUqiGWPj9cBeBV6AsWS5bP2yUGeFA28v6dxaXtymLPjeyhVWhCFx9Ttuy86KciiWuqF6k/gb3mZcgK96Viz5YYdll4ySd4iS2AdCuYoo37+61A078lWzW8y0iT9y2cfNfQ0tNq75gizBny3qk5p9myECk4D3rv2fUlIs7XtH/38Pt6ZJvkjHkLC1+yTUWlUortSTinGmiTY3jaFg0ELVRi5bvPk7TO9dWBTDrse29Oh5O+LH83NkpPsN0yl80CuzNObk82krfXBAcjP4+eFO04iRqv4ZmM55LTFcqpgTAnSn6rlwlseztx6OZPAniqAT/UikaxLYNXLgt9zwv/qLB9hh6m4qSDyImaFz4iujPLCrKgwEiupZqYGgMAjIch0c8AmJfX7anInKh/jHuIWy+Gd/E9MFSd3zlE4QY4Lq9hDYRKgQ91b+MbfEojs6BenVUmPmzAB/gYv1YUy9QitqgTWXFmy5JQMhQfgS0msRV9P2Bscs3r0nqxk1GfHnUtv3hMGsWidDGBnYAq9oFPwcSTyOmubwQuCMopitjgfwuWoTvY9T4l2eFt+FRrVKjmD3ZfODZ98dplDK9c78LuGgMB7UbNk7xS+Wp5kS7p+vlYTbE0MceJ6W8EVk9foh/NQN8OF9DAs7Ew3Rol+s+WPFaQnsJmkYPlVWUWUpA9ggVMN9VsGxNk6jeWhYdmmBkCmV6jOmOOuAEiGYo2SdsEglMNChgyF7ojsEZAj+ziR7fPZ8oQBqiQbaisNGTcoTv5uEXEXk+lwIU1ieJaBUOtkhObEHE0rF6xdPaR50rRx1DN7ZtBzzYY14zSwejiq+KLSCBxmUZyh0KkoFCgTM1Y6De1O6ZCdsPomwNf/dpoFV3ZE08UouKyEK0IkilJW/ITf9bzvAV/Lpd3agcN3Aq7xlXofPcLq2qNHqjEGzIu3w6ndgfF26UL6ea3UDAMo2usbSZDoSXpNn5hTwWnuXQ3qelISSGPuSwqZCxK51FFdqzLY9jGm1s0sgzrMf8PhRwX4qA7K+O2OUToYwZmmLaC0kZDP86hQDgeJu6uGE9H2CvfrWP4pawcVae/0Dq5Uh4nnE3aY1d6ktJUx8YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YcG58ZEU5RrRqwzcBBF3Vz",
+        "input": {
+          "question": "Can a customer on a monthly plan in Australia get a refund of a monthly subscription charge within 14 days of payment? How is the 14 days counted (which time zone/date), and are there conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031978,
+    "input_tokens": 5540,
+    "output_tokens": 264
+  }
+}

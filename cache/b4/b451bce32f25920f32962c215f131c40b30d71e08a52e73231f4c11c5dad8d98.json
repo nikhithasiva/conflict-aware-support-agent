@@ -1,0 +1,38 @@
+{
+  "duration_ms": 2625.99,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "A monthly-plan customer can request a refund up to 14 days after paying, so a payment made 7 days ago is within the window.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Confirms the 14-day window for monthly plans, which applies to new subscriptions and renewals.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days are counted from the payment date, so 7 days after payment is still within the window.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund covers the subscription charge only, and any tax on that payment is returned with it.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Approved refunds return to the original payment method and the customer is emailed when issued.",
+        "quote": "Approved refunds go back to the original payment method, and you will get an email when the refund has been issued."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010974,
+    "input_tokens": 3277,
+    "output_tokens": 442
+  }
+}

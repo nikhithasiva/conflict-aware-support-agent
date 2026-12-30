@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2898.235,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDP89Kt0ktVIJ8r0CXhoMt+V9ILhOr8uuhoTyIjBhLwJkHrFlEuzBKQJZOwoG/pqRqLwihyKWroQJWL7uGMZxPUeMbiXxHcaXJvvGWQ8qvQa+8bnFqcjnV935xf1G27R+d3cFADhCT6AqCU5Cx1rmg/eP6/YIdBFFYKHA2Ge11EyAGx79r1Yfpe9XdD311oYM4oGu1WJPrIKrkHs1zb37e71wABvZdmzOKzivb7XTYToHGtGCi6TAD13V1N8PASw4pRgfc/XfqW/UP2AMklM6crvkGiFRVG4hgeIvPeN8Pquy8OyobcHhhshNxS8yEU/GmG7Gc5IdxoxyRpL0TYxRY3aHpfgrm2IEbQWXeFjczpziDj9pKr7/kdbhLZS0E6ujmXBmiwdRlIdbHPnYS+nvmsR/e2gDOFi7J2MVM8Fkravut+6icYaM3+E5kyVFmmVc4HP21AaAdm/rnSdfaaubabakzpoaAUVWguOhpIyGXXyE9YNaOYbF4lRV3b97POy/RkS+YVbRUHz75I8L3uItH/SF9ClapycFqLQOUz3jA1IXgADiC0UMc8wU4dCC0j6pW5bQELrfKGoBzXazM+2nVPfVO08hXDw2Tp0GohvJCF7+EBmHXNKZ3KMeShkr+7/V3BSC6u+dlFbK0ODzZKwhl4LMbOPDliSVfsVuOyvh2shfjWk5fg1tUCYPyDgNlp5dEbaD34ob8LJenQOD4bnu3sO5yJ8pSt/b5hUvDto/WMCeLMwMxzjaAl5/4p2YILA/B/GmBc84wgbG/URG1pSJ7Z+AcX9td8/mQfffq8NukVgu8Oo1eAfgYmqIjbE3BChB3B0cqoJk0LCdH3v4hUyWoJ4MqkfxLtVPNvw1LHDv6kXgZG09Q510HT2z/D1hdJecbnkxqKeEjEbb6XJCja3PiBV2V0ux+HoateVBTTszmZYrFVd4cSffum1OETxadOyxztN9yicGSkB3e8shEk9VoKyVIP/DBjffqanpDe4lwpeCnnhGv17hKvXz9j0On5jKIkL5xxOf8sUg6HJ/N3QIqHLrgyLCE03yyMkOR+g+uyyx4nOM91ZoA//DaY10ynfEHONEDy764Z2wzVtxIQndYtixLzlyyc6NnmVkrAZ3JXW9nLMp5A8dtcSVZ7wFUZD8DUJ3ocQv+vGxRP/WXzZru0MAwH0Txc/v/UrzHNImCc3qxFM8FaODeo0E6xB3GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PL7ugxoK1JYn3RMjZBGLxf",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "refund-tk-2010-inv-60101",
+          "invoice_id": "inv-60101",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan, paid 2026-01-30; ticket created 2026-03-01, which is day 30 from payment, so inside the 30-day window. Customer requested a refund. Full subscription charge of $468.00, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0063758999999999994,
+    "input_tokens": 6413,
+    "output_tokens": 347
+  }
+}

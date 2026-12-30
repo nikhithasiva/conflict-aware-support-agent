@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2521.597,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan payments are refundable within 14 days of payment, so a payment made 11 days ago is within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14-day window runs from the payment date (2026-05-06), so it is still open on 2026-05-17.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The customer must request the refund via the Billing area or by writing to support with the invoice number.",
+        "quote": "Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Approved refunds are returned to the original payment method with an email notification.",
+        "quote": "Approved refunds go back to the original payment method, and you will get an email when the refund has been issued."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010112,
+    "input_tokens": 3326,
+    "output_tokens": 346
+  }
+}

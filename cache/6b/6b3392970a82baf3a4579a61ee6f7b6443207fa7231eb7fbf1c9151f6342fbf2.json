@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1983.697,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017pm63NJGcKLW4sHrDeafkx",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "tk-2008-refund-inv-60083",
+          "invoice_id": "inv-60083",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of the May 12, 2026 charge; paid 7 days before the request, within the 14-day window. Full amount $49.00 refundable, nothing pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034146,
+    "input_tokens": 6264,
+    "output_tokens": 235
+  }
+}

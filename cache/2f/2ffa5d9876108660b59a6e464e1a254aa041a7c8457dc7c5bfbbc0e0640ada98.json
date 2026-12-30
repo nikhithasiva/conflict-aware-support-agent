@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2682.187,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan payments are refundable within 14 days of payment, so a payment made 9 days ago is inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day limit for monthly plans, counted from payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Tax on the payment is refunded along with the subscription charge.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009476,
+    "input_tokens": 3338,
+    "output_tokens": 280
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "duration_ms": 2362.052,
+  "response": {
+    "content": [
+      {
+        "text": "Only one invoice was paid; refund $49 on it and explain the other.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01M7WT1bd8irRuDoJoVpDj6y",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60131-1",
+          "invoice_id": "inv-60131",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund; invoice inv-60131 paid 2026-05-11, requested 2026-05-18, within 14-day window. Full $49 charge. The second $49 invoice (inv-60132) is open/unpaid, so nothing to refund there."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0059992,
+    "input_tokens": 6530,
+    "output_tokens": 282
+  }
+}

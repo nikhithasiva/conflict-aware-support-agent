@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1639.571,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwQYKEAgkGAI4AUIIdGhpbmtpbmcSDBRH88XsLicrb5TKIBoMwnbNvDLdVDuUPbkgIjBjawtnP6QdnHWS4t55fXVedJKISw4yWkcdVSrVYXhS8Bqh6szulce5xW5cH2igoKoq3gW8OwV/EVU4C46Aw8Wb5eKQxPP39z9cViWIwCCjb3gA/N1uOaQS9kR/05VRo+dtQQXQP3n7MLFg1EvBRt227eiI6It1A37lM3RERfBWZaHTvLzR7eahpd/sO3dl+SeKNKRFJAg5b/uyAfnnvKBgmWO9+RN5MSBtM5Zh4d3NwnVdvwgSfAH5fJf5o6moEuoIz943I8d2zhpcbrarcBrR5NoNX+B9ySOgdo3atLuX9HQlOqywuIFUBcydgWB7ir588n7l6TjFzs3DXWfdZN9hipwjvalfa8R27yxkvIKiW+C3+WhPNisme7K2AV3AkGQL+yztzIsDmCggF3pXfezd3orlMwH6SM4AnpV8CH4XxIWTmdF1thHYPkz7fN9K+uHaRgxZSsgXG0de0TxR48AJmJ5TL4RMHrXqHxr7RrhEnl+kvWzyiBalEk5bkJQR1oL2Lc3Vq0wQ7IOIoNGp2PxqPrZucF/ZOf2WVKlxHNsIZCbkjaJMvqFeNUktBwnXU4ubyekw/sYWKRiZaC3N9OckVKloLqxRjZYgs367OenGSbf4BFESXez6NEDGoj8SamYiQpwQhAFswGlPc36qY7qg1iKF3l6YKhgtUvhraKzB7UqaLpQQC9WpPjcMLKouk3wDyLgIcaylGmWkCDquncTf6g1LQVIYjPdZpVX5MjN6yedtHRZpc1rPthdvf+TtfpGEKlyZ8pe8Kqn7wlCGDx+QfeTDEQD3qab3ClyO5wzC7YnREp9xGBq3lskaDA+ER8vv+k9SpF7pEm/PEvmbd0Nh/5grzB7Q8oADmoe2o58bs58LobU8vszYv1o6w+0OCg5G8WjoRKUHKp24OU9duN6kmug742m156+jTFUCDwOzeOUIWVnYsMj1Zu0VNHW8ETxuejNW8cBlXL4F/fBKY72qhuUlseD1RmOaHjKExwS3mDtklKY9c9eNS9EdgqMkOGALHp80XfMerRP263owNbxQBRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011wvbhL9R2UjGGJR4EjmT5d",
+        "input": {
+          "actions_reported": [],
+          "reply": "The billing email on file is now accounts.castellane@example.com. The change was approved and is in effect.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025970999999999998,
+    "input_tokens": 6685,
+    "output_tokens": 144
+  }
+}

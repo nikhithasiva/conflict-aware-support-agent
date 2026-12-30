@@ -1,0 +1,38 @@
+{
+  "duration_ms": 3387.152,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly plan payment is refundable within 14 days, so an invoice paid 7 days ago is within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The refund is requested from the Billing area or by writing to support with the invoice number.",
+        "quote": "Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Tax on the payment is refunded along with the subscription charge.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "If the invoice was paid by card, the refund arrives within 5 business days.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "If the invoice was paid by bank transfer, the refund arrives within 10 business days.",
+        "quote": "Refunds for invoices paid by bank transfer arrive within 10 business days."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010776,
+    "input_tokens": 3298,
+    "output_tokens": 418
+  }
+}

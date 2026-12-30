@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2131.477,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/wUKEAgkGAI4AUIIdGhpbmtpbmcSDK97CbVO6LWuG5aTdxoMkbIcSOD2+WKqMDWrIjD6CWLRu4KRf2g680GcCxsNJpmw4spgJp+8ZVIdy/7ZMHDWVG64hcpRfEAQCTlb+t8qnAXR8dSRdwqTymdedj5wF8UAvyal9QfJq7Of+Ni55u/I4xeFqFj9aKH9NPtccfV9u8eStPEb4I3/AWaZnnJrdGQFJYz7ek2jbk69hZm0sMeLXhEmT5yLTaCFtbgviFCFH4Nx58gI8lLneTp9UhIPsLebw7u0tQ8TsOrRPcNHsgqi3Cg9qFb26pN7doAc3vD8rIJIFKRECl23oQ0dAsCjtCyVeblBegbVcEbfzJcZBQinuXFErrj8dTHv7emIZPZ6MlrDYrOnyqioH5JzD1D/wJkpswYN6Pc5gVb/Rez9ptfULlxS0MThzRaX/KJ2QZQJUP3j5H3TDAirx0hVM10J0IOMgZybaZnlUAg5RKfqFC1Y3CmCNU0nbrPdCh00lqNFYdLluwqDzmhSR7+YmFrUT90dVyb4HWv1fWmEQtfUaGLBw5tIgn1p1CCgdp8ZeRkUfRj23KIyvUxuoCvADvDwncZB//zPU/8uV6hL9VAfme+3TJ6vlKwgjm5FEMrKonyfoD4Ak+Jhx9uBFKogMnEYKWUhEX4wqcIo0V4kSNAwOvyyjIPThvPWK2XCsf59CQXoPZcAlCgv2Uu0jNjLDbm5lNw9NT9xEkhK/X6UM2uqKvVY4wmLCXwpK0diazLZE8HahzXI3AsZYAxJME6nA/hwUT3/3diKEyFXy7jsqM8bEejjpwkcNGakPODDqTyu1uV0Wk97hzT7nl8JLkFo35+by9XEIKZCR36mT+jtu2VAjCrdG1rvE24S9f/qfUIVaZDe8HmTIn5FVUi4lhflYceE54NPRGWImgjFB1qVEQJHgwIQX7W4RTRuZoAIo8ErlFYHYXGX81noG0Dw7PzH6io7UXZrcaeE0Ac+UT15ErprEQT5ADSCIsKo8ZQ26QB8qRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LiAXYisiS7qDzoxgEwKbf6",
+        "input": {
+          "question": "Is an annual-plan customer in the EU, who paid for the year in full, eligible for a refund within 30 days of payment? How is the 30-day window counted and are there any conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AXzVKdzBVktoWLD3hMc7nt",
+        "input": {
+          "invoice_id": "inv-60101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040801,
+    "input_tokens": 5471,
+    "output_tokens": 225
+  }
+}

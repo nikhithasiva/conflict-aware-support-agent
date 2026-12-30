@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2154.847,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Rdr17gnCkjt2evrVHGdwTJ",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60282-dup",
+          "invoice_id": "inv-60282",
+          "policy_check_id": "pc-001",
+          "reason": "Duplicate charge: two $49.00 invoices paid on 2026-05-12 (inv-60281 at 09:00, inv-60282 at 09:03). Refund the second in full; within 14-day monthly window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046286999999999995,
+    "input_tokens": 6145,
+    "output_tokens": 240
+  }
+}

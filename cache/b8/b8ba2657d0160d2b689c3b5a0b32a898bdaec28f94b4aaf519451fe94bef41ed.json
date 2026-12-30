@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2537.51,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSuQYKEAgkGAI4AUIIdGhpbmtpbmcSDJGjF1lKszg460bCZxoM9nHcKvoIx+K1C2TwIjCr6QzJnQB+/USB+39LNvRgIMXTuVRS9dhg0swlzXRRiJRrQNbNWhDy/C31RVkmwNgq1gUXbkJ01VJowwxWqaW81rP/JOyOgqjlv2jn6ex/nOu54vycSJ7MPPpInsfKT/eGqOldLuJfjaoVGKasTG8VA8cUT9QJEkdRVR8fHx8oGdNZcGxY9LQno/vVBK/GCHg8n3T9W0y3wFZj58713lQHW0yHvAvnnJh2tLXUpvvnoXk0+G7y611H3yX8ZnncG5bWVg9rVcDc+7UsgN9YZ3e3eIEFYTLNFuZCCy46fWVEsUK+M+bY91/573tJ7pwGy5cbLeFoV+XVJukDEe41PQmdYDjWTtx0wtEjz0hdhfcCg6BVtpTTcpKDINXgnZ3cn+aFEfNWcR9pxuZTeABM0R9yjxSFWLODmx+BA1LhhDBq0XTTHiVTA1FcySkHJYVgQJsJDjkn9wnV2mqxcsFkdBBGjW+CuLpnnSWTLyUwWdXemBofAa3fquhGYJDnhZ3+eqRf7CXAGp67UOQUiDbAui58Z/7IajJSQNVhOau//5TJnJ2HwHyWtPzhgXqmBS49EnwGk58XtuKAwJQL5oUE49oNR9e8t93DFtb/rCb11UPfuthEgmlaA3vJpkUUspHgEm+lKJSKDSGQGIOax7EfH0QDh9xlFxXnVbloYkm7lKUgIbWuxA8z5VEQKHiVUCAY8tlG2NyDaLg+3OjMfG5czsBAC4WFBp9QsDf2+Jw5lFZkxtypb4hX1PmSpj4K/Uq1Q/f2PA+Ykf5qPjqGg2JFZIT76Y+KQi2bDBw2nztDni+Io+4i7+9ZAHZARrY6LPChm7uQ1Arcb0qGGJUJpJGv57eA6Z5gFHU423vSaVH1eCv7vFntrr9lcQIttGTTeLPdEI4Yv2mJzQZpwEGQplU8r54BrieKcnx3mlDe7aRYRj5sce/RMrHxN1MAtnbFoIATn+Mpm1hFvYO4UtRkWjimt4Zy3AxVPSIE3cAMH3KLEYl6gbTxZCb9CSAlrfsKvRo1UM7Ggzb74gQNOkQYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GV6edsrJcFmzYoSE17v927",
+        "input": {
+          "question": "Monthly plan customer (UK) paid a $39.00 monthly subscription payment on 8 May 2026 and asks for a refund on 21 May 2026, 13 days later, as they launched on 12 May. Is the payment refundable, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DDeFYS5x2vJZMkeJJmQ8Cs",
+        "input": {
+          "invoice_id": "inv-60092"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032735,
+    "input_tokens": 5597,
+    "output_tokens": 271
+  }
+}

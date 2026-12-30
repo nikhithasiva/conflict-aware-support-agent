@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2006.129,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDPJC3BSM4nGT16tN3RoMDka1+wjhg6652MMCIjASQAXz/34EoJG6LUgEkMyxsVQxwYyorwGZlZiabzp4yc7Gkm0bsW48hxuZmrvmcZAqswUF9QbtUNQak5DMmnnjsmNu4ukiQpUkpWmY1aejdGRkVcP/V97XVWRLi5/ukW4w7mFT2GsqdTDCn6ta8V4+mupHPJl2+4v6/o21NXzpyt8iwT1wpE/E+13KfdAJhqQ7VBwJ1EihZ/Dsqu10Qi3+jRR2AMQhA+S592rBVTtytiZI8d6H83mrWCz14q40VuY8qwikIw94AH3lcwVck5oWjGj4FlD5yxH8xyoRcyKGxu7ct+U6alBuYTG4jjGc/+6IxZVckZaNR8bwr7FNdrsfGPMoeuJD6mUb32LXzsKmbawArqNRrbFgcrIofZS0beoT5Kb3NlZ76GGvU8xRZjM9OdtwGlxAeQdoBaX54qhDX3lj4zHGVBm/wyuAYRy8PDF+xzC6XyIE4vevnQc0i1ndUyLeaEjQMcYpokpcS+Yr5K+Rk2pxli8uDOsyEErpGNIFWRTocV1T7obdF4yDycKVffP2YKpI1qLTzYRpK5idTJzh2588hyo9nZyzUaZ4ZSMYoF38tBt6ZNvQwcxAVqAqqKiHFaN19tSFo57yG2vvF0dVFWuC5dpBa6S/Hpzp864vdyhhy5b4P0NTEF1YKTPLEHuONSkQOp7/+xVWfu4GvyXrhP5ebnde2MPch9K9IPFJ+D5PCvH3F4xV289NgpBxvDApcAFp5+k/bma52eQPQ4JfVamBXm/GCd3c3OEr4uYLVo/SY+ZzJbFZL27A7AXNiQmaJ5qiH2joq2gN6oEi9Ae6WV6OO1QZ02ytiKKM8cJt1LfXP3TnFvF6iXkaG1baw80J3P6zpWGA8p7/q7aSFtGNSC/1/Y3E7ZxYJfisqqgo59X89I8qdzfV02j8oDr3S9P9A7vUVZEsYFGiT4T0xCmJqLi4pvhNOc9s9ms202puh/lSWXkLm28iqu3MKFjUJU8HO3NnGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ACA2NpoJ9Uc5conPLKLNRb",
+        "input": {
+          "question": "Monthly plan customer in the US paid a $49 invoice 7 days ago (May 11, 2026) and asks for a full refund today (May 18, 2026). Is it refundable, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017C38wqm5Fw9Jpjikhvkryc",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027716999999999998,
+    "input_tokens": 5479,
+    "output_tokens": 222
+  }
+}

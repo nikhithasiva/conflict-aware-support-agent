@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2287.598,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDBz2M6+yK+BtbfnURBoMLcEEEq2NdFfTkmN9IjCLv4fJgl+h4QwacnEXGtTQH+UNGIxvGRzTQ15YDGatty4RztoBQR8wyb2fQ7FgPUUqlgYqK8dps9K/lQlZ7NrV63dEhdLFZgqUv661ST1IPXvH6EGNv+uBcMt6DgaFmjEbIkmY1ZqQIaKMX7YhViVyxIk8m4wOnIvzarbtezloIJETutmI8XFYnzZwP39AxswiZVWv/z5onPhXqPQ7IcZg65gZZR+ZwxUm8qgg7YBf9kLiDVBmPagKL4IPDVN+w6LGbpgp6Kl6qDcWXB8NIRf5cX1ht5eC6PO4L/g2eJR5IF8vdoTkPGxkgYSczxesXR4e4Mb9R6An3g/2nNQs714wWqZN/KG0lpSQNnnPwIOpieQvYlmcn3rFnKkGUtM6XKc0yIs6PVxbinDeoGKoUq+byVVMdlK97/mq2SQn5wZ5xQmbvfYvLOaErFtfo25TgNU39tq44bf0SCGMSscYmszLIz+FvKoN8/VIHGuCEuypAuNnsrMBeLxEZ7tIZl30nyxM+H7T8UWEmqne9APJusqSljjR6VoK5ROVo8Cc1VtTzEa4B9qbim7whL619F4Xu7rGS/JY7ESqE6T1j32WmXSvpzfn/R0nDDCmhtWB9hVujd2/c1x87KjVFKpX522LkQ+URUyh3s8CLPspHtSPVkd+jQSB/ZW5ha45Pfsvu9vOKGhYRpOs76wWKXZP3Wg5aLwkKNycOdZRLx6ZxV8UYvskiDDz37mXj3rr4FRaE0vRBV/7ya2KlIN/Eblq0I0l7Wfud3wMA6p+06RIj2P/Wk2F+PzKKkFVQQSLd7ZoNPt898JYnbmK6lzD13fRL+BnapnOPlIlONhLyw+MMBV3dYkcjXjVsZ8P+kBSjdtPRS7X6rI7y7a1xiLc5vXHTsHnF+r4+02OUnDnByPmGyq6dxxti9xF4lc8VrjO8SUzVh+CaBkXa8NnjM9kHnwV9/R84hP6IiLfBePOuO+SJ+ujmDAEKwWcAx2gonJd7z7rtLBtE9PTvRg5oZdDfz77RW+iiCLvx/3kdl9sgGnWMh5EMIjepNAEDANRFmijHBJxlbPb+d284oAEB/UtVb5aU4h4sXTcuxMJ8mxZ/KH8zecnQpipQqysesIje978GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TJ3vVRB9PiJ8XomhJoYCmj",
+        "input": {
+          "question": "Is a monthly-plan customer entitled to a refund of a monthly charge within 14 days of payment? How is the 14 days counted (which time zone/date), and are there exceptions? Customer is in Australia on the monthly plan."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029778,
+    "input_tokens": 5540,
+    "output_tokens": 242
+  }
+}

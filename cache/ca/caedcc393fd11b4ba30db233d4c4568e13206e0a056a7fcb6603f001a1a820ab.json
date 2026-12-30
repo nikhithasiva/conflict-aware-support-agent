@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1759.569,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmwYKEAgkGAI4AUIIdGhpbmtpbmcSDNmwkZeTk+pQ49kbXRoMw0ivmMIXsEjEvDAxIjBwIBj31VrbIv053e8ega77iRKFEq8+deYngPWUWzjCjRDwoEWrvT1u2+6ApmsDmK8quAUpg+7xYWB8Ssu9j339STwhAsQw4jrIc9Cz/AqTHLOtS8nl7lNeR3uSztlDHW1u39QFsLicClpLSrFZEh+L+EzQS7Mg4XwKzgCgJ1Pxa8LW1rlXTkHYW7UhypHHnGakKSs96Ji3IjaI6l6NHwuYWpojT0teECd0jV47xrDlFoWmhWgBzFsSPvt+CaLioYas+cQs2FsfpbjOHhYr3J4lY53FrmrUb0YQR8UN8nQRCFN3ToGJeVPvC3aHKWVftlDm4bvt4XlWRXwNUl2GFpZw4umjO1BuePPTOonmM6ylfGX7xJeNMtFKBqvsxM3eyZlBkqwitZItV6wkN8cCS3eYzx+qYA1+ZgaaoS2ePdNllcRYarJHuXskfDoktEaCuFpgrZmah+nFFzO1UMl800X+/ZJs6BgXTsnu5kDzxCic0vnvimCx88wnps4rGGlv9nbdV3tPqI1C6P/fF++iSbSmSSCISqj86NZ2B2/UauSdOzx1S8kzo30nQm3rbYveGiqPD79jRFeZg7XzSZCMRKf+uvnY9ACqzzRb+rQwTYLaUaPl/SSQ8I0kiSv/qPVLnyRZAsTM6hqZMQJiNWTB188LBVh19oiBCPwohk4GM85ch+/bhjeOjVcLKm8mGl2Bo6hvHu0QXHzheSuY0Y2zl2xDScPymvBKCV+md0ghFj5SG9UYzcTICQmStqe1LjRUI8C4o0+ZCeKHXm+9zfym81snwu27SlJNRN+H7jWFsZaQdtAPoHUROXbe5AYT8xsszoQuSEvABozzRGR/i5slC6hzrAuVq88OUoLgabV2AeVGwivvfT/a2527BxZWdLuXvWOSuc/pzufb9WuR0rQnWwyaDUdr/xetdegx/Q4V+5PpM6zuNw7VAsHzWLYAs8aQ9sPGekmVzSHV96Twfe5hDpZRoSgKykaMMTBgO7MYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017EjdNgmxC8KPoG4D43dnP6",
+        "input": {
+          "question": "Customer is on the monthly plan, paid $39 invoice on 2026-05-03 and asks for a refund on 2026-05-23 (20 days later). What is the refund window and is this refundable?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022519000000000003,
+    "input_tokens": 5581,
+    "output_tokens": 169
+  }
+}

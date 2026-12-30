@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2490.037,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ULMHirFoG2f1AgdqxNCu6H",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for getting in touch. I've requested a refund of $49.00 for this month's charge (paid May 12, 2026). It's waiting for approval by a teammate, so it isn't refunded yet. Monthly plans can be refunded within 14 days of payment, and this charge is inside that window.\n\nI can't request a refund for the charge from March 12, 2026. It was paid more than 14 days ago, which is outside the refund window for monthly plans. The policy has no exception for low usage.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041477,
+    "input_tokens": 6555,
+    "output_tokens": 279
+  }
+}

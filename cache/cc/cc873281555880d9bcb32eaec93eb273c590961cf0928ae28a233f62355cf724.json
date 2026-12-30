@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2564.816,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011mAwSb6v935YohpMjQHNpJ",
+        "input": {
+          "question": "Annual plan customer in the UK paid by bank transfer on 2026-03-30 ($390). Today is 2026-05-14 (45 days later). Is the annual fee refundable, what is the refund window, and how long does an approved refund take to arrive by bank transfer?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RmJ3iA9FaQ2EWRQXh7iyRi",
+        "input": {
+          "invoice_id": "inv-60041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027029000000000003,
+    "input_tokens": 5491,
+    "output_tokens": 215
+  }
+}

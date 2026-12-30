@@ -1,0 +1,28 @@
+{
+  "duration_ms": 4853.887,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Monthly-plan refunds can be requested up to 14 days after payment, so a request on day 14 is within the limit.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The monthly-plan refund window is 14 days from payment, which matches the Billing FAQ. Day 15 would fall outside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days are counted from the date the payment was taken. The passages do not name a time zone.",
+        "quote": "The window is counted from the date the payment was taken."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.013134,
+    "input_tokens": 3332,
+    "output_tokens": 647
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2632.589,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GeRcYjTEm4TvpsdKkpqbcg",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-60092-1",
+          "invoice_id": "inv-60092",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requested refund of the 8 May 2026 payment (Friday before 12 May launch). Monthly plan, requested 21 May, day 13 of the 14-day window. Full $39.00 remains refundable. The later $5 seat invoice inv-60093 is not to be refunded."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036919,
+    "input_tokens": 6337,
+    "output_tokens": 262
+  }
+}

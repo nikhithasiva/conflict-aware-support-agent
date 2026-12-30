@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1982.768,
+  "response": {
+    "content": [
+      {
+        "text": "The new address is missing, so I need to ask for it.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YG4voU1X94t2kUp96PyrDt",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with that. Which email address would you like us to use as the new billing email? Once you send it, I'll submit the change request. A teammate has to approve it before the address is updated.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022166,
+    "input_tokens": 5128,
+    "output_tokens": 170
+  }
+}

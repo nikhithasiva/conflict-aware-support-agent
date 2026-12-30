@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2328.214,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T5B9UEYqruAo2FkiH6csnq",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. Our refund policy allows refunds within 14 days of payment on monthly plans. Your latest charge was taken on 3 April by Sydney time. That is 2 April in UTC, which is how our records store the time. Our policy doesn't say which time zone the 14 days are counted in, so I can't confirm whether your request is inside the window. I've passed it to a teammate to decide. They will follow up with you. I haven't requested a refund yet, and nothing has been refunded.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0057261000000000005,
+    "input_tokens": 7283,
+    "output_tokens": 257
+  }
+}

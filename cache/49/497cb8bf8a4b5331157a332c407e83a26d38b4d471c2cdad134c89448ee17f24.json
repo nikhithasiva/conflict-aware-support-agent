@@ -1,0 +1,42 @@
+{
+  "duration_ms": 1946.171,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSqQcKEAgkGAI4AUIIdGhpbmtpbmcSDJXvbGsyMVAQ7Ahl6xoM+rGwGudPqIGcOGb5IjC44CtXe8et1VkqyLj/KXsG8TSHlxiMIIHt0G5DE8sEwv83mttZt+pSLdFLisgFtAAqxganjQ1CDawpzSldAatj16RrGf5xRwg2FY36wCeHMxfzOuNdsmLWJk+OdPCa2LGzunql5bdPmSW22JhxKpp0Co6fUhaj5Q8i4nV3D/DJZqTYSUPkFrvJddjehSFmAiYUULJY1GEzhpS44b6NEHoE3olAZ/YQMvynrmdlP2NjQmCSDaFzJLMfY30Eg2AYlHnkl7DROaE4fqZqc/Q8zt7a7poi5fCwRLn+rkVMobNXM391APcjSzpstNhcJ2l3c5qOc4912sOcqEOJEvJRlmHF8bLQsdTAeZNQ/2Wor8A/MdS0zucsKyml8eYwxTgGnHnI4KP/5OkvnV9YzZX8eu7TpMWqVcGcBrCQL081ZsSmYVNmIJyC1PsxKBPb0ITjzHIX/KdOS3rw7o467HTVGDtvjLi8atGJabcg2/LK3bv5waeIxJ7iDEN0pQF5ZVcLRnZRwHOvkQHCVX+C5dvez/M0pk+81uSYgfoq15k5rIUQTVaK7ZiKZ9pyTaJshxi0lrqosCOC1XT3xicq5MgT9qFLfnaWtZjOj+SmtkcBWKyqOPWa3M1+hqwmtiuZ4APifK4OGBFiQhiHrOZOI7eVGqIQ2SsD2fTpNpiC8GieFb7TPfx+kOEdDD5O0B1wrOETnZfqMC+JcpeJvi1jkQnedNb9DzXY59zkegAhFmn/NatruOcuq+lUmGAgxnCZePy6uuPIb6++NRJZSQ3kr/lKYW7cNkUrWTGE3BxV/VrmNuFyN20rS506snrQ5WjNmcJlJQj90K0+cYBrOQiwmx4Jhnxtop4KpIHFwuOimgN0f0K4AbDuZmQRHSzO5HYM/XSSXwBFIUk86ALycyT7ObBj5jruv2nAWfXrn1dPnKJFT2C2FrvgInQz+XvCGrhfG6zWPrvhJIs4AYoM/jEaU09rsQF6uw5Awf+MmRKZNirXoR+DIrPjOcxQcDE83sfj/3Csyz1WKsNhQetOs8EF6z9bBAd5trR9BOQ6VfDFScVYpMnQ/o4z6e86+amIc58B/HaXE88H4ZleB47S4bBpoqR59ss5EyPiYZ0Nm0FhRKtC7oR3gwBLd+SOnPuYmrNhbo7Fq4rATg4zyoKhP+2sHl4CfuMV8bN6aRjHHrAIGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011ZX6CwYdAsgzQCq7Tj8nxx",
+        "input": {
+          "invoice_id": "inv-60291"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014RKnqk3RT13zKk3qEKGz9w",
+        "input": {
+          "idempotency_key": "email-change-cus-2029-books-handover",
+          "new_email": "books.handover@example.com",
+          "reason": "Customer asked for invoices to be sent to books.handover@example.com instead of the current billing address."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046108,
+    "input_tokens": 7362,
+    "output_tokens": 257
+  }
+}

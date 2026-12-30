@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2098.912,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS1wUKEAgkGAI4AUIIdGhpbmtpbmcSDFS41rOcodpnpI48YRoMpxg8dTSI3yF8E0Z3IjAZhjZgNAvw4yBYiqjvEcX0TAQ70QnaondRuHa0a9v7qZZ98qy24Vc3g2me+AZdgqUq9AS9tId1FOIimTpO/YRlVC6dG32o94UJQ0vfSB8nB3HSIYiDAFncAVL42XNpSVa9/HPr50em+CyVVJXeL5ZqRj/6ddoGmGAlhUZHLx+CcQft0uFGdhFJQ8jbUbmBLQwpy9hpSJtq+1W5tOdi9jfE6vovQ65j3OWRuRsdPBRL6ScUO/65gDLeLMT+U5DbSfJ48W5PHTJ5M5gpCyS1qUJeGI+Dywh3AGqbuW+sw0nG5sk1eM1t+l3zn7SyyxAxe/xBudb0HUC41mTJq1Fe+D+Hb/PzhKLbum5Fn+Rr6MCQSuOdecpHzkkCWptqac7L/widfDnehBcQTljcqieOpoPRvRXlOQm9X1OLjnaybmIlUytNRf1SZbmS5PWi1R9aU/f/JGdNpbZqAQHl0aQLokIcyY3Ylcts1Rxa66Hve1pWB+d1hOL9PxuFTxBWAkhPOJ5sN7uEsn4xos+JBHnrN3AF4TDWBq+tff8jXgN7jTzwxIvWKDbqejMJRkYhQh7LCkcHccb3yP8i4A00OlUH1l9Hz87v+S16TVDubGAeIUxDcoZMH58Uxn+W1XBB4aD4sqkoL5iBZw0yfhRBth5O+u0XcPir+xrhRcTQomJ+Xs6ovypRD2TGzOEvxx4g/bUK2GQy8eXHzIvx79y7N7iu7HjJtIGDNUcEi/opGXT0OJ2jio3NtJJuohvBAWTILhLHdosqq8QH6cFekvCa8XmSC+1AMQedIT/JUkvB5A7rv3ELZWwswE4XzhZQhmALbbs3j+tEQaHXQLQt94L0EIEN1qlepU1bUT5sgKWhptjaEEkvz9eyvzDB+E9szSAJZbtImmmseg1b7R8LGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01U5vTrmTmyscdWHV4Eu2DBo",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a $12 monthly invoice paid 5 days ago, if they no longer need the product? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FKeJ465ATrKekHA7MffKX4",
+        "input": {
+          "invoice_id": "inv-60012"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024636999999999997,
+    "input_tokens": 5499,
+    "output_tokens": 191
+  }
+}

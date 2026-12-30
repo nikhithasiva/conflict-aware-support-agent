@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2227.112,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014WTVB9QvsRnzSigUvECttq",
+        "input": {
+          "question": "Can a monthly-plan customer in the UK get a refund of this month's $17 payment (paid 7 days ago, 2026-04-13) because they are closing their business?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Kd8rYNApoHvhnz36QERp3S",
+        "input": {
+          "invoice_id": "inv-60022"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022686,
+    "input_tokens": 5548,
+    "output_tokens": 171
+  }
+}

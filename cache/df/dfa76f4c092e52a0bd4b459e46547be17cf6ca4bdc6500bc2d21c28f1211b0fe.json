@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1895.177,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7gUKEAgkGAI4AUIIdGhpbmtpbmcSDLLFyxZLOk2oWCY/iBoMv6f6Leo39iq1zifoIjBvA79Px96f1HaWwZi7fQlSbAH39WWLY4EJX1nl46e2tZb06Ufv6MH/fflU5gHDFtAqiwWv+FiSw+9BhQ1vw1JQGTOaguobqrv2/VHcLaKeVIz1DVvL8P5J03JplLb/YBQemx6Fbv/r2XWcExNLTOpHFScb+Laz17WehYiKz0KebGGOVO4C5ujMKRjvbEBBmMh9M/hFNDCShI0qDtXCwkBdB0KYELVzps2ccV1CIySoaiPPqgUt/TXK/Td4FoYiQrxte9USIPe+LektQu7xpbYZn/Vp8hlfEMbeCf9LV0lqTvvMLDBUKtlbn+Cypgizk2bOqyelGp0eZrSRdGDAnGmjQXj/To5BeM4+n4CqcN6gE7CWCORhw++VhOBU8g02DSfB2bDqGxFzk4XZ3gMZ8OeuTjkKi7AJHT8hkrGrN0tnMOkoXfnwkQz0TNT42+2uaS0PwTk8OhpbwWYAzIQ3PJhE9S2eEwtrggfvLDTJyZa4TwsBGuB63qMHcktBez5IFPFWOgGESv+GBWvMY0NZsOfTSTH8EXeklHrdmLxXEcgOyPzq2WDniU5DPlEmi9HNxBaJvDqklHgjII4pbFUsNSIrHqaRrZdWcCzO2Ky/R6S88b+UbfHiMKZeBkgSvw7VWWl8uKYflEibKyiAwcqVBuQshDEu+QaivlFxvoUcG2q6MqPddh+vb3xgRTJiv/LcRZyU4fGfUPp+CDqoQ1SBe0TCj2UBfHdFvItoFUInurw7sm8C71LBIEzOJz0WqjAdp1DqSym79HFS8LhD+PtBjp/nH6po/r4m5/3BZ4u6IVcwG0s+IldDRBPxd9SbZktZ+24TGggEsuwdXIdmQJxGonPWIaP+5Cd2kDwYvDnkEePRcMPORYGa5LWTHpFxji1AgFyxeMYC4/TjruWILhwiyI5s1nJjUcE8Yf7MFUoaCXUYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01J5ez18ezeDQJ4Byc9fEN5G",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a monthly payment made 11 days ago (paid 2026-05-06, today 2026-05-17)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Sz5Fk8vHnUsxBAmzxkZSmA",
+        "input": {
+          "invoice_id": "inv-60152"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026002,
+    "input_tokens": 5464,
+    "output_tokens": 205
+  }
+}

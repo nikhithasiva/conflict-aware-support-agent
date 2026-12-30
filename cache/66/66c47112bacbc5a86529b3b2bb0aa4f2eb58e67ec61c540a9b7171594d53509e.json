@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2713.688,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9AUKEAgkGAI4AUIIdGhpbmtpbmcSDGXBL2axceMxJLuTPBoMnZik786E4xWweoCyIjCkQyfTZ3bwJyg0ySQYf/ccxAYYqK+iyGY3pFiNnz2ZlEvkmsxtDdxKoTqfCchZfRQqkQWJKYhZ0YtX9lIOO0VsqXdxBitRtubThVjep2tZnucGjQDSQNmgSGVcQaSgZpD5Jjt1FGjxZuBhGcQoDNwFW78jWwEQumErB+qNgzPuCRPUSi+r0Pz8aXp+b5kL3EJjh8iOkD8lX5F5UkafCxafHiEOUJQ9CfnyQEg66zL7U7y2LuOeudaOGZjoKlwMKKPYImYHdFFady5nVMEnKWParMBeREusFiJ5I8r8iGleFdJiqgaYFmKakXBX+zcXBvvYdUMAFJYQNougUFM5FWSXaFAJVntZ6q0W4FO3SMSTzuHzBDtNSTA0xhWwSP03bGJk7VOWWV8yczjFiFgOyMtjfS+r7elinM310UfBTWaNvK02SGrf2kKctVBEB5JOJSOBs/dNT391HnSvloKhL15Ua9GvrJRep3GqYo+kiD2QuedyefUVBg/ICT5LLFfEneR26RCKpKuA/5dkm37K/JYC12IfmsJN5MembX2n6QhONLNt+FQZFeJEkvx+wTkDBa546EiZ9qCiAb1BhYrhn8rsxV2RaBaWDLFN1uWQE4TnqycP6vr8/hQb6LJQLa1+VBhvoEDI77Pr6DbWzhKEJV+GlAcPK/ieOG/Fw3OcPAayeQ/oEKWTa11z3SNnKNph58de3X90KE+tDTB36+3aXNqZYvqaLH3pOXclO1m4Ck0sepy4T7OPnY/qs4LvRMZQGLnjCHvpVIvaGFaT2X6uEfEgu0dyvjyfKijgbdFZxWygJD+8vRj6jWYzGbx9TcrU8zsAu4S63SoarOJLS3AHiC2IYP63yubu2uljQXVQAtbAO7sbpe4FJWwypqYNOryYadGcnODcwc7z3duHJVJyqLqhLHTTO6sq+5kv55CDUrjxKs1HYVIYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016hqtrszv655LXUjLEbnokQ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello,\n\nOn timing: if a refund is approved for an invoice paid by bank transfer, it arrives within 10 business days.\n\nOn your annual fee: I'm sorry, but I can't request a refund for it. Annual plans can be refunded within 30 days of payment. Our records show your annual invoice (inv-60041, $390.00) was paid on 30 March 2026. That was 45 days ago, so it is outside the refund window.\n\nIf there's something else we can help with, please let us know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052429,
+    "input_tokens": 6199,
+    "output_tokens": 292
+  }
+}

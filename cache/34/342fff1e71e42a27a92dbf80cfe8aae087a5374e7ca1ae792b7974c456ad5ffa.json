@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1574.239,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013itmyH38F5j1JKVQYHEjnE",
+        "input": {
+          "idempotency_key": "email-tk-2018-spare-change",
+          "new_email": "spare.change@example.com",
+          "reason": "Customer asked on ticket tk-2018 to move the billing email to spare.change@example.com."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039858,
+    "input_tokens": 7560,
+    "output_tokens": 151
+  }
+}

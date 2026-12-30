@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3695.432,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/AYKEAgkGAI4AUIIdGhpbmtpbmcSDJMT/95pQvIZtECGoBoM6qDs10yWVjmLQxrGIjDlNacMOc93LnAa81GV3beN4EgguC72AQPzJ913zndvI0xD33x1F/LPdTKYZTCyymoqmQb7rJNXW+rsJdFG0HLBAIXQipZ+SOb94GbYLHpI3tlMwFho4+zV7dB0BKHtwlPpjjhnY27m3uhqgYg0h3jmhHFAfRgTGIT2KgQZNS144ssPUO2vtCB1846C8iLrs7MFKD1p2NlTINd8SnS9V8MkomEnyEK12oudQlxuY+WPTxVqiHEXz3CGqutjYVSwgbYxunVVoWhKu3fxyxEMpgeXumblY0t+q4N8EYFCQHIGu/a7ratj/eC+B87xek2O+nvGZYqg+Ruax2EGbDUvzV7LYEdwnEiCV4n9jo4ccYZ6VxmgzcQcsrX1KJwRzq7QP5rxRW87jXYL4qC++0qCnLNAeYohLuUE635CSNrTbLzCiih8zt3XSZsEvooN8ky/tKhTWr6Ja95xsccBX8fKwyR7MaKDJOpvqHlZ/aTOUOtI0je1B9jrnP0xJe/EbGhfjtvh1MsHhdVqkWmYy6ow9DpEQHaZ49moJwPbfHNKH72JIVma4AGDmb0/ElXlikimA5DRNZsiWT2r7XXBMUxsdYu7DqLQL6+B7/0H8U3N7wj5XJeYrj5RZ5OJgu+92hZiWp3bzXEE51pLczPbjCgiEN9pz+RnS3sMExwOO2ydqOEWD6W4Eldcf7SMBrK3/QadF5a0xE3RHNmxYlJPTxR1dn7ZuJrf46USwP3jX4TEwa1CTSGL3xIuDcChFxRNseOPM8BzuwaPoZP9CJguHCjBleAbYayLIK2XS3/d+8xoRp1m6ejrJQ5kaN2VxVbDQKnTU5AXtp9X9HQeOC3svHNZDTh7Zw5L/B81VSd5xyj18opZNzY7KLkNFMt5NUJOm/iZ11awy+NguvUxsz269CoRJblr5CR1xY0hfYZzQnw5+aTHzIvLKiUmtER3yV2HGJGSaSF0YgOJcNLefK7mfONodn5hmDplayovZRPC1MqeIFWySyCXjtVryHTimz6l1vJoxRWgIbSs7tqz3mPvEN7rCRuJeT8lb+XUtYj0Mv6DOd1L+BJFu4wu5UCByMhixSOKBCuGkcYvLIMUxoztJqLrP89g1Z4RZiHSUErPvuRaGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NrPjstfJaxNsUkVjkiGuFt",
+        "input": {
+          "idempotency_key": "tk-2030-email-1",
+          "new_email": "accounts.castellane@example.com",
+          "reason": "Customer asked to change billing email from info.castellane@example.com to accounts.castellane@example.com (same domain, 'accounts' replacing 'info' before the dot)."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041407,
+    "input_tokens": 5925,
+    "output_tokens": 227
+  }
+}

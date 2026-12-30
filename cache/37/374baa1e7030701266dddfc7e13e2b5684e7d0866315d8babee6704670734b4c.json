@@ -1,0 +1,38 @@
+{
+  "duration_ms": 4960.308,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plans can get a refund within 14 days of payment, with no region restriction stated.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days are counted from the date the payment was taken. No time zone is specified.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund applies to new subscriptions and renewals, and covers the subscription charge only.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "This agrees that monthly plans have a 14-day refund window after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "A refunded subscription charge is refunded in full. Partial refunds are not offered.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.013866,
+    "input_tokens": 3288,
+    "output_tokens": 729
+  }
+}

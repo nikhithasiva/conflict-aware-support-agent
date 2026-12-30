@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3543.118,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwQgKEAgkGAI4AUIIdGhpbmtpbmcSDPws2T3NpWzYTl12JxoMivm4Erg+Zyfhbku1IjAqnpI3lPgcncKYj/paL6H0Fc0I+0alhkylNClMNM505YvjaSB86wOz4FzN7EJSnAcq3gccr3cddUi7L2O0iM3DzESBCWv67bbCGkHjwpND+xpzzwbe9Z4xzvIDO3JY2Hiyqjfct9Gx2U1tPJ1YQVR0vikXk9hKgJzQJvizo9H4Lc8X3bCX4VX/MVH52Qz5Gaz+Vrz9rto3LfiNi/2A8r47xMOt6fh5ZXybHdKxG6lLFIGABavOfFI03EjRvldelt8vWhi/5W7Muynpq3zLPLl12ORwR1efkwz9DWZN0CZB88A1GbsLCGobJ/2d4mAglQGtikLwkFx8lHhY6Vh35MK2EWn2dTaLPr7dbGOW75fAtSI6BxrkrLRc1tjO7goQXl995H5HvZdEnYiQp6HYklbCgv2GKj+ORpLlU3HQMJUpmMc4NMuTYfhzGS+sZtkli2qVsmjIU5ZaXwJ9cKEP8i+LVAFGEKZbzNwDvbnjMvho8Il7ANQXphsijrCLv1uxPML+ghfxugPUq5U4gS+3NlJRsmm/dsYyB+kiQO8ssWTZU7DOjZcGF2zJgBiUCrZQ/v2THNUJRpNqBBwo5tcJC6hHufZJb2VmYZGDO6wzeJ20YDFax64TgacsqbIy2hOQO7gKH5qzJwYZb/J/q93fcDHqBQvFsEsXHHrSP1g5X66DAoboweffTfhhS9UAnFDYIO/Pkhv4pnkoWtCFPaqCUHl2TnMtBiKRV0z3NProjKnIS6pZMb1lQOrKcLtYG5EmGycQ40d2savm0fglKuWy/FL17ylNHiGEVxpFBrbG40MjK5gZnAvac6zokwo5mdsWy4HDjXEOUmxPEM4ViMiE/cc6YvgUB03jh2E4w866NzOrX/Z9gx6HBSPTDzcUoQjbsaECKyiDRRllh2GyuDJmaEvFUGgsN4HZUGSFfC7mMCBbGug4KtumY0J1o3UFWtT7r1/Olc4ZehSxPZCESMfC8nPt8FQmbPPiPyv48Quy+kI2RB8QVw24G4XdMOKSz/Tg/aTs8DRKYX1cyXfhXi3ODy7SwIoKDsfQsCdZLFr/Ih/LAkMF9H9PfZ/FjVT4HTOSmq6ZG0fZD4OQulvPo2kC7eR4CTBcskk8hvxCSWd+fzcm4Fze8ovL2CCNDMczXeoGlIgA0HVMZM3LAYpEU4Hk5E7xudnFiVOwdf65aTAIp4ry/I58+fnWeIvxKs/kn2mt6f8vn7WPPOU4Pb528oZddG0ZE+RovxfsKuwWru3pbriEZ0zqxu4ahNwWK+DZ+TYyWJhTwQTm9rpJTt3A/ON3YkoC4ektP6GDgQyzwmJvUAP4TpjFpk8FQm75DBndYNXPEAka0kni4XsouGn12SjQmYCJbTPJRkjLA+teKU/NjpxQzAAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FBhT9ei72cG86sUSBsafL2",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. I can't find a June payment on your account. The only payments on record are $39.00 on 1 May 2026 and $5.00 on 22 May 2026. The June renewal hasn't been charged yet, so there's nothing to refund for June.\n\nI haven't requested a refund on any other payment. Do you want a refund for one of the May payments? Or do you want to change or stop the June renewal before it's charged? If it's a May payment, tell me which one and why, and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004532100000000001,
+    "input_tokens": 5483,
+    "output_tokens": 398
+  }
+}

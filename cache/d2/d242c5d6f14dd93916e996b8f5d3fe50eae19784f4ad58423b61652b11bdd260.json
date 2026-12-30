@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3518.826,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkwYKEAgkGAI4AUIIdGhpbmtpbmcSDN7ZyrW8yuE+wk33NhoMPVUV8NOM7s5TXwHqIjDPQl9oQikJGrVL54cgXInQCjz3/35vr5MKiPp4OW3eu72mN0VWVJbNq6nskOsQxZwqsAXPLjn6OQv2938DM7Av7rp1FjVjLW2P74LvabXD3wZDewMWnoHVhTBfUY4VjIZCAWNRfXvHQoMmF9czeGbNzZq8ARIpod/O7vVPy9ak7UWEBm2kr9ceqSc+fuvqT1pRp2s6EJ3d2sJbLABI5haF2jAhTeMEV96Tw6zri+3t/NcPPd6GTmRf4NkLVdqNKNMUxYs6F2ybPm3C2nVhlCT/ZcoawPk6lnfOAkBiVoENtieMykhmFFw9BznIAkkjnQauB5CkjQBOVFyeVMMfeliBlB0Eh70oEPeYRqYHidfZg6Ry+X1n1Jy63YX0OyGSRTsjIRpKeLZEzIWWw4ixwDcRuou8PZK3dWbQ+tMQmTrtV4ApSM90zkPBFa8Nn6lCCgo6j0JJRGUU7wOUcaeFQuQ3aSA3kuLLc41xU6JYp4DPnLN7NbawPDxafPP796Ku0oY1IxbfJmFU0XEuK/smz8wATk9G2M4Iv/6LnBjOP7khWTZZjr+gAon7HbIMMRC0yHjKL9NMmHsmPJ78lr+XmjHjJoXJN3L7l5/UHJJqDC2NhXqeLyb4vQmzUqyX6uuA4tmOtS4keTBTQkbFprB0j21Q5c+AW/iNAkddquNMkKxDn9B07rDwoZb36mRhkrIxICdAgbZUIDbbce3L+jwWq4Dun+YIjWYzNoDVHLe30MtgHGcVfYlluu9iL7qRFCpdcEqjH9s1n6/6J2hp/j44XBogFtyCURtGqvVwhU3DRHwIL4n/knUrgUKRNrLpY1giecjm4+JLaWZVVlOZmgtmOcdGJTbSEHtwEYNsF/YbmsE4jK+62/oz5phSRbvJou4NBMdG20OpR5xGflJxOqC5q+wSWKe7xRNTWrQcIiKZmodLRA52/3Rm9l1ZdscTC72CO2HpcrbGOd/yLL/xdt0Ob+XyjwRZGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017bk2uS1iUKzYznBAGSXk2Z",
+        "input": {
+          "idempotency_key": "esc-tk-2011-1",
+          "note": "Customer cus-2011 (annual, CA) is closing the account and asks for a refund of the unused remainder of annual invoice inv-60111 ($390, paid 2026-05-04, 14 days before today 2026-05-18). Invoice already has a completed refund ref-60111 of $100 (2026-05-08). The invoice shows 9000 cents pending refund, yet list_pending_actions shows none on this ticket, so please check where that pending amount comes from. Remaining refundable is 20000 cents. Policy check pc-001 returned a conflict: 'partial-refunds' says partial refunds of subscription charges are not offered, while 'credit-notes' says support can refund part of a subscription charge. The first is likely stale. No refund has been proposed. Please decide the policy and the amount.",
+          "reason": "Help-centre articles conflict on whether a partial refund of an annual subscription charge is allowed."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006899,
+    "input_tokens": 6208,
+    "output_tokens": 440
+  }
+}

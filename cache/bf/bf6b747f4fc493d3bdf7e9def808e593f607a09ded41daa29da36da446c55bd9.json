@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2423.452,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014S466YoX2NutpZEmhRnPqo",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. Monthly-plan refunds can be requested within 14 days of payment, counted from the date the payment was taken. Our records show the $39.00 payment as 2 April at 22:40 UTC, which is 3 April in Sydney. Our policy doesn't say which time zone the 14 days are counted in, and that decides whether your request falls inside the window. I haven't requested a refund yet. I've passed your ticket to a teammate, who will look at this and follow up with you.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0053787,
+    "input_tokens": 7029,
+    "output_tokens": 256
+  }
+}

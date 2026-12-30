@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2079.838,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmwYKEAgkGAI4AUIIdGhpbmtpbmcSDOwrOTfZD7apmT4wixoM4Ql2DQTD/C1xrLcjIjB9O6uO3QBlz68p4SDDShNaxfZFQVB/Ok5r66dP+xTxbGig2JS5GcKWMG2tC3Gr31MquAX+ndtCdNJ+I2Xgr+cJOYhAK3H+MYUOR2YtXI2gzY6qdiYnCmmpCXl6yHXlXrO0PVRSeuFqA5oApnBdmz98bmmWRLKoI8u7TDp1qYODSMmMq20BTd4JZcm/1ffnjEUuI5vGu7oPAlLGZfJJ14o/1GjnMXeVMGO6/DxyUxvXtIL4sBsqrd8vKQKyN8U9kDt9xQqeJrmUQ4v/1odCn+3sLbrUcj5KIHwohN3/gAnkUIrg/MPnRtANskuyPGE50C/8v5uYmKmrGEY2Lh2pLMpYxuIW/+Agzi+1dg4W5bMV4Qd8BdlSeB8IG4HvAV7cM5y5/DirPi52CGINr2reSn+WTdEht6ommHLcjNpXaU8xdZuhQitSJtyZsVQp0VWHMdxzrydtFcgsbAwtdRiKOiAcfOVBr2Py32XOMCPy24oMnPdFAi1LdG6FiqlDcsTkWB01jOTR8Yvxht32wzdXWf4cmsv5eE7AMqCGSGm8Fc4XrL0WQYkoeycOj4f1Ryiv2sy2pNQcpQE1sqIHYgLjWbKZvzK5/PccojqxxH+KmcfAX9j0yFcqsxcu52LrKIvEAE9EAwEvTceb4ptSbOhMfAAPgh/PBtw7tx609oDZMylPZjSzHjPIi3vqV9ByAYOupnmT82TLZ3EBlDBaFv+kUzQsOOuYJ1a9qoJayJAa8v2yq3Dp7lx1GufU26TQKccWkxB6Uf14EFPi2HNj38AmwkotnbCTp9zcLt2qhs0zgnpJgQJRnwZ7+j0+3FX7+CmN2S3X7bBQ5Jaq5WQePmNik+M0ezsX5cyp7baxaoTnKVCTaSFAPHLhyBGiamKx/o4QMRB+NZ7aKEhN3x394V3/3qvZ76TA0WtnEb+6/K7McfB8jaKVGN8B7JBOO94vN+DKlB14ge6sKh1xneBLshvgGv6WJkJEcl9SXMaMADwYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011YULNTPegzrnPYMfdSvds9",
+        "input": {
+          "question": "Can a monthly-plan customer in region AU get a refund of this month's charge ($39, paid 6 days ago on 2026-05-14) because they are moving to another tool and cancelling?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01L97Z8FZJ1nM4sBdz3wARWv",
+        "input": {
+          "invoice_id": "inv-60222"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027648,
+    "input_tokens": 5610,
+    "output_tokens": 220
+  }
+}

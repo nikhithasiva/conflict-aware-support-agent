@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2287.327,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CQ2vqN3xDCgaGb9at1JjzV",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for letting us know. I've asked for a refund of $39.00 for this month's charge (invoice inv-60222, paid 14 May). It's within the 14-day refund window for monthly plans. The request is waiting for approval from a teammate, so it isn't refunded yet. I can't say yet when the money will reach you. I've only requested a refund for this month's invoice, as that's all you asked for.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038902,
+    "input_tokens": 6728,
+    "output_tokens": 252
+  }
+}

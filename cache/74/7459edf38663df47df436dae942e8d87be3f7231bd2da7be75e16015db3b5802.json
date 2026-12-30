@@ -1,0 +1,51 @@
+{
+  "duration_ms": 2363.533,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/wUKEAgkGAI4AUIIdGhpbmtpbmcSDE2e7OE5k9S+W9QCihoMqQq15NaXVfc5yJsGIjAwZ+UEjk8dD1k6okcB85ol8K+uPmaE7OjZbOJWWq+XXTfTLFHda1jul2+BVcz/MyMqnAUJT446rXO3AQm+lK5+z2KB2EBbCDrJANNrtfqZVs5eb4zHDcUFGmzJSo/oTKBxUUjixjHRbAqWTwuFv4XQeXjNFVS8JS2whFEI682/30ItGGkz0vOaZioGkmtkANwds3DSZW3tgDBjm+JfR+UuA70JsNiexsZ0B10ICYfx1F2z+5z+imYoUFW/Tr+CVtKquNxt3vuv3SgYVkcF5i7phLnZbYDh7TIiPI/bHVuszxsmPDEfuQc5djENvVsgQAWcTCHJ7x5oBJIqBwvec29fKuNnsHag51duiCeysTI0gJTygfVCjnU7VV9wZh/vYWYnyr2y4YYxAGsKGU4FxZJzl14AiREUxHUpWaWS6H/C+XRIe4OZde8HTbCG9sOHNPVvsUgqTVKdaSiENONILOG49G9rQVd6V6tN2tS6HDXYFtdkA0ODWny0Pi7BLQGSlnMrQ4WZ8QJqAk3Z8znjyWDMlFessECrjHcUguZCzOzQMELUf+A3ygFHdbHqcFtcL/s5WemsAtvN6KfgU/EDnti6fB9EQUAxi51OjDK8tHUlneuRwGPth7QgNFIU31qAPoQE1KPOUEDg0qUf6i4TpYHi97LzgLfqGjZkD5HoU1o7aaUSqbRyNRtUUlU1OHrkxb1hAGNXson1g13AqZ0Do3vGA6PGOl4QOCjNqyIjB3/qrMOVJL0PXYjLpzftyYCIBNSp3qF2JbO7AWnRmmFwdXyGwFEL4ZURmz2mIuqAmbdllywTdiX2tF9KpqWHbb6TKSxpS/Ac8R6j4Syz6OQIAQEu05zeo2WcLH7xm93sfinGpVdyia9+su2LSdNV+hK0YVOgQTFvwIZGcXhgC/wu1B3PiCH1XMB4E1ephN4lnyDWIcNE/uJ3OK7bGPsHKUi8OhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MhLnfM4exT4wwdo2LwaLEn",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RYVHzS76wqXUzQemU2Ngse",
+        "input": {
+          "invoice_id": "inv-60132"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RXPWLjGj9vXrdQjGVfX6d4",
+        "input": {
+          "question": "Can a US customer on a monthly plan get a refund of a $49 monthly subscription invoice paid 7 days ago (paid 2026-05-11, requested 2026-05-18)? What are the time limits and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032316999999999997,
+    "input_tokens": 5479,
+    "output_tokens": 268
+  }
+}

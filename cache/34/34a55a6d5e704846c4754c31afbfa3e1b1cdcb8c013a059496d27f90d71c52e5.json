@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3415.733,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStggKEAgkGAI4AUIIdGhpbmtpbmcSDPrH/0dfIhjTE3QJHRoMPpPNJpRqD3+h816nIjDG+FylbHlgDwv4C/LW3RdJ8+RGpUeoGeGBqTnjWtiox4HTq8zlRJpkb/eiXdGN6Qgq0wdlh2V51sExcJW6y5WQuHrxHR7gVb7173zTeIkHWI0mMVatj1WkiZ4LXppguN1uXdNVUHoNshh5ESBmbVgsNAVh0FMlDym2g1DXtDkCr+TxMPgCHvMq6tQanNKkG/CPI5NzCcLiP8UYeQWlFDDREKhfQobOyXx+AVje5HZf0XOWRjF8mf+bFFhPwjzEhlAv26xA+xTbTpSFd8r+miliqZIWeao2hgR3y9Cmgw3t8fSiV25IOdJR3maF2q4OxkqnOMWgdCbwcWXrJbdNU/oEkp/g1mNWdQvhAq9Bu2jWNDQiUUAepp+brvl1oc1zJ7DwUB8nZ3RjBqE+qKT5b1RxiPtTMyf4279wTBNlYHKsuyA70HYDksLbHbXQZanCQ7vzYvgrHdjw0F3VsHnB6gsOH/K/Hg4WRKs9MYus81egMAP4nHrWXjLKtzUDXumbj+1p1gINlEQtjXatqwzS3MCS2m119wR9yT/XAuC20MmC8n+C+CfUYaZo1+LvW5IXl/Md6Pk2WXDgOf2vzIlb9T3iqmNW9LTFEcoKtH/492LD9K7PLSa/aoN5TQZLt8YZ9Qkg7eyNonOgdo+4OEgoFgBtBMFz5D/lZ0Boo0tJeYfZidM9JKnnrPEcrHKrXzpX4gIpXiYEHVnJU7twMtk9KKD61YblN28KvoYzvi55v2piVfO/UWj4CPRSoUA6uG0rbVguSJ9LPpZE6DrM4QX2Q9bIDxn9SrPOig7DMwuBlI+Xi/OgMTeOSbUPIY7AB03i8t+kWYU0d1sMgFQP3YPNOViA6RqONo803RdrbKUYRhygs8VcgJFPxtSrvF79hmOTUkgKpuVZJ1IEhjpz8InHis5ut9jLE5gFoLvPCSPbsae3G2MBabM5I96+fl7z+H9DA+YnU0oOuqvkqQ/Ez1Nzp9o405zrqLd0yfaXmDOe7VkGuUYM+w0/X5BHdoQ+P1E4wCFvFveqDgKHxoIbzV+yh8acMjlCvXo6EmO2pJaxsqF11T7U/OwRQNmDj4D67XWBJt7ONj6lNiy8f3BgeiT+2rM0mNEmiIhTbwNfAvbGzyLFLnEtSpfB2448v6h5VaZqMtLQ1cm8zzYSatkMf/EpnsEKXlDCO5kpFxRHmx06a7uaaDbCgXeFva0HpQgbGwqzyktdLWFihPC83o20/zKn7yL9rgIojJkNe7BWDlS2YAO/bK78xAHuzNHOtk0hL4tb1fVAuGIMrQAneLBGrAX1fj01V9ylfx3qnKnYb86z9FAoXsD8I4QrXgrDlAkt9gWz/Ar4j/CPRCfj5vb2f+0mRQV4bxWyjpPtGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HPpy79hhG7pa7tQHJaQC4s",
+        "input": {
+          "actions_reported": [],
+          "reply": "The refund has already been approved and processed, so I haven't requested a second one. Our record shows $49.00 refunded on invoice inv-60282, the second 12 May payment, and nothing is left to refund on it. The original charge may still appear on your statement alongside the refund. I can't say when your bank will show the refund. If the refund doesn't appear on your statement, tell us and we'll look into it. Your other payment on 12 May, inv-60281, is the one you're meant to keep.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0062753,
+    "input_tokens": 7595,
+    "output_tokens": 358
+  }
+}

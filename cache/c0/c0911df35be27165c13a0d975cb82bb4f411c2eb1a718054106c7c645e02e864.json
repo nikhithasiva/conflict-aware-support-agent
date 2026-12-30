@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2922.715,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013RWGzX1rg6tzenh8NnH12f",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for getting in touch. I checked your account. It shows one payment of $49, on invoice inv-60131, taken on 11 May 2026. The second $49 invoice (inv-60132) is still open and unpaid, so we haven't taken money for it. That means $49 is the most we can refund, not $98.\n\nThe $49 payment is inside the 14-day refund window for monthly plans. I've asked for a full refund of it, and it now needs a person to approve it. It isn't refunded yet, and I'll only treat it as done once it's approved.\n\nIf you think you were charged twice, send me the date and any details from your bank statement and I'll look again.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047818,
+    "input_tokens": 6868,
+    "output_tokens": 328
+  }
+}

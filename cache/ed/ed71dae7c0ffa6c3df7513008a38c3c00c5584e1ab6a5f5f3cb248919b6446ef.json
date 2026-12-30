@@ -1,0 +1,31 @@
+{
+  "duration_ms": 5325.324,
+  "response": {
+    "content": [
+      {
+        "signature": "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",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WP64hr8ejpGmNSot2RGsSx",
+        "input": {
+          "idempotency_key": "esc-tk-2026-review",
+          "note": "Customer cus-2026 (annual, EU) asked for a refund of inv-60261 ($150.00, paid 2026-05-06; requested 2026-05-20, day 14). Policy check pc-001 was consistent: 30-day window for annual plans, so the customer is inside it. I proposed a full refund (a-1). It is no longer in the pending list and inv-60261 shows no refunds, so it was not approved. I don't know why. I have not re-proposed it. Customer asks for a different person to review. Please review the reason for the non-approval and reply to the customer.",
+          "reason": "Refund request a-1 is no longer pending but the invoice shows no refund, so it was not approved; customer disputes this and asks for another reviewer."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0072473,
+    "input_tokens": 7439,
+    "output_tokens": 601
+  }
+}

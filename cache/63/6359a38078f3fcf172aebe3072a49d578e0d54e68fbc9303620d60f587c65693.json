@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2368.287,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSigYKEAgkGAI4AUIIdGhpbmtpbmcSDPMlpYIJZZQe62+diBoMRxMYdaRJwr9D7x8DIjDJrbRh2/YljIJn6BOput90PDvb/SU6I5GUpGbpi/U0Ebwr3GETMF5Tw8/VxdeWnRMqpwWK0gKDFxQLijK/EeU6zOkV13sADm61IsZhZu73k2sQhTr6b5r/8Ik/mF156kRz1lFKCD8AjAu2GP/Dx4dVbmUB664cULEKfyOKYL+z47d+D9u2z7mmgtdSkayFNYFkRUEEL8gne61mLB98nrZMpqziu/x6GbJDq051zJll01GyExpHL9s/3UaNtUN8U9ikmfR4//7IpckcEBOiQ8wkjLh6/ARSQHapL0bAHNjAQljk9Sql0fV2KjVgS9WMr5TtssrZWXoOdV5oYaz4KH3iPMgH/dPMRlgr8lixzqEDCqf+NLrSUM97r9ZcpfPjMZoYiweqrkKot+nvbafoBn17bXXf49XvXyvJYWyg5SDb3tWiipM5ria5vISo2+3CFaUAA9IEn8d9p7oG1u7ZMSlL9pRB5cNHH260Eub0A4Ha569CKJioRq7StztdaA2Cc8p4GUh1TGLhrPbv2uJYRypyKwP+j6IMw8CTxB5pu5D/6XGR3im1urZYgweAhz7PJOomKp6uz2dziPW63pwsGK/fkv5tnFhswTkR2xldCaHiKTHb1qdk+8Htbk0Klcy/LNrUIrMdzV8Vy21sH6J8KGpfOpzLlM3Mtpw01DUcftlcV14+rxGE1U4a5hCDWCnYdkrsP+rE3E8OyqCoNhhT8QWwtF5lmdQF0EvzsfizgpZReAExiPpH1IMIMm8J5oy1h/eeG2Tzd3BDyV3Sl915Qv34SLDgG/fmnzN5ORLo7mIwRVUHA1Iz9f6+rhGtE6MvWSO3/EComzQ7o1uB6bzycye0VNqYg98s2rWFP4E507HV8hwh/V1bSI6vWxzgGYuZgqYWFyb2mddf+4XgmPqibaNAhKvOHYVT5Uyx5ce5bOE+OzritmFmubAJ/mmzZ8gZ4Y83ObHJloNhu35HGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QgQGUbnscghoamkqXbZ7DF",
+        "input": {
+          "question": "Is an annual-plan customer in the EU entitled to a refund of an annual payment made 30 January if they request it on 1 March (30 days later)? What is the refund window and how is it counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HE2Gtp48zFha8WTX9wkcXq",
+        "input": {
+          "invoice_id": "inv-60101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0028809,
+    "input_tokens": 5471,
+    "output_tokens": 233
+  }
+}

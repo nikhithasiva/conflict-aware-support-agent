@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2430.591,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlgcKEAgkGAI4AUIIdGhpbmtpbmcSDP7RpKbtzyvj1qPQJxoMdzBznOLIHQ/FX5rDIjCWi1d1rNfBxmH8JxSaJXovJcuURtzYzJyTgbKNX7ZVvRcs6V0NFnN8vRAthOj79icqswZl1nXRrZg/xU0JAtg/ghPAthofoEes/ZiH+t3M6jqYEhgFPf+QGe0/9XkPxN8wNn+UxfVVe+ucTgbdFi6B3A6TgY/XmNxJGHphGp56nPjOE2TK0DfYoGFx+SC29JBnJFlbM+fttYLmUmAiOJeTxL18Vu35QTjhrU1ulJoDYBjAW7CLr8Y0CTReHJebsgmsLfJ7TOhPoIQT+AVyzqIZqIWO20MjyaVKfZMx9BO5QVaLsjH1JoJ4QymomXEnNuZ/7WWVaD0raEhoYIaGzCPL2jjKrK9S/ujnoSVuvPQCAYbGOEK7SsOGw+MQiw5OWiYbYYJNFMU1eoA6fYC0v3ZRhNGULSVuj2AuqPw6VEcbMDtNs8T8VApKdbLb5MizIRtGKiMlaJoqTvu9fsskGhIWy4p/G0Vhy2aoB3p/GSh53BQw3B6gFR33sBc7646FSaxmBdRe1xqAMJh6uPxgL2UltrWtRjkq2YBa4lPNSdG9kuTHRWqQ4PBOQvy/mhDkVpJk0kqjkkQ2fT/yP3TvHv/kSLJy/RXpQVbAUhPHeC01HuXEb3oXiadeoXGt8hsWg7dTvQiWZ5Eze2hHslWZq8HB7vgEp7Z34mDgPmQYFts6Z7uSnKFFeYErLc22/gptxtFz568Yya8MsrCkaXsT1rNDIuSwtBb4n2ctt13Um+VyDxu4JnUH1Ex7pgdWYz8JL3dylYkKl5GpYx82XWU0e98KflF+jTAmZkBd7UVafPl3Jcgx6ZdHQJQCpqDXQ46Zm6f7xyrE0BDQnBJErRIFxsv9E58cRIo7HVUXzyuBLFlpXkhN2kbTABO0z6KLcD5mU/EKQL0tJYy8W+ka+phxAuxB4LWzKiQp8o5uQy0BqBkYdf2MWYrIwmDXLdGQA+6l/AJcMxcRAxdu9YMgF68bqNdd2B8AaQaBYcAnoKP6bTSEc+KRGzIsywn+3PGZvm/HfETOQ+N9/2pEcHU07m5rl+q7fqFf0mwNm7oMu2E5OY8KdHMDaah2PMskTbJ/pR8voU+0bfpHCP4QrUTjGvBHbbJD+vFddG9sTQkC/bv2NdoRvMv/hg4FrpYexBx/BRxd8IrWCslZiNAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018e9bY8xR6WR8NRAVKLwDpb",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "I've submitted a request to change your billing email to books.handover@example.com. A teammate needs to approve it, so the address hasn't changed yet. Invoices will keep going to the current address until it is approved.\n\nI also checked your earlier refund request. It is no longer waiting for approval, but your account shows no refund on invoice inv-60291. That means it wasn't approved and the $49 hasn't been refunded. I haven't submitted it again.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0050575,
+    "input_tokens": 7857,
+    "output_tokens": 308
+  }
+}

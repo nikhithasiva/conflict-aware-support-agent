@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3660.65,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5wgKEAgkGAI4AUIIdGhpbmtpbmcSDMdMPQa2Oty8LIIcFRoMUCAkhc/cXkplXwtxIjBeq5X8ht4ktkJSxxCkBag6L+n83PGDioD3/5xm/Ao0jh49NvLQNfTX7Zq5h048ZgAqhAg38P+aTIh53/kr+WqU0+TAwRUFOkU8RvUtVPwNQatdoNvaVMl0/ymX+/an8QPYYnN91yt3Bd36+6it9AKcPC7r+6jYC4K7uuCOj8bPNQgfteqyNbZiVwOcVQ3dxDK9ETUasDdwJoMJCv7qr/AUlF3NdljrJDI39jE8kPdT/GH6knyoM4gXG7Z+TsjOvufqBUCIvnJJ5BTyoBA3+nTmd6BNSvCtDsfhQb9U6MVGSZf2+9G9Y/DllQ9H+CtD6KJWGeNO5W4JtTWefOWLBPW9+/cBzTevUt6tcjydCj8kz4eXFnrqHteet9x8Olaz8p0l6nDfwfyekObLuvFY+FScN8RsUabwWDmWR+mPuXHKjByRlM1A/IfP0Zd8TOoSPseoOE8MLgmQrySurG/Oy4HCqVz+gwlJlj4/to+5+56mlrXRzGp1Gxj5I5LUevc00ah7UBcgvLxLxCNhNYforSF60ol+3tu/aR1yIVJ2G9MrFcRmTVIno6R6DpPb4MKT68JBiiEGJF+2oU9Wy5gdbmLNjjgLMUsywslRZdPZy3m5owboAQ+m+3t6NP4a0D5B2yLJswzBP+bZPAgX4XTCwLLg6GYWyTW4q6QpJ1DSByusrfMBcfLO8RDOaGJfqlZmODqQxdSxO8DscgHyV8XDuY59e/I7FrTj0kVLkYOSUtsH6SedViNjtqePqBbCFDvqO+RxYlESZBpCPJYaUHYIv1H2EMo6pP+SuQYwA9QWull+OJactjGR7iw4Xyw/LtcFC873EP8i36kb9v9gBnq6mRdOlVoEIFaEFGT5iJpuIjiQf9FlhnAmOZRp9TqTGSQhB/liyyHb8EOqJ58qOGoY0pdQebOhaUWIytBqpuPBXDGi/DeW99PEir8JtPO60bBWcFFOkElrbwCVWJGjUNePS6SVNQcrWGvNshMZ0CpF/480cZgu2hd6jWtX+FstCMbV9V3CGK6pw2XpfRyfhCp/zFCEHP6zjEylw5Cb9Jq3XrD1aXY5OQmT949GvZ3iDaJefvbNKR3yS6s4KDetx3v2wyXSB8RyP9MQZp/pWj/aATtXSA0MbVgk42VJFe2Hk7ivpru05kW4klZh7KCJG2LARLaNTrHGu7MB6AjSkuB6Ro9FmE7SAeK5Ppt0mHSHLueNhtTdXp27zoN34CrEKVOqX50hgRjDNRH8Za2/EphssD6+x0tzwGX4P+Wt3wTOj+ED3aopTF3b7Tc2MdpKiJPPctkbyP4Arh8fDY3bR+vm9xwvrAu0ybGBXIl6j0XVDify8Sk2OFXj/CwJ/44Ue7GqW9Z83Wyt6yUoe73aD64XyaDD3IPzW3xcpu9UIwkk9+6+dBlBCqJtpLw4yV3lAf8kkOE03yO6NISdKhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TqW2ofCvgxWu7VHGEa6myx",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I can't find a June payment on your account. Your latest payments are from 1 May ($39.00) and 22 May ($5.00), and nothing has been charged for June yet. So there is nothing to refund for June at the moment, and I haven't requested a refund on any other payment.\n\nCould you tell me what you'd like to do? If you want to stop the June renewal, let me know. If you meant one of the May payments, tell me which one and why you're asking for the refund. I'll look into it from there.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0060649,
+    "input_tokens": 5483,
+    "output_tokens": 414
+  }
+}

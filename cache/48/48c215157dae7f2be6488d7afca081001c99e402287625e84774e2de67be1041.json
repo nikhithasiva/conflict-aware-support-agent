@@ -1,0 +1,42 @@
+{
+  "duration_ms": 1561.688,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Wf1DFrobubxqmtt7QVPfyq",
+        "input": {},
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01X8bkLqzBucxKTndEb2s9jC",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WWzMX8d9kxAV1XWFmTmZwu",
+        "input": {
+          "question": "Is a customer eligible for a refund of a $39 invoice paid 6 days ago (paid May 9, today May 15)? Ask whether refund window applies and conditions."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029706,
+    "input_tokens": 5360,
+    "output_tokens": 143
+  }
+}

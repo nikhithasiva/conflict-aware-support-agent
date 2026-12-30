@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2806.249,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CnwVdjP5wSjqRLMhPLns8K",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-60112",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for letting us know. Your annual payment of $390.00 was made on 4 May 2026. That is within the 30-day refund window for annual plans. Our records show $100.00 has already been refunded on this invoice, and another $90.00 refund is already waiting for approval. I've requested a refund of the remaining $200.00 on this invoice. A teammate has to approve it, so it isn't refunded yet. Closing the account doesn't trigger a refund by itself, so this request was needed. We'll update you once it has been decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0058858999999999995,
+    "input_tokens": 7197,
+    "output_tokens": 294
+  }
+}

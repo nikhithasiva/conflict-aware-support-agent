@@ -1,0 +1,36 @@
+{
+  "duration_ms": 3169.478,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjQkKEAgkGAI4AUIIdGhpbmtpbmcSDFdNGaROR1RotmfEixoMP5Q6gpqEn/eyCgvdIjAaBVgY2iUhBjRK27uGR7ORV5iVOG6dzY0cCuFJYBLeM2i6UBee4aDSPyLCMK5APYAqqgjfvtLaYK4bHZzdkyIpQNphDc+f1/2vktXVZ1tobsJKRj8rhOWUDb+OnFBcTSpR78B6QSWfeHkQ92Wtuue0OilYYVGVTyS4RT/EGKnCMcXfBoccooWtUz2W/H3tQW1h75QRODREDlYCwjcs5wxKK/btZbtNwFebN8JZLV9kR7ugOI/obfnE2NShgkf6NkTVFyUr5+UMWFgBQ5KOwSx/81XHAG+i2IdcY0wGSj8EAueelkvYAeZaD4saFHjKedFEeXqkopv46a4wvQvstgR9a9MJLMLQ/x4FYPSEuNaQAs/RJgR2QgBvk0IOqqp4uTtZ32ejXwA3RnN3I1ivIofKw3tE8foVDVIS+OH4+bQB0SHqFjXc6urVj2TTCidp4iFm1YD9UT+Hu5p9N+RQ7WLDvjL8ILAu+h56LY4ug7UDzXCEW5zbbXW1eqTNIQfV5At1AsJmvy8qr5tHFlpBQBzv7g/YG+SBhDV/wUIzFBfstvO/la2YG38F9F5L0+FWX2b6KP21QiTO48no3PezEFvHkIy7W2R0nFd28yskAU//Ig8OvRRPWs7uq5BDDoPlKVq7xIrk3el1IG4eiOICenx13BEboY+73WhIY/ItIwwPuR1SYnUhHnW4DExpJR0AR1+uwd+hKcqrHd6PCzWqmpckzvcnegW6BA7/OaUyTWMJ4Av4zm80rxU7pv6ug4RuoW1paYgpC7WoanHNpRcMfcymBSdyA2XDHFvi1c+syl9Av5PRTBD8t9GZdu+AUAdYM70TXsx3wE01GyyW61b0ndpEuMGMPOVzxzRfPzOYKLI3EOz8wOhN6PwRfjug5cgJXvpks4lspg1WR/w9ZybmwEjKX2oqTrlnTGuVzJctoAahU9Xv1WmLKzw3Zxpc8Szw9CjJsPKoyHyT/UKu753qmS9jUe9eHRY8jranWdgPd58vM13ldklg+Pqc6mKBit10/73A6hq2vSLx9aSNnVz6pX7fCQs40++lI36zVyPo3ibxKwryNe/vgpJYmrKxLyi4T6RAuzqEGtVMhjQzAPYvusOCSfUHvDSGdWctJpLgIZAyfWicLkeitCgxNNbjXnTECdvVGEyzto21lviQjsRQu5fil235Lv7p32miZF+/MPvYglE5KAVvxT+Ckr9hyl3fdcTZVH8lpwpVEcLd9/XDORXG9tTY0LPu8alztOLIDtM3pIXYkSO/vukuaKOIBIqSGPYJtJD4XI2FudF1CImxK7O+JT7/N2Y7keav8pA/c3d7tU2X3r9lA0jZpG+bB+JFw1eicVR5+J11uzOSTaTeCuIM7Wcf5dH+Oh2061fFN2NMYKNmyTSFSz+66YIPpnrxPe+ofonxGjVfUf72xyCwuWSIh8+IKvyrzT6dl/xnIvQLogHD+S4GwzcpXocly1zbI9VtwxdQjtCSgoOZI7GRGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WEUdgFpEzGcuyQ8tBTDu1C",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "No, the refund isn't happening at the moment. My request for the $49.00 refund is no longer waiting for approval. Your invoice inv-60291 shows no refund, so it wasn't approved and no money has been returned. I'm sorry my last message wasn't clear on this. I haven't submitted the request again.\n\nYour billing email change to books.handover@example.com is still waiting for approval. It hasn't been made yet.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0057556000000000005,
+    "input_tokens": 8686,
+    "output_tokens": 376
+  }
+}

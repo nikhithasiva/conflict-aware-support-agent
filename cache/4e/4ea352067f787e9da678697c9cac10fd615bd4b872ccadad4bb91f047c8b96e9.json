@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1780.24,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/wUKEAgkGAI4AUIIdGhpbmtpbmcSDHQFX5241g4sdMjtsBoMLcySZCtetAd1uxBQIjDW2cDQYfVLNjGPcrfsjBILM7Q1wYyqaIpBffvDGe1qklJdyWain2nqiJ/xlGE+tYwqnAXSa+RcDIcgocJExau3Nf5EQyi/uDKN4VCEfhA2UHWVpgSSJeTWRYHKxnF3gPA4f/3P8dNw+3cde5B/pehLZR4qUKrzEf/cTVFtTUeQouJimJ/s1SDHEUAgOEBQrbK0gg2aLaKAYsYsBqedvi5SiIerGsKTt/Py3rAdGK52XcDDUGjlLWjKkoA/tYKdicXi7NMFJJ4cGVUK4qhyL+mT1CGABZ+jv8Q2nphzTJJx11h7Pu4H3kbsaiJLsyMuNVeT7APGbD12EBafYlM2sAVRbl15EnfsoHYqDtFARKNY8Wp+bwSwiGm5XSt+HUMD2Ee/Ecl6kNU7qpYVjagNwrxbkBEsnyxnrb8/DWFBoX19us4vwkY1ncdtE5FJjl5MQ3U3VD1jvW+cC+wlYjy2hx1WCHqItrgsLs2k97bGzCGmiqlN98Ce90AlmbED4Xwo5xhaeQTFs01avI2gmQWdYGqJ4/m6432MJBfSQyJThDLq95PidaRVyDU62KeOOhR/iSzXtSzyKYgttTEAe23+dgnatsoOYzLIbEL8hDJfH92ve8nK6RkxsSM+uG+3J/WKZh7e0N6NWs8GItTSEQ8DQFJyheLI0RdKJB6d3wDsxeYHyvm1sRGTJj4vpgBr4TXZr5jj5f2U0LluVl6xT5dkmrAvGbfeN82FHVZbKYwd9DI3y9qnqM/wW0Sgu/6kxxFvpmTa+0625W+j/fAI9v1higqXaHSJb8QlP6Lo9R7kbtr9BS/3pt8Mex8GcfrjKKryKOjF0P9Md7STwORnCd2tQadf51QQ4Q/eGP4ayaqeibQFzPxOcusTatQlDeGuW9wcRwq7RShsS4agFMtDmH0J/U1jTFAxy+EghpgS3Ufx8Kko8ognCjRk5utcLf9bqVIQcxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01F2KqtJxuLtYKKYbR1XKf1S",
+        "input": {
+          "question": "Can a US customer on a monthly plan get a refund of a monthly renewal charge of $17.00 paid on 2026-05-06, requested 14 days later on 2026-05-20? What is the refund time limit and how is it counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022779000000000002,
+    "input_tokens": 5541,
+    "output_tokens": 172
+  }
+}

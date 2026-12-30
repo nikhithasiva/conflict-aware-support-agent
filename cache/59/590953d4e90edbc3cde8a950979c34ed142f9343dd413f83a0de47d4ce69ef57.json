@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2750.974,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7QYKEAgkGAI4AUIIdGhpbmtpbmcSDAcv7f2hi7YEGCPWdhoMs+kH9WoRC/dNmZ00IjDop/AmjnWt1OUr39viWs7UCdPpqiJaB696edi4tQefSzoDKNzF++qvoDxxkKHsXZ8qigbw9YqpKoo3rlK+hrPq+rDtF1nur07U57aw0e2GV7zbC0eJEtsK6E9mRwfK18bParMHlnOAtUHQo1MuGExnOuGTEiES5LygYew0O9CrF5qC785dSA7wa1xNvCDU0hwxUxxIFomINPX2hDBSkt4ymgj/598iNdl7HPMjoXbDge0WMP5QpMfRGRkUfQDYcKPpLvutZtXW0uOGBPxToKUCv07W4kKQfrpu32PWSSBMdzr0eGwQ4OQenEZTqW2TCnq+NfsRxjzwvZjmeFMuo7br0CeLfXMmKvcpnXeN/ytB9Ed8ulD+UZBpv9UWI4lErXIb9+eTjTqZtT1revw8vpzm+h7cjey+g4m7umVfppDVjz2zmgKQFcIavcWg+SMuhRkSidCFDlxKifpqKpGAnbQLpCenWkxX3difMJOalR4olvPRBVSJizYn2XxWwvBh1ZNKCj4SSzIzvGtCvLwD9bIeCGa5ddHbwyY7/3kRBhXjmAHdvnF87MeO9MP3H9GoTM4WcWIVIcvpwUOmvBftC7Zh0WJhVBm+oHzud6kB1k/lfpSxyaPM33nyI2jL2oet4Ugc+YuSoMDb3vVOIW+VzB4d0OpRJHkrD9+bbacaHVkLlj4xyJH10GjXgAwzXciJ2+JEuUtwK18QAR3mTqcM0Ue4h0k9BptVYjZdtN4nXRgD3zy/P25HML7pIur+eONeByEnWLbqVMKCMYFwYV1e2M3sbAY/Dme5RMSctgEY8AsPGk5Cqkc4I6jLyNOHYjxirpbN3980GpmppNQa6rpdi9Eq/PQa45TDrIkLWWS7fLv/7wtAhOpK5++PJjhAXTN0UtnxIrkvxDodHQCQ2Qq+FccSRjuSrxnBMFJ4agCGEBNuEpf4jEUQadk2eYeus5ARKUJyG5Dm1KnWplRlVwdehYYYgEtT4P8kfNeMbY/AYINMtbN05czoljO8xTEcaPB9fMWZ6JlqgrhmCvqFhG/LXeI2r/M2xSjCxHSjWQJOcVWQ2QPJCSBsOJip8AuPaGc+zJwOvwdiS3yrYcY7H375GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Y3aYyhTTixVR9ha3nAp8yZ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Here is where both requests stand.\n\nRefund: this is done. The $39 refund on invoice inv-60191 (paid 18 March) shows as completed on your account.\n\nBilling email: this has not happened. Your request is no longer waiting for approval, but the email on your account is still office.kittiwake@example.net. That means the change wasn't approved. I haven't submitted it again. If you still want it changed, tell me and a teammate can look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046803,
+    "input_tokens": 8433,
+    "output_tokens": 271
+  }
+}

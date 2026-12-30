@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2299.401,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qb5Vhk2DKuHp7oWa6MNk5W",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Garrick, I can't give you a reference number yet because the refund hasn't been completed. Your request for the full $39 on invoice inv-60171 is still waiting for a person to approve it. The invoice shows no refund issued so far. I can't say whether it will be approved today, and I don't want to give you a reference number that doesn't exist. Once it's approved and issued, you'll get an email confirming it. I haven't requested it a second time, so nothing is duplicated.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0057792,
+    "input_tokens": 7814,
+    "output_tokens": 275
+  }
+}

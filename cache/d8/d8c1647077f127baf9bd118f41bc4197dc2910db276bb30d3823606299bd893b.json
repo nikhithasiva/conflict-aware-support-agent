@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1969.974,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017U88NBcgQ8zSToQwayDj6X",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-60252-full",
+          "invoice_id": "inv-60252",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of this month's invoice inv-60252 ($39.00), paid 2026-05-13; requested 2026-05-19, 6 days later, within the 14-day monthly window. No prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038028000000000003,
+    "input_tokens": 6894,
+    "output_tokens": 244
+  }
+}

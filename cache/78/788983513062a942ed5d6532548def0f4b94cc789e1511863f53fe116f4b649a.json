@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1919.677,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8gUKEAgkGAI4AUIIdGhpbmtpbmcSDNV1KCpwVc1AXJL4dxoMYryjtv6Lp/Lvzl0XIjCJBmZ5ctuR62kESoOddVnkqoE/nFwfw4LpXqpgZqgcX6pEJbdJoWRtt0vDJ2eODOkqjwWrAgWda2VlfonA8WObvmZ8MQLYiUIcdMU6un3ACQDVq27+aFsPbYwAXyLo71Hvgug0ohNB5gMXkNmA6ojx/NZdZiA/Z1PRoS/V5Pq6MI//74tGbrUbQeTm/17NRFIioWsuxRQTBE1f+Z4DiVlhZWEzdAkOMa57ScGjfYicB2c32TL8/pn3nOunxnq+5K1ZPJjR/EwJKqgF6l+Lq2+aUtJF9AHMkMIIGxaH1L5tpQhFMx89cXBfF4I/Lwx6PTEaw4koMwH39I+VUXRYlHpetTzHPhAWMSMVgKWb+CR7sCL2skfoxr+NWadpc93dZeJ8vYz3WOxalt9q04xlxrT0gnn+m9/nqItlJz/WAT6FiIIFFJGZz4lzyY7Sv5UKqi8c7SUdKY8RFhr4yvSNIW1fR+ZT+rQFOLakMfdM+L8zYZkV7mjl1FBkvt5PzRFKWv1whOEtBYZorAPqL0mJodECj6MOVkFWCLz7OeC2ebfwAQWoUUni15VBtJqedAPBYcTlMFt19PRya8s0d90BC/Jf7QXcxpimJxp0JHHak80aqmeydCqEk40S5u4rc2NFY5TNCQAXhPgj8ea36uh+3BdTE2Cjrf9QRkbwtuJ8PXOdBvwhkGubpGqpZdqwv7CYO1SfqS5rWnE08+pa0UPeHZgyhsckUjAyEooXZSLCaKy8OKUfZb1vfw+KiQMEGvgrrHD3G1TBJXapZdPHlRdw0DR++Y9mHbl04wfZj33i1N/AuYaluRj0oEw9JVZS08r85SxsiY+qIvIjaBTuhYihdfN/raW75AXtfRBdATIzrHIrhuVFgWYzxoLY0xRttI+Stbs597OTUgBr2/pjEZdpwLjAG0vgoE/BY0q8/YdLQkhSn6DvGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01U2fcmv7WwJMaDLa3QxJiTb",
+        "input": {
+          "question": "Customer on a monthly plan (region CA) asks for a refund of this month's charge (paid 7 days ago, 2026-05-12) and of a charge paid about two months ago (2026-03-12), citing low usage. What is the refund policy and time limit for monthly plan charges?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002371,
+    "input_tokens": 5572,
+    "output_tokens": 181
+  }
+}

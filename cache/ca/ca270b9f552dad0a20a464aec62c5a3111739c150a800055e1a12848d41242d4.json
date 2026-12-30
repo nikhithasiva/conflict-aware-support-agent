@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1739.061,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDKBmUSNyzjvfLnfkpRoML0+S/zAHAjF4+MVrIjDH08nHqeTZ48AM30DOPln0JcLh85OrKJL9UW6voT8NdvQepOzM3N28Sw6RIotNRTMqsQXdYIhDSYCQZI3mHVZS7viYG9+ffxBBLw4MYZ0Dn+ct0Mo0wzIndhbxR/WwPuQKVQ5OzdekCyO6eSwywye/LhLvlOAcTzcahw66YmudeUqm1xjRa2oQhiwTj2AVyI5rdENak3ZqXKVMTJWpMLIAQ6aiqjEbxv/ReroSXKU2flQB5aThwlaJpG2Rs9rK/cUpQ3HTOFMOULcSkOpawcjNEFpcMLC/EYf7iLItg66wx1M5YFmih0qp1uJ2HpbduR553+fAzz+Ov18YcyXuv0QXRDBIhW5hJOUoL0Vp0KRYDYHU2gO/MAlE4ZlXC/VOxsxOi5Ub91eHvY9Tc4tR6FaF4Kq3BA8uLMMDFEHX4+DG4bEv8xbpify+/mTBGgcQZZvylPD02Z1pO6tdWfcQaa4D4rxUDanylzrcGuhcby8Ht3WWNeNOs55NPc9D9wvhKb/E13ZzbzfGbfAQ02Bn84YGXJjSOaQuNVimMS9NIYUCZr0A8AWESvNJFL7RYinjvH8xF6u12khRzNLXDzprWFFtwvyRqpgXWSSu4R6bYaDDNWV51otkVusrwZjSinwicKuGP4bzd1eliNhPbOaWxQG/BDXV7xe5nq5J+kUF+JIl6+AyOH9RXPoZqJy6aWJIS7H9UCPjGQWJDCbq5GQ0C9wJkHbdSIFkm9/5/d7e608ShGyZIHVA9CWivh+EFJOMQ1NABXTkW0bpJdNT9o8WN+FZU9V42Z5KoJcwheBWpZMtVUnkShfSfLNmpG2q7n3/8s6QddJj2+yQohP6iIhyrrmgzAOyvmrES8JVECm8T+3WgBrQb0pT/JNU0UEQf1kGyM2WwodoqMcJSEanPBeD2kxqMlf3WLcG5QjnuNUe/DzcT+hHLFv4wNBjx1qgDcLr2DFpkhrx05SWDoiaezwNVtmGicldwxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VCH5qBakVfYk8DXJjnRUjt",
+        "input": {
+          "question": "Monthly-plan customer (US) paid a $39.00 invoice 20 days ago and asks for a full refund. What is the refund window and eligibility for monthly plan payments?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037091,
+    "input_tokens": 5581,
+    "output_tokens": 158
+  }
+}

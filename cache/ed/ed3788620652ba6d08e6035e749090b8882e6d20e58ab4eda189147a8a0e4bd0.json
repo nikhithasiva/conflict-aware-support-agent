@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2343.149,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012cKmJCdJmFp3gDdkKwcmn5",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-60092-1",
+          "invoice_id": "inv-60092",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests full refund of the 8 May 2026 payment (Friday before 12 May launch). Requested 21 May, 13 days after payment, within the 14-day window. Full amount $39.00; the later $5.00 seat invoice (inv-60093) is to stay."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037069,
+    "input_tokens": 6387,
+    "output_tokens": 263
+  }
+}

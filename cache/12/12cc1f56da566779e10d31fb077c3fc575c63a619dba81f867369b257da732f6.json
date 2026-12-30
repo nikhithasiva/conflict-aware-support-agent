@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2373.477,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpgYKEAgkGAI4AUIIdGhpbmtpbmcSDP0w3qmXYj2cuhWkHRoMFD0wsFZkoMkdb8vcIjDZPI7GH1HkrRFowxwoWuPecmefxmIdYWZW9LJ6jygmTEnew9NjbUFJCbvA5H4G+UYqwwU0ngPRBGD2p9xzvL9nIbf7cvXonoIJyGCHfKog69PEutUrjqJBsxB820T/qcjfybEZGBV1PhPkTtS4uIjQbC8ZlIikNk2e/usgNhRh5ZKoFHwLYIruDNSxgs5PYgAysG8BU6YXEwCaR1nnLPgQcBCHTF8WAZ9jB2ixGEn5vCkGgkRcrnBL/mRl4gBft6/oEk4StSRxSbCLa7Ap2+Xl3ijD77lgQ/WMvo/y+p2pd3wntk+r1lmscvWJjzzZrTzTsLORJsxMhvFFW/yzjFWVnVK0KISofgLizR3VixzF5EsUbYKDO1c5L9PglL0slvXY5u2c6BhbloCHTaFdCq7iXJbpyORQkOWfth34VuWwgPgRcy38tCsEv3OfkWcyZrNNQvUkBIfwF4wLhIJ2qeaZz/dInu+WtNx0EoOdNR0SvFyuC2IJPCwb1OcC2iAmI/KCVME2wp+GVu15HoZkaXvUV2WYy+8sBU421oZwAgEkxYFtHmKxZVWyvOEXjq9uNfrDd3a8U8VVTSVhuqdv3GA8gU9UFBu+kIX3VA9QYjy/KviAzkpo1weh3A5lxZeUKa5kvTb0Mhj7FcclWP2+hA7ZD+FBTVlP8rSHscCk6Wfn+S5otK9oaAD4rdr6AQ5YJZAGzzQsGpg06Q+vFhn9FLzu3VJ1o4M2x77Ia9uDzbuarfWrKA2t63My856gQ0djPx5dNbWd9FQ3RElUSWPMbCPaL35FmlZy2ZnNHy0Xer5xSno/nd3bVQtX+8hi5COYijhwS4oF42QaZOERYbxylUzdLzMszOzGmmIaUkVqgiV0OHyx4mHLcp66DG37sZeDT6aBxm/u9p0vF71gJrvXkk+Je3g+FJAZfwyh0EYIbX/uP+YNVIWq+OINctaBw8hCIgBf80CmEx4P97ZrAh8WkEH/wqaxYOoKywLmE/B7OIIejbG/FJKZohgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Vi3V8bTM3z1cqE6K2TzopH",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60152-1",
+          "invoice_id": "inv-60152",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of May payment (inv-60152, $49.00, paid 2026-05-06), within 14-day window on 2026-05-17. Customer thought $59; record shows $49. An earlier refund attempt ref-60151 on this invoice has status failed; full $49.00 remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0058227,
+    "input_tokens": 6377,
+    "output_tokens": 299
+  }
+}

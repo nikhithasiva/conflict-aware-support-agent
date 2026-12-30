@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3859.167,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan payments are refundable within 14 days of payment, so a request 13 days after payment is inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 14 days run from the payment date (8 May), not from the launch date.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day limit after payment for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.012208,
+    "input_tokens": 3339,
+    "output_tokens": 553
+  }
+}

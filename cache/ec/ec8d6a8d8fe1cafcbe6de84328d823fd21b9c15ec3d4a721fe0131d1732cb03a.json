@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2466.216,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSsgYKEAgkGAI4AUIIdGhpbmtpbmcSDP/W8nuGcehlUKRo4RoMPtU7ST68mnz3QgR7IjB6mPtOYQPWpeii3S6sfRAo7O5HDoxY76Z0wkm6KJTMdSwB4XEqjlF5+hKMopxfwE0qzwXEzR1EwjgeqR0XS8aC5hQHHNwH9jeTnJRD1pDK1xbV8jNj2WO6ip3RhPg+maUczYpuk/OInj7Lsbn6xrNi8ysh/6KGgLJYAbl3IZjH9ugiGHbxyKursJxHIjk5MUtXBIKX4yCR2I7pd7fzj9YfUSFmGsbXMDEkNwwlv7/0+J9JDSAl/FRy7fX+io+GJab8jHnOnZUUN3S5kfL0H4tVNPCUXq5koD9uZ7hb7XPW8Jah+82Gg1ev+ZcOmG1zzQ4sTCPU7QpLgqpsxKVQIIBxihuVmdlid7yHBbk85mdOKh0hATRa3k4i5tTEHNIE38D2rBYUgJiAE5F4BDMNDnw9G6kvUlRHdG77IcJyWWcbY1Pq4ZjGEFy3JuVOHRT6IJ9x0pZx77M3vGTIofSsi7GSS9depocQIWYJ3t03hfWST5yClKOnjeAv11s/RRPt5QqWbg8IfjYrvu11ACKig5+QkrIUJ8xe9qCelOTFY3+sskQgmXVnOWHYRBEZ/lARbCMHOkZD8RBzOmhoIcSc7LtZYQankRIoV7G4g1vPXcLDvQRtEshKcg7fZT4T+N7jpiM0huaLac8D6P9FMWGCxkCLr6gvBF8JN3wjpcli++fm932IyrCkOvPXjmlFeUTZmIDiwH7pz60mFrKLh2lUOP0yzwFErr6qQRqzSqyJnu2/6m9Th+z730f9unX0/CiHyWzXyHffKH1DAjI2rrjD0yWnHhd4IXjvGIV4k3vAmBTpGKfukjQwUVyMWIGDoTakPNd/5iGFuSFxHH/3VlZ492J//DtdKxkwJQLqmH1mXKFsxnkQ7N9EJAZNgCGGTWQ68nD84lwLao51zDv5NBXmhR24ErpiGfn+qoL+BWvtjFbYJ+XvZtTROvSD4qEs4x7+S27FjFcOqWcO/Op2QrSNrSF6yVhLA4VboLUo371zoZ2fHu4TqAMwglWSX9aAr4jPmKQtihgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01V9hG8NLvbuRx64LdrhoCmA",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60152-1",
+          "invoice_id": "inv-60152",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested refund of May payment (inv-60152, $49.00, paid 2026-05-06) on day 11, within the 14-day window. Customer thought $59; record shows $49. An earlier refund (ref-60151) failed; full $49.00 remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0057777,
+    "input_tokens": 6387,
+    "output_tokens": 292
+  }
+}

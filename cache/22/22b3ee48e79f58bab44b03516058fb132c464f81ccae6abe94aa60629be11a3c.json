@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1730.034,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015E9eAZqAL3txecUpLPSFdo",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a $49 monthly payment made on 2026-04-04, when requesting it on 2026-05-14 (40 days later)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DgJ7moZYFG2mETvEkETC9y",
+        "input": {
+          "invoice_id": "inv-60211"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021942,
+    "input_tokens": 5604,
+    "output_tokens": 163
+  }
+}

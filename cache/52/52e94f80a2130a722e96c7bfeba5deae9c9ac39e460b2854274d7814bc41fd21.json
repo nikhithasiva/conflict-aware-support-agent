@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1646.197,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FVodoj7Lf5MxqZkfysLLDx",
+        "input": {
+          "question": "Can a monthly-plan customer in the UK get a refund of a $49 monthly invoice paid 9 days ago (May 3, today May 12)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013ZqYtVnwQMc2frWPEZNecL",
+        "input": {
+          "invoice_id": "inv-60291"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035115999999999997,
+    "input_tokens": 5402,
+    "output_tokens": 177
+  }
+}

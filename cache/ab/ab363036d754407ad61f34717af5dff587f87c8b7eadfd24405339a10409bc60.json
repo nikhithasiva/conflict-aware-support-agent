@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1790.916,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HfUn5pkpuTQ4QX8rFuezAv",
+        "input": {
+          "invoice_id": "inv-60111"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Lm7N6NrU2GJAWofTBgXc6h",
+        "input": {
+          "question": "A customer on an annual plan (region CA) paid $390 annual invoice 14 days ago, has been partially refunded already, and is closing the account. Can they get a refund of the unused remainder of the annual payment (prorated/partial), and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023865,
+    "input_tokens": 5427,
+    "output_tokens": 184
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2068.323,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015CfDWxkgdqgH5NiBUbr4o1",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "tk-2001-refund-inv-60012",
+          "invoice_id": "inv-60012",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of $12 invoice inv-60012, paid 2026-05-07 (5 days before today, within 14-day window). Full amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046137,
+    "input_tokens": 6187,
+    "output_tokens": 234
+  }
+}

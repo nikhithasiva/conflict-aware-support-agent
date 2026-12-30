@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2371.961,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D5iEH1tmwERwmXUqXYQupF",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-60072-1",
+          "invoice_id": "inv-60072",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan, renewal invoice inv-60072 paid 2026-05-06; request made 2026-05-20, 14 days after payment, within the 14-day window. Full amount $17.00 refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035575,
+    "input_tokens": 6273,
+    "output_tokens": 236
+  }
+}

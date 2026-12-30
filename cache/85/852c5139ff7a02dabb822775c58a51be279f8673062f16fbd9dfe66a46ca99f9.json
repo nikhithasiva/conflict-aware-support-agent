@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1749.405,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013cU3JyNzd53eYJEXix7Nyh",
+        "input": {
+          "invoice_id": "inv-60111"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WoQaNv9Hj5nVgWJevKe6bP",
+        "input": {
+          "question": "Customer on an annual plan (region CA) paid $390 annual invoice 14 days ago (paid 2026-05-04, today 2026-05-18) and wants to close the account and get a refund of the unused remainder of the annual payment. Is a full or prorated refund available, and what are the time limits?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037500999999999997,
+    "input_tokens": 5427,
+    "output_tokens": 197
+  }
+}

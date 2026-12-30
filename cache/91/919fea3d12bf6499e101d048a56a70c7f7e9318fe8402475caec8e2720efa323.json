@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1924.899,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QPFKKBESK7cQmaE6B2TTVk",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "tk-2008-refund-inv-60083",
+          "invoice_id": "inv-60083",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of the May 12, 2026 charge; requested 7 days after payment, within the 14-day window. Full amount."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003292,
+    "input_tokens": 6338,
+    "output_tokens": 222
+  }
+}

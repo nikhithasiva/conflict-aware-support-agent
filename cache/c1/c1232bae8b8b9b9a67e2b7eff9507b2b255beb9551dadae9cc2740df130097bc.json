@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2360.329,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9AUKEAgkGAI4AUIIdGhpbmtpbmcSDMafT6kv0toCdDgBlRoMemLgrjqxn6W4cdvOIjBC236YiRw5riQRfy/8KMMG32MlgSE25Vf41KqkaQ4MdbSRCLj3Xdj3Mc5hr0YGZCkqkQWHOa3xzB47KeWBylyAJBlMqH9g9FlGcJt4AHsmj8HGM68Vs3ETua/18YNFzl3Fz8HPqmUZtGSeEEjdYqzmlCwMDnJqFIBmeX9L75L53v20IkgGnOeRIY63TtRn+vwPg7+IT1/tAQwUyyYbIlY9WtuQcYfhvsQVIxGqsgHY5VbeA8Yr5ZMy8hdFeIWSzM8IITZMa9jyk8JH3khK9/1WA+c4OB95cycPBdPHAMimeBCfauALyaBnbGcDZmpIGYnISI/4JTxhK77X2+wtNgL3FhnXpcmt8fClH5BCSW1WI4IChw9TEYIDKxYKFLJKP7ghkLYTp8SIIzKbZTTVDjBKM2v0nW2iMmqCscF4e9R6I7/8Z3tmNAAB7EK9EFd1vfVnGyWZ7A29+OZGIf+V2T1XvcZveUCJRltdz5d7IbwNHkgDWxQLhaL33cHpmQwFwhlvTTfbICsCkHJ+bTqQOJwIILhHfKGkRklmo0vR56udyspYHz3a00oZZLTFW1Mm89nryGBmG2E0IJohHZ2zH+e5efvC8urXk7WrYDEH8b6/FWSnf+IfQJD/G+ACBhMFMWxZHK0KGadbg1O/cCvr0mcSJWMDaSMILRD05VdpvdP0m9qbcislU6n+u61SmV8R5Lrcn7DgOfTtsrSVKd5GqhwbRM1DOsqyeOYcjONH8BneHXnkxZmwuh4kOmN/zgfZLR8JI6vnGpHy0d8pJmxKFFSOEuf3bLlr7ioVGYVICVlDSMHkaGdRGhBn2+JaCmJxFrcQbQHdZGIaKxXPMQ/giAKu0AzuiT8Y6wW1V7vF271nWzHAGgsjGXXV8ur1cXOTsoAA77X6xATwPMYnHv25ZstCxvpU6le/lR7pBSriSugMnbncSWYYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TXckgc6DTvE3hUokMUJp7o",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2020-refund-inv-60201",
+          "invoice_id": "inv-60201",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan asks for refund of $39 paid 2026-05-09; requested 2026-05-15, within the 14-day window. No refund exists on the invoice and none pending. Customer says an agent told them by phone it was already refunded, but the record shows no refund."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005344,
+    "input_tokens": 6218,
+    "output_tokens": 294
+  }
+}

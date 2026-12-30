@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2091.267,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSggYKEAgkGAI4AUIIdGhpbmtpbmcSDAu095JKPqJRgMSVlRoMYNnlSWbfJVs0bDLjIjBpyo0vcTOxCjN0k7GwGtobTq/hXO1tDnclucvFG7/mO7tv2H5I6E68STU8FIRXGOAqnwWh/I66JiMoU1OQtC8nmkgJ8fMZ+gNeSaIhIlxYJMoPjz/OIHrM0Xu2QMN6tYZvify2GgVVEbsLQVQ2ter0OAkGjlzZTUPrDfFG02fZpng+BgvlLs2yjldZgEzyaolOhk5Esi2pYLoxQexNM6ojhe5KIqmIH77NNovjoTeh5ye+2LyQACuNdq5D51ahlCMa89why/0I/vNMbjmLtddnB5bbAnNw64pNFIFRe3RTPyc2kuWnPlF5KaIShg1sAR+V/qCoXApSC+Az51UHDqbaltUcgrKSUrvmsO5gER3db/sedLvx3Lt1PCign8FWbE7LPIFRgBxobWprSrw/gHzlwWbywVCRynX9ryFwFgi2Sq2arbyqms1Qkz97uP2i6XmF8SlnDVfYhdAe5IWCm1m2NIM0UVL9LYsyAFm/T/ntLJ5zF86VfIRAjC6mRhEiQ7TabYsNI0LuUEUuJZ++qqvDjdad1I5kYs2L5mVPcZZuyyFHPaUhVqNaHD5cgWx3daaVhjgl8fM8gbcnpyw4MY3AoeURwq31efEUw2d+7dwTUVwsGPrWPwUr1hIV06XG/ttAwzPrieMQXgm7wIRnic8fua60REX2BWzNaDPXB0XCxay/94Tj5fq42YzleK4jM/hVRJLU7GR7Muuq3DSO5/a0uyvs9bGWmAKDwQc1LoL/clsdwbUBHoW8LDcBPTl8Zmjm07yBX2BSaYuq4PvLp7KtshyI0BmhgI8VHfRyaiPjQ7st02OuGJRO51a0hG02wyTlc/b+ySxdUZR8VhDlmTIILWruj97J+DUyfmRQ6E6z3Wn+WEagqnfSoc1g6JpTR+ty0/H+LFLFB/yIWjLhe+U2jA79VJWf8H1qdru8kfLcnMB0QO9GkdJ7kIWAJ+0jAj/SHhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RagyH61sCnNzxHm8dsmmWM",
+        "input": {
+          "question": "Annual plan customer in the EU paid for the year on 30 January and asks for a refund on 1 March (30 days later). What is the refund policy and time limit for annual plans, and how is the 30 days counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Y7fbTRwYu71WEgANX3aWnD",
+        "input": {
+          "invoice_id": "inv-60101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029309,
+    "input_tokens": 5471,
+    "output_tokens": 238
+  }
+}

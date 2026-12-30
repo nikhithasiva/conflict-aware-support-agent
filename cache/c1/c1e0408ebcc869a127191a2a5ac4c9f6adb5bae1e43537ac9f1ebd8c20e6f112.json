@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1005.269,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SzfA7Un591qzLVYJUijjak",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GgUSQZFHMpmcz5LyiR3np2",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018517,
+    "input_tokens": 6585,
+    "output_tokens": 54
+  }
+}

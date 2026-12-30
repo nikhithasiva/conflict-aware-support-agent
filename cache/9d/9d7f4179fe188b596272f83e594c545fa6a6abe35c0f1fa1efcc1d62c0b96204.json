@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1791.003,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShAYKEAgkGAI4AUIIdGhpbmtpbmcSDEOur7HhLCD+KvAUMxoMOI7MkxRuy1GAcCFnIjDtnZ9JBLIMRF96v4FgxdPCfzPbmV6EhIPKmxIHjt2kC3UvPllFX02HioeW8jXNnBwqoQW9q4RsaotCqfmtAPyfWySvMb/fk3aSWY5SoxE1wON+XkxWJn+8AdOeAMXfn8BXu4FqV4ONedHd9iqwS6BD/9Zu6I9jPaFmburEU6zQPXNXDZ/GcLkSxrUdp/5Pk1bri7PBfKk9EvBhJwanDmhwEB/6+qkMKJq50cTfWSYZxGQuTlM/71ToT0OObyND0gXGFgnkOAB0/upzRo9myxnhzEeieCczyrK0ZgjkmkSFFvq9Rljvu05KZMwdNqGqMa5n13D52cPBM4Sevcwxg73wFW9V/6Za6CHMZEcwdE5GNwZCiP/0pnWlngXbB69LtubNFLClK/PPP0iYVgQ6cPbDQ6wVnWDoCVy8ucp78eKeNHkV33EYEoVMd2b6weXti868//oKX2s3BUJhQ7Ukc3iyTgXgyO2iUzRMv7H42dU02sZGKVbwFA0vwH9hCGbuJew7StWXzNIiF2dHcCV158lQKgACdp8Tg7eiTcpDSRdu/rA/UNjKIpXE85wrnKGIUfUK/nE6q/bpzwfu1NE3WmBiBSip4PutopJ1a/djRQxB2BH1d98VOisspAQbaDErFQ8st0HE4Amj8Vzl5mmoIbiIYFY3zFp64JXSE3EGOVcytrq7wDlyyCoD+azJfIcgsIvdjNZ+1ZjXblatLdrUGFlpOS2zylr2aTLf1UHHIa5hcWIk0zFFYydjnwqHsp+felLdCJV6aEnnROo+G1nzMTJ8qgQiYxVgzEHI85e+dbRNXLjbZPneukrypvzuyFwGl2oqymzS3CpDeaA0idfuVeEXwWyLkhj/joq7QLogFTzoJvswSxQJxsU2a9zXaxgtaZJfn0zfJ+MVHLdHIXhTzsV+oYPLqJwf/92vROORW/3kdAhAm80vHwNadvoxzVCikUKTKg5CGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YDtrnc8mZpknotwgSmV5Jx",
+        "input": {
+          "question": "Refund time limit: can a US customer on a monthly plan get a refund of a monthly charge of $17.00 paid 14 days ago (paid 6 May, today 20 May)? What is the window and how is it counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037026999999999997,
+    "input_tokens": 5541,
+    "output_tokens": 170
+  }
+}

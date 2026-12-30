@@ -1,0 +1,33 @@
+{
+  "duration_ms": 4565.208,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual plan payment is refundable within 30 days of payment, so a payment made 14 days ago is inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "This confirms the 30-day window for annual plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Only a full refund is possible. A prorated refund of the unused remainder is not offered.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Closing the account does not trigger a refund, so the customer must request it separately.",
+        "quote": "Cancelling does not by itself trigger a refund, so request one separately if you believe you are owed money."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.01402,
+    "input_tokens": 3350,
+    "output_tokens": 732
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 6080.603,
+  "response": {
+    "content": [
+      {
+        "signature": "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",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LyQvWn8QSVee4oh2DdXx63",
+        "input": {
+          "idempotency_key": "esc-tk-2006-1",
+          "note": "Customer cus-2006 (monthly, AU/Sydney) asks to refund inv-60062 (3900 cents, paid 2026-04-02T22:40Z = 3 April Sydney local). Ticket created 2026-04-17T02:00Z = 17 April Sydney. Policy (refunds-policy, billing-faq) is consistent: monthly refundable within 14 days of payment, counted from the date the payment was taken, full refund only. No time zone is specified. By Sydney dates it is exactly day 14 (eligible); by UTC dates it is day 15, and elapsed time is about 14 days 3h20m (not eligible). Needs a human decision on time zone convention. No refund proposed yet; nothing pending. If approved, refund the full 3900 on inv-60062. inv-60061 (March) is clearly outside the window and was not requested.",
+          "reason": "Refund eligibility depends on which time zone the 14-day window is counted in, and the help centre does not say."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0103428,
+    "input_tokens": 6258,
+    "output_tokens": 799
+  }
+}

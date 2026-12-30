@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2195.386,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016APptDAdykiYtQUaLrUZvN",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2022-refund-inv-60222",
+          "invoice_id": "inv-60222",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requests refund of this month's charge (inv-60222, paid 2026-05-14, 6 days before ticket). Monthly plan, within 14-day refund window. Full $39.00 remaining refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047698,
+    "input_tokens": 6328,
+    "output_tokens": 241
+  }
+}

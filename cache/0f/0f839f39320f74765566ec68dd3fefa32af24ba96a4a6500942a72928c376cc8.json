@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1707.004,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShgYKEAgkGAI4AUIIdGhpbmtpbmcSDMS3ZNpoW/eCrA+Z1hoM9OCASQEeiSy06fLFIjB49kwzeAaI+Yv4gC2dXWulBQvbyVUDHFneLPQBFFWCTWfs91jPWAuASti1j9Ov9RwqowV6ZjM7p7WUTNTQstiuLZXO5kns5buJA/HOAcCprEO+7DiQmJdl8rDJWZeflqo1NC0Te7ybNaiZMNY6ed3ZfAY//qRJWxqDdjpTJSDF7AcNasOcQRCnSe+sREjdHxjyTDFn3pkELRAcs3EIo3avWCxmUW7jjCORAfUpA2jkTfhxcSW2Oe6NPsTCc5jACFAu9aKAjiexXkiN9Rk/0BT9YPVmQfRxRWhdPeY7hIWf5R1RwJ+kgykWboG6p6OB30FDQ9Z+7eRxU6zISWtBxUV6WOEQcMWDVYPYIAcgo6MAzyMQHNHzQ34/YjSZuxqwwEGrE2A58qvUR44L3kAsXGIIhNoMXQUmeoslXM3eKQqmr/LDjRvW+w6zEtBrGWBImno2aiMV1c+DR/WMsSkMW8m5ePgiDhgtyUQes+YSWZEiZtD8CdzsXNMKzglDd3dNfuOEtqA5vvtQu7npD1KeR32gCZgiRX4KFPZCcTXv5e1P0i7W4O7/nYrxq/7sJKkqG4QfJqEzk1Mri0NIdDe+O1GLa+o+WRdihlQ9YOJzS+kxcK1CDRIQDsSqJwtPDrLWZQ3VyLk+9pcpcPXnivOJVB7T1QEi1nHGbjFLCMgUmXPAkLceGZiO+21ggy4eoRs39Avvz38m2yY3klO72xg+WOLq2MWHCsgacv7oinB6gg4fP25JI102RjdY7ORf5yD54xvgQTt8nwk3DAGlvIQlSJmBVHqQHo1DU2DDOpDiavvyvfCBglmM5Be6gG6Mfk+p7XadwArjbFyr6keNLD/VecZhuRSv8539mdn6kWeHMkWsSrLqwZxlvFX120dWxFFftNCSGAPu+9jjH3ow37/cStjJp1aQ317xcZmkaFH6fR3BElYZaxuf1k6pCJYgT+GBwiWxtzqWLssYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01S7KLqhc2rrZmR1Z3D1sqv6",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a $39 invoice paid 6 days ago (May 9, 2026), requested on May 15, 2026? What is the refund time limit and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029348,
+    "input_tokens": 5686,
+    "output_tokens": 158
+  }
+}

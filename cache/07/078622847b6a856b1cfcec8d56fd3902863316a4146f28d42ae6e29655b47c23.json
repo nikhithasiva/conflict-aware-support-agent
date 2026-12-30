@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2289.99,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KjFadBuwCgGaTWHNhZbiJz",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. Our refund policy allows refunds on monthly plans within 14 days of the payment date. Our records show your payment was taken late on 2 April in UTC, which is 3 April in Sydney. The policy doesn't say which time zone to use when counting the 14 days, so I can't confirm whether your payment is inside the window. I've passed your request to a teammate who will decide this and follow up with you. I haven't requested a refund yet, and nothing has been refunded.",
+          "status": "escalated"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052596000000000006,
+    "input_tokens": 7098,
+    "output_tokens": 253
+  }
+}

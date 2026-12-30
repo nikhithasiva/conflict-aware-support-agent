@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2578.949,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDBKtB1tMgkmwnfUHzRoMmr81tnKM7mtudMM3IjBrmu3Ree6rLay4tYsoq+HTyXTFbdvxkY/3GMJ/3kif9eKcPKFpWMGFLVwUYVM+64MqygXRKf2AZmV3lmjdmye9EPPgNA0rVcys7I876brJhP0z6cNEnels0NW5xvNV1TLt/S75Sd1+jMUuwLzAqKDF5BzwIl+g8t/ogEYCQQjpTLi/7dAcF9IJLi9IwZAFhQgMPng5OpY3Btyk4UmPJGumWqs40tk9yPczvZ2NeaxIKyz4LJr1YBLW5d+YaHgi+VFr8YuAXaWUhkSv5hn0RpMD3IkL66oXnN5IMokAPtkyGRqW37jDB5uYyDDL4mw/afl9Sr4Zr53D1qrjQIS+uq7Lf5zOaDuFlZvKrbWcsNg6/9pwgaye74phwv/SO+fCwGqGDYcxo4q/YCUv/oEi1Et4EYbeKbgB4PtLqcNw/HmjbQ9ZT+ljCxX4BPYYWr17M+rs733FC3cpBTOaU0ANy+F2BfRdtAH3tgJX0xDOnejVsnEkOj+ZFR48c/QhH/QPsnNCOPieNEjrDzEPpwgq0IHmKIYwMFOa0xJOG2YUaF7HR9frJaQqOr9z/hn0BUtPjUb98F/Jz5zrZAOn7txgTYZGBPqOmHyCYTPqYVTRGHwFbetEdLRccdDoYpmr/ecp2z6JCl8fmt+OdMGaX5JjEzlFDwgwnffwRZqYGbS34cD1FNcGo5WjuH9CRReFTJPXCO0coQldWSmbTK8sxqYnU/MIj8IH4/ei/2JmnUh0RepDxjG6nuayxKcY4OQJy2SNcDy0eruOb1ncNjb2p3RWYC0UZUHBeR83pEmKc06KvhJZUak0zqPX7GPSZrjpcTR4tPpMuiJlmO6sNtIOFFNQaJwzr2klAGxhzKYiF66NpY9Oo2nbtj6TSQCHXeZ8lp+pC6Qmw8IH3gUeLY6Z1FnqM+R8cp/5vTEH0bS6ywMoaBZYhLN9npqfQNsgfDCuGNYLShsvPYUvhNNcI/BaXKjPODOto+TQNfRxNF/UvuNYcWUCAG+ZrgJ2FvZe+hRGUG4YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WRTRNh2vE6znDYrXL8NxHL",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-60201-1",
+          "invoice_id": "inv-60201",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan asks for refund of $39 invoice inv-60201 paid 2026-05-09; 6 days elapsed, inside 14-day window. Record shows no refund issued or pending, despite customer saying a phone agent told them it was refunded."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040783,
+    "input_tokens": 6301,
+    "output_tokens": 301
+  }
+}

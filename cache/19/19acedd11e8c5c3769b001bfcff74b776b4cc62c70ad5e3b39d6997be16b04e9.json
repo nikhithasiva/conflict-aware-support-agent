@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1939.425,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0166dxPfycdUNfdHjAbiyzAn",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60291-full",
+          "invoice_id": "inv-60291",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of the $49 payment made 3 May 2026; requested 12 May, within the 14-day window. Invoice inv-60291 has full $49 refundable, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004934,
+    "input_tokens": 6206,
+    "output_tokens": 238
+  }
+}

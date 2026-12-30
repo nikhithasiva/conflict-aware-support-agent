@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1798.605,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GUJHU6pdtPboe1pJJQY75r",
+        "input": {
+          "question": "Can a monthly-plan customer (UK region) get a refund of the latest monthly $17 payment, paid 7 days ago on 2026-04-13, because they are closing their business? What is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PxW9yr3Dac913BBzHE2Bu8",
+        "input": {
+          "invoice_id": "inv-60022"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037305999999999997,
+    "input_tokens": 5548,
+    "output_tokens": 172
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1830.109,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2gUKEAgkGAI4AUIIdGhpbmtpbmcSDDlhCMnBaJiMZ3zLmxoMeXanefvNYu0yyDbRIjAg22FU9h7bi11feS6bapLAFjFLi7z95aCEt5NpgSYnjreA+o/602/TvrcI/VaYgNEq9wRU5ilu/ZQsXwLUbmcKLndG0WephxPoaqAchhgiguQ5BK/WRIO7y0SDaFF1D/0lkkfQgrZGzKwwDvUqx55xVASkLEqJ9K03TgvJxkMzWl4Rye8OTW4Ga6rLnzaGl1zdhrdBl1vXuxzsPrdWHdmaqOKHzVKr9U5f5LhBC7tduRaCjDYcklkdF3JT/fYuPKV8wWah6nchUHQMSCI9E2zOkn7DIGMCqVb0O9K8cTyM9nfS0wHQeM7yxFiYhRmC9BO26FWPuRr0+SdJBgNpmv6qGreNjspx95dAe0c7cSr5RBimoGQ0eFsRg+RGpiC9KWMrFGvxnu/7l0khH079IFxT1HbF5o3xvYNbCklZGZW1rdWqxlTgxd4cGAvn9O5MqpLiHncGHyzJbKKMnYpb5olsS3GDQ4ZueUmDbQ31zCBhbgXJI7arHULI9azrH6vzq2Xy28FiXx+WjSVpeEM8ItZ/weyzRa7hNv4Dz8V1EyTtIxltL3/Yhatcac24rrV4AqIdch4tpCPf29TJvq+5mn3CNZHxlVkhCN0K8xpl7H1U9sjNo6OMjAU1uy6w/czACzsc+H0HlMwFWrvzO5FoE1/kfBHB77iGaZL5BiEy+si4OWvOkjdOsfUU/A4LhWa2XcSzqvKXW4dUVIm/q7Bw4zAh1d6jITBX8HE5wKMoFzWTcAB7X2maNhbOdi3i6Cxpd6f0AJqs59JgTgF7x/jiixYQh9lQ6+xUKV6kZZRrhXBR2SGtZtSgDBNGyAbi/FfE5cc9nfKLtZkMDgdEoeyK6ewdJ2FVjOE5K1pOlpgPQ3Mfx5bHjNt2XQlTKpdI8XJ2XeqFeujvk8pKPdHSGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015p2DW2Uea7VqaCsVQRMQrG",
+        "input": {
+          "question": "Can a US customer on a monthly plan get a full refund of a $39 monthly payment made 4 days ago? What is the refund time limit and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018VoJ9f2s5Y3whh83oQp4YJ",
+        "input": {
+          "invoice_id": "inv-60171"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024043000000000003,
+    "input_tokens": 5405,
+    "output_tokens": 186
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1801.516,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GdZ7gDrB8vnNkKBxB5bXDm",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Aurelio, thanks for your message. Your $12 payment on 7 May is inside the 14-day refund window for monthly plans. I've sent a request for a full $12 refund to a teammate for approval. The refund isn't done yet, and nothing will be refunded until they approve it. Once they decide, the record will show the result.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036363000000000003,
+    "input_tokens": 6489,
+    "output_tokens": 229
+  }
+}

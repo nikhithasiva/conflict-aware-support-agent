@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2127.52,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013gJANKwLbKio99bySVeThC",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks. I've submitted a request to change your billing email to accounts.castellane@example.com. It isn't changed yet, because a teammate has to approve the request first. Your billing email stays as it is until then.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032104,
+    "input_tokens": 6218,
+    "output_tokens": 192
+  }
+}

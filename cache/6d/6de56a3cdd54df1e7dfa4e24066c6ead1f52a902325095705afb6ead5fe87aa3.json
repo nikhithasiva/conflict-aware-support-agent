@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3805.435,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmwkKEAgkGAI4AUIIdGhpbmtpbmcSDO6RAZyWUTvv9zJwlRoMtt0CP0aWFCsUdgRuIjBvFiTMSPG9I9mzjEVJfFhxwMirMpRE9yLUNcWPM+WTaCZSCaMzr3VXQk18+TOALKsquAjUNOnIFebtU/AFZqXy2CANgLc2R660p7naXEPI1krEpDTqUkDxPyidiomzWAvmd4MKbFRLFVS/kBkCfGES1CXX1C7vSqh1H8yk0DCDSH3K2U3i1QLsViSy3oTfO6ZovYzLsJGK6P7wQgGOqy8UJK/xxHM4dr7ZTzL+SqFQ3pZdKzHRYZkXxMj5C3qWWyWY8sJesPUmeVeUjo5DcQ1LdfR3lHVOe4VELRTveAAOyPBWrudGo8wf0sQa9czilRb7pGfC5CAIj0A4plLe3Kjnr62KzP3OX+NRDAQLU9piBXRINwKp71UmM5Qn9ps6swyU0NwZIw4nRD99pTgrlr5JZ8jYzfubWWx8JhDjYKx3wz2k4jIepNsMhw5+kaoulbt9c7jHwa12MZ22Y/6iK/BQZT5GdsisTQF5S6VG4Tk4Zb0pHbssBcX0/UIAUOe8wRiMHUwWnEgpIrjXDALx5IXbitI24HFCRM0Hru+AjxDX9yPvrmKh4/KCo2xUvb5+tn1qgf9rDsgWZKiMkBk+We8SFGXTPisffQ5IPpTvxuefbBukWFdTxsPw9cOMsl/+hfNfjDHJXwhmHkvxnvB1nDTfwA6T526oqb1GBPWt1z1yJ+mIRoUDoVtQeyGgY/X3HEm1pmCVruX6/VPWDBt/n7y5cx8mcyHCYJXdxx5cvtdEJWbstbOfX/JyW2oFMnLmtiV82oMSwVGQ3F83+orpSzlaTzfUlJXLJWeNoCQpPgr0l8bosG0drdBniFETsxezMjnWjCjsW3shXML7qw9tCKKdS96EfLt7jFKXKuGl9pRYccSNztGH7jWoU9yIXvHxn0ZriTQN78l4K+dGU13Jw1voqq+ZeJh6RvTiJy7SsK4BKviSOtJmDDY2eydrUwMH5Wu9trRVVSo/iksxbi6C8T9rl6D/yVkBBnIWND3jnztPguHwtagcwwy/ZtOWCmIrXGlWxRJ9ePUOSxmnV4IXCTWPLf+wFZs8ookkfAILlyArK270Gr3pOtGxVQaKEWTPdqcXGh83yH10iDgRQsA3ydIABiM2eoT9cGAbX/ShhfsLEgsVUwQr0VQh6sgT1PbTPBgNjlJv4/3AaeONWc09z0k1I3OIWsR4/cq83ISnD7GkXXYkEVfI/VKAqY2uw0E2xXVh6n5oCCteIo0vOOTzxu7d/xpfOoiq+SjYhM2b2u1giRLHkWPwQfprigW1zR6OGZ5UKpSDwp0JzTly534QZ0B6qERBeynwOVHN/dfRnl/rEgvxTy3++7PixyFBUaYx0yQro4chi+kzAbtpU1KqZ3+VpELg7G4hrOg0vZqrRXz+a7rLEOriEul21qVJqqGPitrMZXEftTvl1z4+JL9k8CwIGOPsY7zxilFSTUASyP5YnwyYcv04QISeJGBb+2pLcSAiFAIcbv3TDR2/UyUpMFy4/XOTBikmB/m5A2oYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014pi3jEAuZZBfS7atqEjoRu",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. I can't find a June payment on your account. Your most recent payments are from May: $39.00 on 1 May and $5.00 on 22 May. Your June renewal hasn't been charged yet, so there's nothing from June to refund.\n\nI haven't requested a refund for either May payment, because you asked about June. If you meant one of those, tell me which one and why. If you want to stop the June renewal, tell me that and I'll look at what's possible.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047821,
+    "input_tokens": 5483,
+    "output_tokens": 423
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2050.595,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011ZvrHVwsVbfzXVYkvojSqn",
+        "input": {
+          "invoice_id": "inv-60282"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EKdKpdSb4fsX1AbTDAnffS",
+        "input": {
+          "question": "A customer on a monthly plan (US) was charged twice for the same subscription on the same day, 3 minutes apart, and asks for a refund of the duplicate charge (full $49.00). Is a duplicate charge refundable, and is there a time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026311999999999998,
+    "input_tokens": 5474,
+    "output_tokens": 208
+  }
+}

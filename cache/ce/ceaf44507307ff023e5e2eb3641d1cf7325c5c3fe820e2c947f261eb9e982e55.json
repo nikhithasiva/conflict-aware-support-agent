@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1937.338,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSgQYKEAgkGAI4AUIIdGhpbmtpbmcSDGl2qWSkrAGOTycBMhoMjqdw/g6f9x7+EaK9IjBJg3tCgRHwGj11K4XjD6bVG8Spcr+nKFSElMlZTQJEs6q7liFCM3TQrC+imoujFywqngX2jfG8Oy5iUc9Sjxa+lnnhwpV+XhIXHbQ8KsFhGPbP+Uaiy429B6u23SqUmzG19BgLM7nWk4v6cVolws+5BGtFxrVFMT+ubRVxWVp3SwOT42RTjbEcarR3ZHSm5V/gwOdjOvQ2FACamhCrVg6dObOUFKeymQ1ebeGzL7NLTg+pWjQrbik6qzqDjb8EnsUSRMKooqVWOgHV6YNDpJ5g64FvAgP9e/XyeOjRBZ1lJ5AxLkUIawzkEsty+l65JrKgqWd9cchoacD8nP58pUb0vt+yfaX5sbyurOaKPB20RlZko4HtjtayuC9CjBYgLx3pem7XRf6bbV7wtJQN4ZesLoL8BxA0bTCii2xkJWvuFszHBfWOBvErKGDzG7/oBv1DE7DF+BTDil4IaH5iWN7tyzBgsYNyXhSI4Q5Z1XdndMIDUSlX6Edi0p2rZ40IcHZ013khLe0chOaTcb5XC0KrA7bZpKqtQicj7A+kZblkYVddoIS+VqoF2NnUdGhUBHofhyRkEaJPPPULxuMHtdV4xM8rZmrqZJwBwgv7BLtpA6JYNc0Ngm0BELXZWGSh7A0L8oL1Mf9DByDgTGL/vRPu8tencA4SLCkozO0b+6yuK5bz7X4yCDaPYBM3DHy59roiOAlEdWh7MxPEYboO7WfcmjNLQJ4dN46Fxqoj+PiS4Q52PfQI8R9/U1ZzvrxC+iNymqzRVaBN3bJX8hyvPuZpEwPGDqivJsLu+e0SAEV5V3qX1Xl2i+srBc2icMCLrR4WZakoOKCfeFou2Uy1w0HRj+SCZKpLK9e10olkZjWGxW0rUEGHsM/EJKwK6pmEO7YBt7/T75MvmStYYXU3mdP/2sAHoyQz+kM7/M1XjW2MyjGfkQEm93MhI5Yklq4AxA0tGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HaqVpQiW5tXdkJ8aZ9stvm",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU region get a refund of a $49 monthly payment made on 2026-05-06, requested 11 days later on 2026-05-17? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ASJcXyL59zhxJTwv2T8XJE",
+        "input": {
+          "invoice_id": "inv-60152"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026801999999999998,
+    "input_tokens": 5464,
+    "output_tokens": 213
+  }
+}

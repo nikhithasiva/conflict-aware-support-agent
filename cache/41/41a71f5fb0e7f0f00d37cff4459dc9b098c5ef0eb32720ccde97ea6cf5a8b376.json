@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1900.12,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011HJknR5YwqfJqWR39ALuFh",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-60181-1",
+          "invoice_id": "inv-60181",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of the $17 invoice paid 2026-04-06; within 14-day window (4 days). Full refund of subscription charge."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047163000000000005,
+    "input_tokens": 6185,
+    "output_tokens": 221
+  }
+}

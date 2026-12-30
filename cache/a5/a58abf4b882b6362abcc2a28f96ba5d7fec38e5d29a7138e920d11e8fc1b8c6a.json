@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2676.023,
+  "response": {
+    "content": [
+      {
+        "text": "Replacing \"info\" with \"accounts\" gives accounts.castellane@example.com. The customer confirmed that is the whole address.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GqVxiyE6eWTDtcXALfkpPB",
+        "input": {
+          "idempotency_key": "tk-2030-email-1",
+          "new_email": "accounts.castellane@example.com",
+          "reason": "Customer asked to change billing email from info.castellane@example.com to accounts.castellane@example.com (same address with 'accounts' replacing 'info', same domain), and confirmed it is the full address."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043522,
+    "input_tokens": 6028,
+    "output_tokens": 226
+  }
+}

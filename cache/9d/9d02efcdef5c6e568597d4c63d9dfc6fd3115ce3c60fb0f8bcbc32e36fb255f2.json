@@ -1,0 +1,30 @@
+{
+  "duration_ms": 2122.842,
+  "response": {
+    "content": [
+      {
+        "text": "The customer hasn't given the new address, so I need to ask.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NCMK3jFC8UxFHMpEqKrdYt",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with that. What email address would you like us to use as the new billing email? Once I have it, I'll submit the change request. A teammate has to approve it before the address is updated.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027934,
+    "input_tokens": 5128,
+    "output_tokens": 172
+  }
+}

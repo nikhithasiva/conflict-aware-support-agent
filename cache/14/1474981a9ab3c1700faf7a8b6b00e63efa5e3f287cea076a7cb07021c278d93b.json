@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1793.466,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SCYrNhWBHLAy8uFwJhBL9r",
+        "input": {
+          "invoice_id": "inv-60291"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01N27kBb37wQUqhikbv6Edsi",
+        "input": {
+          "question": "Can a customer on a monthly plan in the UK region get a refund of a $49 monthly payment made 9 days ago (paid 3 May, today 12 May)? What is the refund time limit and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002214,
+    "input_tokens": 5402,
+    "output_tokens": 167
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3164.526,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDPDChqxFT/e85Z+PchoMdwHFxKDxSppGf6FxIjCMU33cXGu5KvBUxJR9Pe+ERz/MPKU1Gr/Mjm0bDFBisAi6mLY/2IojpLYkAlr4X7Uq5AbMx/qvzgXfFeRUA7OUPhWfIQGPs7rM7SJhxkJt5ae8kLI+PlF1nYTu+DKREmvkP61ZBXh4CddlpbX75Ieq2l7SvfgroK4ynkVFT3yvgNnE9Yzm9x29p/E4/WalZIoLufWs/xuRpA48QdF9f+fYRSbUrAc+W4hQ4JhwbmkNS+Pp7Yz0viYjgcA4WCODAKFd00AL3iiJ6rOX+6ztgiA4hul6tWihxAt0i3OIeI+76B70WOoWBkXJVzgn9frxC4UPb4Thl+aYRdXZFuHvnc1oX5tw9hx8IjTf1ZnaYbCgjfyYFUFJorADYqWiQu5PXKSAOoYUqdpQUJZGZ2JLcf9GaE+55I9WPMbU3IiZtgpgO5f6DuUsAW9HHh5gjWHCS/J8WaPckRUuicWuaVBE6m5DQiROQ3SYtZhCafblJ5MN48gYPeOriWpZ+cmWYScnCDpkMWSnHFzGeRZykwFLwGWrKeimqWl15D97S2H5lbuQ4NM0Ypor8rjMnoeReMCUPza722f8xqcQjel0TnMnj0byHK+PD59LT43Bd2p9gRIY7o/hloXoy/YRxFfwnzZvm+KHu+XWMTK+cvXTs8wJjpcBs9LJuiLV7HwiOlDh4iD6enkGSJczmHwNOZFrE/+drI7Fs7bATnzpdvP8XANvwOezzqHBNykLZvnoLpspXYGseeWDwrmPhG3fjj7eXj6dYHJiKFhNYzuHHTw2DCGahYtQxc1RVkN6VME81AiOyS6r2mOJmdmXKzd7aUkoZ8CRxwVxZ9d1QXu2G/uM+RdX0DZ6ET5AUXM2el6o+qZNc9dj6zWK6X/96uzoUWDYAONRjp2TP9i0x/bOQUHQtY+mYsjk/RLU/s/S1KeCuniYPI7UPGlQ0MrTyuX+u0oCarABHiZGUj2ucabxaqyNSQq+1oL76ICg1f/mr1lw1QD5y4Vvs4GedgpbezbEEeNpOPa9NLPrf4t6kC9TLCTeuSTVtgXmjs9yhjKKPwucIRADq1npbFBnHONYHgIMmidhCogN1s1oIbtxI6le58p8Qs4nUtgZKD7BzDd/8Z8FeGAAgs+OIlC7PemZSZtrCIWbNUPekeeaejS+Xg72i+nvT54dCeW75jEHhi1zqrwJVRbqu5Fn2FzUAOuNYfXmyI++Nl5jo65G5CUTp8oxGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01R2uZFeyQA3m5ETSiq3Eeeh",
+        "input": {
+          "actions_reported": [],
+          "reply": "I've checked your account again. The refund of $49.00 on the second payment (inv-60282) was approved and shows as completed. The invoice is now marked refunded with nothing left to refund, so I can't request it a second time. Your first payment of $49.00 on 12 May (inv-60281) is still a valid charge. I can't tell from our records when the refund will show on your statement. If you still see both charges after a few days, reply here and a teammate will look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0056838,
+    "input_tokens": 7548,
+    "output_tokens": 307
+  }
+}

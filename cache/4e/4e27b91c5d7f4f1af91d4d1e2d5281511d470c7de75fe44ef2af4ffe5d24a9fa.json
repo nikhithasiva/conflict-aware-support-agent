@@ -1,0 +1,33 @@
+{
+  "duration_ms": 3129.969,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7gcKEAgkGAI4AUIIdGhpbmtpbmcSDBQADX9hizLvpEV0HhoM4cr7U/S9otvJtpRUIjAF+RUTsG8KDRyyPXeJAueYVU7AUuNzMEerIH1xliyPo2XGGQN66pcTEx3GKoqaEugqiwfEN3Zx7qXPIQPEALou3KnwrdqX75iQlvTCwYufxNF2o7x3jOGRrJVswk08CmFf9SO4i7A+4StXSyCgFaxtbZ94SNI0nHzjnHAMgZU5fMo6cK7QLuZlByjavFFgXNiNS941KbSct+hXmhsL5WdlFCCdnmebZ5TgTWFfPnZnDzph2ZdTs1btrBR2rwDxtJrDUkj8JqTPvfFpiBwCko+8zO04xwxtx4EU66y64DmZQBA43lYnsrPwCh4xPb0rztPcUyvFomsxq/XE6lCF9wV+CYdg/ySFan1UL9FmOh0as/wR79dnGCmBrr89sKXK/tI5P29wfaJm23eQ6NAZH9TbiUV20yMspf5Ek3Dy+kbuvdjfVbX8Flv9WX0fgK+XAjGkd859SkqfAjMNpKqm/87H/GUV46cOcR06uHX2mOoZRqgJ89WPvP8xocVnz1Z2XpN98xyMNZUjxhQo8kJhxKgdEeIfaYVV2ZgIPRiv8xX0OzshM6N700Y19c+itNUFb5115ZTpR26PjjIO0WpPCGX8xB6xORRJL4IZF4u32lmnOyXamljEKxPqufjMkcKFXO0oHqXaqihEyBpkAaeGz7u+tvqS1jYoCtDKUbS63zba+iZBbaZ+rhX9d8QKZ/aSDglyH/Y0E1MWd9Z1JBYPkIGJgcz7fhDSynWUbJNLqoWCnYVBHY3AZD07d2Omli7rytXFvmqmnqaW9SdncirC9mOgO+GxTUAr/TmZmKtyKN7W/FME7pu4ZfnlWFVD9crdLHyU57MR1OHw/2OxzA4it9gsqR62uhUf6G4Jrp3wuHvqjTCHkJgXEwvUuPBA1NxEfyPzkNDV5d8ruWVnNsBz30pNB77WwkTb1uHUTN9b8cQLvJTo4kt3iWbnYkGgUSe0awOGWAaDZUuG8+fBxJjSWXzfHZUHhsK8hLR1R6U/MVmF549fCu3aVAhUyek9I1oP5D/kHTURXedftik5Wi01tXQ/+6O3ahAjQgiyZLcmZSRrs6Yi9+vGnI7nO7MJMg6a8wi3SVmO6PaDCpEfQspobGo9C4d0kPAFLGoaU+hwvSCEwvCXLj4EYbMfmWpX+XEPWztjag96LFl0DkSHWQGeTs14dE9E0Orjs5FprwxkNJPa0OXOJQ/YMv3Xv6yCdm9Dl+ZI88H3nVumy4hVpxErr33hGXJXcFCMBFvbOa9YPqvU+DI64IAMWT4Rh52QsHvbGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MtwvkjKZDQwTkisC4SV5bt",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "refund-tk-2010-inv-60101",
+          "invoice_id": "inv-60101",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan, paid 30 Jan 2026; request made 1 Mar 2026, which is 30 days after the payment date. Window counted from payment date, so within 30 days. Full invoice amount requested by customer."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0059784,
+    "input_tokens": 6182,
+    "output_tokens": 365
+  }
+}

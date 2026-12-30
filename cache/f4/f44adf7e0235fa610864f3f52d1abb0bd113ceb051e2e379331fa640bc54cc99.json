@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1921.095,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9AUKEAgkGAI4AUIIdGhpbmtpbmcSDCxlkFVju1WIcXg4AxoMNQ3EyM6YZyf0g1+2IjDZlHn/HQ6fVl1V+NgEy6J42PvVM+FRrEl0qp7MbpU3YQb4OooRmAnEraPOHGjEX5AqkQWr/CtQan/N0pB0ziXkciyQaRmLMLE2TaJJ3l1ir9FttysizSP7dqqYeiC/dsahe0JTxAJ114Hr4OiY3AGbHsmd7IBjVcjdGWbwUv7srL+CVa/pxsbUMfCfC8agDkGwCmKneSNx1/ytiQ3wKU0RUx1dZ1R2RyTsmsPUhgbVDT2VgwLaCyFnaEx4bT9E31ycHncF4vSuDAvvBKeFLgvh9XGa/UeqtpN7ByanB0ByQm6RxddguPoU35R1Qm2NFMeBUORrBsGBZSvtsEgXp92erIpYdzySsnOm6CaYCXgHjuR64iVNaxkl2mxK4ff/EcS5iK1VNScNq9e03jKjVZ7rTOSKABy6mFW3ALVcdR55Vfn2AezWBEwu0xYWYYdYT6JNeeVwRw51CW7fzTm4AXaTqwtbJDXs47kwbtjLsZooLU8ihTrYjqMO46SfvXeFt9o1Km0yCchrljQ6H9Xe8iEmOTf13ME+o+FvMT1biiU2wmWhozZrvA4chXjzHgHj85BodG0bZGn2Mapg2JsGYu/JTELU9d51XGWEJu7m8EgTi7X+gleF38d9hkczfApH5I+McbPs5giEiSddLOe9G9sUbm7RA5XdvhKfq/QT2QE5FMqI3iAaTz2Hrp+9AGHuB0HwV9V+JtTXDLQeZQ5pLxjiFpFgu4lQ9laUrMmQtO89LdauYKxwN9liBob/tXDViiZheZck2o+f3KrluyYsiUXpwMc9PE2YEIKcxTGFe5PDzNpqWlAsjHpaxGhrEW5fTtK/s6gzdJvuZGq3jAneo0GT/Xr7GOUugplW00G90t1+eEPwWHEvf6WiP/ZgXnk8C4lgTkD01trfM3tPtNpJGr6iBMtZFTbtk9XK1m9SZ/2sFbf8/HkYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011EX1SHEM8bM5UCQtoj21Pm",
+        "input": {
+          "question": "Customer on a monthly plan (region CA) asks for a refund of this month's charge, paid 7 days ago (2026-05-12), and of a charge paid 2026-03-12 (about 68 days ago), because they barely used the service. Are these refundable, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002381,
+    "input_tokens": 5572,
+    "output_tokens": 182
+  }
+}

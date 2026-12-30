@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2340.142,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WKwqFJMiHbVsFVDsGj9aHy",
+        "input": {
+          "idempotency_key": "esc-tk-2005-1",
+          "note": "Customer Merrin Cartography (annual, EU) is about to delete their workspace and needs the exact erasure period for an auditor. data-retention says 90 days; delete-account says 30 days. The policy check flagged data-retention as likely stale, but this is unconfirmed. Please confirm the correct figure and reply to the customer. No action taken; the customer has not been given a figure.",
+          "reason": "Help articles give conflicting data erasure periods after workspace deletion (30 vs 90 days)."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040971,
+    "input_tokens": 5613,
+    "output_tokens": 262
+  }
+}

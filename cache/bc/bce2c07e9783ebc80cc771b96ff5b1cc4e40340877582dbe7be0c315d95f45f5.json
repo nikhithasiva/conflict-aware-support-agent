@@ -1,0 +1,38 @@
+{
+  "duration_ms": 3102.85,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plans are refundable within 30 days of payment, so a request made 10 days after payment is within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Tax charged on the payment (e.g. UK VAT) is refunded along with the subscription charge.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 30-day window for annual plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The request is made from the Billing area or by writing to support with the invoice number.",
+        "quote": "Send the request from the Billing area, or write to support and include the invoice number so we can find the charge quickly."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Refunds are returned to the original payment method with an email confirmation.",
+        "quote": "Approved refunds go back to the original payment method, and you will get an email when the refund has been issued."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010934,
+    "input_tokens": 3297,
+    "output_tokens": 434
+  }
+}

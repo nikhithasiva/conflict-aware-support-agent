@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2001.417,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0147PWc4vcfAWNGvUbFa76Ro",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-tk-2007-inv-60072",
+          "invoice_id": "inv-60072",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan asked for a refund of the 6 May 2026 payment ($17.00). Today is 20 May, 14 days after payment, within the 14-day monthly window. No prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003603,
+    "input_tokens": 6260,
+    "output_tokens": 239
+  }
+}

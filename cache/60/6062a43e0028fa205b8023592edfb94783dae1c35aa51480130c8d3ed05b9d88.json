@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1473.592,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SGxqF3Z95zz8rChYrsMQve",
+        "input": {
+          "invoice_id": "inv-60231"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HpwKc5g9VmRt8MmyxpWn5H",
+        "input": {
+          "question": "Can a customer on a monthly plan in the UK get a refund of a $17 invoice paid 7 days ago? What are the refund conditions and time limits?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020621999999999997,
+    "input_tokens": 5484,
+    "output_tokens": 151
+  }
+}

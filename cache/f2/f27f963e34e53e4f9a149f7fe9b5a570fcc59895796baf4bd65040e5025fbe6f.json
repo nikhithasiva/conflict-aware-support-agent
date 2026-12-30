@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2230.046,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QHctLrvafhjfTDHpyZzhgi",
+        "input": {
+          "invoice_id": "inv-60111"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ATFyNxFpXfNkXWNeSXaVrZ",
+        "input": {
+          "question": "Customer on an annual plan (region CA) paid $390 annual invoice 14 days ago, has been partially refunded already, and wants to close the account and get a refund of the unused remainder of the annual payment. Is a prorated/partial refund of the remaining portion allowed, and what is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025165,
+    "input_tokens": 5427,
+    "output_tokens": 197
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1667.704,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7AUKEAgkGAI4AUIIdGhpbmtpbmcSDOdfE1TdJSwNWk34gxoM1XjHjfBWg6LgF2QYIjA1WmwV9CWzYvjZF51DSP1+DvNAHSnBety8kzn+hz10IszKrkJaYUB2bhbIoU2Iat0qiQUqSx+6wKAkKOnmEp/Y3fev++GyaHPP0zfpBy/eMTqGoFtXIu4rZqMiScCRq04BoXmKk9k73H/Hbm9KTr8iZLdIxcpivmMHfB5OqWuioVS6JkUPLSaIJ1jeTGJeQKX3XepUSmKjHRun6JreS4N93rMIG54rIWMtZt9yN4hV7pUujukNSlEVeBuDLd/kekiFw0VYaPXSHPkJ0Ns3atmv+oJlu5fCvDnHiip1MLk/d+q1IXsEWjsmk0VQ6E0TZzlAr6YR53o2pUe05SpuCOjGcAiTm7T1fOqpMC6ZTd50+TA4NvTFXzL0o4K1n0ObjEGB2fwBD+viZUC/F5MdHOabNy8jfBk54FtDEFP9v0j0GJycGSM32by1NrIIUm+mxTBbmG8PAhOEd9kwS5RvmqtVVnAthdDoqpaz8Fgb0DSbavCd3tJm6Hv4E1AncQ0UMykv+7hBz09X5w8IhlTJ+gUO6el+QuXqOW84T2pJ1dt2BQQYk7QsvBRMjIqUNMrvQCTUXwopBYv8bQOnzzN7Gg97Yf1HnO5eJVL3fkdOXchglTh1KJiPwhVt3W4eLGkPHWX414n7iWCvkLFCn3EhFghxqKaC7idFA3AYMiRgzP2RXY0RiTQ35gkZ8VyjkY+lmdY4B1XxWe5y6KxFrnDIraCp4c03Jqcq2qi3sJGAFsCiNcB8gl1m9CTw4Cx0uekdW+qx/kcAhMP/yZ2mbnwX3MjqVjLOApKxtcH8r4pGaJBOWIDtlyMR+17pgnapp8rWuXKiKNlIqKzTRQAHm/v0lACIqJ3DNXwc4xYdnnxbmz0HPW4HvaPt7imQgzDpcl+alFxhnSTufit6vxJCDHF/qfc+V9HJK31Zo36zt1UwGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W8UBHXvbpxJoNBw5Ywki8b",
+        "input": {
+          "question": "Can a customer on a monthly plan (region CA) get a refund of a monthly charge paid 7 days ago (May 12, today May 19), and of a charge paid about 68 days ago (March 12), when the reason is low usage that month?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003771,
+    "input_tokens": 5572,
+    "output_tokens": 165
+  }
+}

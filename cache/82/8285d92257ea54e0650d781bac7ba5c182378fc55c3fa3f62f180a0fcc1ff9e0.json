@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2706.116,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxwgKEAgkGAI4AUIIdGhpbmtpbmcSDCDOFNJZYs7ejqBS+hoMcr2xMnPInTYclUjCIjB6hcJwHwPbi2Qkq0KyRktUWRzDjidE181kC/3rCdH0/VILnMwVc8rbJ85PQ2sU2L0q5Ac+7ZnLPVFdFZHEsck8fTVYN77z3TJM/6oXRhTpypWroseoA0TV4Kmq/uwJ0l553PAKaMfnGEXHypqFJVGNql498bp2z7mU7pejUQAE/pHQCrU3xY/cVrCOkWwY989TXXKpNIS42OmNqyk/dlb4bjUrh01am7I97zwfAAGXsi9N5guJyzdaAQLYEJjG8HehxUiLw5vnryGtWerLBMejPHGdsPZk+8XTvrRhKQhCB2qh97yryprHzThB6+qLoTey0Pux6vQxYLAOfm0ejFwbDbtMHM5qJ7YZoIlMAACk+yMBgRYorqktmNeuL3azmdeoF2UdtMYxcXpP9Vis/kRc2OK2QMDAaDpQ0kDNVnKdPQzoEwImqRb08hC0FrranyZbGT6sMtlDKDuEuY7Tt6sEGr1x/MDWzUwTvvqlyyH3zfh+nILv6ochabM5DGfqbJzM3qph+7d9k6jlVY8Ln5N7uxHG4rFWBG55+GDgs3P0fi0MsjZETxFQ1rqzdy8SjuwnctzBPoXe3iCYm5z5AmSTSBE/uGXCxN9LekfbLmN8BjQ/i8W6Tgo9HANTrReFr/v+0kf1AI0lKp/rvHp5E0+JxYHrwBAHVh7bjRo5PJUezDOgnW1T6WsDksH5lqgaQadcDTOudouwtMcLu41N/3JOCamlXS/j4tGixEPUZZZ4lVU1j+OuFeBbO7uObyxSwuP4Fu5mQ6v2vBKNvLMj5mYdBMXXLiwARZb434tdOMShCWvmmaEyO6ErgovG4SVlhgGztIFPr+JEn3dTt1NInZ9RoHO4OxIu9oOi7Xhr9RlTe7bUAgWJcK5+7YwW2KU5YiVx5GjnpeA6scbEWeQTRIbuSXXn1ionFLXmysoYI/vTU+ovbfibTpmgQpTtP9plPPNw/pqp7R166FlLWHWX/YLw3NE+wzoqIUUhOJgblW7j6X2pDQY19YcmknJF0TIjydBLiunh3lB7cQ88L6U7l+i0gEMJWp9pGWLbKPSjQUi1W3WCxmxdjoZCcbwrWHBQmVcp605wHIrs/71o1aHBhjdKVhM48u7Urkj+dppNVf5wyS3YdeVzB3auJE4Dt6xxL3bNqFt2og2Frble6enT9Ni8XFISmVOehKUPA3ISpjOUQswpM4KBBu5PALOb59zAxRZDKUuu7Cy4sIME2gpY6AS4VQkefFe8upGRz0zYhHtzMyeXMNqIJmrcfH3thHBdNhK+Mn1vCvhPKFr/5VpJBNrA/+TwOVtAokU9Y41I5qHiy3kHNJSGGOrVlpr0QI4Sh0+Ej7dyAgMCS2Qj1mVVhOnER8iIgD9+LQ/AlGXgQEh+o4lwZg/vD5UYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0127yVq7wYGGgeMjMW6pKRQK",
+        "input": {
+          "actions_reported": [],
+          "reply": "No. The refund isn't going ahead at the moment. My request for the $49 is no longer waiting for approval, and your invoice (inv-60291) shows no refund. That means it wasn't approved, and no money has been returned. I can't see the reason for that, and I haven't submitted the request again.\n\nYour billing email change to books.handover@example.com is still waiting for approval. It hasn't been made yet.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0069694,
+    "input_tokens": 9456,
+    "output_tokens": 314
+  }
+}

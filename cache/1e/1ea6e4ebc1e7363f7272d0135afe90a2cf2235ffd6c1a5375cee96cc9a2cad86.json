@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2235.687,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDO2ortmJfk3j+JyX0hoMYlYay9rMnSWQixYrIjDGSjoVw9yZreaayhbTfZ5Tb3luvnrVx8Bi8cK1d+CgZ87vOpbkJ2df0oMZDTP0IcEqowa7W+j3EbB51H267L5ymNKzLwBHUynr8CV5nZ0dwBh8udP6cDzVTaYmgTfauud8leCwx2Y1WULpSxPu7OK6E+jctBWYwa9eLppE3glTz+2kAOoQRf+9IusyVZv3qmEJhZu/8xwu0VWXe4EKKqwMHwJx8d1VyLLLGj0XJXLo/+YaNzlB71911D7op8WbcFdU1uiFhC8OLntyDLkJl9YN+V6lZFdBOsiltJTzTPm/WSTeL4v0EPyl4WF8fW9x2pYnggrKvA/9y9gyTHK1+X2oscKkAZ24YywtjeWwYlc/bJ2ztduffKxigZjRf1gOQjCQvn6Gz1Ha8Ef+cGz8sDu1iR6Adbq3LGHZOcWEoG9qg/xy3JFfM0L81paciw5Jxrl7SqD7x2o8JRxTYVlS+AhXBvLJncjsl4b2HyKCP0BWFjOrVg9+ackpO/6mx8EhPiH/T2X0kuECPSsi3sJUYdviod78EYMM8YkDyY5ZFrQLuzSArwYMyW3EsFh13bPC/q8bxXWII8+L1KqcBqhG5bjvDC8f4qjRWFdqnhPEhX28bHojMu6g1A2XY1rC5D/MZdH+3IuoeYsbUeLJFt1oJ/dB2y4ZD9h74c0Ij0qJVa3V10bn19tTtRa50nG1T+xRj0mc/AKNh4MNUxuszGbpKB2SuFpmAymxZAtcsy8JPszYpDheUwQn3YQm1TwqOb4BIS8o0OmBuXZJo0Cxi0QvcJEvB+pn5xupehaZux1aT5SPeZOG5omg1woqsoSwWRmpQg+WknDHTfhxlF0rYgehBWe6YKY64jtqzBlb2X7tDzBjsUmF2vplF4L1Gepz7HbUi3bsAJ5YUzh5DqqHvCanvTpla5xruFPQQifGbHL7e9c+jQbfN/98TL2UaazNbo+DcL5PDQUDEpGvgzc0Yr59WPUthe6gmxxXSmKfoT9CWpB1oSzlnqMYP8tZHa0zHxKLrFVfu/Zt0fCielq88Y9Kn2QAPOf1KPmjcZNOEjW+BSEkINGamAyTKeETZsZxBpDzDSkdk2cD0gpjYlfyaj2pz+cDWfsF9pYwIVbkMbIeMwWH1MTOpLK7MRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YJouRJCBjLZkMBrp6VLa16",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Only one of them is done. Your $17 refund has been approved and issued. Your invoice now shows it as refunded. The billing email change is still waiting for a teammate to approve it. Your billing email hasn't changed yet and is still the address we already have on file.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047063,
+    "input_tokens": 8717,
+    "output_tokens": 229
+  }
+}

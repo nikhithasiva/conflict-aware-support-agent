@@ -1,0 +1,33 @@
+{
+  "duration_ms": 3002.967,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan refunds are available within 14 days of payment, so a charge paid 6 days ago is inside the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ agrees: the monthly plan refund window is 14 days after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The window applies to renewals as well as new subscriptions, so this month's charge is eligible.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The customer can request the refund from the Billing area or by writing to support with the invoice number.",
+        "quote": "Open the Billing area and select Request refund next to the payment, or write to support and quote the invoice number."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010382,
+    "input_tokens": 3316,
+    "output_tokens": 375
+  }
+}

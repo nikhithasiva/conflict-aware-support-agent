@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2545.797,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013Tvu93hweS2bvEher7LiFp",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Dashiell, you're still inside the refund window. Our record shows the payment was taken on 6 May, not 5 May. That's probably a time difference with your card app. Monthly plans can be refunded within 14 days of payment, and today is day 14.\n\nI've asked for a refund of the full $17.00 for that payment (invoice inv-60072). A teammate has to approve it, so it isn't refunded yet. I can't say when the decision will come.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004037300000000001,
+    "input_tokens": 6555,
+    "output_tokens": 267
+  }
+}

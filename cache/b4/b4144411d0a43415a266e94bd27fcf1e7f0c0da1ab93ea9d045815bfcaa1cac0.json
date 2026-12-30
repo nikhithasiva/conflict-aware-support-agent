@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3020.919,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjQgKEAgkGAI4AUIIdGhpbmtpbmcSDIa1hOKAe/e1yXXsSBoMJ8x+35ZzvzG+5TnCIjBGfhLc0F23NY10UQcN7O5hGs0MSBqGOPklS0xBKiriF6ALo5BaWkRyNhIFww9unuMqqgcx0FI+diV3moDpn8/lsRp6yt7lqXa93Anjv7yDODS7w8bE++pBEyIyV4p7I64eIa2+hIVfgQYK84xbc6sOuY3N5hugeEjcxsxda9Ps1jF/+HSUd8vuGnBjK1m6c7CJy9Us8NYoth0tKhiHYEXT66ukuHkFSn54oQzO8Mzs+uGJrpautlVTL2kUMxzY2VoYsdsDxaQWm5FfvwzWE91uo9Cjo9egeCWKeH2GL08KRvK3Y/ZAIpBKe43thYeb9MUt1vMnozGO37OAioGM7qwH2e7vmZw++vCxVC/uX1liB5IO+STOMdJ56E6CDCnKKpSCdkNh21zo9RL96yhQI9jOkkcMh17NjVp8/KXgMS+r0G2YV1hzUAgn4oqNN7ImNQnJCQxI5xRFGVSDjHNOdm0AUndztq98y0rIYFUhUgmIND7jvWciiOU6XH1ux6bp6TQqbj/yn7dB6PSrEQtU8+OybKgOri86dnjdhU4aHYa4LmxpUhBqpi0Y9zCKhS9iep3hrS3IzTpuPHdFzNwg6uxU6D1pnOO0uwhH816RaHPuQw0Gt/YxRPpssB2cO88yNM64aVe1Qz6oyfd6XbprmsXTUBzUULTKFU/jk76aHGCqOCfBGX9MbYpEJ4Hqvt93gqIq0WxWJC8oXS3mO6cC9Plbqq9lLA9WCfRaHNJnM/QYWROwbcwhAAEjZi108082H5peazCn5GU4JB2xKHJgbukxBMHpxM94+7YBdn14dGtx29T3RifqW+TDeWiNnqvslfVcbBv9BusWCyJOGv2t26AC+mQztbj456j3JvVXLmWoQUxXZO1BD1ta3lI8QFh9xhtut+xqEf4mxMYDCP9ZeD8WgY71uR7B1zVVHUES8W3nRBxURHyhdsr6DQqwkaAkkmcS9VYELRuwQAIhar2nCM/8VNiFcT0OMgel6p4ZlA21V7WugbMT3EZLoezQdeWBJH91UMLqvjMCvGzGs6B5CCKBS4ITruKiXHmHDER+Xox8wqlRZmaXM2utp8LSoGAiYKIX4fOuA/TAHYb2TjbfOyQITJaDnQNJAc4CNpW7lGM6q4y9xjnlwByxf3y6UGit/DjwUEwSe6Pt4rFd2Bla9qdHetx5wSrNQ8Kl/uyHxlMNZoScUBFBxFGyh6wDBuSwPx1yzzn826EXAhAPD0IVjstR7SYB4YwCTX/hO5EX28QKM/BN1KPTJKOkWUbIVGlZEbVwhXYdvS4yASxL2OYBxUGUrcjPoW/H0a7Q9ATeDhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FKecTUJaUJCra2N3DWwTGs",
+        "input": {
+          "actions_reported": [],
+          "reply": "I want to refund the right payment, so can you confirm which one you mean? The 2 April payment of $39.00 is past the 14-day refund window for monthly plans, so I can't request a refund for it. The 2 May payment of $39.00 is still inside the window. If you mean the 2 May payment, reply to confirm and I'll send the refund request for approval.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046036,
+    "input_tokens": 6292,
+    "output_tokens": 317
+  }
+}

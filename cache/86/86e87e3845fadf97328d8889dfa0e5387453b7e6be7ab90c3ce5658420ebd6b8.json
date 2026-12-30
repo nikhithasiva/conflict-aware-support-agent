@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2806.427,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6wcKEAgkGAI4AUIIdGhpbmtpbmcSDFgh7EHMeEzXGVF82BoM6ogXXIy6AnER+1BxIjBTYi6os9v7Vau+yeziIrZstUblxiAtF77VXPp3k7+o+623DxdAIVUD5B2YCH8DfaAqiAfsH2If65ucRIPgJVDs3SVd63UbSqDNKuE09xrO6+I2tq4l5+aOlKOdJvDhQX1WFUkhi3/1IAZVP2yjtrz4D/w31QCKF9M3rTtgoTlDM+fHy3htbSOM1qjCIbeCkNHH8u2Qh45Aw2D72lIX2o3iH0Hy/Xo/uXANlqzxTgbD0Ul4X2atwrlRyL1ssfzodPtUasqkoUK8RQ0D1FVEGpSPag0YaW2NYEYwfR6Dgbojc0kErRCpO8pT2dcA7/67kvcUr2Qn0FwWCXOenUycF05rmFRsSC7EoNwShY1dL1WpgpPUawpDXPfo9GirziCMooMQb3P5z4Btr8sj+rqWPAQGq+TQ25OsWTkT7szySFT3ZV35JuOeWYblC5tigkHnHWQ9UQrxIUjSSu8YXq95Uk16RFnesrTGU1ZkPrPjjeEVzbGl+7m01B3EHQlLPGRhs/lMIchycW+AzUafXQikjO192y74leORTzNIeI3Gtj9qLWyS/HNMO3XvGRMBy9/YsJwa6deEwfXJ0k3s/gobF00qd1HavxvJt7V3eqr19nAxV1D8E+cF5mfvQWpjZkAmhYzZ8n5ehLoeBJXKiZflk/52lH45rXsaFGehzYsU35Y5ddyWwELwK57RrfRGZmjs77fQVjq0u2ar0CKy2x66tyxgAOL8h53VXABGLdqJ+0jKxy+ecg62XDzKeiuABPUa0clUQci0N226X6wqMRJC7MfCdv2DsEWm6I59UZyLQ9hlzwfWL7EpANFPa1f3ehmCy3i4K/H8nwR0xB1tQFBTaYWnwOmsK0GqWrT4mUuUEmC8RnyoaKDobQDL9O5xcnFqdd8s0TuekZYPrUrHxkM8NtWcx30thncGGfUqUoEOuxMjkvf1q9CmUwL3jUBUQEAjvvUGspnQ/PIU4QMbf2U9bxBy7Hn34JakhaABKQ80hMDWoe03+b6NZwIWbwEruM/PMNv9P5C3CIyDoxZxpsZZ0bWiT8fAr4Fl+UUtxFpGkvTVcLUaSnLMBgcwP8R31Q24y4ACmfEWhSR51o6/HHy7cyvHGprjtMjpEV5cgC+OW9IcDe7+efmEgFcBHdUsJkRDC+5EAdbqB8oIXdJvidHES79IPF/MFc/1KFZdEgKFNoqjZr1y5h2B0E3V4i9kuGMQcjJxWIpXbwmNf2GSDmoXQdYQX8WW7AocjJLoJ67Nm/7JRB7w8xThp2JvvCbXGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017vYLiC4b8D6cHe29r1Fh9w",
+        "input": {
+          "actions_reported": [],
+          "reply": "Before I request anything, can you confirm which payment you mean? There are two. One is $39.00 on 2 April 2026. That is past the 14-day refund window. The other is $39.00 on 2 May 2026, which is still inside it. Tell me which one you want refunded and I'll go from there. Any refund request has to be approved by a person before it happens.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044091,
+    "input_tokens": 6315,
+    "output_tokens": 299
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "duration_ms": 2501.935,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6gUKEAgkGAI4AUIIdGhpbmtpbmcSDJ91WkwlgVSVAf6fKxoMxHf3WuJYS8rWraV5IjClSLeCiRP4awNAvik/WxIKnDcuHVso1QfN3la8YeMpjJ4sGlDgC2fShG4Uxm6GYFMqhwXP5nJ9Gwlq1IWH6WSogzm8hMLbaUX28/lIZ32f7/FJtDVo1XKZW65oO5F6FLc+z0OzC2tVn9ZAV0FnBqQ6t4Zpu/JSgnjNViMUkuPLipyvtKe+udCN2aJpw5LzXFvh/Ka8TEXtQdQd6qO9Xmor5jNUjcUFcnPGPvReIyyTr8FU4AMRb6tT5O58eytF/2KbwjxCFoR4IC5kJWKQIOn5HnZdsz0sIhKYkbkaR/1DaceW28G9MXMGk3A+vP4M0te1KyPg3MoxZFFgex49OfPug9d7dHUM+S9ddJtjzBnl79hFaOaOt/GGBFdrqV+CekyyGswu+FXzxRWNVdwoKIH3loi7f4KWqgyBZIwpbOWGaXlH0qTSDFqhm+FWri6Ku0dRJIQw45jWm7HJbI9bb73Yi4K6i98/80fVUfKpliBl9UIvxUiEsX01eN8lxsUxboAtqIvy/XfU4jMOPgFbPSxrPK++EtnLdE8p9FtyCDKR7HipVH1N1Os63LX6PnftewZrQG7sc/1TSWGe4cV1dRkCQuFK8i9R+sqdNZfJyPUnhabJv4TVOsKmGgQru3R0qJuv0BRp1at/N1ThlsNq+z1VPHfyI6c95BgDi45zm5nVPEkovo85P5xTJN4ouJpRpuTeu+yR7+5da2eNqm1oq5/ghAYqpyBhEuQMcRdc70TG4fUdsUmvJNYKAiNdP88PUdmOJPEk3vMNsVMU0tBCQuca7IxvCzWm+kPsb+cIMKkamAftckJvPSCdTbLtGYwrOOSbLjeNvlvtUaTa23x7jrGe3MjMfOrjnq/EUW0JUQ3eoC4OOaE8x4Ns0CBnEcyB5SyV9FjIA8KEfo0Ca0tYLn3Y7NmeckBwl/zvGBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013NZNR3HWn8A1kJm4U7zSYm",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TKTuhPK8VTMW5e53b6CfXi",
+        "input": {},
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Y7GA4KkPBmkkPybCv4U66S",
+        "input": {
+          "question": "Customer on a monthly plan (US) paid a $49 invoice on 2026-05-11 and asks for a full refund on 2026-05-18, 7 days later. Is a refund of the full invoice allowed, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041705,
+    "input_tokens": 5479,
+    "output_tokens": 227
+  }
+}

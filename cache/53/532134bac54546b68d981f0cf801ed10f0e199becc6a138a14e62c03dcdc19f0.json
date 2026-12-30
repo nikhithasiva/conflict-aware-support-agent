@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1009.711,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HckD26YcXJZ1me7FFGCGQL",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TYFhE3yi15xWkaxRrZn1Ao",
+        "input": {
+          "question": "How long do monthly plan customers have to ask for a refund of a payment?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021552,
+    "input_tokens": 5548,
+    "output_tokens": 94
+  }
+}

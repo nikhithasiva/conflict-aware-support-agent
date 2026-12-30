@@ -1,0 +1,31 @@
+{
+  "duration_ms": 5282.786,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlQsKEAgkGAI4AUIIdGhpbmtpbmcSDK7+1isCgLMukoMe1RoMzZ+afEzRsJiOGA/kIjAfiDsxX8KBETBpZW+GnQwu4Xf98wXtzU52iwjpFemXBrSaILdF8hiVoa3x70ueIjkqsgoffT4ta7YbV3sZio8wk+TLIGPYL3mTLIkt2P5vtwrY1YRgvZF+LePfvpdoXx27EwUz8c+DDE6ju5UmgpyrUOu20X/NpkJAPgLwdRY/l4SUzkOjJRdca9ea9uxJRK41AZK0JBMghB+te5+nR+1fEx1VPATcmy72Z8f3p+suhz7ok5faCCaPq+GMBCB0fjn2JkFzb7PkIZZXx4+8kcTBOfDHwvf6eFA2GObKc31fnrpvfmUl7TBbHhRK8Xm1Rdy6odDzgYIg8hi2j8Pg2Ey0327nG52SVoWqUTJPifIk7UNYdqnPwHpO7gLlZAaVRwYAheuX2pn5FQmkOy5eQDhh2aBQ3NpyahgzeLdSLvDklVJVS/ikt+LbyWlgFHYKZ1PEDdzT3DtuPlVpqt4dAKkBV/z8yTwUAUOkTISwfbNsAg5M4+/5G5h4AmR+szxE442h1N2/HV+phV9iagVbj3MLyglm0c4pwO4qk9VRfGJWpgajEiyheoeZA8fj3U9hXk1hZh8P45Qa5EsG83HwiH1qH3wsx3K6gIlRmWh995npKmyThG2oyTJFCDGHojJ0A7Si7o7CF1+6b4c0b1rLcTkWc4kr/ER9256V24BOWzpGTieWsiiWDHv5XcCAMStvOhkx6xGg95FN3AISrV1Gdy3zrG1yYBrsMzfbbGBf2/obe8q1JGRRAzxfVwfYJtVVE0R8X0ne4OuAoHtSd5igYP7EkMu8t77XJ+okz71NAV1zQVSOJ4+aqJHEDbUZa0QXVSkFCIilaCC1BE1JULClmVths+Am/4nvW0534+H8D/dsoZKR02zN2fEjxlJJoy3BsJrB1+31tRj23+ODLQg7WJ0Y+kUub4QFXyJniDShYV84mtYwcGRVoWzuiMP8FjZmvZTqkk48pl2G5ojNtQPiW6KVL8D7ny9DPQ3EKX7L+7hsi8eHbt/+CYo/TblfpL18SK8FslQkB98Pz8GVaBxSUxlfSNmuIfcgbFgBhNCc39OsRGO+hggb1oG2ntfSDK0fP3zJVwnDW4v5gTEupdLRM5UK5SUOQzNtoKT7GlAlC/SUsrFvf2VijhIuC3p3lwoyvUrRoo6Bs/Xeizao5BJCtoFYakzNKIK0WxSvxsTewgDUa20FyPw/4g7hYys8Syqqz/ZAKusMkOOKZEWNH+SNnC5UoDie3e77mtuA0Os4m6Q+aBNOV3lJ49diMNAkES08WopZiY9taxTDi+jurdL9RHJwi2Uz6Z0aNN9OZZhr/dUmKPU2pr0Uqu8okcIf7rBPTPWUwX9+z1ruTyoOYzo/0cyI7DDyB0UIJuUjYAIGrh4dA94zb0TWnUejZtNbwzDxh11zUnx8z+NKsynxKl+oKtUZHZpiUCgtYVLzI9LuVwGxqOJ1CZWftDCO6DklWd2Qrh5anfpGMF8B1JQckKVxoftBowiPe6gS764L/63KwGN9FvGO4ob/KCfia6Ewk8lpxrTuLXPiOfNNqZvNycubd21UjNJMz7qnjwX1tT2p7wg+GrLZ0JqlgnxcH2VXCWAJuEpi0uUr9GDnDvwDm9nFjFBZH/NuN5s+6o+YNQ3GJbs8I9qlQS8PnlyN4jQS1qC9/IrYwlnEtmUvEnkcTjfQ4OqWgc0xSNxzdoF+c3t7vvM1foTYyM3Xz5d1JUXYybrUIBH/8cN4DgmUdEp7RcEoWKytbSQVB5pIwVhC32/1hiXpUUK7fg8HXRteD5SMkEQO+OYcGklp/8N2vxysO5sFWc1W7DAvD4iSrpUBUvph2zb+der/3MHRGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WzcZPV2pkJyoQMJVkvLppM",
+        "input": {
+          "idempotency_key": "esc-tk-2012-1",
+          "note": "Customer cus-2012 (monthly, UK) says they asked last week for a refund of this month's $49 and has seen nothing. inv-60122 ($49, paid 2026-05-10) is inside the 14-day monthly refund window (9 days at 2026-05-19; policy check pc-001 consistent). get_invoice shows pending_refund_cents=4900, remaining refundable=0, no completed refunds. list_pending_actions for this ticket is empty, so the pending request appears to come from elsewhere (e.g. an earlier ticket). Please find that request and approve or chase it. I did not create a duplicate.",
+          "reason": "Invoice inv-60122 shows a full $49 refund awaiting approval, but no pending action is listed on this ticket, so I can't safely propose another."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.008294,
+    "input_tokens": 6210,
+    "output_tokens": 597
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 6467.287,
+  "response": {
+    "claims": [
+      {
+        "article_id": "partial-refunds",
+        "claim": "Prorated or partial refunds of the unused remainder of a subscription charge are not offered, so the customer cannot get one.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "The no-partial-refund rule covers annual payments as well, so it applies to this customer's annual plan.",
+        "quote": "The rule applies to every plan and to monthly and yearly payments alike."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window on an annual plan is 30 days from payment. The customer paid 14 days ago, so they are still inside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.015294,
+    "input_tokens": 3347,
+    "output_tokens": 860
+  }
+}

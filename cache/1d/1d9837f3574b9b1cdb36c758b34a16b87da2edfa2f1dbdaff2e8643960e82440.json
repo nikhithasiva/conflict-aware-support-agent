@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2017.602,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NF8MDS5yda6nfoSg5suCyd",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-tk-2007-inv-60072",
+          "invoice_id": "inv-60072",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested refund of the 2026-05-06 renewal ($17.00) on 2026-05-20, day 14 from payment date per record; within the 14-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035069000000000003,
+    "input_tokens": 6339,
+    "output_tokens": 231
+  }
+}

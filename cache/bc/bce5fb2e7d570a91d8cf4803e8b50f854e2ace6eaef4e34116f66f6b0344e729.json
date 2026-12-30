@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2079.651,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019bZF4wZm42Ez59MnYe6BQ8",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Only one of the two is done.\n\n- **Refund:** This is done. Your $17 refund has been completed, and the invoice now shows as refunded.\n- **Billing email:** This isn't done yet. The request to change it to spare.change@example.com is still waiting for approval. The email on your account is still the old one.\n\nI'll only treat the email change as done once it has been approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043763000000000005,
+    "input_tokens": 9297,
+    "output_tokens": 243
+  }
+}
