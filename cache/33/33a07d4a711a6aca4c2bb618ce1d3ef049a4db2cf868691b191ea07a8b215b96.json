@@ -1,0 +1,28 @@
+{
+  "duration_ms": 5158.071,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan payments are refundable within 14 days of payment. Both $39 charges were taken on 2026-05-10, so they are within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "A duplicate charge is refunded in full, so the second $39 charge qualifies.",
+        "quote": "Duplicate charges are always refunded in full, and a teammate will confirm the outcome by email."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Cancelling on 2026-05-15 will not trigger the refund, so the customer must request it separately.",
+        "quote": "Cancelling does not by itself trigger a refund, so request one separately if you believe you are owed money."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.014722,
+    "input_tokens": 3351,
+    "output_tokens": 802
+  }
+}

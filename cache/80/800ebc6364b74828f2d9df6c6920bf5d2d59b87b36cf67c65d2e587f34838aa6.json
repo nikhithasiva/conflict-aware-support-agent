@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2993.09,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDBsqR4GgmiI9O6EJzxoM9aioGqppJ7eNG6CoIjBc1xUM19fDYfiHAegl5970hbr9WWAtm1fL9auYaWs3ecW/wu+h2hbG0wY5dWDrYREq5QTrtboAlA68iF71tZPh7d4X31Ia47OEIDvBp2rkDWo80O01iu+xIzDwWP1q9bH6KBE4u11wvzux5YBkSjTNCurGcbHTq41n6EqX9XUpSe0OrZt8SLFjl9Mk+RzM71IUJNaEd0tDAB5XsY0oQbvEfSLF6VKHBP2Va5AVQ2K/YG91inbdQiesElw7uwFNiGcFyKyBCVX4CAnOzoYCD38SN5vJ0r/cRu5wjzNlz7rqf+CFAe9Q1YniDF40afjQM3nOwu+Sdpxo2vgda5FBqUBs5wjF+VTSM+qz2vdx91L9Iy14r6Kdl1O2SL/j+WbjNjnIp1Vp8DAuLbmkZI8O4jytUxC0eiYgEabJr9Xp8ujpWYzgvV7ExS4BHA/KhJz1/wNIOWCnET+T+AL+oFrF08k1c1CkRxWtXrbYRZtm1UHzNaIreK4NeBXswOY1TdPqzmYVod6B74k9ky4ZLXKwEBh2UYe9JW4J43uwLczsTT6FyfwtpFAK/bn+hpDt6qHeKOE6pHI7p9FFCnRKK4sZNklMmewIpAqmhMP+Mkw1BXbce6gzcZG46dqSsYm3KqkJhY/ZXDHOfUiROGn/wVMCDKJPh15Dvvc5y1lNZ0zlyaXKRDQxXIdo/PHIA4rjhn3DuPJRGPTtwTwdq1lCW/iu1/Fe67Wgn8SG+MPiBm9qgzJY0XIO3SDdHwK/YLHCJE7SJvQr+INtbPEsx8L+cug7gbN2WUqd7nUAtf4QvjNVQWIF9+jvHqQu4ARqCbiyNArrLSVr3Wws116sPJTqAerQO4T0+sByTL6IrpYEyBOCLuPdAS9DInSnCzA4GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QKpS4gg3isR9BDPDDXUiA2",
+        "input": {
+          "idempotency_key": "esc-tk-2102-1",
+          "note": "Customer needs two figures for a compliance form. (1) Card refund timing: consistent, refund-processing says card refunds arrive within 5 business days, issued the next business day after approval. (2) Idle timeout: session-timeout article says 30 minutes; password-policy says 60 minutes. Check_policy flagged session-timeout as likely stale, but this is unconfirmed. Please confirm the correct value, fix the articles, and reply to the customer.",
+          "reason": "Help articles give conflicting idle sign-out times (30 vs 60 minutes), so the timeout can't be confirmed."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0053033,
+    "input_tokens": 5747,
+    "output_tokens": 316
+  }
+}

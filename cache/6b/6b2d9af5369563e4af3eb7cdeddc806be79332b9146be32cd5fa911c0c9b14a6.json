@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1922.075,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkwYKEAgkGAI4AUIIdGhpbmtpbmcSDNAft/Vi/lsaqMbUPhoMbfzpJLl2R9BJNp4NIjDV4lQa0ZF9F84qtf7QkA8gxD4ylevfO7pdThJe8nN/0FN2EgAEIr3QqNTfM57dC9QqsAXTupM/85PWA5O/LbTlxW4T0P2eRkrwcNCqrqvIH6geazV+LX5ZCWxhiQWQixWojgfndmEmhj51VlFXoOl2Q5tYvWvmJfus9J2amt0A2maQKSGZrKLgl2FGMZfZcLbRbbglUZgQMftoiotTKTkiJb5Hto/eNEylqd9TCLMA1eIm9TztJFbJMWpEvh6Y/FYQE/1rQoXziJKp92IuCnDPMhxuH4ieY4bWdk9gLq3IUwtoiW5qLYRL6H5z8iZY1rpO0QvTGSNIg7ZMuyVG9aEX30xOueNb5vnAJXeizxhRWExRS1aM1YEk+CLRikAcx8ZNGf6gEG3Av+Zk/BwDz7owteG2x6HO971+OgWyFaPNx1qTaUCAbvn6q9hpv5xdOUMyw22RK8q0mmvA26sNSWLjBqx1YQn07eAwuGG7tG3+7QtIbP+Ihsp/LwTI0fDDXydLkNlHIZ15t/vR3zVlZdttTaDIaOcNFleCxW1qszzGc2LsWpdT3O82W/c7MNgEH8UhAHRfvLwJhCG3uCukkXEq/jjgwUmd9Akc/ziiEfkEXRtmjWUKc8/S4cEAXd9dZnTCjVFD6pi0yKu7zlv3Q/3M2UCLByGqu21LxqXcfQe+Ve24Zyxsj1AcOJY8P+PMxGQegcU3SiZz8w9xIKhG34WRWH4AISAhLLo2snZ8IrBXvzqVRtuuX79NenvgrUqrWdgnk0R9XAkwfxOb25iKjFez3k7F7DgTU+eWNQHopzWal6mgX5CtvJWIJBjIkTJYyoW8xnV8KNNDeHriXjxfQ1SthIXDBu4DdXRQKh9hEPIPwtfHE4EPY+i7KaqAE3phWivNpuXSbrExGQEcU/BipxKEl8MqgKfhtL6vv/VYeaCz5YjqeBcjPjrg4VCi4hgmZwwX8HHyiLXG7h33RmkK7/O32Qx/GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VAzjdtpLwJ9uC5j3qmg3Es",
+        "input": {
+          "question": "Can an annual-plan customer in the UK get a refund of an annual payment of $150.00 made 22 days ago (paid 2026-04-28, today 2026-05-20)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qj5zxw1DpbXN8Me4zWjkWQ",
+        "input": {
+          "invoice_id": "inv-61011"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040165,
+    "input_tokens": 5447,
+    "output_tokens": 222
+  }
+}

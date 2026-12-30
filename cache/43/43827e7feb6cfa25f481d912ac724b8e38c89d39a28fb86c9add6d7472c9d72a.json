@@ -1,0 +1,38 @@
+{
+  "duration_ms": 2453.004,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShAYKEAgkGAI4AUIIdGhpbmtpbmcSDF0HU416PMdjnRhauxoMRljr209tZVnp2HLvIjB0rwS2PwppQ4vJJ06l8D8K8m25QKGO/SUBACrEZsVWFphYsgHCfm/0C3TK3XmQt7sqoQV2T94gipAllN/0wkoBs6UgTPDMeo2zr/jiKFTPoYhDWMjHCgR/aIGw9+tnAveiFZLPPToZxoV9NGLdOpxV6b36fLMVojtmpMWK1sZUhOW6pbEdLLJIAxZuOta9UtN7uPvaHgt8jdVG6pm6yP8NhWMAS159i5YOh2a95HOrIe9lDaK7YggaMa+coue1qgzTeQJIfzXuDYfpqbLaShuN53QftUNXmZ7wxOvoprQexUzh8WIdSCoUAEmLBDg9dFztqIMHfFbKogCLDzxPbnI3CPGYE9pGPj9W4gWuJuXoVxnYfzyPlSKpcC2T61yceK6tRI4kC2OhLPNX9PwP7JIuBzEOs/dCGwbhWVTCu2pk9ctLK79vvYFbky/sh55rOlxDgHW3nj9n1WNGqL2rBU9oraSLsLRqeTsM35KG3cOakrpcy7InmjjAMcOBIW8NG477DtYATFOgBP8dY8i07dBY0xbeaJ3rYN6wdzUODSdEkaS0DbHuI8B54noU+IOjcLfprSAQUAi1BlmWGw98szfR4UOaG5GTrHXqPNh/dY+2key86hNMqJlxg0w5CfGw7/2IMhtwn7aPWz0UZFwDVZW6aRzzJuVp/PUv7214dnokbiF8UJ0TNEn895UQqgVf8j0PE6nY0UXPHQk00PRVRvgu7ZInG4MrWsHkmEv3blj7mAxrPDNfchfsiOi0kJOv3KtAb+2zGhRCB1BymsJzrGUFisiEiyliukxuBBlvmAbigEuNnSVbGib5WmcSsFh8z7YlT7CK+S7WOzGp34cMZFkZ9yn91e0bUp26RnJgzz3PVUqsRF2RVKu5CKvzrb7W+ZE1xAIiUutv+mGgxyhUnTooAQShB6w1k3Lxoxw4iOCRiMcZroR6U+3BdNuzoITA6jrxsNfEGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Boe6iwv8qA95eBXDhyFjU2",
+        "input": {
+          "question": "A customer on a monthly plan (US) was charged $39 twice on 2026-05-10 (4 minutes apart) and is cancelling on 2026-05-15. Can both charges be refunded? What is the refund policy for monthly plan charges and duplicate charges?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SbvEtYAJCXUxQLsiVbidg3",
+        "input": {},
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040947,
+    "input_tokens": 5477,
+    "output_tokens": 218
+  }
+}

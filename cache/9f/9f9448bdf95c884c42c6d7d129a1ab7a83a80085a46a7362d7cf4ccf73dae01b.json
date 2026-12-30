@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1580.869,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0AUKEAgkGAI4AUIIdGhpbmtpbmcSDPYpaq7CXXi92jYLMxoMstNrAv9hN340oLehIjDqIiO7iC8DR6l1gipxtlDbeUOBd4NBZM7MqUn8piFRH6x+OCFhNZy4pUHO5xF1MjYq7QQpUtkxDUfuuSeY4SN9559fCWEDAZmKx9yyT+QcqImIu2ENS8pWuJfLL7P7pBxcR4HJRzjtU97fFs6udckthlMNc+0/yABQtEaTWxgI1qWEnvSTaitFUmTUe1+KfdCF5QiEO1G3fyIaaTHDxMxswyaIpmqJg1//4wt2yZhy9W3qyrr3Kckum5PN6Ctd+KUIYvy7sOgf0NOsDje/lyUvZtVzvWgwQed6s2Hakbuya/q/ejOw9ynTNyk0swZ92yssj/hudh7hkZZvU30/azg3aa+BQEDpXgCAFwTwKkATS95lq5h9OYY8H+FY9it1Q/nhtukhodPf7ieKJm6EfISU8EAl5wLKGTBphq2yRCViiGfgIXwchDmrbjO+mXx/FjeyiTepkZ+5MExqHYb8+g7Ei4+TYlSY1J0mxcVwX3ZkbgFuMWw3ewFsyjZRswxEhnFcZLaED3Q3YVBwkr8jesdflv9i247AD2vcH1+YM87G+fj1GnZV8w0kDz/Ugqs5r+De/F3KerzkjxNgRIN0QFf6TSxe0uvpmtSrektO4bZL1Wj47zVeGhe72RSJd2OSlrCIvLJ4oVkvTJZPHxe4w+qma4DEc+fq27TCnGhdWOh09vVFhen5ztqtCO7IsQTkc3IlTqdN7vU0L7dfuY84IQIOGpESKCBFoPzC56JZQVqVs+5DPbJcZV/VH+Hz0RwKKUX4l/g9aNaqcyiI36kmMB0B8lUQmqGKXkTdOEWxlMsgwRTFjr7eILPqL39uwt4EYUisRoXV9IZM0ik3TL6pFumAnsVxxEFKRPy2sEn+jMwroLOPfn4z4N5PAxHauLgLV+wYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CSCtNYV7QUe3oz61mHHCkF",
+        "input": {
+          "question": "Can an annual-plan customer in region AU get a refund of the yearly fee 52 days after payment? What is the refund window for annual subscribers?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011fjA9T2iCGNW8718boe2uM",
+        "input": {
+          "invoice_id": "inv-61091"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036477,
+    "input_tokens": 5475,
+    "output_tokens": 181
+  }
+}

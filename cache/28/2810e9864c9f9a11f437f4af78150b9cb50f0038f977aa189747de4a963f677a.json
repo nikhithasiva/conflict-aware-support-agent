@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2739.987,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDAKI2rEgWsfCf/GVVxoMvMiG3KU45dy3RYtPIjDrwmuL0+W539Em3XrbLcLmh+Ol1FwfhQtxLDuZk4L8+vucg8lcZM9xJsPJUsKwqaoq1AXWWC6y50BIMb0wbX1aW+GDL1N14zWakUnOVXCqYVxvdqUKOaGalaiz8RPwNv+pHV8L7QdyNoltCxYucH4EQmsIXrXpxJOLloCvZZrHpc9SoYX3LJPkM4VVlMUPCKSdj3BMGpOjiXmrdDGpVE1YrFtyI3A9g0XUDcydISu51J0MRQIBHYlt+E7CQDb91lV0lGHxYlkrkmkF6TvMgXasEcvETYZJUtR77JmietrX6YmpZ1TxHhLcnaxpHm8LGMywyWaPtK1IjeHYaTS8kN9T6SV0HJAl8V9r7aWB+hzDXD2cVSe1wOSIMISL3QR+x/sGvB194TL5Zi452ToFEzTc+qZ21agFbtGCE+PDhy18SPYPRHaiYvQrPigJyuBgUc8IEa/ctl+pHiQ7dUQBOyNJt5YXhJrLhAeLybLnqpI+iGyKAHD6gV4j0QUkH5/lZdO4Zh6bmtAD1cClHZMw5Wbn/wCsonLaqQe+WqXNECKphAcGGfKoVeAJzBEx38VySmQ2t6fGu6BIowWfaMbKGUFEYNA/j0WQX7gsctRGYNxdpKOtf/5ACRXpIUhn0M24UenqWAK8QXns9qfh4KAjjVKkI31wK9A4RY4wEhQ7uV++8IwCrwr9A2K3rZTdpV8ivQQSRUU7+OX8cl3pxHXh3HKHHy/35NtSb4nA8gC4ksYN7VdjAQ6Svw8N1AHUDaQmLAKckpPu+rvQU412NYZ4Tf5oCy9JQAMjIO+7qHQanbyuCeLVe7h0xxIelBvyGQiCSC7BTDCL5ElaC7BGhKRuLzmWtWIOVcaTvaHk0/o2QNGWL7LCwvUpkjKtktjNd/LP6y2n+d/ZOPUFILvTxqzNn3yMwVrRbBasOJO03Hc1jptjyDyAaYMgfYOh1WAW6OMen2liodk3bx5G1PbqLkVHIBMev562MzBIjASUc3TWkAkJO7+zOxZu9UXgEioH8b0ng0dO0Q3gztq9GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XurAKsAwjH8ph3Chgu5tvW",
+        "input": {
+          "question": "Refund window for a monthly plan customer in the EU who paid an invoice of $39.00 on 30 April 2026 at 23:59:30 UTC and requests a refund on 15 May 2026 at 00:00:20 UTC. How long after payment can a refund be requested, and how is the window counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MZLxDmyfvYYTtzuiuxkHmk",
+        "input": {
+          "invoice_id": "inv-61031"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004626600000000001,
+    "input_tokens": 5448,
+    "output_tokens": 283
+  }
+}

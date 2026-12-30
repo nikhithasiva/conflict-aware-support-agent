@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2453.368,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDA9GigYLmYrBLLv2zBoMPMQiQIzDVD3c6ipPIjAgfJFwh3IAm/6iNt1H3Cj5Zp7gnStaK+w6DoTws02BYZIWGqAunpeuyseyrRhLYpIq7gUvrN4aIBmtkWdcT/fj2MpjnzvZ+YsqofRzKiZIuNqfp451NYcpDT1QtbVeehYbV5A9xYizkyO+UHtIFqiH5XFTSswLPm5u5mJDSbDwoX4jOkRCdKwWNaW8LWD2qwnqR7c4HFKJqMHFHTjtbsb6Gk86nY8YkZ+l490HRFiRrkUKiDfTcqcw9NRFiAGqz+t5QVVAgGXTTBcdgg8Q83WM+1JhoO85+o83t9fYXyPBKAoe754omb8jvl41EjGnNW4254E6rkPLok0VpALLTxp9xx3zanEjuMJ0sG/xUeRezfOWrvr3Dp2ZFrLRKNoXg0S5x/nx3cFqO4yAjYC98tkWCxpElni2st+aYGeIWAEwmFjUzFp+zEY1U6oKn7h5UJ4H/a7sn28goFYXFBSkCmpUYl/fp8UEy8DN8sol1/yjXjlq9HGichRjbNFrDKlmfYjsWx5QYfxgmjNhbh5Y8GiJz+GwHWKoRNJYSF3YFA1+6+Z3BAotZXOa0wZJBgLNDv/Trl7g42nT4ysRnOXleorIzEWnrIA9dldcmGNPxynRTVUJ9fusFU7LO0Lbuq67CPlnUu+bk02AS50nKvAo09dypZdM2HRUYVhmmuuAMn73an8/WUdyHH+vBy3JbnV2OV5AF1nYktMtOGTiqTevh9wikDLmJRA8SV45oHzuT1SLydWDAQDg5IC0yKQ8SbMqrbL/XzHCRNmaHmR4w+pSQ/AQi7LKwnySDZ6SET1nVCBmZib+umZnRAlwFmQ/XW8XUcgc93YPZtS91NHi9GOKnempVdY9uPt5eWrLYaV09/sHytck8VB+WmUHwstmDX+f2j2c0UzP8/umKPZnl6rojOzT//5hcQ0ByG9X9HLHWpbieo68kfuRvfRQ2zu2+Exaarcgz+GbpLim0TkncoOGPmzRB5oyK1HISU2vZzpZQ4KNusL08AGSOcN2r9qJJFHvYlahMD3/5IMeKnCaMQj/zg08lGCh+eVQraEJ3wqvcqnjMwAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013WGDEpkurUxAv3PvSfE5S2",
+        "input": {
+          "actions_reported": [],
+          "reply": "I checked, and the request to change your billing email to tack.room.accounts@example.org is no longer waiting for approval. A teammate has decided it. Your account still shows stables.hollinvale@example.net, so the change was not approved and has not happened. I can't submit the same request again. If you'd like to know why it wasn't approved, or you have a different address in mind, tell me and I'll take it from there.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051829,
+    "input_tokens": 7131,
+    "output_tokens": 257
+  }
+}

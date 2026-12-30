@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2595.033,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDIZ+mZDWPIN44cOiBBoMK/yE801XkbOJDUJ8IjCa5yrkWjp3RVMPZxPzuSJbOxMFeZZf9CWWxUtsOZ5Ug4sZwcGW2KjlmsY+jYof8LoqlgaaBD3UqpWsa1N8vZXSEv4kHi+GkQ0MaYKErnOlPE5s5KDwMihcJgA1NpW6ZXMgjWpJ+LPzu95FCErgUYjaXdgGabhHgsVsQN4b+n210QLPrzwGsbOuys5CQEyDnH/NoTvEd4GyTCFyym5uHCAdr7tGVrtvk4uX9yZFBpskag1AgyZmxSQS1UMA2ysAiW1bncQBs+ixKFJ5BAUtM3/Y8DlJICfD9wbCHIlrc87TZ96OLPd4r8ukYkS2DEi66l9gXf1CrqfjC0r+oIX3Jj2LY3EftElIpEt9+n3z+CXhWoK/83XoJ0a/BKa1IcRjLJBQbyY7oLHubNOqOmoY/9Lv3dPvyW1a6TFur+9Je09RbzylDBJ7bJjcFhtHJ4noILfY4AtbQzN3F4DGwIFXODOfkwcGg2MLNbe0uLdpQNmJANCwJJCnzcFmk2Gn3rbxpQr8rOdVc66/Bo17KmXEyMse3ROv1H9RPO5E2ay5V6FAHikdFnTdNNudg+VI9QWMXL4wNdEl+EF/etXOOMs9qssJqfyVdx/pdBR+Pwpivq+rCW8KEvOI7nFgBlBao1tFd+AFfLsy9AbbNNtJS78rTngE8Ax1iBZR092oWWzkZT4oALnEj8/xuojM3wuYpVsb7D3hm1tEg3TxjfTFw2saVJLR7KN/wL9TjQlMH4IYmwA4AUANfcfWpnQn43NEzUy40jIDdYzGfk9ld8T5j3oDe9QLN1+zzemfGdMj1hkmPxxpB2G+8/M5rkm5OA9xQt1fjYuziJGZPuWFr/ZtIs19u+CRsmXHkp8rHshzbuYLdvCXuXERA//jpIvjOG4xDDrEljm11m46RTR3/AnCIyVCx8pci8kvUygma/Urtd3EFzmKWM2+/QIH33xJn6q5aFPyl+bOozuDNBwsu9OAtafv0zbH5xpU8LYF2XbVc3Gvj+E0M1xNEeb+wcOsymKnn2pYpUD8+2t+ifgFjanP6OmH2x9+0iZDmBxhSKcFvAw3Q/JbsruZxTTi+bhZiixOl6d1zsToBOMXCRjN2oBzj3w82FchZGo9j4s2225+GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011sh3oKSFSKhZJBkfoMx1BM",
+        "input": {
+          "actions_reported": [],
+          "reply": "I can't write that line, because the refund hasn't happened. I checked your invoice just now. The refund request I submitted is no longer waiting for approval, but the invoice shows no refund. The payment of $150.00 on 7 April still shows as paid. That means the request was not approved, and I won't submit it again. I can't tell you why it wasn't approved. Please don't give your accountant a statement that it was refunded. If you have more questions about the request, reply here.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00402,
+    "input_tokens": 7538,
+    "output_tokens": 278
+  }
+}

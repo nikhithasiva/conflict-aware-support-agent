@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3020.73,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan payment is refundable within 14 days of payment, so a request 7 days after payment (2026-03-13 to 2026-03-20) is within the window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the monthly-plan refund time limit is 14 days after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "An eligible subscription charge is refunded in full, not partially.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.0095,
+    "input_tokens": 3280,
+    "output_tokens": 294
+  }
+}

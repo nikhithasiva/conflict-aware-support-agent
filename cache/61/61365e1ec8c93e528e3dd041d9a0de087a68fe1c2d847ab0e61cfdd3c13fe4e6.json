@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1702.791,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HzmSwuigHwvp5sQqQcyxhU",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2110-refund-inv-61102",
+          "invoice_id": "inv-61102",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of this month's $39 payment (inv-61102, paid 2026-05-07), 6 days before request; within 14-day monthly window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045893999999999996,
+    "input_tokens": 6232,
+    "output_tokens": 228
+  }
+}

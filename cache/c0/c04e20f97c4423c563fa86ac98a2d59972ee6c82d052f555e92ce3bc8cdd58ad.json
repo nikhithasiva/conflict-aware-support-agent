@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3180.274,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PF9tyDUngGgYvKD4FLhCTx",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thank you for your message. I found your annual payment of $390.00, made on 1 April 2026. Annual plan payments can be refunded within 30 days, and today is day 30, so it is inside the window. I've submitted a request for a full refund of $390.00. A teammate has to approve it, so it isn't refunded yet. Refunds on subscription charges are for the full amount only. I can't say yet when the money will reach you. Your other payment, the $5.00 on 20 April, is not part of this request.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042642,
+    "input_tokens": 6532,
+    "output_tokens": 282
+  }
+}

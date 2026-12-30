@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2614.873,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSvgYKEAgkGAI4AUIIdGhpbmtpbmcSDAQEmyEjULaqumtfHxoMze2bGrl2O/p8fyJjIjCfxkP6Z/+ro/SHiKrfD4+GvY5PlI0pQpsvi7Z23BVVwp/bBdFFR95u448Jc6DHX8Eq2wVNa22WcJJB9MI9KHPpwm0V6fdIc9hUPLlDA0su7Girx86kGvN6DFleBNiCzJy/SW/DRuoq304EDJhbbqskJi2lYIBIrE6ghFSH74hdrsVL5vQK0ndyDJvMwY1HeIGvgXjI+HbnXTNkeolBbfTeek4cml10y1dKH5jnf7E92BYlkLeGn0GzdFKDem7WfMeClIveIBqciOIZwJdW3yIBXs4rzaYwhXfDzI5xImocup2aDTgjNCGsjylUCdIxbx6cwPQjmKG66vjhtAFPxmSUw8mQrYXs/MP1OLyj6sgJJnSovZ+uPkwqreLJXRaPVcYIOv0LVnFma9Oa5O3IJ4ggwFGpiLhBo6Eue3/a2XY8tuXMhQa+DlwQ4OEvBmzl1AbvJWjUnKoJsYkktnlePgJBnSjU/KfDVYpY9R6bBUO5OFyh1Q+iAlVey+l0bxBUdembpWPnu+Gse5XC6WnILT0BfcElvzEBFld+LUUjYggsECqpQuHkBzdPupaEfaWm6eHXAyxbbHiDqOTgfbffzTRUpQcaSJsKJY3p3H4N7CQc5LOBbMpCfvZsYfNeOnHBXM83ZNy4lVlp4tSPGjsHEUjJ3Cr97KaRDJorGlj01eB4wguZ+DfjdVLgpoo3dtYZwp+Mbx0RcMR/1zwvlxeolHmynCROaJI8zhewILrN5SjlAFwwfxvuRhgqFehqPYv3Fqct2iQLrRyiTod7rpj/22Z5/kcaGLy6lnA470Hkj33q4n8X6yyk5+mOp6KgEMrZPVdTbhSX8XEcaZw4InA8RPtxoxfMZNJFOiBmbj5reMpdxsvj9h6PXobmRwpSPxE8zJF9WRYaU+NGDqGLUkoDIiayzXw5HsSMKyGbbLrBOW0iD6VNx422DVW8CrI27fhalVy052nT5M28aBSEK5raS7mPdPgl/ZNBaI/8yyTM66AwbjixJKYPpSpHaotjgpy+PW55ACPkgTsYXjOaoSHwVhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UdMwUjJXWFah4Bda9itvYT",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Niamh, I'm sorry, but I can't request a refund for this payment. Monthly plans can be refunded within 14 days of payment. The window is counted from the date the payment was taken, not from the exact time. Your payment of $39.00 was taken on 30 April, so the 14 days ended on 14 May. Your request arrived on 15 May, which is just outside the window, even though it's only by a few seconds on the clock. If anything else is wrong with your account or billing, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005528600000000001,
+    "input_tokens": 6232,
+    "output_tokens": 302
+  }
+}

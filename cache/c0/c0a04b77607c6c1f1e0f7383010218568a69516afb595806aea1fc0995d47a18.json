@@ -1,0 +1,40 @@
+{
+  "duration_ms": 2176.058,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2AUKEAgkGAI4AUIIdGhpbmtpbmcSDAnT8FyN6fojiuK4phoMJWjON1i+oVylL3LXIjBMzGzcIQKyng/XsP9lfWkrT1NdH8bsCYPDPs0lAlVpvXV/zSTWgfwAjRSeMh6cfisq9QTa1XiJntVLXfHruEl/kf4lHPvRaLozQhB91rhYXd1C9qONH1WD9huVL1ztIIGA4jT9OSLao8a6LuUoG0p2MfViVz9VkyUFatYbI05jcDVFYoNB+F/PYwcU1rQ66Ar+TUvLpruGqNbk681IfiaxSWC2iQOALQuGrylvH9g4FDvSdL0ezXgxPabCz34yGBOahUt0VLY8+hAtvHvt5sm6Bs0cQQR+ZCFPMI6iIWZ+7aOUpQNwdBNIDPy8fQVpqwEE5ofIhjXAFzApY5g0zyGZ918VivrCKJhCthCQf4wKEOBCvMLl3+rSd+4C2m3RSJYCcIb6dPwsiltwbHRrXGsalzlJrQT8RpUPKB74NMCGN9MT6QcuyEtqoVNrLlSvcoNWdJnExOl8Na85bpqstLsI5Fg3UwHR72j+pwbzcVHAmAuDuIISJNkcwEFdoarv03d8shmUcIeKiqyE1WiC//6T81zPAposcrPY03ZmvbptgR17bSxrm/iAAyCAf82tGhRSzJNsMfcQdQ/QdV/tuiKe5xdyXehrYui+hQeJUc12TkIo9uU156/YdCHTh8F/Y4y2vE64Ly/1Yd8p6gzItFr9cvEV2W/HKMPKgGU8+efrLOrMBihZjY4juEFn0kaxqD+SqEhy8eqt0CBkheZsthkJCfUqRnJjye5JtEk2pJEdQ4ms+hkTA7ZJJYCpWic4k5qjbhFQ+f69xdIqMeRZELTjfo6k/hwo73RH0JHJayPfaEc9NEzv5VX4Il8XGPwToxTQF6vq70uATsdY73+BYkgCRVniN2UWyYQ9zf5ADsHnra2C+uJukqN40crWIKYyviGATY+5KPh1xRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UPuUpxSmoFJBmstHkuMK2s",
+        "input": {
+          "question": "Can a customer on an annual plan in region CA get a refund of an annual payment of $390 made 30 days ago (paid 2026-04-01, today 2026-05-01)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011VXoWWtkt3aVa8ZPEF6D6K",
+        "input": {
+          "invoice_id": "inv-61041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003948,
+    "input_tokens": 5494,
+    "output_tokens": 201
+  }
+}

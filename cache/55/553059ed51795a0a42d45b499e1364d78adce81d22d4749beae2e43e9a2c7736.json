@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2052.409,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017K4MEQpfCEgr5U3GHVy6bq",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-61112-1",
+          "invoice_id": "inv-61112",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of the 10 May 2026 payment (inv-61112, $17.00). Requested 18 May 2026, 8 days after payment, within the 14-day monthly refund window. No prior refunds or pending refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003865,
+    "input_tokens": 6672,
+    "output_tokens": 251
+  }
+}

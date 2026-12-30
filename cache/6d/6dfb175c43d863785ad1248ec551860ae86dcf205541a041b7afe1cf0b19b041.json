@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2271.165,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Xg94pT7svYtKcT5tni54TF",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            },
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "I've requested a refund of the $17.00 payment from 13 March. Monthly-plan payments can be refunded within 14 days, and this one is inside that window. A team member has to approve the refund, so it hasn't been refunded yet. Your billing email change is also still waiting for approval. I'll treat both as done only once they've been approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040356,
+    "input_tokens": 7486,
+    "output_tokens": 258
+  }
+}

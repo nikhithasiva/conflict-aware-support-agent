@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2348.959,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjAcKEAgkGAI4AUIIdGhpbmtpbmcSDKKbhoGLjZQRpZ1HhhoM1P8u3C/MN3t/5VWXIjAAQH0DzaLLAQUUGCt0OnXrSwIhQ8sUYiZWtWUV9Sg45tHmH/kWBBDZtvnImf8FktIqqQaVLrQKTI5uunnUsobJD4fztBb244EOk2IGunk+j+JkmNXpBks+T46wuS9VFLrBDPxEqR8i1GXeNtrL55gfCTqn45YziYH/LSFu7sCGmUBFpCJPXmboUhNp9x+ohJwyg4jNgzAEabIgp2aKiIsMVgbs5AAUqQsrHlkun4UUPwvyOebgg2mgEjmEwkdhMpCwU+70zbRQBVc5RZFNmoi+BV0ioZoVo74E0ftc4BudDOxpPAduvEYDPY/4okUpRdmgwjnTwduDE7+CgbcyF7+9ilxNxQ250q+n2e9r2ZZpssjJqF8Hy02KIB1ZDYLBQkWnRzGr0lz0E19qp4+lIWErAbjvsnCuVa9Otbw5FvT8633DRX5qZoWur2AIZkgQgJ25L+Vx+xHXDGuSZ2I20ClyFvJ6SoeuQ0ZRSR0h3GyTzzhCHOTJUCD2qTmiVT5GeYKdP/1ftPEc5l/uTWnoHNuWneocoJ6vZtlvUAQEVl0UCQc2lcf9dNTBpwlo0cyVKBFfwaNi1VT46ICaqamHfdWjTg6ZJRudfhBOet9EDPAN+RhHKFrPBzArIF0H4dLrisz0dSC13pcJ2syHwS9PBoYk7vT+TwN2tRrrqAJVWVHfTbrTQrG7k1cbuUL7YpI4OdHXwVuQjMsphKRIhIzyW0m2J53EYfYjhVdOWYCNQUdO8KBnShm/yslSriFOnOTQt3swlU6iZlyg7iRditIGG8/0jOjmsfdoLoonJnNVHyarhSK4jTaOp9f9kOKe0bNccyKhqfkAuRKFYMk5z9S6QmfpHigYAX+J8wzpvmCdy+6QH1Bw0/t/WdeF6SzixbH7my8Qx5gN3UPe+MZTNHD8hJt1RJeDnkpm66mPMOcSPi/2E/dGYk4GlnxylB7v19P3Sthjs6komlfl6rzLz+vcZgKpCJkguIn9lpAYgnL9SVqmxXjq4tGhfiY3Y9WSIDkZFJpooj6vEq/Mo/CX7qWLSlQu5I5OwJ2Ef5WRsro/a4dJD99suFzyOw7WFMkzEP4bVtj3ogbQLB5bA7+zlbtgU8re4RJ+fr/87uj1OVhytJijstb3xNz3QlxQVZt+WRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01X833ueA432zqB8Fuz2m619",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "The notice you got was most likely about the billing email change. That one has been approved, and your account now shows farrowby.books@example.net. The $17.00 refund hasn't been approved yet. It's still waiting for a team member to review it, so no money is on its way yet. I can't say when it will be decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046918,
+    "input_tokens": 8448,
+    "output_tokens": 236
+  }
+}
