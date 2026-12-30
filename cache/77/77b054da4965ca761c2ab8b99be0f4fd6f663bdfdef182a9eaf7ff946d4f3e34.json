@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1094.941,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0wUKEAgkGAI4AUIIdGhpbmtpbmcSDGMFxmXs6dmLKQpqvRoMG1c0agELrxuSpdy3IjBb7n2YbFVpNo6l1iMmMq2PBZyPIPxjzopruY0nei4jyFBo52+ppjM+RDswQufW8nwq8ARZpMmRI/KEa4os6DxO5nHm5qkq+WWEfQUj4IQ3L860S/wGyv6tRCWFe3mZzyMhJXaSj8UNvVJozXccszLPPj4D4KbN70Zgh5lXeAsae35aM7z66PX2HW+jFgqWfpaLV3sdbH7rU/WdE1Js2S/Dt19MQz3+nCWj34aqQ0+DaXVkh94lLf9g7059dUkB2WCXnwgTLQnXdphwoHnuToRYYYp5zbQ6GHS474RgkznxZBKJYXIc0yRH+wa0vYyTN1BoKVtvd3Ry1qWqmHwXUsQjQiCes0yasj1ml94SZJrJXHQnDNEuOe2gIPWaiO9BbrTdpPfadBzPuVCsoI2kHgAWTAv/rnYZ7qaWN0sPvtuzUZz+N1FeNxUegHMVQbRwUo3VtO7myTEvZRyMktV0UzjrsYJb9xu7BFTBuvHkAaSC5W0F3g4GuQ6ZfeTD7IxV3MsnNqsO/Iezbrkzhi+G2MN6WEQ4gc8P8mTGovA/I0pBWsi4ePKXLAG8RzoKQAe0jnuzt9BuL/AuY8UQqlBc8N1mYk0XoWmBwGFc6BIe4vyHbW4ZlzIHy8aA21b5jML+r4QLjHFy0EU5+5viowMrzoZHlQn/pCbgWuM+wOBB38Z+1W1GeZ4DsWTry2t6NR9g8fRQkcSsfWmoDnIFigo3dPPPpc6NBk+g0W3dlMAqTlrxKpc9oqiet5USMJhT+fl7vHH4CborCQMvlc6ayd+Bqm4mZxhT8kRgdWw/yM/qm3YOyZ5qu3Un7UwYraC5QvC2/SNwlZ7tPBCHOKZlYb9/fjYkwbxRnN3rE1fe2Ug6NHJDk78A+lOH3hWpiWTRED6/cC9mQ7wYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P4GpMNjNDNempc7fFoVrz1",
+        "input": {
+          "question": "Customer on a monthly plan paid an invoice and asks for a refund; what is the refund time limit in days from payment, and does it apply to monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018794,
+    "input_tokens": 5756,
+    "output_tokens": 130
+  }
+}

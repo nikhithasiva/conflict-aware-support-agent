@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2069.864,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LoELR2dPCKgkZBqSyXushr",
+        "input": {
+          "idempotency_key": "esc-tk-108-csv",
+          "note": "Customer Pemberton Dog Grooming (cus-108, monthly, AU) plans to downgrade to Free next month and asks if they can still export invoices to CSV. plan-pricing says \"CSV export is available on paid plans only\"; csv-export says \"CSV export is available on every plan.\" check_policy flagged a conflict (pc-001), likely stale: csv-export. Please confirm the correct answer and reply to the customer. No action requested.",
+          "reason": "Help articles conflict on whether the Free plan includes CSV invoice export."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041915,
+    "input_tokens": 5805,
+    "output_tokens": 276
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1331.678,
+  "response": {
+    "content": [
+      {
+        "text": "Paid April 3, today April 17: 14 days.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TQmL8UGrGkYwiNFpB2L7TM",
+        "input": {
+          "question": "Customer is on a monthly plan, paid an invoice 14 days ago (UTC calendar date). Is a full refund available, and what is the time limit for refund requests?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GEYFRShZqWSMUybgWvsUdv",
+        "input": {
+          "invoice_id": "inv-3151"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035145,
+    "input_tokens": 5639,
+    "output_tokens": 173
+  }
+}

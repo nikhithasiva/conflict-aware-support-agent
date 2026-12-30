@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2039.305,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDL8ItzIUel5Tkdi1TRoMAbwxLtXvnBqLOaokIjBSbbwk7bLH1tWiBeuSBVVQtJKARjayy8yCwq+tg89enSL8srN83+vvbnUnx+Gs3yAqzAUi4e46gliTq7Uqa3dHB5MhcOAIosltY1iHWxZb763pnA4bb6R06DZxDRARNjnAPIsbhVbi8ar9ig3zv1fYS6bfUowFMWuf8SFBTmGNIYr/r9YFWdue/FFb6twi98CptfbjVwzyQniMdO9JsAozcqgUCuhe5UpRcMcv02wE2ObgVEjRoIL/kR9qcSUclYW89Hy4gxvQT0HnUDzYVZYwRZFmsIsJar3UkpsSKsqHovmfoxyCBsUxnXK7juOXqDm1CtJYGA2iFZPE4pZtMVUkBYmUAzomFgzIp5CL1eCnJNCCNsrAB4XB6FLMNoFLVwvpPtqGZP0lVKnlmCFvtAZMIbXgTl6VagHYzam3Gltn6mlR4hO7+qPPIvhit7w+RsstjjP6dCMwY6iV3TaQ3lEl5+6WFexFTKg8MaL9YfM1n/LULDxGg7mOw1LzNf6GI75tQnBvMhPUX92xrZTkWk1gf+4NqSMzeYVKOocZL1Ep7v8y4WDF/tKVvOuoDFKzgS51+xvNXC3R5a0tmg7B4zNPwxnMskc87CHaD9cFAvCq67AVKfen7IyocCm3C/6trzD1VcLyRCq2evK6NBP8Q5ZFEaw3LrxePvHfBGHIgHwEgHoJp0qpq9+6vFNVgpNQG+iCkn58COIffNbw0RvZHFqdZssVIjYlL4IXUvcQotmaiSmf47ZlwnccoKRWzHkCB0SdHA1UU5byJrIcihF/xQIjKKMOKAh+sJd8tndhhYdilhTXOZcqWWujbs1CTBbux+8psMAaHu+hQ2oS0fDhrYSUwaMSjuUBeGhFe5vn3/8I8Kvb45aGz3tqnbxcodKpbQTsAvMO6tApl32UalQ9hvo1gf4k61wPTbJXxdJPuog7jWJya3IpXz9X+OATU3gMPS6H71cX/7miUlPoOZ6QB01sL/Yj0HGfCOEMBWXhKq/AppEM7wSVq55hlDrhAJt75RgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BoLDz9WYQ7ZrW5aP7C6iUP",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help. Please send me the new email address you want billing sent to. Once I have it, I'll submit the change request. A member of our team has to approve it before it takes effect, so the address won't change until then. I'll confirm once it's been approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032021,
+    "input_tokens": 5283,
+    "output_tokens": 231
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2277.913,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSsQYKEAgkGAI4AUIIdGhpbmtpbmcSDEwj931uIbzF9u9Z9BoMq9Up5Faoo4E0ibJ/IjBDQq2lFuE+Dn7XqSBNLFVp1AnOqEicFm0TsaECGbI3tu2UKQ2qVzLtJhgXxapLEIgqzgV0on3qqAbem4y4PXMlJ7D+bSA6E8SMRd/ZdlXvCcSSOzhMXlzwRTXmk83K0ucayRa2guKp0x5RvvTPDfxh7ocyJ77MUWhDBynIihHoXj/tsA4FLGh6acpR4lRvs71KNqcRtNdaVQAEHWU4eBLbzRVdjpfX5xoFQ5YDFFwAEXACAV3OgzwgrHAXXhtrAyts4kJzNL3Py0/90O0PmwozKZHSwoT0xxm9R3FQSXkaClwfB027NWylsZR+xM8uf0mgcd9NBtnWEE1OS08S9SwUann25xB+OsAeg6gR22nEjp0Ee244kyO+7ax2Bp01TQitrBk1it+4RJ+jRxRTpszhX+SUn9ee7XAhMeOxIHYZnfiy38JOOybQWIz1UWTBVRQv3wnDU26XDkE0FFMSXbbxcXpTRVBV7ZPKE1jOear9ZaaXTXf/MWGQqTj1Of6ITix/knnVhMhD7bfXmpBFUL9uqvxFKD4/Ykr3wYXK17sqfmgjQE81LvOxdr5I4XMQ14FR5wGsctM6cHLVkGs4+LAoLY0kIY1aMW2ISWD7j3Xp5oE2h6/hc6C2JoECShj3KcKel/l4uLvbJXnSbhg5u+sZC/mJBTOBD8D7P7A+6Uv+j8RVJuceswMZAwn80Nt//KNTN0XSitzCIMRoPGvBQONf1hvJCcfKL9FaQTF2KWFlj3hsLo5yN5QKtKAPXp+2TkpUfvLWocX8A+OovOz02XDwvEvV5Jpw+Gd/ZMAKtgGywCHlZ2AqPZaN/v8K9verHiYaED3y56NQV0jpvf7xYly1FAOUYJYXuXFfgvsAgBGhMgJC9E60GGZynNVcbYZwn8dJvSse3B3wv1pwLhXlhfYrNicoSIEv5H3k6zLsiLW93qbEU7kZsvvakkxM6aAt8kLYDiLcBAvW1GiS2PFPjMCkZXTNM4yiZu4qMYx+MAx6Hb8A0/1IA/91K2uLDhPYlnV6GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BupA96rvvyucxmUA7iPqFr",
+        "input": {
+          "actions_reported": [],
+          "reply": "I'm sorry, but I can't request a refund for this charge. Monthly plan refunds are available within 14 days of payment. We count days by UTC calendar date, not local time. Your payment was taken at 22:40 UTC on 2 April, which is 3 April in Sydney. Today is 17 April in UTC, so it is 15 days after payment. That is one day past the 14-day window. The earlier charge on 2 March is further outside it. If anything else on your account looks wrong, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047543,
+    "input_tokens": 6249,
+    "output_tokens": 294
+  }
+}

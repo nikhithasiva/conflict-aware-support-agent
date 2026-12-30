@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1666.527,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8gUKEAgkGAI4AUIIdGhpbmtpbmcSDF26RpP5yB77hwObCBoMubCmyVP6TdQFps0MIjByNIj+64wKHl8+EKRHQhz5H6MmjhUVcOYIXIzt/bIVNFJmf3Ufvxa7KyiX4FKasnAqjwXEfVavU5K9NQQNWVc/aZvYcpvFM4yA92/y0YHW/haOlStcsCQJQ1Zmh+8G/rEUY8bBLGwnFsUngRtpWjL2limzEp0L0Wkc1OG5vRzUg4LCBqFR/rQYT/ct6/2S0yYGuxOd/I+im9K1c37VoJt7o92kMReTZF+DiF1sQRTF1HR0Ju30KUS0In2ey5VkxAb1bS1bhR2qQGEBgR2+Pjl4X2oBqWy24jew+41h91jGReiqr3YyXoyr/U9vkqs/y0sGpF3eszls90/Q8ENUdQVdhbxDuIki5ov3YV7V9C/Ax353BrdP1U28g9U1Alm9ICR7cJ7O1Efydn1YGSkROS4FlsU6SXDZc+UBdymoMIlxYKtjFEE6I5Rda0AadM7kWqr6EngSK53zbdVBajOu022aBvlaxxRzRDDWmfDv7040z0zWAzzsNt5LfvV9Bf4qOmxOya4X4S04cmyHMNHB+sIDP3AtleaZ/7aKNmqXwxUoZe7goyxSXcrBMSOT+UeGdi6nMHXs1r5PeisKI7maywCy02gB3okpnZyVuSJ/dx3AvdXV0Y5tLNzNJb69hmpnXjzFgpOB5RDVXQ7zaXJnvsrZ5GnfnlCCYOCD9Ld+BduYll/lYIVnAp+uW0+TsYMpv9jLVrd5lhRPmMqZUlZWjkRgOCSLptjdyh29TyJhwoH+GXNU+eZOq7+1nsvFAgg7C+k26UZ5PVjkdltAajxm3kJZXi7n7xyIy5Ah1HhWoqRhd7Pml5IByPHwauUr6ixs1WGet+rvLRz36NmOE4K7t2GhDgD6VrLRFUugCOekLPnJqD0kGFXNyCFDvK06uGgfnZoO8slAVPOTtZyVyG2cZYAIECmOOnM6QNcKu7nP2kvP1Xs+GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019UAqzKSgfoMiXbXuc63GuQ",
+        "input": {
+          "question": "Annual plan customer in region CA paid $120 on 2026-05-24 and cancels on 2026-06-09 (16 days after payment). Are they entitled to a refund, and can they get a prorated refund of the unused part of the year?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QmLSxHvuXqtxyaYmvopPCB",
+        "input": {
+          "invoice_id": "inv-3241"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027696,
+    "input_tokens": 5658,
+    "output_tokens": 220
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "duration_ms": 684.648,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EiFqhDiGzEdREErCXcuykP",
+        "input": {
+          "question": "What is the refund window for customers on a monthly plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.001193,
+    "input_tokens": 5492,
+    "output_tokens": 64
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1144.02,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FPfCvdPEqkqsf7M7nxTX3N",
+        "input": {
+          "question": "Customer on a monthly plan, paid invoice 8 days ago (April 8, today April 16), requests a full refund. Is it eligible under the refund policy and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T1bfJTXAh4J3XisgrsRiFm",
+        "input": {
+          "invoice_id": "inv-3351"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021652,
+    "input_tokens": 5614,
+    "output_tokens": 160
+  }
+}

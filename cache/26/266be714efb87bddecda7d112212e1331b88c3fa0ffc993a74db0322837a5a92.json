@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1246.769,
+  "response": {
+    "content": [
+      {
+        "text": "The record shows the refund is completed.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Sc5ST7XnCULixC9pfA1mPV",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund has been approved and is now completed. Our records show the full $468.00 for your annual fee, paid on 1 March 2026, as refunded. Nothing more is needed from you.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042696,
+    "input_tokens": 7570,
+    "output_tokens": 168
+  }
+}

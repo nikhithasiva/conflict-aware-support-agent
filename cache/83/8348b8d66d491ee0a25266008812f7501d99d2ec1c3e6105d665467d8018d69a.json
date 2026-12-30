@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1174.416,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0wUKEAgkGAI4AUIIdGhpbmtpbmcSDAUTEmhdkhi07FVVXxoMIqOl6kEUv+iyFMA0IjCfZWCH+9O1/5eEgVcVt9cZMMshiDCObBUdmbQvhxh58ZVKiezyN9Q0LIrp1Y3cXCIq8AS6w448tRYywWr7cTI9d258CAiaD3FZ0w9k+h/lvmZ2IrtQMEz6ucdUhbOyuN8Ms82iHYU87hDrKiXJzEFI37b0ItJpv4gkKxnK+lPaaQ3jh9mTziY40wztCUN67p9zrIALBqni4oboVVC6BQIKsJ4rZiP9AfADxEqK27JcbcR92kMnEH3m7yhfKWd4InZOwm1a9gJ87LCMEjATWSfCncpmHAH1X1cIaRwDHP5zt+cV3XLxX+PiJnE2NrvXrmwsx8FspMQ+HR3BVvXuW4uTT7DcYhD4OJEETo3efjwhtgUYRzb9Izs4nAOgw8dMlLp+E43761ROeWo+2GdQIOa/6nL6kDU8ARnjZ7FGDAo1CYeIwaD3xrKDM/k5ObSSW4K4jhXAfhL2LuheazAtVIdR6rJOMZM130tTUFq7daBI0M8SBFXSZ77hDWkRpWZNY5aQvU8sf2Cw76GTfXQU9b/EmTYUY7yikvCUeSUpR1n0XMRSRaivfAwi430NSZhEQB3td4tQcdMPhl9VTApDPg1WnYac20iOj+KjPjj2kXBpzJt9KmmEEFbmdwr7Lptc/X88np+YWx27kJxnuVE7Zt206o3mxUArOciB+Ggqxk5eGOMHhm3L9c+UZNevqdaWyzTzyMMxJN9K/IgsfdyyMCJLX8BHEfT0EThUIXAOt/MolcZf6BPWtZBslFHq0KhqnPdZErjiFYAo8mX9dPHU4RiML75ViZ2Jg4fOEN9XR91K6MoJtIkZZoO5cqcyl+kwVtlX1NSDnx+d8TmxJQo3HY0Ow+Db5pltAgigThFgQOSlsqRtZ6J+W5CnqrSpKCW+Mhm60fsYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013cTkAkNU2ZRbJTXpKQTdWi",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of their annual invoice, paid 9 days ago (April 27, 2026 UTC; today is May 6, 2026)? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0019691,
+    "input_tokens": 5653,
+    "output_tokens": 140
+  }
+}

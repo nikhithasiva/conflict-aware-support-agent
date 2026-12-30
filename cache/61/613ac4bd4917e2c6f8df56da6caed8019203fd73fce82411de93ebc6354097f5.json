@@ -1,0 +1,49 @@
+{
+  "duration_ms": 847.733,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P614TQUyM4f9c5nATPv8WS",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0121YXKDCu4xxP2SeuXccyBz",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UnfrZpWJDjUjeMkyYKHt4d",
+        "input": {},
+        "name": "list_invoices",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CEDEDazmmx35SLAbhRKnpQ",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.001561,
+    "input_tokens": 5134,
+    "output_tokens": 104
+  }
+}

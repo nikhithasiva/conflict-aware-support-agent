@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1507.021,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ArxZVLJnB6ymC7QTTkB3kZ",
+        "input": {
+          "invoice_id": "inv-3121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KagbJbndmCZ38TktCweKjM",
+        "input": {
+          "question": "Annual-plan customer in the US paid an annual invoice 12 days ago and part of it was already refunded. They want to cancel and get a refund of the remaining amount. What is the refund policy for annual plans, including time limit and partial refunds?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023611,
+    "input_tokens": 5673,
+    "output_tokens": 179
+  }
+}

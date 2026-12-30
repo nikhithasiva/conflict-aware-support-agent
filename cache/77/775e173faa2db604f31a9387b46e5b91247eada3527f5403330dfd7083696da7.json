@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1659.876,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDLAaq486RbbUCz5K6BoMD79ZMyxsyxzEa8NRIjDxYdDqRuQHiaAKjPUHLRnG32M+Tlnvgb6dIovIQX9QVABDhBkwLBA4B/qg/unOG9EqsQXMppyUYjpn0BkWvdKDDCniG/CzfFUaVFP3XSHMR8jvnO0vhW68CBfjrRYBtPqgYfluLYHUZcApON7R6IjhTSc6Ie6K14JXZFxx2QCJrGLnpNpw2Lz3XO5gTQnBPEPYn/cse3zygHex4X6Y9YcVqheSVdRTctCFhLnobEUqwuhvzy/677K1GsDsMbWj67cPAXFXxwAnlJUo9LczYY6KBl95scEYHZouPHypHVUUM+l92LEz0shs3sdej2gkIS9RmBg9h7LglLHxGkydjQPTI0lvyMdU3tBvl9/SMkdxjmNp8iCC7y9W5ChK+Yrtb8YxhdT2m2R0cyparv3YL6S91d9m/A1LUt7Jha1vdas2iIocCzEH9yP/zBv2z6x+nIzkjjnFrHNp39WQGTCD9hJ/UDZBGYGi6VovCNoVdmabL5v6zirQx4EK2RY7vRMrxpqel0CxRRr6Gs8N/9Fc7+1uueU26+81VmPmCtWM8XUGQhuYUGpqhMnJ+49w3rWno5iCX/OQPPl25tpDFs2cMfVAxFoP2+arL4l76HqZJ8blqf4JuL4hWdSNnls2Xw33RJuf4EJ1WJ//s9kmyuD/EgQMMrfPGMcANs6rJ7sy9X+FsXiTqaAh7DGhKP+dTvPTsdeGhfO7t75/XtpCbuzucm9ysoImOIhNzJec6uGl0zh2IMREqV16/vYb+juRbXb6XL7nq8xgm696sd6m83+eVcZyveMiboQ9j+Fls9FGCIYw3sqicD/Gsk4Yo0KmGHQfFHQCMFeUerdLaM+6FFzx2hJ5qwMxvrP03PmOjyKNctDHMzowvJa0rJ01gwQwYNI0Jm2Ho53jb+DmlY1WPU5XmBfDZP4Qzx/ZoknH1yyUMCTDukTCUReSlVyncwpxIX0+kctDEvmEliQlEmhomKfxsRO2Bx7inRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EJQ5K2CLYdBXCVt1JTsVTH",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XKUmsLbdVh2CXTBb65qNWp",
+        "input": {
+          "question": "A customer on a monthly plan (US) paid an invoice of $49 seven days ago and asks for a full refund. Is it refundable, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025432,
+    "input_tokens": 5694,
+    "output_tokens": 197
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 968.965,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3wUKEAgkGAI4AUIIdGhpbmtpbmcSDApHoPMgllC4TMKhkhoMODn7tIpg3JT/KuXVIjDTQ5txjJmdLRtO1PQcb8i4MNi5mWSaf36TBi28gRWUpbphyOEgiAGuLiez8bHDphkq/ATb/gtg0iMO9k3W9TZcBage0CYkX6ey7qqge5L/XMZeD9wkX4HV+CpGzY17PsizU9dZku77mjHfwCCa6I5SvFFbFQ4LLVPKqPww38607n4WuVSbLwEu7FE1KnLprem2LJJ1KwpdPp9ty0TRObM5r9MfkNPtmpOgLo6Mgi1OMUcRFhhNzyxzUEgPpk1ATcGxwXeMmvPy24eSeK5ECrRXCNvwmL+jnrTA3+wDhFJvoPU28pf9dXkZLHGqY4y7rFlSnhPqyxIy+rIJanvBNE6QG5Rm1ow3GoeBYgdiiLge2TrGQsHuWTmZ1h8AeuZVuwLOgMW+/W1uQUMXHLI/zLH4gFz3SQQOYAtZAYkD4gKMFGVszYP0+35ngOhUVCM3+MttrfkfqMuby+HBmFAUuykJi6eO2yxuJV/oqdnJ1TcIVpbpmahNJqr53yh7ckBjGOxY6aIqy6QURUZ3HwgJC/BPboLMUs97fEs/U/XfAgsG9NHZoJnqa3sfmPWgCcXFRosRs4IsGNJ3LzkCMPA4ZDlnc58K9i2D4IDVpeIQiZ6AHYlrnEnmpNn1oO5YiWIrV0vT9w3HqdRFDdsQREe/Rf3An6/DTErgiKsNnbQGMUvvnhQvNN1rwwPuetzL1jOEv2nK70oTMBAXngxUxWxrBfjBZ7m1QDejE4lHgIXsu8bOfswQMFxzzakd3TF2tohxlQw2ADsGJmP2H1J8BXujw1930CE/bXxASi8DLlSNdVv2MVM5x7bLmq06e3xri88IIVgMndjpHaq6Ki1kfapVaK2nY+gbwDE4J3aSTMXnbLrh7Ba9zpgmGDvQz75RAGfl405NoTMP6ihSfCmlMtH+tOoYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AUtGBrV6Yo57Sj1z8SAMVR",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer's payment, and how many days after payment can they request a full refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030583000000000003,
+    "input_tokens": 5665,
+    "output_tokens": 124
+  }
+}

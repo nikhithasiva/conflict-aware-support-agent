@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2555.97,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSswcKEAgkGAI4AUIIdGhpbmtpbmcSDMTkdb8w94pgntyMqRoMGucmNR+JEXBmb/n5IjBqH2HuTmtGBoFc4h5Cyd5DntZ28osW1qHWE7DYDUXFBp4G/lq6zqKZSbGpkw70Vc8q0Ab+C49vKfk+2G4nshi5Fas6UUimi1Fwtx57czCTFHRHzL0y2nVcLsQcx6UHTpLccuDa20p+6is33LnshS8JUgr92A16CG3RBbbyzdt6QytkPzzZ/GCtrXGMkCCOZy0XcfMNaiRyovQ9tMPxG/1kahOIM21ssYf0ONSBuUp8g1Gh2k1JKdWu3btxOs37ByMf0toYHFy/s/oHPi4pYLxyWiycfu82UkXJoWtIi7G48JyNy7/THgFQycjEupVKAfikcUrXr3gDpG/E+kBuS5mQsMpUYbeDr8FAcsOhHClB+aNFux858SV3Tlk3NNYuzPATlfcsJ4Phd+N38z9kYwUJc4k7k6r19y6AmLJ1IGj7ExKZffLcCiG5Op+tC9Sy1m0momrGCHLpM2p4tiJYXIKgZ+Wxtw4fYp8hA4DfUkRsCt2rk8kwrmu1I/Z3vLv8X8cp+4VW94ALYoL8kpLCFgD1qAVgEycM6f0wwdUasTok35TMc9mHm1PIe9CR2xjOQiimNaFvt/smNrq+b7olbgbe/DOmhcwSXbA4ELdh+YESyXSe1fIOt71ZW3wYNFTZtXWwqz5kbYrZnwGfrXibl/M3bGhr+2h8yrQf3l4qZSKoTPeWqqLtLktS5kWsd7wI7ME7WmrQcM+6NA0DIf2tnnY6sAFseTmatKwxxq+N6NsbKlC987exbMNjYYlGsVfWzzTlB+3O1eZV5fNl3pBuPexmOsPQCuI9DAuATkSd7YTYuCuoi2l6lqVRASjnVDNsNifxSajcWMXwDzabvA8QN99kBh0sKzmDIc8ddflZin3aYvqKCI+LfKy66L3V2tgOtwpGk3HwTvtr187YWyPOSTfdvysOihfHW5JzeVYeJvahO0m44RyRLrvIAfz0pDAW/gT5hXVwKmYb/el4cjm7+wdIJAHoNBMHv0DCygUn4tOocmW4Vzm29Fh+v6Hm+3zFUUm7szvQOHU7/M/qQqjCoCS5hRSsKAa9781NV4anxThyS1FGCp7kXODGNUzgMzEZqPJ2fvaYQmenM5q04+ub7kPUFFA7XDSlKcIHEOLPTDCKfEOmy7K/NYxiAQniJC42DboydYLRnTIqRHcRrDJPhYEc1KhqgnuoIGnHebDYCUdmrL278BgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01L5Kue9jjpMwsxvVAGE9PqZ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund of $49.00 for invoice inv-3061 was completed on 9 June 2026. Because that invoice was paid by bank transfer, the refund should arrive within 10 business days. If it hasn't arrived after that, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049335,
+    "input_tokens": 6129,
+    "output_tokens": 292
+  }
+}

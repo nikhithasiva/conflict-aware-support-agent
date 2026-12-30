@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2152.192,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzwYKEAgkGAI4AUIIdGhpbmtpbmcSDNyY3epbnz5Z3dJA3hoM6Tk4YuBG59UsLxDtIjAWUaXkYGPLiA+Pf+X/W4CqnusaszRsO/byPrrmo7ZxdwOgMJxylwLARjJ5J1F3emYq7AVeU8MzBaGreT7MktxShMX8EeB2eldU7SpNJ46/vcN7oAE9ANLtLFu83f9q9/Q7/+rD0/XQHOLgIGD9wEUOPsijjHQlqnxlNlMKMRXKjxwmXvaTuIgRMD9VnQJ/QdNtyVrkZWU1ZS6qzr8OKH84/r/alfVBNx5hP5+BxPTG1r9ACD8/+6Rg4ygKiAULwFFX74m41Q2wos42B2G8elA31+e3bZJeRWQnVKmErnA070jDLSnnUZdmOKjQr39e8L45I4Wzzuqp7ImiyPMQcx8ce/9L3OoYtkLZHO/vg+51qAsXe8MUsgM4oqbVZfc2e5PVEr+D7GC1CFUUf9wdljO6LFPcF6LdIF1Yz6oCgAxsIZG0FwMj7YI5YlBgto6eqSDMLDNHR113WtbceCLkNf4ukNKNzx397DRz8w0skasgTw46jGJwTmm5ngZGtYRYcK7rqHAG89Bz2jJ5K+5qdsKF6qYZz9xw+Y6H8Nd7xS4+tcF2+xGjEmVfNxxT+BXOd1S7yEPzKUpTFcZKm0IOk7LbUPhQtTSsUo8ZpI9RHz3/2sXByWaA6JAqDcK3iXnAWHZT3Dqiw0P40NTEwejxpFPJCN7d0qiYBDcUaD+iNeHYZ3FZDmspGkZbXEHUpya9FvNfFjz7zauXXNH4C+JqjPsrgBpj//PyjQraghoCzV59lRe3ovo6nChBFwVe+n8DpI7Gcy4A4DN0sP6+Y0PJv6XASzg/kLb0FH1w52Uls7lPHr9FfGE18Cn7c9LBU8hoPLmK2cpjhdKWepx/YmbYfsFIVMX3jyFb63IhPX0aV+z4p1ER6OgUXCe36MTBgJVbBgrcVRO0TV+9MyglssR64JEK4rr5dFNjNSnZklHmhGDU8SdAWVAkJdUA799JMfc9I4vx9jiHEkhL1mofU4nqEULheiVz+lHt11DLTLnhXMEzDo+WcUO4AxzTksKdBE5w8ZGx2sfOMC1xxisHgcXn7BpQ3K+u8xpabUtNLI3zsLx/GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011nMxHRYSfJdGEs9Fvbmzmh",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Verity, the refund request has been reviewed and is no longer waiting for approval. Your account record shows no refund on the April 8 payment of $17.00, though. The invoice is still marked as paid. That means the refund was not approved and has not happened. I can't tell you why from what I can see, and I won't submit the same request again. If you'd like to know more about the decision, reply here and we'll take it from there.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0050808,
+    "input_tokens": 7554,
+    "output_tokens": 268
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1607.501,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDMSzdtu9WWPpudCeyxoMW6atp5wbQx6sIewIIjBgfM9NSG3IZbrdWho/SgBy7QgZohvu0+SN6lqEH/rue9AKH9ufQAiebMrxv7GZBo4q4gXcsAzGm5rQAoo9URouYVf7F4vlkAelgJnwQe2l4OhJZrC5bJmcMjQQzr+ZJ/IXJjUlqBC/BUoHKIAn0KsH3xgexp2pF5HJhN86boPvH2+5iK6t3vFaNtIu3mTItGg/0PyyS36Xpw+iMxekEVVThKR2v4HSyiJJq1bQd1ZgOfsPhNabmoTHCrR5IkRmaa2Qr16gQcPMped3FCrrcfQ0o5pOADmx6q0YCJb89ZH8eqZPMyPRb2mdaLy+sX+Z8khFdGIWeZQAgTabTSIOyc2BugSF9TDtdxfb2GNuAKog0LRDMPH3LvO42kUDaoZnFXoY/cQcN5sKOjlmabWystHiPjqoBCz/udJRjx5mkmI5H23EocBP7IyWLsWqNkJzijPSNcXOeY1OTxlXEld1eiqiJcNyMutwOsmJ9Vbo2Y9QzOjt2Q9ln0/3MGtSSYtVeSRmkd8xczW2QQ57547iDP4GlRtTUqdYggVbShCmtNLbjHPGebBUKRUy5FdjsKPMIdFe2btKuPtN5nxdDB8bEqo0Gvxz1tVNE+zrhHmWQ5ZEwU7DGs0OMHKq5akgjF00LVJ5oAcMNQKQOQlXBYTfnKm6M1NP6JW4hnm/+0+ISNbVMaC7KP33AP24+g+OAQwHsUBbWAjkrLScU273h2HLxH0fJmT5UYaCfoJlFp7ITN+qYUzi4uQSHK61LEzkALVZeEr9Mx+86as1HtoR1PLi0QcUTbSuOSCp8Uo88EaGFewaoTv/MjFj4aiRSgtXExuoVANiF6U7W1CaBnPwRRq3PsWD50c4hle2+vG010TyaoPyV6a0O8v4TROYHN/Ibwro7O7Ce606jjqt+c/1d+AXadbKsvE5BoqJiNL7qx8lGFHQSHYodIX10MvUvoLg12gKeXPrpdfY3iY/1bxafpg4G7ON6+M5RVg+laiE4M9U4UosGowkRwBNrGuv5yXyacA8iBSNtHHQ3TjYr21Iu3EQ4cqGyFae23sYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JezHQ4gg6gUkNiahRoFw7e",
+        "input": {
+          "question": "Monthly plan customer: what is the refund window after a payment, and is a refund of a monthly renewal charge allowed within it? Days counted from payment by UTC calendar date."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024593,
+    "input_tokens": 5755,
+    "output_tokens": 188
+  }
+}

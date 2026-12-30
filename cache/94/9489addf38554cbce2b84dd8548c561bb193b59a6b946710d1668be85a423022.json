@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2127.554,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/gUKEAgkGAI4AUIIdGhpbmtpbmcSDAnJCo4acmsGBnOP5xoMkP3fY7eOWMyKVRFmIjDwQxBS7v+AVubPH5+olycpx2lgPw/6FXY65yhqpu7emg5XY8f46+OBDBKLqKOF6FgqmwU9/3OoXP8VhUIQooc6qA96gTLD5jzaCvInDjRERSWZ4LCl2ro9e/zY2wckigNQm70oNj2YA7lkGH28O8XcP/iMZ4feEepo8Q+VxZn25QRzWj2Q2nf3viW+fgloalKNLZqGcweuB6iZoRnEiqsRU5QLzITu0W4Uo7H96ynnGFe4Hxm4rL6T+kSueDv2XEddU9udJofVMKjrgEjznjRGVlLVFKvcrX0jD0pfcvJz5FHNzUmPkSCgE0PX+9Dr3/b170HFmOTKauIk/BJyYs7VnxwL+b86ROVQDGwyh8wO2DF1mKIIjwT6yoqVm/h5Mx/LwfXZpmF3xHzlwNNNZlRkXeMvJaDuQ9ku687XzynYfKcVQ+nYtrqWESQoNKUq2qnlduHD2fLLt7osJZrSPEZVYCv73LZSM2kfCLKjUpWfNiIM8J83B9LGBKtLDUyOTtMjtsi0xNe4uNuAPDViBD+5t85VuhpDuQH45Pzqo6E/04F1i6Z5iPc5rcj+7i/GFEuNr4yPrzlQ1o+ZpcakeE575JxNSDHe+0a+1xHN36rz+r3/VM9AhrLhlt6gqUFOMi4sRZqJaN0iq/caDEBriKejZG019Nej/oqyX49tQdBWm/UkcjQns1pMB8tifMXR4wjCsTS0gFPDN8V+mwsUxOZEGEfu6TkKllfvXmXKnCoT4tf7yVLWiML1VmfFVe8QW1Q7EQhkNSDCOYRN6sjHPHx/F3icCawyu/6EhEpG2/+eZNPzcXStj4wQduyXcQFeG8lOTWf9OlpnGbQvulouSlUMTbIJFZI7tkU6hxpb990j7Gd5vkZe45O6/9hEl5tGId32UXiPzV4zWRowq0Z7EVdpJ/QR3o9UM6KWz2s0i1Zo8Bk41YpmhMZnewQEmlzuGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HATKz6Ui61scNJqnRRPfpA",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Theo, thanks for getting in touch. I'm sorry, but I can't refund this payment. Your account shows one payment, $17.00 on 6 April 2026, and you're on a monthly plan. Refunds on monthly plans are available within 14 days of payment. Today is 33 days after that payment, so it falls outside the window. I haven't requested a refund. If you have any other questions about your account, just let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048462,
+    "input_tokens": 6256,
+    "output_tokens": 276
+  }
+}

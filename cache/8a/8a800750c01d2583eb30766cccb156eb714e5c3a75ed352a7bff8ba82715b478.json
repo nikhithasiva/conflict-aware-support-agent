@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1102.917,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016fvUhbyYicmvwrwLLzTP5v",
+        "input": {
+          "idempotency_key": "tk-2019-email-1",
+          "new_email": "skipper.accounts@example.org",
+          "reason": "Customer requested the billing email be changed to skipper.accounts@example.org."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0019906,
+    "input_tokens": 5368,
+    "output_tokens": 145
+  }
+}

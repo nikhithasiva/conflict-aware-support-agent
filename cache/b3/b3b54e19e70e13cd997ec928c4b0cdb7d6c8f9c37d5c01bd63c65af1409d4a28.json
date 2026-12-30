@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1680.748,
+  "response": {
+    "content": [
+      {
+        "text": "The record shows it was approved and completed.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017vZV8FbHD5LcKUmTzkovGM",
+        "input": {
+          "actions_reported": [],
+          "reply": "Your refund has been approved and is now completed. The $39.00 for your 12 June payment shows as refunded on your account. I can't see from here exactly when it will reach your bank or card, so please check there. Is there anything else I can help with?",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043574,
+    "input_tokens": 7520,
+    "output_tokens": 184
+  }
+}

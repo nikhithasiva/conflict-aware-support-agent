@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1393.894,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSogYKEAgkGAI4AUIIdGhpbmtpbmcSDPhg7chPnjG/lGfKDBoMP0wRfotVa472+oOuIjANXzl2sqjIAfCRf58ABQ/GXXzd1Rso1NW/VHd3jCJnVbiR2fJjZnSjG0phPfxT9SIqvwW/yXF65FOPm31gE7yvwCu8An+I8o4Y7svtnJ1auMx7TZsUhN5MJiLvn70W4cAs4wXwZLrCtjHeAE00RUzZPqq7kIxLC3kjbGFWGm7ETaKmDWliKy4syKyBZRWE96G4wbCdV4NpPCB/ynN3/cwmZw3E39OpVXWDbMK+CKgMJWPzzv1b23FoB7hxYqjowvVbOaS92+KFMZicwZyY33u/++1OqO4fb0wNmY7pnjKJDu+C47HP/G4PdnUfVQZrpv2lkVMrTRymYQG/cJDuLz27SE8v8bMViaXOffpmZZgRc0Pkt6+p+Ay+WdNhla2uH17ar/+bCO2aNthTkS/C/OJS4XdC7L59vUuiunIzCMkzKB2uyDaonJaLAhWl9vlttJ/sSP4A4xd/0HKr3G57MyzIO+k9rUpVkGw+k26i9hPoDxaRSdd7INTnn3dUvltm2I0NFl2GDsSUMWgeJv/tZoYaMl3C1AV01N1Daf/GUcRFMDcxzNQzgfncyhOfrOAPCsEgjrkjXQU+YuCRspEezw8EUdt0ecM3X+LDBi0s1U1N22PaJrJIVnQgMX0lhqWu9xYijIWQg07WSLhxlxFCbZKoi+kjU4Fcn9sCyIICe4lXdUYRIsi/X63cV9M9xkxCSdebqz08vhX7zL3SVMJtMP2MN6k8FunWBGeaQ8garj15JrIsni0cAn4YTH6sTmmg7NoFAoBsbbDbPeGEeDIGt+TuEXOyDtRX6LcXP72Tmw9NN9ztX7izr8KpIj+Fj6fkX+sCxNbJZAaCiu96aiOOSaUEIZJ02pv6is5q1n2XvRJ+DTxTLI6LHBWKfz9lHC1wtoF6oTlzrAg98yZuKk16yKomSI7HEgd/hjROPzKuKcs9iVfcCSGYCY51tr8fEBk+x4VNZj13q6VMxSi/5kJlnvegig0OLGX5EPlhcn4OE7uoiXfVGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UkE4FRUmkHpo5DgZdqYCSs",
+        "input": {
+          "question": "Can a customer on the monthly plan get a refund of a monthly payment of $39.00 made 20 days ago? What is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036806,
+    "input_tokens": 5796,
+    "output_tokens": 153
+  }
+}

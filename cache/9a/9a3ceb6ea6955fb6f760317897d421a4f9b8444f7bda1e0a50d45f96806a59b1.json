@@ -1,0 +1,29 @@
+{
+  "duration_ms": 956.662,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0wUKEAgkGAI4AUIIdGhpbmtpbmcSDDWN810tuB07SByGdxoM85lrVuZxgrrTur6nIjArFGrWrkj3iPYhufqKRS+NZBasULXFT3knOm208kLn48a2T2LHQMqbJkzxEayjX1Qq8AQ4JfPbQwxHzHSOUEFMuKDm3uFg3gDqT7YULMobuS+dcDATf9E77doODM0PXjnkgiyrNpu6aGYm0Q7qn0mh6cKeXE7Cte//xuJ4Fdq+HE8VKB73JKwPK54BRigAItBSj67hTLokddDziBA4T5iwE8NuRDY2lcrRq8aSWvNPc7wtPnaVhcpBJ3J51Zi5HMSKW4r1fx1NQItUSHuVsnd3y8rT9jaB9X9kCezLxmzvEHVCjkFkJ+HwW0VCEsDbeWF+y4QhhukCorxHlpwJ3fM6XjXfDC7zOg2+W67cmpERKfNkkmw3/VPJCraEDttzvidow5hRk/iYBcbyE1JuLIruB61yPMgXF88KIOUrX0u3CwmcR9jiRwZ9g7o+aCaJqkhR+Tyzj+36TcxYsfRkynhMp19EjWJmaC9bzoM3/DL5FgNG/Fj/HG7EXjEt/R+3h6IrBDcz5C4oJB4LhtmhWqW8buydnV6JCZ7cTTehB9ihqAUft4+jN32hdAM3VG5+SMsPQfTgMkKvnKhhnKpsIG2kuhZxAVd2N7AZhIcsWjBrSF4I/4ex4JbBEhajluKX7MOgrO5N2pbN6IeQ6O2s/xROsDCocREK49aQyM4FvyH+IBBrQ8QG+zs9iEWGTu9eIsAPT5A7/X8X/pFSzqQexKExaHLIcmetTypCt4Rs2IwhC6uvJkU6XPqaUS47ZTJjbYHJWqgt9IUGaBbctPkjGj9KCEM8IDb4MDZm0do+ianAJ2Zxa1V12gktPPChx41DybsRJK7VLrHiUKtMCtPLCDtC6m5UsSYSQJlavhl8nc1HkJJ5rjMfZXm3hq03SRNKi8Iq9mgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FYdR99wvYzmSMaysacHNgs",
+        "input": {
+          "question": "Refund window for a monthly plan customer in the US: how many days after payment can a customer request a refund of a monthly subscription charge?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0017994,
+    "input_tokens": 5756,
+    "output_tokens": 122
+  }
+}

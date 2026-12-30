@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1203.942,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyQUKEAgkGAI4AUIIdGhpbmtpbmcSDBdf7lqdYE6SoKi0sBoMRGDIvz00z9NvVCgvIjCM4XslVtLRjUYDZcyhi+RkdChTNoIBaErtcdANfWVTHBRqNRnT7EE/zBrMQJcf6yQq5gTfkC+JRfQtf9nqTnlM/QZ/A+C5p8MLSscrFxbtM2AFZFfhHfZjC4YAWCYxVKvWoJC+E6TnjMMZmfbBS5nGqi3VyeZcbipoQPlBNzvmhzjlREeCgTv+6SxO/CYlsu/TnSWqN/ruaOSliDC5e3f+8G4NZAybmkKwQ8LwFDSfHaCoHSL4/ULQIeAQCoApI95LsbBjPDRfw0RgxLqLbpBMpz/UFDTWV8D116L8DNinjkp94gw04EHMtN5q6fCSSsutgpmKls1G92uEdv/Wi9vfw7XdObomgtz2jNlq989Kac4en8IHaLM0Tt3kKZptlrbMYElh2WFaah4V60jlNaoLd7RJHkjuQwSUMY1ukyd0eAfLe6kKyrzQkx8mMTp3TzG7bxY+LI8BLRk8M0Scyf0LtPRLbQbWRcI8DYfAElOAItC3zih8qgv3zyjCTO9dldslJBgdDq2GYlQP6OfuGAy2CKjISmML//slGF6XGRvZfXrc2Ti4t2m1mezgAUH/6VaDPFR9SfQNFh3WWPrHMdxvLy39QRLg8ugbNxWAminFL9yi+SXm/t5Wmon+NJKelQAQmfnjMcDn/ICW93uQiD2vp2NXtC2aXs6EDDPm2ARSmBQBHC7BoqhuJd5H8m4fhM9+kQe8pLqNIjG0LeM0gxm+vKe7zTNkUD+SJ3ZiAcv19t7re0C0BzrHSciZXy6JIJ3NcVnSrZMlNWCgROWWwoAC896g7KS5XmNZWfr3rG+vU/pw9wsqPD4QlTY4MqIVj2sRnehbINnDOSVkr82ay4Wmv87zUnL7/WWw7CI6VfMB7qIjngs8JszPmBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0133QiREkF1nLxfudbawuq85",
+        "input": {
+          "question": "Can a customer on a monthly plan in the UK get a full refund of their latest monthly payment because the service is not for them, 21 days after paying? What is the refund time limit for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018969000000000002,
+    "input_tokens": 5631,
+    "output_tokens": 133
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2052.21,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5QYKEAgkGAI4AUIIdGhpbmtpbmcSDHt9PvtYcaMj2Z3wZxoMoSc2jJwjgdy19INYIjAQCYF/q5akVHMWlLInNNTJC+ZHFbfUCjSvlmR/jBG25cTz07j8BqatacYQYzV/fkoqggaI90GcJixs02NvnWTRQPW6Yy9Oh/pCtMIZytvmiFCHkG2Wdmqps9v9+vRYGR7JNHZ1NBH1LLzWCUrUwjjg1qihOVKjBQmfI29UVpyLrJFDj22/BPf8uW7UXLvu+nVr5rsN2mHeu6LnCpksJ3mudYaKa0WtpUPKh/oeiHSc0NCqsXpXtPhcetFk7DLkLlk7mHBjtb19HRsAYGKKBiR5S1RhBuXP8y6qijDdhE/8nekGieCB4Z3ry6R+GbgIBHBIIOCnWK+1szTEjv6Ypwe8umAndfK3bMLjfUxxJKjIZb1pQCEoZxzs63TR8p/HvlzBWmCpuFzAuz2Czc2cuYsWIxEoUDhk/lY8ZRj7aKqk0g2MNWIWATsuTMvkREPIo3g5W/c4MVTpB4ky/Sru49Do4KWaOd079oEpfjb4Of7+Nyu4rz1J+hqaCeREe2xPE67iYY04n1rFeSOul+rEN4JMNl17ty34FyZIfBEc+IePr09Zd1XwPMqYeMaPDCAbpzSTr4MJqQ1PiURzqRiQ0MtGBEaK0wekoq+tNWmMY+iTqe7izOg+tkQeDPnVgu/R23+4DxtUcID9QDXu24R0GIqhsZywekb1hPI2Meq0tCGonPWntKEU8j10VhrSzXPknfuP71gdSmFWsQT1hAEdHDHvyHjXWeJZMMCWW4DYJIrVEjYjY9udy8SX6nKKgbEvS/XJf0TrWAEtDmkwF2px+fdCcuVRxCJQ2ETbBYEqKpbjLG/ihPblYYNzlUkzOGU+bPcEygU3uN8zvaD+pFaemyUtApwUayH27o0bocd2njKcihXhvXqEDQjJI94V6TO4sPXNE6v1uT52VepnwofeCHvyH4g4f5+jw6FWCmTkRtNCFzuWUBlMwzljoow9/R3RHnSXh6gLwAv7wMUyyTf97anD8cbu2tsV77n/zUgOjH+yktWg53me6mkg4i/KOi0cLU0/RxlFc7Sb5Mo6IHhEWv6V37KwVXkT+sdgg/E3jgQnwemJZAwfMxCTlQeVerFzsNCUnJuQexgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SKBNwvHXbAeDvtgfpC3XGe",
+        "input": {
+          "actions_reported": [],
+          "reply": "On a monthly plan you can ask for a refund within 14 days of payment. We count days by UTC calendar date. For your account, the 2 April payment is outside that window. The 2 May payment is still inside it, and the window runs until 16 May. If you want to request a refund, tell me which invoice and I'll pass the request to a teammate for approval.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044721000000000006,
+    "input_tokens": 6207,
+    "output_tokens": 277
+  }
+}

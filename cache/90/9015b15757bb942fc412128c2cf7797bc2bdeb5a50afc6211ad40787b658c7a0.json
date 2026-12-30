@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1271.279,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015rHjkvL6PUBqa6CopZ9zB3",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Ferran, yearly subscribers can request a refund up to 30 days after paying. The 30 days are counted by UTC calendar date from the payment date. If you want to ask for a refund on a particular payment, tell me and I'll look at it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00308,
+    "input_tokens": 5718,
+    "output_tokens": 177
+  }
+}

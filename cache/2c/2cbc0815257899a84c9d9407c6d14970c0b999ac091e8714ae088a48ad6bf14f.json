@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1888.193,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmgYKEAgkGAI4AUIIdGhpbmtpbmcSDIpLsB0/tKJMyzezjBoMkZlxUqX67Hwx4/6yIjAw7i/w+XOcwhZE6vk88CgRawmdDJBuIWohvPUChQfHIsA9Bycpd2Wq3bsCxS6EUUAqtwUq8BNJRRWf0bHLEKyV1btDewDmGyDJvUvnqqhz34k4TFswqeTSJ3z1f3AeXBdYT1yTgehcXJGTJce0CL8deIKsF5zVI8aKS/YkcUaIegu0Az415UzzH02gFaQMPbehZD+RIsTOInYIHUltginJfAidQZ9AuiiX3Vkp9dll3qFGEZugy9s5771hpkomcWcy+qg+Zo8zNYIV43W3RJNpRgit1Z6tugDsvlAPzh6yys9Ie6sOfQ95eb5n0+VmKILgTAn0okPupCEXPu34wYSoi3kTT5Zay8zetQEamIpJ3uhmto+UM6OKCSLANdNdx5i24K7dOr8TAwz1xVp42W4a1pF092/ItM1jJTNr2nkoIe5B7PVLdwe6KaoDLT5bcJogrfV4wiHquPEg7Tp4w7OlfJ8dE0GRS8lB8VwkpLKyAHpQgSdhOo+p0d5d7mrKzcaN9Wp0UvB3/7//yL6VZY4f45AksAF0UuONOuobVooSSNHn4gvi4Ag8y1zgMlhMUXDJPwgxxwkLrcja3Txl3GOAmeok1voVaRXgFU/X9H+tC35xSB/lnCkg5WpgvTUFAA029tytXPiQfV1YPqqGMqAAV2DQ6cC1U4QwyDrxp7cxCOCxNPDcl/VCO6PGHPqrIHI201H9JoQBTi6gkAbHfqf3sAdFfqEqhGtA1Nq4pK6VP+7WOADdYiD2ZhIgK7ahBnKv8dx5iGSFn7wqy8/JKtA0I/I8pNwnh5HCA26ZhFccy5J/iUoTiiudGWNT1fmNYly69MdONJzc9biJb+SsZK2ziZbqAXJGfhNxLBErusmaRylXVyePV/7M6BMdgVNQjp58eF/98Sm00uY/MyFZKjwGNpENPrvBDRwrleYa28SzSrqabKAw1RHm670KKpJGePoom29cLE8pD/B+e2F9NdH9uz7z9d8nrcokWBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SaQKqrXVhyGmCvPkvWS7BE",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the new address is not active. The request is no longer waiting for approval, but your account still shows contact.pallas@example.com as the billing email. That means the change was not approved and has not happened. I haven't submitted it again. If you'd like to know more, or want to give us more detail, please reply here and we'll take it from there.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042885,
+    "input_tokens": 6415,
+    "output_tokens": 228
+  }
+}

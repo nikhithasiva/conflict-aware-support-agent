@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2069.004,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQStQYKEAgkGAI4AUIIdGhpbmtpbmcSDF00yx/o4R70SMuHwBoMzkDbs00rXG9n8t97IjAf2GMpz1rCsl7u/64v5QhA1L1Urm6gXzMQOTBObZurtkT0LAWalTzgD9YkPO8zRkIq0gU8aULpvLi7kRVFoqTYeemc9nfzwAzb1oByqVNCYGGUuT3OtTJdbtkrNG0idzDbic07NgrqNWn0k13zSoF9DscDAbZaogZO6/9zje0YnHVYo6ncNUZnBvhOwguEKjXsYLwKthTpXQSMyOsnrM0zR9TLj7VUUxXo5o5+nMW+EL9JCKPjxZ4pdG3++TG1JK/n8bWNNl2XztTyYNs+/HcivAtDg+j5jLoxWhjISv/iGS7BqQsAE8omuUxCipqW1w+FgZ0H2BrItczw+u7bKw/VH9pQsRrIWv1KH1uLdZI1HI/mp99ga+cawKnwY2OxKgjutJTp6BH/Zhzt9QTrYoxEfeUmIFKzUBHlJ0Mwm6pIb9qs1rUSXNTdQuvMG/0zDwRZ/n7rag1rnodsDcax+2uxO1AkX4H5ZKKFP6aQJTWIiFFrIIrJAAhgOBeZZjleL/mf/BrRgIVhxOsBvTTHYE6FuFhRrTY7+X+WegN4TZ+UqMiQ+WsIr5bxmv/3xo7BBxNvstP3tFHKnXvLXtrUAXO5WzBvdE09ux3eDqePlpnEEacWoHP3bc41dDPBKu1pwIuRgHpz7PHGNp/2T0KM8fA9iZXnke1nhDAaxmvMjaDvP+acVzbEn2CuYJ8qETRtWVfqN9n4o8D68ZucNgHGxQBG1d5vAQsaXwVX7MX6tmGfRXfCAIdFLoW/Q8NA+BQ2GdGG3pgaWAZ3XHRhV90LV/dspqUfqfqM0JaRgUBkArHONtnqP2WK/vW05Z1FGEPmKYhrkWTJVCn8vsY1F1fbFSxk8ibmZhpXU0hXd69BLR9/Pz6Mb2SsFgsRuoe4DWrC0q2h2lRgYu5w9O5K8/YhBrfnzKAqlYAFFHYY0F90aFqqvhBFkGRoVMDV+2EvVSK19drSAf0iXVCeY8e9bIvuTAtAffv+/7+j9nu/e8/wOcAcOmeKzpjqC1D045867Cfu1AgEXjxDLRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EYaB4UsaapQcQggeHkz7vp",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Nadia, I'm sorry, but I can't request this refund. Your payment of $17.00 was made on 9 March (UTC). Today is 24 March, which is 15 days later. Refunds on monthly plans are available within 14 days of payment, so this payment is just outside the window. We count days by UTC calendar date, so the time of day and your local time zone don't change this. If you have any other questions about your account, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042678,
+    "input_tokens": 6028,
+    "output_tokens": 279
+  }
+}

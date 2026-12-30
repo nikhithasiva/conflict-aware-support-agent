@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1515.109,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011uf2imVbaCscY4uMR2bHue",
+        "input": {
+          "question": "Annual plan customer paid by bank transfer on 2026-03-30 asks for a refund of the annual fee on 2026-05-14 (45 days after payment). Is it eligible for a refund, what is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DGNB7BPNi7crXHQoGmPgdJ",
+        "input": {
+          "question": "When a refund is approved for a customer who paid by bank transfer, how long does it take for the money to arrive?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00389,
+    "input_tokens": 5706,
+    "output_tokens": 201
+  }
+}

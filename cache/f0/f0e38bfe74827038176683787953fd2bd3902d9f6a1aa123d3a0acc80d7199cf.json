@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1494.361,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSqQYKEAgkGAI4AUIIdGhpbmtpbmcSDLrO7wCgAvsPR7WmNhoMekft8H6cPjvA+lYZIjDpILlx5G1aZAAjkSFZ25YA8SB2x8tZ5da4AS2F87goA5IYobgymAc3QMtDjHj/k94qxgUoCVniA87/gxhoTfWzg0820tWn7VvlqpC7prLgRy6DLOugXhdBdat8Usr/VNtolj1/3qAhPlKrSElq9/sJdVfy2UXRpnanp4THITTvOOyCgDT2JKJ4nQzaVIKYxTl1XzVz+r0Pr9deHX+MiPTkmuHjsVW0E4k/7tjQ6SUf//7LpLdKWcUSysluEl+TJJwYTxrBETf+FmhQAX+qJUZFAcy6N3dnP/TSetSBnsQDTWNOBEjr7FcABdW5oLIE6M4bpmy/6x26JYqk3pJVWl/cfwWBVxMZyMeMLZmbBmBkhREb9rMI0Lt6L3WwsBLyglPtOzyN2lSyclz66Mu0yvT/m43WZsLQMRq7qGnwkPWS4ljoy+OrnUDXjBszuHy6KIOuagTUTULqqzkJ9FH6PVc4IFN/Oi47wvNJtIslOebrq5hdC7lwKslMsbwzPkwMjk7bjvXfO+OghRkoMXZ7kasUifdGPwa2Mwgnuoo/T5qb+AR9KBk6mgsuBJ5O/PLeCbPjTSM18uUtRcIhOYuQXJwUlbW+twwHJPVPVkWP+by0Dnz/MbiE9PHIAXPsa7Yt56dTh6GCE1oMMLGzQcIWdUGJo2i5TKc5WIALlf07jF6a13FOcZv5YhUNauDKYK9HwvZ3hFrLxVDVZxGerTnpPldE7WKYNvZ5tfQzQkq/Q7u6fydONQOUOpyuJZOSlaa03l2tLeoM7WLyYhYkc3azYBafFHV4PJjaXolqGVGHLpDdlidWwzLf5aZEdr1bGfQ9r2OHJdgZ0k01R32l/L1Yyf4H68jAJN2oDOcTc+7eOnVeyN5VX9gc52MHGv9j0YWuMMKTUAdFBcBaZQBmpgeAAmb7/gwtft55IGzChYjO50ZgfRXct50hd1E+K1Whke2YuKMbigIyZjnERqKRtb8uhl08M1DQ/SkCvz3IRnXesK5ENRUVbJm+CjthQhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AocRMpe79nJorqkvob7JvP",
+        "input": {
+          "question": "Monthly plan customer asks for a refund of a monthly subscription charge paid on 2026-04-02 (UTC); requested on 2026-04-17 (15 days by UTC calendar date). What is the refund window and eligibility for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026593000000000003,
+    "input_tokens": 5755,
+    "output_tokens": 208
+  }
+}

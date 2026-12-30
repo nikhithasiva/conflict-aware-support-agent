@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1148.369,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01C4hEZksMvgECFpYQ2tQWpY",
+        "input": {
+          "question": "Can a customer on an annual plan in the EU region get a full refund of their annual payment made 14 days ago (paid 2026-05-06, requested 2026-05-20)? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NahRumJJ1CiwFd22FY6TDq",
+        "input": {
+          "invoice_id": "inv-60261"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022042,
+    "input_tokens": 5604,
+    "output_tokens": 164
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1612.87,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkgYKEAgkGAI4AUIIdGhpbmtpbmcSDGLY/0rDwImkQ4DCYhoMmnpaldfwjhHGElaoIjBBOZF+NZjLCXYAwxqRW/Fjb7aVNY5MTRMdb9KvdwUtRWiATjqGL/tQDDm2xwsfyKcqrwUexdIllB4anX0QXxpcijIZLXhoTabXjYdzfpAMTBwAVGUhGk8Ch8jUCRtX4f9TkjXrdI6pxj+kpWenti9cn6bqeio2m8FLODmQq6P8n9oAXXCCKekpd3zxIYR13pSec9gkU/gg7NiycZfGIg3kqEK0RGy8Z536ZbgUYcZdDlw+jj+3H3bp4bQoABf9LOkSlzXoAswr7T/eBf/5Kjvzx60hG4EWhtEIblZ+TNanj2FaifO9693u2UnoTHyw33bMew5LM7BLMHAIFuXIBCNZTT4RpcLYbzwA3VJviD+mYpHOwT9ksZkdymDZLt/x8ldRT8PT1hxfHEYsuQMwE5SdAtfVOr2ALbL4nyPkdNUpTih5niU1Fafn53So/poN59fflor38mK0luxQQ4f/0kkb/1pvps13KYscu19cfJmXgan79kJtLTHZUcof6zOFf2wKQHr0MtLWKIW/2C4Q95Tf7hGiGJ2xW61RPkQVljSE0THhAb5ZpiCXtnob7y2//0q5h4bKOtibs1RL+msDo4lSeKsyijwlf8bNXGYZv9fSgYxIPHbT5ySvEuwrRObi9Czu3h7/0yitvtcRn0RtzJiKr4xki/eHLaP/BUnT/3AeX6jxOCjdPMQa20CwFd9bwiVgw8Hv1fQ7cy9SbEcMxmolwz0uAKpQZJli4gf48Wt8ifdhwe/A8GNoAs3oGrJLqQwOvS6TDzqCgGb+kvICH9IhpeQHlZIE8LxTmFalW3rKc1BZmal0ICuHfyNDGJdBEr7mrIYAZijzpjo3WP8kBZ7TnwMBwwAGSwdo8LO8MfgnGnuIWiT73numz7VqTkf/M4pvXuxDUkgYpqkzrKS3etxxaXQk6sTM7N1rjDCrC0ABc68szAGwHjbb6mlrb9WVzBoWYJLQXNUeIqrFePLy+nWL/4MYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QBg8p98TWwXRnqX1A9JHUk",
+        "input": {
+          "question": "Can a customer on the annual plan (US region) get a full refund of the yearly payment, 30 days after paying, with no specific fault, just because it's not working out? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036585,
+    "input_tokens": 5667,
+    "output_tokens": 184
+  }
+}

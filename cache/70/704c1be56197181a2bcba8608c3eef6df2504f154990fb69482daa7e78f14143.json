@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1688.548,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SYnDjz4mSHhjyrThGjmFp5",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "I've sent a request to change your billing email to books.handover@example.com. A teammate needs to approve it, so it hasn't changed yet and invoices will keep going to the current address until it does.\n\nOn the refund: it is no longer waiting for approval, but your invoice shows no refund, so it hasn't been approved or issued. I haven't requested it again.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037571999999999996,
+    "input_tokens": 7906,
+    "output_tokens": 237
+  }
+}

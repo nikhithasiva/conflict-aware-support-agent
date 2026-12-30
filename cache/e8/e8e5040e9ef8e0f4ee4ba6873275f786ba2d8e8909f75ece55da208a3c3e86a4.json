@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2056.099,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDNrgR2nTi2Z2ttkFuhoMAOF6TBgSkFtu8Vw0IjB4IZ3L9QxVFAasaOYzq4hyWrNjI5YHaK58I8pDupAXpw0rQdVX8lSUQ+VLwoUBXwwqsQXI4M7nAn4qAXNO9RcxPDlFCbnsdArkt/NzVXbkzy/hB3PkZ1JyKeY6wFUzhC/N1K6ZutjcTroOYnO3C05DtZrF5+SMKBTMwWGWEcQlIzeJrYEzD8QyRL/kcdCje1quZOdIbUCxO3MNpV4XXVV0ARb2cWyESgjOthfYv1iJXi+07zA43XJTZ62smuPH6M638SVvp0j5IDUFNX8KtvC237XQXnely+OUdUH60XQoz68ucusG/4kP11nDIlsndtqlv9JT1uBsV2zSq1rKuHz9o9CIShtTyb9Cc5SwHuSM0DiwaUw91NuKaMOS6l5aobZaAzuOj7ut3DmcL+gj0VAV3mm4qRmr+uusz8RAIO/VPgxtT1fxN+NTVndohLofQ5t8oWHjEM5g24UPFP042n6V+xTaPYtAWJ6QRYDDJsjrVN9Xv+1fKLyWYl8DDSBlFpAbAu3ABiA2m68z+ElpFdVuhH0N9wE4cenrP9qtz8Cz1G4+/rcJblH8z2jc9s47UEN3C4OEjDulQPCCE4pbIXdHLr8Ki4QUMQheAhKnHk2jZ9GuLK0GClZq8EcNQxz3QJyhraGUSd6NOwQ8olj0KZ0k87QLlfj+6mYwuXkKBdegoGOID5RfRoJ51GsTWBZHiXZkKem7cwxZBxr7MstKqGMGPxtbH/xfKnUATzoG19Y/lNazULiCJnketG/+tVfTj8NC+UCFA/O+y3wFQKoWqulBWq0OLkqr0hAlJmkOdrNZc3xlpFplO2o4Z95vI1Z+U550A6XlkBOECL+06Uoj5G/vdcOyisfsWl4dj5JMQPEEOVXuUEW5ewpfNcdQmbpvMEhrRv+Nayia3hJXjKga3wsL81s68mv0cZlO89O5lPWX7OleAvaIWN9t63tkNGov22CaRgr9kwAxWFbxKxU6VF2eXne7dRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014GWRyaizakMncTMvESGwbL",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with that. I just need the new email address you'd like your billing emails sent to. Once you send it, I'll put the change in for approval by a team member. The address won't change until it's approved, and I'll tell you where it stands.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027021,
+    "input_tokens": 5283,
+    "output_tokens": 217
+  }
+}

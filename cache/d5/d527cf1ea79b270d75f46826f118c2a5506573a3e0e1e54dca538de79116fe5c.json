@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1807.419,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSggYKEAgkGAI4AUIIdGhpbmtpbmcSDHHkaoPieF4vDaYPrhoMu2ulRpCVo+RBf4C6IjDkuYGIh2sMcj2VT8GyKpMZMd6BWuDIxxuldZTS/2PUtnmefoiC8MOeIm1+cpZkFJoqnwXRKwcTa4aRBu6KHvI8n4v8VefShCcSOcDHHPcWL6XWNuL+5An4y3SSDv/3VVVSvdO+ax/LBfZIa941hRHieWTePlJ96PEaXRDj8saXkdP7xx3bkYEAf4Itzyx/Jye0WatVz7eS8TZAZgpgofDarZjcb1o3GrFyKYmqjWGGDmTLlKHVQ8Gso1bqlqAi4HFXiFBsOlvR5tiCuUWNI2W430cfJnTxtkbjOeS/KwjcKvte0XxnPOPYDxmkPUeUpfJNhIprma5ZQTlhWA69RYImc7WabWQmB/vI6Nc3sb4plp5D5aYe+NsmAay0QcQR+CzY5RDJ0mjeuOBdS59h+k0I7r6Q/O4ly0yI3DhddQrohizSA6q9Bar6Q3z7m/Xu0OwSyRqYf8U0qshjxVU7tMRd1aB/kC8mpW68oaoprlHYRLZWpXiXyUeWig9NxxtlTv0U692MScbyZ4MyvOgBug6LFWmKn+2e8M605nxl+qlOsUDpX+6QPvidMyHlWcgRioBCzSq5MmFvHyj2DfQGaHbhK/G/EA+ZxGk1F06olRp7TR/qjqP8IBam1SaQWxlr3cEw1tlv3QzOyNo+2uVOiyzR8WrbUksN4HG3bu5JmBd2Dx0u8eZTTvKwBtpwDaI9AmLnVjx7E4Si7oGhdLY6UWqaoCmboYyYKBWnu+fE5yeI3kWj5GiK0rZT4RPW6ftc8M0emNKIBNCH9X71k93QH/KtttycHBA7OjeE5hxb2QcNBKH91/pOyr8TzoJU5mq+tNv0pGNSl7qlr07jIyfcIu45HXXZsfwNfoh0a3EY5XUbwCLLTLWOnFCorNMP5JXGzLnu34oOf2HF8757TT3AxIGhbdSWYeJdxug7n7BX4DmSeqDcxhVVvxyQ4QXurNH0UuqpbhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CJSBV2FzfcsmHL8VKEeXxn",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, I can request that for you. What new email address should your invoices go to? Once you send it, I'll submit the change for approval by a teammate. The address won't change until they approve it, and I'll tell you where it stands.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029579000000000003,
+    "input_tokens": 5249,
+    "output_tokens": 211
+  }
+}

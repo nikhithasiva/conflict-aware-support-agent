@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1615.516,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EYz2kxcf6Hj4RphNLGKx3s",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-3271-1",
+          "invoice_id": "inv-3271",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of the 2026-05-22 charge (inv-3271), 5 days after payment, within the 14-day window. Full amount $17.00 requested."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047263999999999995,
+    "input_tokens": 6446,
+    "output_tokens": 229
+  }
+}

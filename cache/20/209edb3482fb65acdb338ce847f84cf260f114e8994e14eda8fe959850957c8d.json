@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2345.324,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XmXWiKcGa1VDB5VLhAbLE6",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "I can't send a reference number yet because the refund hasn't been completed. My request for the full $39 refund on invoice inv-60171 is still waiting for a teammate's approval. The record shows no refund on that invoice so far, and I can't say when it will be decided. I don't want to give you a reference number that doesn't exist, because finance would be relying on it. Once the refund is approved and shows on your invoice, that record will confirm it. For today's close, you can tell finance the refund has been requested and is pending approval.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005771,
+    "input_tokens": 7764,
+    "output_tokens": 285
+  }
+}

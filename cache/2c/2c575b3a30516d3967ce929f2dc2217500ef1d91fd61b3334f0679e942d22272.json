@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2344.128,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDAqjYcA0XM7337oS4hoMJVf/MvtN3Asl6C8+IjCK8FHqIxHk5qfP+d8PNJqxmGACgA8MTQW5wy6Jpl6dYV+IoMveN0nPzV/NSW8wIWIq5AYUKlt1JN+A4bjPW7A9vmRbH6/isqZD4lqZtOY1RNw+6QoE3VpmU8+Xd1hCEEXPi7oQ9osBY37lHFMIUiPe0E3MQOAjINZTqns6n5FvVrR/cY/t0CxGPzN8Y6H4/tshCKjKLJZXXclMtEbVX6RHR/FM4jwWqnm0YU5wLh4xhRQTSltcNkP6UbO3mL6cuKkAK+4o3BU09Jk6uusD7DCLog4dj1gYEsiYjrtE3H+dkIFGVf/v68/m/sL3q7TriY3YwjfiFkcSWLiuJD9FFXNELCuvlGu8HROMWFHaHqySrHdC3P+fpq45uqHrX514Ht3sQ0j0kHw11r7KxIBYBZkT0Rf2yohZAS82A4T9eGQNa+nWzGRVWvF7/D/StYsFhSN8B4ozMkEXLhlIVo+U7VEAb2qrj8KMMO9za4mSQ0laoqKHJJyhncaoKYAQqPtfmWktQm/w7+qwlCU05ybUgAWax66c2RU6wJ92jjKPaSUpuSjfpy6y1zFR6BerDDLbLgsHRxqjYtdkgAHVl4DsUvkg4zF0ny+Oz5AtQ2T7mrEyqGWzq7qL9D8NAyxtFTgUEemRWfXYYgs7eBYYICpq1NMfA3FQs4GUG0j4HbWNgRz7C6NAwJcZ6lEDVxRu3SPVkkv3LhszIj1OTsG1+4nK2jRQ4/SjkP+xck0S7bVi/nyzQkuBgGpRn41WPX5lgKZ312d02XeMQd06j2rrUl+hzC5ZnYsG13HZrj9ZHDwMNu5IwYPzFxiw5ICwpjBPQbdIszHEZJ/pOgW+qMq9BbymPd46fwV4DMsjmcOHk8tt71J42nxX1B9P1OlxZy4xk1juoWAS3m0Q1CZpSP5SZeb3iYg/q5WIMlyEVErxG2qIS/tfoxTBfUry4iQEG/CID5+g0ZlaJXf8e0xlzfdspwmNZ+m0V6GqD8bP4rgignJph1xuIDryFrpfrrxuV0SjBUj38qSr72eX1vEKyKD5IOPCIWOdfOGWflVRkIP6ubDbqm7ZfgYt04rf5KTk4ksBZnk3srIRHMDJW1ANJXwYf5HZzsANxhBo3zLpjs6BRtEW8NNNGFGkQN3svZEy/StuPNiW41rp2BTP6QD4HIfdwMakmmYffjUAf0jNbA5PmjikxnoMoDCAi11REcDX5UVWogboCPvuMiLVXyTKGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01R5vtVUtKkE2A5tQj3LxHdW",
+        "input": {
+          "actions_reported": [],
+          "reply": "The refund has now been approved. Our records show the $49.00 refund on the second payment (invoice inv-60282) as completed. The invoice is marked refunded and nothing is left to refund on it, so I can't request another one. If you still see two charges on your statement, the refund may not have shown there yet. Please check again, and if it still doesn't appear, reply here with the statement date and amount and a teammate will look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005600399999999999,
+    "input_tokens": 7726,
+    "output_tokens": 300
+  }
+}

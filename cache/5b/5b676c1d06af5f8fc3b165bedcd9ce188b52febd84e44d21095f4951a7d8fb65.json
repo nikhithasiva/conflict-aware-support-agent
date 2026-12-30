@@ -1,0 +1,38 @@
+{
+  "duration_ms": 2350.433,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkQoKEAgkGAI4AUIIdGhpbmtpbmcSDAb4v3Ynqz1IyHkMuRoMWIIRgwBiwwaIpEElIjChB+z5tqhHMvdO1Ri1/IXdHQCfo/cI1lT5QvmECIBUtWdCCwC86jTBW3+bDE+/KGMqrgm3geO8kBzltg51eH9/gptfd9SPjuZB3YlNnewrVX5IkW72exNFE3GPZZZ5Nkjb5MdyLYRK0Zm3bDA/8oNcs/8O1ty1OEk/9KCm371oD3DY6RPlsZCAMzmdc2qnUUvy0tllycjWwKyo8REUYWZEyy6dB4qcPBrarqHl9c8Uv4cbEQMk7QpbYdBQljAUkZvTufUMdPIhio4BbwY7LZ+7djnMjoypEPEFNZ+41bhg4i4zQP205Fk7OGOmWU+N9vyVh4w4G4FaCOcHlfmxli0b+E/oatJUkn4OQHgntznIEWpZyGRCAdt9QGQJed204JWPBcbMqEvhzz55RgevZ7NIQwMBZcLWlYjdQgaKnHjiA0aNgJ7DKhivSM7lWzs3FeW4f670YMolY8/O+FuMV3J8CWakkV5dXi8m5T2oG+trkId2GCJd/g3h3Du/KyJKuiHvuJc+J4cXnU3TgA6dHbZ3sEVQ9W7aZt6jRrcv6954e3dlgLO+onLdtWrLvt89Cdl7MaUFdc9stP5YOYGjrGoEJSvxFvCCI+EnvCGa5QPQgD/yAdYhB7QlU2DYeQVwzuY2Wmdy5HbtiNj2bcrpY56BKy5upv9Fk5zgs7CwzVbIBpSRCxeFjIJ3tk2wnvNQC6rAEG6IdJtVSKD+f0Z2VOzunSubW/Gd1xrnM0f0me1PPWP41m+f861E3YwqEjbBKfgdaVpHqLihSQHdfH1y5oE82syN3XdudW2hy3iWb9+J3DtTj+UbIUUgqG4AtdAMQfaU2veVH1/aBDROjBk4Qkzfxh0cwIJz1wWid0egriyf4gOOmvIYSrPCpgREaR9r3wOPRuwHM1Kn8zr1Y4V8BgfsHDtmAgCF0sbHugkuLku1MylJpMu2uee+CUvUKSd3/J0Ed+w9rg+WIOUrNDtn/gACkK5wmflTH5wje7umovDsmKmIwdEk+Zz5lW0fQrOFO82Lnn59d5dhCS0f1ooO+tSUb9fCwJ3trwhOM3lT+Z/hsy/a6kapN8yL/g0ayKQf6yKp41yJDvf0KfJsshSicCIyLuH9kN7YCEGt3Vr5PaRN0OTkjIitsjx8Nr4xasMz1Pz2ZYM00rcdgqnUOXNAIGsqwdSYlR1NbGpaQ1jQDqqu8Daj0Nz7/HymAUQnKgbdIxMosYQ1l1k/Vtt8MnZPIF/653L81cOEse5RZjXey6erJjKLeX3fLtk95LVvaoF/n2/1Pq3UR893TRoFhImcQ9Cgmz0z0MX8P6rL5SApYlw3dTLkUCHg+4EJc5ZhlC2p+Zc2RrDdUz8mRy7fXBiFjCSsz/HXE4RuPtUmYlGdkwT7j2SVoOqvn/s/bo13P4bSeRxZAaPYX0MoNRkjQYxHkY88Uylm7E2pF/jRqzYMBNTr2rP/H53+1YUfGXgfkgKnv+pg7jEUyAIrdLIXurkWePWICtffFs33In2mJBbbfhN94Pwy5QZumkOtwHgWAt4HbOu7NKQ0QvZN8VEWmRvdXQcl5XamvAuEb+CnvQZrE4V4ygZQtOOQMu62+j/sPpvKxNuvVMIJfrR0e6DhYROnR24vcLDiz836QX9Gr8FfCvCmTKPBKZ/TDUbPv62VwuvmDD9RGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012pcnhTMxH2LXBmieAQyar3",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013YLi7Aybz2QYAz6Rokusb4",
+        "input": {
+          "invoice_id": "inv-60272"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041516999999999995,
+    "input_tokens": 6937,
+    "output_tokens": 268
+  }
+}

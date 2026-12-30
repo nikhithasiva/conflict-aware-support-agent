@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1541.006,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS4gUKEAgkGAI4AUIIdGhpbmtpbmcSDCZvtJYcSdbtoBWs3RoMcWdxqCqPo6rX2MVpIjCNvsfJlNN2lKPnEeViYpMhv0TTcky/7baxshQuqpTzccNlDuqqawFZe/czO9noAEUq/wTsJSBl879a1ead5l2Q8N2hPOQ4xxS0Br3LRbmalz+PITGvloKon4MNLKeTgeuiJvOTrahWxJRO3YIrKGTSkshg7EYOhrbZUGAh4sAmidNhOWlFNSGWZgReLrleAcVh5FQ5M28c0p8/5uaktM4N+c3IBkHnErjJSXhHCw7l3GliJICvzpzLnMUHLW2CY399vEAOPVLcSyjOvwGUgQIGAem7uiBH/jq9eDCYkHT1yEdSHGxPjnwIWKSvPpvi//TFqHv96AXCNX7mZQUFeTREfPx4ToAUTVT79bygaaP0vejQkGIxo10mWGm5Ke5Tti+61beIIFN/Iuk6sCqry0t2U0unUCs2QwwY96t1jLdXT2O+wZzBP9u9cwaWFM0ufJtQwATPeHePQYzgigG9WoMQdrM6SMfwvdddn7Tb30p5jVk3LLSp3nXv49aGZ97fXaTftP6ND1fFYYzHp0p8Wj/vVuGuI6o8HUNq3e+Fo8+/Ssx9XtJRPLq21nkH+n8bad1/oOBJbSqw/WYMp+P+zIB6Z43Q+/p2oJXLVhBoto4BsibZ+KM2OnRoAQGmzcLCln6MrvGRaMXPkyyjMho/oIF7PJzB4YwpUtCjZWA1PQgM5vR9SB663C15MIq7q0D3jJn9gQPRQV13B/rlmc1qQ/2KOoPG95pVzZkJdET54XTHdi0ALWRHs04lkEZNW8FtOLyWOzBWiDRSjQRdAfxFeu0Tu1Bg/0qL+d89e0MyvbHRWk5fUE1Etm9/st11jnTlviSZ6BwFDLhMlCphmMw4oYXzU7f+pcvhFPNWvlVV6WMdPbyfcvHShCptpxdW82iZPSzJhztj8Agk2hSgb5udF21SAcAYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NcZBDUDf2aTd6vFV6Fh9Ei",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with that. What new email address would you like us to use for billing? Once I have it, I'll send the change for approval by a teammate. The address won't change until it's approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024179,
+    "input_tokens": 5241,
+    "output_tokens": 189
+  }
+}

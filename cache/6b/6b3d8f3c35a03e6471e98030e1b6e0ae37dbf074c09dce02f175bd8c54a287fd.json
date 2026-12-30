@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1160.517,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/AUKEAgkGAI4AUIIdGhpbmtpbmcSDHwlGx4BDMVMHYAochoMyuQlvSzGUE6GDUl3IjCqj6q3Jms3PIl4K1kg13ZkNAuLjxz1REyqxnQIw22tYxlRJlKvO90Gj+VSdCnaUo4qmQVsN7nFa+FRvXo1aVpVk/G1wFwyuhyqdqBxxVJBSTrVawMdJISunAnkce9JLJpAjnxbrZp3VdR1ZdzWwoKTt1RDZkw+Zlz6iH+xJSXbSk0SGMh0k5C5yCFfLCXj+39PCv07MRx1BaOkJ0ED7IJ8/Tk1/iTe0WqVsALXFbLx5WLLdEIEL7xZiCd5KHvSMUPILJfWucO0pS7PDGw5uZxeL9/Q+G1nAO8luWKbYY/+9F8QIjjzyelTJ9ZMptXOkg3wm7Q02RiHk0IWXp4+Fjy/NhIYANOroB7su0/z2AMGecvjMC/Lk9J4Z2O2Nq+SwDOHwDNNCN5fKJ52Z2WBBvrA4jGfBtm/owX3KAjRQFAWW5IBE/fPwW7h89RyZTxzkZHrw+hHKVQqXwlpdWSWSAe11ybtmS8/pzz1uWI7sU2zoKf8v2tHzPn8NVjzLM7noazq2u/07B4UD13FE8h1HFmYpHeg3+tjwSSUuS0K6DWe9/TC30lcX5iInknl+iJSamtp6XItmoFJoiwE/26zYM2cIl6zHcSyL+yk+l5o3H5VcRCl85kGc0WrrTqJ3vYLZoJtbGVOj/eXcRcGm6D2OrqChpi6sg6huPw7HVJq2HqZe0nYyZQ1Ub6As1KCNBmOtXWLVvb4l2vIiSvHj+ljhr1wm46Ba5Z4BuPP99RaQkH5AF72kKfbq523uTEENHWScgIWV5GG5+p6Wj0AIaA6epV/k+CX9ErP2wYvKG/vxPLcn13baeiei+828nDfT8sNMKDJXit9VxRBzibQ6+0zhk1xI1JSp0fwmOHIxS7Sj2xNWifDcaFM830Z3bIjSwyN0jGz8qTryXygiqvtzbM1G70eopjc2bpkR+TOOJaUFTYG5KyUZXE2KFrjbxj6zRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KZXKaULbi4jQLRWyCyp18G",
+        "input": {
+          "question": "Can a customer on a monthly plan get a full refund of a $39 invoice paid on 2026-05-09, requesting it on 2026-05-15 (6 days after payment)? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0029063,
+    "input_tokens": 5901,
+    "output_tokens": 153
+  }
+}

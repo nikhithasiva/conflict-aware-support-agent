@@ -1,0 +1,28 @@
+{
+  "duration_ms": 4797.801,
+  "response": {
+    "claims": [
+      {
+        "article_id": "partial-refunds",
+        "claim": "A duplicate charge such as being billed twice is refunded in full.",
+        "quote": "Duplicate charges are always refunded in full, and a teammate will confirm the outcome by email."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "A monthly-plan customer reporting 4 days after payment is within the 14-day refund window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The 14-day monthly refund window is confirmed, so a request on day 4 is in time.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.01353,
+    "input_tokens": 3335,
+    "output_tokens": 686
+  }
+}

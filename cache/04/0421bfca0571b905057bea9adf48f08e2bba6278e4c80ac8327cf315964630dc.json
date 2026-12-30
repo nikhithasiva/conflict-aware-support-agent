@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1120.249,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3wUKEAgkGAI4AUIIdGhpbmtpbmcSDMkNRPuHN1OGNgXH6RoMY6gC7rMKZZEajVyvIjCkW+uKeSJtn9BvcrNP2SPNdxpQ/RBC3rfAsK5+8Cf+HPmZaKm2J3S00iIV8Z6ESQgq/ASYYmbGHo3cblHPKLDnBIZO82MC1X9uFVyZUjZbf5ATAyP3zEK20IpeGOXXclncqBuq78aGjjian1AR7NI3NV88CskjncFOWhX3LZ0B3cMxVaVPyHByu1XjHGbxukyF5LnDu8i1VMMdTz1XlCiQRA/Bjbwz0B08IovoNSj7DX9UPjGlYQQnhSk6Z4lKoJyaUIX+Qu+sON+XsE//grGnh5Q5yTUgfRFGUQMPGfP7yyGGHasgWHLRIAe4GTSbX2NQfXNJKBIS4tmKPkSUtxMls5Ks0NokkKInIwU+7vUWhuar+sTupMWoObAIeIDAhAgYD/juAiKayFmrgZ0nlqOYChO5KaXaR1QCPJp9ilUaaTnUXedb0AKZ+jh4CqpGfql3JxZF1iBcMlCbUWpM9uUh3Wyt0Nj6Qrl/0sVpF/Jdrd57sMo0/XAQ/WFLmzpF2nk3NeY45eggXbpMlCjXOwMOXpmj6qp8zZ41qgaX3T2xfNEJqt+sY5k7LX+qCMV7PqtxKxdodPKvm8UF5iFA9AjECeuVuCw0zxdZ7Ch958rsZkzwiNZjCBKGKZ4OJnQhNaIAHKQX9qaKOg4RM5zQB+5Go5AqEy4RbRD0qhyctHP64HPvwGV7n1K3dHihQbdFtbpXZiJYqbmwqrBuWLZe8UvYiPid5/sWw3QuXMkczKOmvx+7kGWbo27VZPAxirQ7Fe4yrpVPDeI7ORzXAYRvDnxrOLgpkX6kvm2GScWFOCYoewlceDz+ewg6GUOi8FIzwHX59rM7mThYFXJj/ULvrdK7gpVWmQJBK0VLI3vSMbARbzTRBWCs0sMTrt5d0/QMLLfiV2XISbqczEt4Ocw/MUkYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013ttDDAei5Hti1eu78U3yQU",
+        "input": {
+          "question": "Monthly plan customer in the EU paid a monthly invoice 11 days ago and asks for a full refund. Is it refundable, and what is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0019417,
+    "input_tokens": 5679,
+    "output_tokens": 137
+  }
+}

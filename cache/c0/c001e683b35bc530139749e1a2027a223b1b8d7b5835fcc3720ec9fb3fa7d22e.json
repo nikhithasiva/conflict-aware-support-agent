@@ -1,0 +1,41 @@
+{
+  "duration_ms": 2223.46,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012F7ajmPiKg8FFXXeCdV9xG",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-60022-1",
+          "invoice_id": "inv-60022",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of this month's payment (paid 2026-04-13, 7 days before ticket, within 14-day window) as business is closing."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PBr55gRBNtbXakmvQ3SpqZ",
+        "input": {
+          "idempotency_key": "email-cus-2002-1",
+          "new_email": "closing.books@example.org",
+          "reason": "Customer asked to send billing emails to this address while the business is being wound down."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004659,
+    "input_tokens": 6508,
+    "output_tokens": 357
+  }
+}

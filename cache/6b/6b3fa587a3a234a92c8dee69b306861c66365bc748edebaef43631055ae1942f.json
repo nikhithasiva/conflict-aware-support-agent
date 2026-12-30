@@ -1,0 +1,24 @@
+{
+  "duration_ms": 642.143,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0178K5zvPKWqo53B2offUMdZ",
+        "input": {
+          "question": "How long does a customer on the annual (yearly) plan have to request a refund after payment?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020362,
+    "input_tokens": 5460,
+    "output_tokens": 74
+  }
+}

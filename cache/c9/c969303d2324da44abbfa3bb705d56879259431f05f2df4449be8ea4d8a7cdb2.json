@@ -1,0 +1,32 @@
+{
+  "duration_ms": 1933.162,
+  "response": {
+    "content": [
+      {
+        "text": "Paid May 6, today May 17: 11 days, within 14. Record amount is $49.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KgQvJg9d4TzS2ZT1wojun3",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60152-1",
+          "invoice_id": "inv-60152",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requested refund of May payment (inv-60152, $49.00, paid 2026-05-06). Monthly plan, 11 days since payment, within 14-day window. Customer thought $59; record shows $49."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044017,
+    "input_tokens": 6143,
+    "output_tokens": 267
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3039.174,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwAgKEAgkGAI4AUIIdGhpbmtpbmcSDL7SxhXLWaxBeIiY5BoMngGJrU2gF1//wmVSIjDd6O99HgBmH+P271XNwpxI1n4EVZTfjyt/3CGtCHlX0wgBeRJFP4fVIUdlGPkAarAq3Qf7NYXZZVC7TKF3gi4Tj3PzWN3T1Fe6hz6bhZxoEbW+82IbSWFvu5U1XBiGqNiE9Hi37SWonpjMYuNMVxFF64xeeworAxBa3Nkgb0LzeXrjSbUTMe/HneYiLImMVdQhZGPtBnYtrvSWLVY6erKrXT988IQWw3vCVE3F+mU2XZr24RNxoRf7GN3SeHb6WPV/MCJEz7VfR9ByCHtTCTl7G/BLZSbveYDu9tNIV4h+Or+azpHfrSRCpdO+jZP/hSVYwXbB3TIJ3DCpxb2H9JYQVFdZPPYabwmwGqqOJToPFqYahzZOslU0S564AYQ1U9+2tf9jYB5sooAHMRpTWno9LrcFVLbkZH8QT1RZcmrVTHmG5iliTT8ZOIlSPTuw2/fcq/Nt0CJiSz/JEumMblICd22xCLCXOjIUH9J2tL35pR+LB5Pl2/kmxkFgoTX1hDuzcZIAQQIwLgHK/2PY+4QzSuhCNUkxLTPidAtYyxzyPpEAFsWP3KmmKViv7SFKhlfNtPD168yi8gI0ngjvS//8oPS1k4QUFApqAiM3hgzRh+0xR0A1oglvi000TErfAd13RwFEpBcUeiU1VokoBSrvv+Sw8kwuOsMeHKE/p48ZTNQvvS/utoBqqmlbyXKdJrGW7qd3vG/A6ob4zHXJ3Rn7gxQcB2jEIfcAytwTuJcIGETqtxso/J8a4DtQiDC3IgmYXFvgT5i06Ms7L3OCjfeeVDkz5tQiLD83mv3x0EIdi81ZKLC5ILHCvTLc/dGdaiGeZsvaVy5LRxHqTgU/CZket8GvJVipuIS58XgOts0Y+/RtTu6S2FAh4n8f2UYcxC4lxoxGiY4rBoIBYS/p6N2Q1vVh52nopsuw1/hEO40zLLN3uiCceWvPdzbhBs/ARKFpAKLE+hsYtreMX1tPvWUIIQLJBOgp60IZ6TmfyUTO7gDx0LuGCVCAISFW8Z5yExbaQULyBGsC1qofpfJUZ4HTjc3IuoVk+R0ayljRl47OYfPXEQBgFKN6MSK8x++t5JyurSgMAGVVgX5HWlnkPU4RKxjq3LOtl3nS0I3E98MsAviuHownARUNPRP7fpPo5dhNkRVLs2ANaxT6GPR2GltH8H73etvYjTf2/tGZQWdugFxheTv0lfqFWphXYdogSzbunFbEz5faYu28E4eLlIEIsY/fOtA7/mHgANALyvC2Oik6TJqGGs3eYpSOo2F45xg0w21S1a67v4k69CZmdmDACNW14mk+XFc0r/dW2yofxq6o6T318uwF9thXXe3HIKsLR2Z4ioQ+/hpprUHuVrB9neDPLnc9ubRGDxb1EbTvChgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013YR2aqFFDrVbn7Js9Y47Hj",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for your message. I can't find a June payment on your account. The most recent payments are $39.00 paid on 1 May 2026 and $5.00 paid on 22 May 2026. The June renewal hasn't been charged yet, so there's nothing in June to refund.\n\nIf you meant one of the May payments, tell me which invoice and why you'd like it refunded, and I'll look at it. If you want to stop the June renewal, tell me that and I'll look into it. I haven't requested any refund so far.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046936,
+    "input_tokens": 5698,
+    "output_tokens": 412
+  }
+}

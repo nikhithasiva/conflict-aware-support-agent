@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1014.163,
+  "response": {
+    "content": [
+      {
+        "text": "Paid 18 March, today 24 March: 6 days.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018j4kSiWwQRH92czWw9fBTq",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of a $39 monthly invoice paid 6 days ago? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003921,
+    "input_tokens": 6732,
+    "output_tokens": 112
+  }
+}

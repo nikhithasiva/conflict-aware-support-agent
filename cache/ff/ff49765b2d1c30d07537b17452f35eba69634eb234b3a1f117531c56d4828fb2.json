@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1324.58,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HrAjxJnHEXkPLaqhkyjW8D",
+        "input": {
+          "question": "Monthly plan customer forgot to cancel and was auto-renewed 3 days ago (paid 2026-05-15, today 2026-05-18); are they eligible for a refund of the latest renewal invoice, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01A6y1UKax93wvhnkPnxpJbF",
+        "input": {
+          "invoice_id": "inv-3033"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039413,
+    "input_tokens": 5807,
+    "output_tokens": 178
+  }
+}

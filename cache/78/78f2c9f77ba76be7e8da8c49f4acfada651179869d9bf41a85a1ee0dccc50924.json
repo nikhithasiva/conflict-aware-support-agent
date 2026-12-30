@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1423.587,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YXgujFn3621ttZsQmiaXqe",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-3021-full",
+          "invoice_id": "inv-3021",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer paid $390 on 2026-05-11, requested full refund on 2026-05-22 (day 11, within 30-day window). Full refund per policy."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044443,
+    "input_tokens": 6337,
+    "output_tokens": 223
+  }
+}

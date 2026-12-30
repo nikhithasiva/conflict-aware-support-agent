@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1398.907,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JZCatYaJXvUqiGCb8uXKNu",
+        "input": {
+          "question": "Can a customer on an annual plan, in the EU region, get a full refund of their annual plan payment made on 2026-03-31, requesting on 2026-05-01 (31 days after payment)? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RCVk8rqCT3QmW3mBH4K7yW",
+        "input": {
+          "invoice_id": "inv-3211"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035372,
+    "input_tokens": 5642,
+    "output_tokens": 175
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2487.805,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDIoJJKTYJzpqtQbW7RoMfBs1RcOD7jsVVAjOIjDmBBm2cJdmm3c1PU49noqjQCO4HBPJU5b/x6fhzDAov8NnAh8O53NselsQdHTqCCsq2QX6/Tcmx0Vy2ySHXACVJnrMopq3h6emsjfr9VQAAlyHpgJJGJPN9diOZ/HW/p9dHizVnTjvA4Q+jQ4ggsqShd6NZ+Jgkr4PXnDO3bUYc0Gu29C7NK+OjKdURsC/WJ2MlV/wH1XKQ75A8a+LiK50zLVUId0xoKPjVVbWqFCdRUCAbJ4gv71rwarxOvuGuY7yQFml7OQimabetsbuH7cahxoDR6uqpefX8ezbKQsqSplB5BC4J2US7Rkf7L5DWhSTz5lZsICvVAhOe/2HkVAI6nBd4h03fQ9/H649i0l/iFu93ogqw1WhHLeQAIpmk6+VwgAdCP3iK3AC4qR5Oj+EkMSX03Xocte5/nO9aFd7e2ayTM6yUHbUiR0F7uBVw9uuQ7n9bawUa3Ek3+tRlwu8cxuM+qT1k8ndywtK2CYhaBVMcTTWUT+q5WXbOyY14JDD9DRSnZhfGsjBvT8DtjlMXKMEd9nHzlXC2hbLLDgLkVRHBicEjitBLvV9A38fNH2tWii0PS6bQwakWrdKFRBJXPe3Do8cewMlExfcj8D2xUAy1R+2fPxfi2LTyoX+iuBnqIVjIKRI9TS+irZ2yujVDBIZrgkeqPZiEgYnisZFfzwZn68+dSzJssqilqMmlbuLxyRMdJEcQByFkKVAasSfituVBW2+YFVfYnf56ZDOY9wo8nB4pWlAF675TSV6g7WDcNufOAn1mmwfP5OxrJqSpkpQ+mdFRs+1b6PuiqomYZbMU60bEgoPEXUkYm2BaplIIEIUMGWgA0OPwJN7Hmx2XjTshrYF8bg9C40tjBum/5c6kTKT8r9db0K4F9b/meIA27YZAviS9KhOdTbk4RV8tro6tahym8Ae54p/F6+CN3MRL3CeLADGxGQl+R7Bb3oht4IF3FJtReRVSz8Liq5f4NIu9QBk24WHcUzIH6JBaAh8FPD7x6tGzxq9eHwJbPzFLBfp4FaXD3fkl8UYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ly617BNFZtQr5EPBPTkYzR",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello, I couldn't find an invoice with the ID inv-210 on your account, so I haven't requested a refund. I also can't see a payment dated 15 March. Could you check the invoice ID, for example on your receipt or payment confirmation email, and send it to me? If you can tell me the date and amount you were charged, that will help me find the right payment. Once I know which invoice you mean, I'll look at your refund request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037676,
+    "input_tokens": 5794,
+    "output_tokens": 275
+  }
+}

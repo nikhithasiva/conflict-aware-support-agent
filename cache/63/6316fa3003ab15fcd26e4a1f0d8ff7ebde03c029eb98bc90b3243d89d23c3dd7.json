@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1565.669,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016mC3ZRP3748eerDXhBKxHy",
+        "input": {
+          "amount_cents": 15000,
+          "idempotency_key": "refund-inv-60261-full",
+          "invoice_id": "inv-60261",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requested refund of annual payment 14 days after payment (paid 2026-05-06, requested 2026-05-20), within the 30-day window. Full remaining amount 15000 cents."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046117,
+    "input_tokens": 6287,
+    "output_tokens": 234
+  }
+}

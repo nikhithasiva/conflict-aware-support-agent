@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1882.046,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UqdZxGEhvMx1pZ6BdfZLsS",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-tk-139-inv-3391",
+          "invoice_id": "inv-3391",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan signed up by mistake and requested a refund of the March 24, 2026 payment (6 days ago, within the 14-day window). Full charge of $39.00."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040952,
+    "input_tokens": 6226,
+    "output_tokens": 230
+  }
+}

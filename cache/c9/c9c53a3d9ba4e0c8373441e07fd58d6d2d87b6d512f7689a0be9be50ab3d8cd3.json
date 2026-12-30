@@ -1,0 +1,24 @@
+{
+  "duration_ms": 787.407,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AFhypfDH73MrKgRkrfr4Wv",
+        "input": {
+          "question": "How long do customers on a monthly plan have to ask for a refund of a subscription payment?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.001296,
+    "input_tokens": 5422,
+    "output_tokens": 75
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1557.649,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NP3ADQBkoZVAFWMxNRGkta",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Ambrose, I'm sorry, but I can't request a refund for invoice inv-3461. It was paid on 13 February 2026, which is 92 days ago. Refunds on monthly plans are available only within 14 days of payment, so this invoice is outside that window. If you have any other questions about your billing, I'm happy to help.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035784000000000002,
+    "input_tokens": 6050,
+    "output_tokens": 206
+  }
+}

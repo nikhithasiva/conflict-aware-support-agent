@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1716.374,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkgYKEAgkGAI4AUIIdGhpbmtpbmcSDLHONEXU3KKjASUoohoM2evQFTSWHYGadEoDIjCLNk0Zmirrw4+HxLcAlLUdbvvccbzXMPCFNipNLw0R3wohWO2llGGN9Uc4xO+34kwqrwVJNTK/ca9LI4zk8YadFDVWKXIBnIv43uSMayQjUszv/8765vYDjQA72KTfR1hRP1er9JFtXZjQbhg0iGlvP6aOUpW1SbmXQzi2A5cNpfMflQ3DI/12fLDXcTFo8oOCNKT6ay+QfTLjbDuVpxQOG3ZAOjPQx1X1pjDbfSDemczp1ghudfUzJSXpBJXCqXTkEMra0TywGyqf3T5uuDo9SZtTSzQxRYNcNOJ59ICN63+/AfyudN0YvZxYiDRjYghzGQPkG0B+V4mC8zo+471WSouRu0pQjh/r/bgBmZD04lUBnS9eDvc4xcJ7F2GfTr9j9SLmv4qDrQEePD9U8cz2EpsVqU0KNxN1zc2vonzAlfLXU6LeOuaTWidv8SloKi4I49fK9MWUXO/3IszKDK2WHiH7I+tuvr9uzq1l/Ud+/9tTXJ4KzIZgW6S9/gCqlzdsb7QOp8WQrC1801eKLsfUoR8NyitdZuYS4c+jN9a2x1VEW/oSvcd7aNlbkT7vFgIj0JFiF4i+/np5jzKlWhAQaFRA2rzM4uUuxAXiVI2dEZvNGy1D573H//+Vsd/JV/Z3Ox8iBZco2zN500Tsy9tnb+81boxGwgGiEWgyHNtRNb09FAbK0Oi9pZLF5k6wttlo/a8bu4zmKPDFJF05+0aFQxtKIcoszbbaGdlDCq+s49ggTHRYVHg7d10U2Mq41P96gwDNfxScgPijX5FoRK3ASt0r7TPK0BHGmaYIUr0BL4KP1DBafxFlGnH5T86cAvEBfmNR81m7YksTOW39YW8n/9BBHUTQEi6zQkKeMJxY322ofWD+yj3pIxgSeDiznoooDkwjoyaZehOcIBq5KVFMQISDaVdNiyryf/btYHhJJq1VMMwsuywJotWRm90Vmt6NfgnmtTEqqCqG4SyEjhr7m7QYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MjcRgiJFBcWZeXBrgtnAoZ",
+        "input": {
+          "question": "Can a customer on an annual plan, in the EU region, get a refund of an annual payment, and what is the time limit (how many days from payment)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LG9BirrTHKi8QLc1TFaku1",
+        "input": {
+          "invoice_id": "inv-60101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027624,
+    "input_tokens": 5686,
+    "output_tokens": 219
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1346.694,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Nvaj35VHfCY4mqCb3Gu9EQ",
+        "input": {
+          "question": "Customer on a monthly plan (UK region) paid a $49 invoice on 2026-05-03 and requests a full refund on 2026-05-12 (9 days after payment). Is it eligible for a refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01K46NxHFbT5kCztV6peuZt4",
+        "input": {
+          "invoice_id": "inv-60291"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022555,
+    "input_tokens": 5617,
+    "output_tokens": 169
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1728.695,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RZp4Lhyd9yK5HyHyvGG6Fx",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "refund-tk-122-inv-3221",
+          "invoice_id": "inv-3221",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan asked for a refund of their annual payment. Invoice inv-3221 paid 2026-04-27 (UTC), 9 days before today (2026-05-06), within the 30-day annual window. Full amount refundable, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037215,
+    "input_tokens": 6249,
+    "output_tokens": 256
+  }
+}

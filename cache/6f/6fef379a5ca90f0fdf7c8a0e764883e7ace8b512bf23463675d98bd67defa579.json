@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1270.541,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6gYKEAgkGAI4AUIIdGhpbmtpbmcSDHsbD7Fgqc3FO5TX3BoMj663i73DtLKHCkmkIjBYzebB3WmCR/voUUvgxy/qs184gqu7qsXAeFzNppyzi3Ffc4MpT1f9IlySlP8yB+0qhwapXu1GkeILk062YOWvL/tkw4ozRQwEtFJ/mz0dIX7nkoSeKO2j+E2EuiK9EogJOeNqOqwxOs6UkUw/Qkt3Q3qWEjhJSG1o22l+bpn+NzAdhmW4jeuLvC/OtQP774WUPX60G97mkbhPupxxQuwemvcO0SBBPMRHg/Mse/DH2DDAYtbcNlDR7DudfJRgItaQrLAu6S1FmvdU/HdMrsSmGqInXXyQXz0RkRigtOVykUv41QLBXBfClk/RVbofnhZAG20QntQeq+YD3+iY+cb9PIoqZSCxmVOFxDsl/SMTCorFh95PjfYwBYoVFLyStvu6Qfg2JerveEaet8u6WGpRt500BT1YMAd7bvgk/igFWmBFQAB66Qq7i4uRQd4N3qRJ73KMEQdZyFg8FqmXS7SNkH9on+HqpjGh+ljmqxEMeQBhxkLeShYYG8QyNQpl2rSSnKdQInHK9Xr1cg/hDwg50AmttuSlMIcdhmXtTiUk3/UdcP2ZOaCs3m1P+DNobaQU/CevCatUudBeydgaw96X/Jv/919wZmdM0N2awrq1dVgvm7H77D/zN66j0T5G9Yl2/Ti9v6H89cPzDOzxGvGPCucOZZ64OAX7J76FOcqY4jm06UbMAcMsDUU7hppIxnm4NmBtkBIIPnxGM8VgiOoxtLmpE3wTDahPkG+Sf9lB6HFSOZ3RXpvGNZ6PNt/rV28HmtSJz5338Bu6HHEB/+Z7B6g4qMkJ4sorVyfd0PYrxq30ilyNKcf5cCyafVNdA2cpvMTjVLiw0KgQ0ZRaXeldXtM0OBJD+HIZ/pZF96LAAGlHENZvoNUjbeqLTw1vP6NGnmDUJyckxx7t67eNg/KOqU2RyH5EHraP4Rpb3vpzw+UeyfchtsnTaj991b2vBs0vKHVF5X6jJn2uqz9+RDG24lRVpTFr8PFRk77s4pwp3tOEyNemcZ80vUXf3TI2c4zWlzWpeXoImrhcQdjg1soNM4ghFFV3tifS/BRy60DwX5wxOC0qEFlfqeWJQHPlc+n5KwFtOZVZEwo9GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FmSDqS7S7eAZ48QfeYrP2E",
+        "input": {
+          "idempotency_key": "email-change-cus-2029-1",
+          "new_email": "books.handover@example.com",
+          "reason": "Customer asked for invoices to be sent to books.handover@example.com instead of the current billing email."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030684,
+    "input_tokens": 7614,
+    "output_tokens": 178
+  }
+}

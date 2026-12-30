@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1167.812,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HNSjr6dgRsMCY55RVtccJA",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of their annual fee paid 8 days ago (paid 2026-03-01, requested 2026-03-09)? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TdZEYRGZ8m6QwPhVnXZ7TF",
+        "input": {
+          "invoice_id": "inv-3471"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021565,
+    "input_tokens": 5627,
+    "output_tokens": 159
+  }
+}

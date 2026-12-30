@@ -1,0 +1,24 @@
+{
+  "duration_ms": 776.685,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ho1a8ugd1Miu1RTNujfuX9",
+        "input": {
+          "question": "Do you offer a discounted rate for registered charities / non-profits, and how does a customer get it?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0013129,
+    "input_tokens": 5291,
+    "output_tokens": 78
+  }
+}

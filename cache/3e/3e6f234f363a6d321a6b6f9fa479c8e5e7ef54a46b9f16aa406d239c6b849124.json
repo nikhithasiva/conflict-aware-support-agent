@@ -1,0 +1,24 @@
+{
+  "duration_ms": 637.117,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Jj1ymMvNT2TT1ux8fu15Ls",
+        "input": {
+          "invoice_id": "inv-3401"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022334,
+    "input_tokens": 6204,
+    "output_tokens": 57
+  }
+}

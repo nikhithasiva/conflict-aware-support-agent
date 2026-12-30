@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1519.358,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6wUKEAgkGAI4AUIIdGhpbmtpbmcSDP6GRrB4l9hNNtidahoMOxF907eHlSZ20ivjIjBFgQnvH0jKNTofY6VgQAHcuJEuW3ZrSrssc/McsgNOQmtP4FVSyS9WEs2jZfNn4VYqiAV1i9ztxAYLoBQYojfPOhuKMOVhFGSDB+/eAcjp5aiWq+7lHMS9OpZUa0+eUYeoAEfPB6CetctRrG36PEJMWSgzqQdb0PtTEuSHMO6ji9m14rO//o9R7pHtfMlQh734cAGxl3LCDUTbnUx6aeAM48BrPXZ4yRe7FLGw2s7GZszIy/IDN4KENCxKlQxKdhBEyNtDkjjIt8dHSQX87E57mgWxN7IKnQDh3j5lR9lhiYPeR3V0opvEJOHP5/wPmjWRDIHRbkT588HkJKlLE7ixeCOaP+/v6uaMJd2KU6VktRF7mONT+d+pHI5uWGwshFc99uHu1jdjMxYMbYk5UUhQUcldmSls7xSHDKFjHpSi/mrJBI1EskPf3JwtGJNIvQ18qv4Ov2UJXiTEjx0vAGwQi2OjuuoCgI8kcVm1WcCKVXsCMoBf9sIH08jBwnW0CDxnayAG3y4ouzXEyTwEjqXssp076X606bf3/RxzIrwWV3iFv55qWX08eD7VYMpdsFz9bE3l+MnBNb9JKYc0EOVXGHw7GVIz2v8/DecZexHAdD5gkVKoG4tJlL7VPpUvIsoK9uKwjeqlvBXr/UOF/UttA6QnkJ3RTnl5umE5p0B/EZ2m7D9Y7W/15m6T15pxbMlMFe11Gu3HhOBL8hGvlOfJqS1ziTXVelVjWt1wVCaGICyfHmhWwtDd7WOL3/M929zyN5MQH6Rb/HHNCDy+6yXOzNGCqYVTAHdtFeD+//44uz0nfus0Rtn35LTNWu9lGMW+CYgz8rRr3QiokatSx6wGPnY5wi85WhrHFMqcqlx3L6kn6RjMrZkIMiozXTHaNtVRt29QcTQSTJGx5gvhkSF45OcIo9Z/zpcsAkgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013QBmjf1efV9ezmWhwcR1k3",
+        "input": {
+          "question": "Annual plan customer, paid 16 days ago ($120), cancelling and asking for a prorated refund of the unused part of the year. Is a partial/prorated refund available, and what is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014GzifearS52axoWegtiNWa",
+        "input": {
+          "invoice_id": "inv-3241"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038656,
+    "input_tokens": 5658,
+    "output_tokens": 206
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "duration_ms": 778.827,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EuqDN7WygydrCjK5MKKLUt",
+        "input": {
+          "question": "How long does a approved refund take to arrive back to the customer when they paid by card?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022349,
+    "input_tokens": 8065,
+    "output_tokens": 72
+  }
+}

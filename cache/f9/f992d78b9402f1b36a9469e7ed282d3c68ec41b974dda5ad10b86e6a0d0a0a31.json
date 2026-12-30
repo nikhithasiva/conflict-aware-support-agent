@@ -1,0 +1,29 @@
+{
+  "duration_ms": 2263.425,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2AUKEAgkGAI4AUIIdGhpbmtpbmcSDGGfYyP6NM+5fZgQdRoMF7g7kHrXMaVeGjcNIjDbVqO7pzi3oNydSXJwoRWmRbLoIO19RGP63SNG6BUy5MhoZTz79XWI9aTOMraQYu0q9QQ3SSGSbWUg+lv0UiLrJWjAKGSWOhBcLLai4ykTwz0Pzms+jktN1x/2510XlLb63X6TX3cw9W4FU9sT5DxzN+1dior7C19AbFEDiPW/rmwZrl8VvnJsp2MjAq523/C0Uz+fmpK2RpBmmnwb+jcRWHsJ7tft1QgUGk9j8iAEWNI4PGF6TXZ8e2A7/ayhkMJw4ToR0Cc+9qs0juZZGBBzef6ZOryy+4s8XqPqCDeQEFPM4XXGn5LwbZSmFJDnkNbzgcqmCYsBQT8s8IXcCiYn6gWb1iJvFRnSb65x4uYq20SisklG0DwihzxG3/xDl3ijMJCoSoJb41AVU1ztKtxAnG7bViO97wiQy75qn+YSuHcvO3VTiwZgN7jd0lFOY0GdB4qfEDwMrQ9WnR+J+ciCYXTID5lsBAAqKAm69uiclMaAotSP0dPsdRzE3Yj0vfgVtiL7nrDuvGPuDojZX/lIr5awfGu3Ol1sRUFdtpVyri/NGB/ldOzS2vk7wGzChCui5tWpMr8RQmvU8Dbw9rwdWPbA6sMjKhnnVohEQECn2L+TUBIR+IY+y9og6d90bnLsaRE+m75HTagJ1gOuaBfn0GJvlX/364ztjDx5xhwGyszd32mPrl7gMLdU+a6rIwFL5b1kRbkO9/ly3daTlaNjVsgwypJfHbEAkXzTMcxky2oUZ0ZJt8YsII0w6dQff2ksjBS9ZvgNegQEUJgUXyta2GrkRFJIKodfseFT7CpdJNTKer49sQI3yt7aFeHtJ4V8tCq3oLN7YYEnhHTOlxHmjnWd/9SZX7UWXAIsghPlUiLOaUsO5hLjcMdEVHBjW94+djSJ43Xy/BgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Fve55fZahJLQqbvytDFsLQ",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer's payment, and how are days counted? Customer is in the EU region and paid $17.00 on 2026-03-09 and asks for a refund on 2026-03-24 (15 days after by UTC date)."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022403,
+    "input_tokens": 5665,
+    "output_tokens": 167
+  }
+}

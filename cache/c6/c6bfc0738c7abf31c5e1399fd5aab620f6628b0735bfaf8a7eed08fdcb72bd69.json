@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1332.452,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Dp6axas1hZ8nmPuEEWgQKD",
+        "input": {
+          "question": "Annual plan customer in the UK paid $390 on 2026-05-11 and asks for a full refund on 2026-05-22 (11 days after payment) because they no longer want the product. Is a full refund allowed, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019dQH6cFyEvVtXsN7umBFJt",
+        "input": {
+          "invoice_id": "inv-3021"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036238000000000004,
+    "input_tokens": 5680,
+    "output_tokens": 178
+  }
+}

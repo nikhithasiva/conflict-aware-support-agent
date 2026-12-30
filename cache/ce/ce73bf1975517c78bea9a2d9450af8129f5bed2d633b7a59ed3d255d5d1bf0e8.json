@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2540.588,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+QcKEAgkGAI4AUIIdGhpbmtpbmcSDGSBVVhtySVanreOyhoMo548wRb6CGfhCj0zIjDWeNOPJoneN+8eGJYm8pIpTzKk2HHu3OvATNG3NGfMzr06Kc0Xz4MUz6lkr3xA/DEqlgcEuZ6wS8fJVJjpFzVEcAcT5qshaGseUzlSSyzWtaOzuUfXwvF0xUCig7A194C9zAorA7HCtHDYFHPNdoWFkkEvr+og9XoGbJMagBRl7S1t7WwXI83lQsyWz4BZ01soap/qTML+cYJN7oYcJJ+N/fCJYgOmcsZ7AUoB6Uq7zJ51GY1gbNmS2LOIUjL+D+KIWcaE5p4Ws4JF8MjyFDC0ovVwO+tdegGUXzEAq58jpGjNxl+ahE9IiTP2zbu/COv9l7MpbTK5Yd3V1kSupqK1o+6a0RBZ2HZiIjZ4AAJn/RNIBjLK6km/PXy0+McVX5zD3Q4DMfT/r7KkrFCZfZeupx7LCXlzY9fg96VJ/YInHIRo9b4Q0fMotTLxgrunS1u6cGQVLRK6hqH39KEVYRvCccpSbtbK/JaIRUXHBWuQkIpcRdLVDrKI/e1+/2Hs5b0IYugwbSJUYSUaoTbAeCM2TyrQOmuYIRM4Xk8+lvPb9Rqmx+y6rSrse8Nia3IaCas4JNTbCfEQDAypuqgzKH6lGJlZeY83gE4T1jO5b2Bob4w7LOHzE+LwfBep2+4cKACyTYXPHQkirpXIVn1td/iciHKIPTOF993GtzRTPncSRFNOLqJjPfXbwNLw5o5awtecSsVIIi4p7yvy+I70eF4o2ZqRKxuzeSpFv2g5Bh3o+ex2N6IXJtwRhY1zCOcRZQYkvmv09ytUChuWFm2STvyGSR0hh9esgluezsxe9D4kdJPyjdfWIjOe6Vn+akfi0ggtpl+iFtwieQwcv/tfnho0brKmy5HaTnRlvgLJrvZ5e/mHsbq6VFxti9l8XJQ2DPX59sIBJWsfTjtfSrahPTEeHCgvcxpZkwdjBqeybfql/YH4IiAMGqdqyLie8uDT0tUzwlH0soTPT62Z5u5+vyPyHIwX3WqPySxLSGp7AbSEU4cFXs8KHycNldxTB1AlTtDx6nimTHwzvGeF19XLbr0mm25b5+w5+ttOdhmT47BGRD5ijbICANkA9XzvZJV+BKmBCfKWdNxiQO0FZG1WkQ4T0lp6kltZAG6h1X6bigjg/fjCfPOOGCSxf3t37UvcIBmYL08YK/lfUkZKqrOXZvihA5CpB3T8NDcectwrV52oC2wxIgavJ8V9JYHt9t98SVb0KY+3bnGbuCr007zrYwuTdJnHJ3iAn9dhEn+1iUkD94cEpzdEhyPozuaAaEZos9pALsKwgxTrAQEYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Kf6DRQPR255BNGEjCm96Lo",
+        "input": {
+          "actions_reported": [],
+          "reply": "Our records show a full refund of $49.00 for invoice inv-3061, created on 9 June and marked completed. Refunds for invoices paid by bank transfer arrive within 10 business days. Once a refund is approved, we issue it on the next business day. If the money hasn't arrived after 10 business days, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005426,
+    "input_tokens": 6130,
+    "output_tokens": 341
+  }
+}

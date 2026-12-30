@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1566.601,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6gYKEAgkGAI4AUIIdGhpbmtpbmcSDCJnsRntwWazEWMmQBoMbdhVKjVT1ZzDVOJKIjACSfrTquzmaiWtVeD9cshepJjYoVRTd0w8f4AsBrKnm9TCusNRzlPwdUYfxNDWyPEqhwaWo/AI5zWaav0tSJQvOOjxwi6yVmZDFGdCAH/E5DTWh2e2dycz0dj18WMQMjiUv4NUqNWtb9VUTyv8ivQFgMAHitCGz6kDSSJYDwj30sl4E+obUlaGOR7mtCEl3ocgJ+v0WivRLUQ3lTEGz+ZyHIyfcotdvyVD3bk041C4R0BCjHo8+koKCeZaJDpViJAgqohkty3qrD7s4zsjHlSbZtTcC0u/mtn+rrcbAPovsC1AHpj75QegPGt/cQOudYSIvS0CChrqMBgTEaoiTs9RAU4a+ysrG6lXhFtaLhD+YSe3VA8D5CbUYgdGn1B1yn2WQapkClxcZQfdk4DeVmzSWbXImW8VIzsajLBrv+uoCiN2JH93pjutVwhw2gzJNEi6lWdLi37WiBcd5mEGb9hYybW8xyhDZym8wwKLpRer2aG0DPN3K42IG65EbQ24v+X8CJ28YeCHl/wlADGpFxshtE8/nY8RF/eCZtnGOEGTAEmnu7dNeISknUk3z8zEKBCt2o+iuxqGcSj/HOJDE/kx7k2aJTpEjy7V7PTk47IWZ7qF4qCB7t8xK3BLnapguN4oiss2GwNpi+P05nOt4qUnQj9kIv3w39Z6DZovSrLcwbslDwVle+Vtn1kbqCvQB0p0B0tzn2d1ZimvKaeWY1mpRe1B8suSnRpyhAWV0vuLCcJN8x+nHkMCPVfT9QqiX/9v6YOxDjIJ+BszmhAS+4q95BmB9rxlteVSch2/o02pzp0lkxSg/p0H8kt3hxK4K8Wsdrgo8Gp+JxFWgAeZh6HVoCL3+pdinI6vWqIgUZm7TSh0qY9PKIyIybKf8adksL/RSuueL7LA0cOIU1IgAz/v8ERuufbGenPpA/eRMcZUAxBK+xUzKx49cpVTFt0YKIC34oPWwZX70LElY5/1xc+HA/3OfKViu1K7YAyuFHMdZor4niSofSkKvZtMfwyGVl2YyIuR0ZWimKTYG8hU326oWCCr4pWeyDybM1DZVZYaFagRuZ58D9OH03I5IQWrcH4WNpqv2wPRtqH4GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PCFYYg5GNCGVZmrjivt87n",
+        "input": {
+          "idempotency_key": "tk-2030-email-1",
+          "new_email": "accounts.castellane@example.com",
+          "reason": "Customer asked to change billing email from info.castellane@example.com to accounts.castellane@example.com (same domain, 'accounts' replacing 'info' before the dot)."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004365399999999999,
+    "input_tokens": 6164,
+    "output_tokens": 225
+  }
+}

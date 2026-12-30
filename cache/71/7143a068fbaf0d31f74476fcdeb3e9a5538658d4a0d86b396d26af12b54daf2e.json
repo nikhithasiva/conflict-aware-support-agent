@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1649.945,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkggKEAgkGAI4AUIIdGhpbmtpbmcSDPRaUZAaiQsCA3jAOhoMNrr/x/YexW6r95A7IjA/iSUM5iWFfeZ1xR6PKkYCMDOsiG2IPkTC8jntO68puRy2ETaRwhFQcBUszvvWoxsqrwd0xpwlWSLCYhmo66qQdDClV+fLk8d5C7zBdlVlKnDRjDyH8ePW2A0XFqeOPZNmputqSWETcfFXUlKMu3sWje/TpcpH1hUw4MWdgWRrysf35oj3Y10A2YFgMgyCWSE+R7ZaHfKg3S6zx6k8GijXRKfAQSXz+aQ7JyVlPr8xV2P0OdHk2rBWtNcShhFBuNHLwuWxQxxnxkIqswxcM93irZy7tDMTvwFjiRnLjvCZ8yP4txlckp7J/Gam5KY/dS1YxQj998dmQ8VFthbkI+aKcUQRCiLoyidNb9w64PLT1R8hFAR6bfrT1kZE52CKtkbp8Mi8mIJi3SifvIrr/FbCsgHJEg+VxLSMaFjYVLzyQfNcNLwCpkWlrbBVsxWDsexRy+g0I68d+mC+uil47UEbzjAaF12kmAxfCDzzm1anLWwQksz7vlzm4zv82+4RVfeaZCZCfA6YxTjv7hWfa81D0hxoXKeN8DS8d6VQIKbKvnsZIR8bb2Etw8XNiuOvK+nU7WnpQoWx5yV1jeE9FxvzCKFVM2n30JTP3IOK6vQBS+he+wgy45rOgSLMByx/vJkTHPMZ2TlnvYXvK0ZfiV2x7w2xT4PQbG50eOBbTZVMvnJwlZk0h20Qe4Rce2mCPdknb2aSk+SazHu256/SEtsJ3L3t2Y73viIwxL/l/pqPxZ6qdwHGZWfMYkzFiDkIZ7fTjYh94rCK61qrU0+H2ClsbTZ5JKxzgKqZOYm4bEj1hmqyUOs8ShIdmgcb8LnHAph40I0z/jTixkhMPSlmPn6wpR+M/BVVKk3uwU3lc76KW0Npfk8+JRmq7v7Pzkl/fdoKuhNg4Y8vyKGJ+Tb4tTG8f5G0lWZXX81D/aTnmbf2uyH7T9Zv9CDLd9TTNbPQtk2tACaqJPoYShWEeTe0sJ1nclkX+KdK+MgKWEd9SUiD/e43U0stnloxxao8cAla34++9KrrAmFqXVqnGNj19QruZoinl05XCShIYWly2a0b6UiiGkM95+uc4G/sDg2cd9MtlHoQO7ddq4/FhighY9DSXlOq9GJ7JyWx6SNh3rdkia87haMuga8RDXl2pawXzAr9lwJyu0+5n9DkyjDvgVFIyErKmOo1uRGjnDM9jQ6i/tdx4rJj0K9LEV+InAu/rmQagG666WQR0WwdfQazIH5vKVFIQGvzSNGrUV1q7Zc9ixrXO0frEdNq0RgtcjdYr4at1OFPn6nX/QGZg+C5Cu8keYMibUrvXw7niHH8EcJh2290GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Kt7edLG2HTTY3zLFYoqrJn",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund on an invoice paid 3 days ago? What is the refund time limit for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044037,
+    "input_tokens": 7063,
+    "output_tokens": 198
+  }
+}

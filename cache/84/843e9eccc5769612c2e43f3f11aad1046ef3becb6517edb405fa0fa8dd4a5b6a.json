@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1717.43,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DdoQ846KJ1A5QzphQwRLNM",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            },
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Your $39 payment from 18 March is inside the 14-day refund window for monthly plans, so I've sent a refund request for the full $39 to a teammate for approval. The refund hasn't been issued yet. Your billing email change to skipper.accounts@example.org is also still waiting for approval. I'll only confirm each one once it has been approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0040213,
+    "input_tokens": 7447,
+    "output_tokens": 262
+  }
+}

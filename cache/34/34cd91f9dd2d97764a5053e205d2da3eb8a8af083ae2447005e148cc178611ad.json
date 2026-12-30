@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2524.772,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDN4+tu7PUTB47IrOtxoMFJxfFSvmtbE5LsoqIjB81EThwF4r/Ntzekiu777F+NHLccQofJNzTTiLaAJvW/RVhBc3+4VGv7cVKTcsuc0q+wYH8qDcR2IM5tDQctAnex3Wi+7bFv47CLHGLLNbkbIGif0NzTbQo1UwMjGPGu3A/DNqe7gys/eJXQz2iK6TN0gj+EYZU7mGIC71n/zYhYEl/n/Nb9f7ypF0aTs2fPc6cjYYnl7SEzmlzP18l9R2oxp3jZpfWrmZZSijEJogAOEx6UE+P8sPDwwu4JOA+gRfRbRCpQWtarRFn5b/nEn/qWyVIbSTa1o5lv5PIQqpaHUqmJGI6bA2Lcb8Vjf50P9wYleWQqqWptnBufBr58ckJcHPv6SWl+QSYRalbYBPNYjvupt5SZkhwnJA6jeRDjMv4ShJfH700BTMzAd++uxWKorW///WgM7eLGKoGYBF8Xr8KJ/TGUgrLPQNfT77w8N/UX5bNg6sGURpsEK0ITX3+mD3pFyh8PbvvJgUFDpcuFvhGL3oCl5EQOJicECqWjO5n43OqQNqupUZ5mMS9sSquPMQv5dAZDDfiD4YlHwT61rNWiAJxtEkhbBpj4R2R/HBdZyrtqn2eg0uQ15AexJAl9Ert8bcUyzO3cyQ0axySkd6PL0JBuj6lSr0xFBV8NKe7NRKXQxT+yoKqm8tBqXoVgKODot2Atb6R523Vzya/vK/C2cpjyb4/9qbIVwO6t0UjxWAQ4I3lqbmYL1AJR47gjCqeE7BRgf854Xdur37rboQdYRqB9vO2aGVYLOwvtryjjSGS8/vow0hqQfYl5VW/383jheK6uMZSysIAGtwDm4cCD3SdCG1A7tHq9ND+wZoJoJpzcVM+EeT/ouGyF2QkpsVjYv4bxtMANc9whlxP1fTiBedRuDqJAOgBrs7jlt800nd+4T5GT9m4SOZzF26o3mlkO2PeEfezNhuRhXH6Na17V4WtV07w1BK9OP46cVkRNHehXAptigKETnScp46kTZN858WCKgcbHGJdcPBhM7YfG0QSMCGC5lW16IYRsNPmTQcrwFanU8rG7GwGiMI9Y3JEPDbolJ+k/FIyyMBVV8mVUw33RkoGuEx0gStPC3Ra8dPNJO3NrHqet9IiNuv5Yb5F4kIyw2khImnrYQdFnwCRFqt3Lu9RYd2SulEs6MXtg87Zb40crAIZDyoGDQrynagqTgWTBSwXUN+Os+RWhT52PfwvGzKgzIDDdW8Mt8tE97DbkXmhkxpIU84VIjPfMxCWP41NPKZvG0mad4YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UBYbgtthUBTh7jSCKMHzKn",
+        "input": {
+          "actions_reported": [],
+          "reply": "The refund has already been approved and completed. Our record shows the full $49.00 for the second payment (invoice inv-60282) as refunded, so there is nothing left to refund on that invoice and I can't request it again. Your statement may still show both charges. I can't say from our records when the refund will appear there. If you still can't see it on your statement, reply here and tell us what it shows.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005511,
+    "input_tokens": 7716,
+    "output_tokens": 289
+  }
+}

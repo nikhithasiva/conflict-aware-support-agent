@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1311.42,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDPxVzQBGsWn2WClwWBoMBUtoFzqCLv0InO8jIjBmn/L22ZR48xq+HB7GlBqeH7dE+s52BW/3UlzxG2nEYYFP81/l1UZCD0T2gWGgJSsq5QTSnhpF5r0wOEY7Bk5e+dlVAOcyXhfapLpHoq2VzKjW96fjoRakdfCqg+H3H2QAJahIE6FP5WN0HRhBckBGHxUMTNC2Ic1s72hV7oh29/oaCEb6yf/CdsI4ypiy21qFrlnDwQVWjYBbNd/fePIKsdvEkkAiIr2LP7Fkwzu+a1ryGbeGJlgqJwI4KhPmDKgXP5p0kIv2Ecs5w8nHhfmbiSPrXEfBRJehFk/EkcKaODLbx1p+TuL8gKKb6RpRIm5HHtd4tkIN7FFP8ste+Rub92nvlf7tlNcTIb7mlriIngn2bE4j5IHZpHM/VnqSwG4KkqF1jpRUmLA3WwOTTp6wJ/AQlsCkk0ziWPOs+U8fhijjaMvhQNgA9sSUQA5H7azGggH+XumaW1E3cpOfrEU6whkTHH5+VakKwObq8G47oLUrbQzuBniNv8++xd7Lw24BUsglnuIdVuxXDMj/fxWkhObZDf8gTmfpiM5y40hy0JP8ESTGFDUoi/XJVY5aDz1wtZGXTC/io3b3IgNpBU2tpBS2z1MihilH0KLNGAFAqExwiLIcCN9steoC2nEVYBaBLLqZVy8zyXjYf20HgT0j9BRMBsIg5uUwXxT/xHE1G3k3URR9EdWKabG9BjZxu/BIC2nPT+vmwAwiJTm1TC+EEEaml9bRdpUiUDHLBgsjnvOr5nmw+60zWZTU28AuQhj+bnwBBQ7bUixfCqpi2tfApvER9Jm5/bvdYnnjfMsfsDIB0FZqoNlL2sA6owS5UHrpsXPnLInU8pRSEn47je26ea6qGRaQDEbE8wztfLBKzG9Z7yl0LzcVGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013UmUtRHuafXQDhypmmkDF8",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of their annual payment, and what is the time limit for requesting it? Customer is in region CA, paid by invoice 9 days ago."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030927,
+    "input_tokens": 5653,
+    "output_tokens": 129
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2893.363,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSsAYKEAgkGAI4AUIIdGhpbmtpbmcSDASTwCr1GxkyoMDF/xoMYK1nmmkJht4cnG0tIjBeAVsgAAoynBVIuilNSsACzXOKvMhJs5YYnNzpGq/oKIIQm7c/psneWvPKrMwaA6oqzQXn0SbMPYRUIZwEkxijXAiphMVlNuuh6AD01bFgoW9LuXqpTAimnv8aEqefK8OL5G9ky1iCBL395xpxz2LFmtglomFO8oZXnDYcCQa2Uo+Q+tgv1FqtYkl8l+TBqskZx443oQgbDYL0O6CYZBl93efe0BrcT8+R3Yj4YTPctZS1aI2EKBSus+MsGA4LMbVF74bLmUubAh6Omyjv+XsnryCTSoEJ2YxM/xPl4UtVLzpzrV37693jVqsf+OAvC2zutCyVCE2tbjoQ2HkWRAYwb0OvJ9ukC3yG74FcWYHM9JdE1Mx0OzQxdkat0MBK5Bi7uwh73kG67T1qna5oN0ub79RNGj5rjeNI7CnbT+gVq7c+nsExcnrfqhU/pZRKCJmbONlSgUbcxjn+rOvCdes89Nltd1VncfI0+ZAZSITt6slxFCqRvhzsnVCLKIRymyV9bN9jS+IJVvLrAgONmlszvxkbFKe9XbXQPU2+63uAHAOKDAXLH/mJiZ86r+gTlaoPMKqtSISfkLn42P8tcWfn/AmxRfmiGVp3VLIcefBAlHdrmy8FqFtinb/der8dNmLPaAgpxGcF5PYxEev0tZRSDLmYEBp4klvABqgz+v1Io8aLi82ODXHG686rOg7Jh/UIQ8bEFPUucT4+504QQTj6vHFtsQncGiFLA2wlo+HJSwxIK6Ap6CVsHOi2GSFhyAb4tsI2Fp3ZlLwS2683PE7WI92Y4vJHzHTUJ+6DhBbuQpYzADzs1SnlfzxzK3dtZ2UTLW9gFX2UL4uQKwOo6IWCft4s/PobRFbQVKSHWllV3MSeG7eu0IJfxa64xnlHxauPBZC0k6VqvLpR2fhW4AlSS2Dv4FzBzHcgjdd0Hl/P02ZVCCjhaW9aez4O/XmP7EXrbh0d9J1F7igDHHUUUxgyaPUTPaexmhjEOYh2bQdkxBBCMlTpXXqDgXd7c9jSO8QYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W3YCtbBNJYVEHqXHzhXmQF",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Isolde, I haven't requested anything, as you asked.\n\nMonthly plan payments can be refunded within 14 days of payment. Your latest payment of $12.00 (invoice inv-3291) was made on 19 March 2026. Today is 27 March, so you're 8 days in and still inside that window. The window closes 14 days after the payment date, which is 2 April.\n\nIf you ask for the refund, I'd submit it for approval. A team member has to approve it, so I can't promise the outcome. It isn't refunded until that's done.\n\nIf you decide you want it, just tell me and I'll submit the request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00495,
+    "input_tokens": 5934,
+    "output_tokens": 352
+  }
+}

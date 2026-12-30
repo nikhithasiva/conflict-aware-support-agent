@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2136.219,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01G9JNNxgF5k8U2Do1ynuMoJ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello Delphine, on an annual plan you can request a refund up to 30 days after you pay. Days are counted from the payment date (by UTC calendar date). If you decide to go ahead and later want a refund, ask us within that window. I haven't requested anything on your account.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031348,
+    "input_tokens": 5762,
+    "output_tokens": 183
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1974.386,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwQcKEAgkGAI4AUIIdGhpbmtpbmcSDK1O476PpMRIgtNquBoMec94swHRAngwJAogIjA61Uu06HAAY3tpWcjvxs9ahmgEJhRh15QZFCsnoNYMtwfvRa+zHdnObvtzI5aOhYoq3gb13q/NSqJMY0aBhUqR/SIET5gwnpvDcE5sVz/U+Vmo1UW+NHi7hA5qzQVYlcUX0H73VzkB41RYm3bC/n+cNUUyvcRDV/Gno+IoUaIElyxPBbnd7QCqlHMM8FDPqwUQvtRCp0RB2lS9dSVlNnV0/KkqgHGlYobBJz1rK+oLWj5dwjKVEdgztmcp0F7vyWlICUfo5t0VBjCTkSS4gE1MeGqyUrEqI+Yz7kC1XT8ShBmFyDDVRuk2X6lhnhXwAOuT6+8irunZmQAeOl6R6ay8hBldoNS7c3Thnk8X/DbBW7lIUgVOOAgZHKgLWd3axB/it+jliSYOMtp+8TfUpolx+kZpqZF9JpatjhKg60irJ8TdEfcZwjenrQkxWylNLGUTScSZvbKWsYEqcjV97PCZg5oybe7Iu6fZ9aVKTyKNcSb2xg/BdlhaQBP/2FdRSESNXf4bw6gxKNB06IU2lYpM/Ou2mbhtSrWwZo0+XItwUVaUK8d0ZJ9wdUqdNrxIZcVdvwB4TrI6LC5vZsYnVBA1LUCq6wsq9+hNvQZqjrxQAB1ukw44ykswMiJlGhAsUW2KgQ4dYSvamDu2JzO2GXoV1OwBaM8xFKMuoAHDkilWwCoRU+JSze6YWC5UB7bWL/8+SOU92dxkBxZMRTvmB25vr1kX/ZCLqbecpZF41KNpnBiBPuxeLZsetGojen5QY4/bd69hEoLRUYu5QFFbwFr/UYZ/341GcPp8nz6h+qgYpnzkAAtBrM5WwSRSIdRxHzDD1nPUk+U2zqcLRrbLZafvMqfvoUbaOCZVTFZ3IglfbvvF/zhI5FFuHI91jPqX8vPxViSYrLgCwQEni7fT+oNWZ6sQEgMqnRmN+2eIYPb7c+KhOWL5wEZm71XEByJBn5TSnmggQo45Eo4FUBwXG996TeVMAop/Q6uSGU/9AhAFe+5fxMnZoMshkU7j4a0jthm4AciGboH3M5VSkF2b4VghjiaEwi+UzTP5oPD5gAIVnaNBHpiCsPVoL+AblXygjlwuoT/FNl0Lo/01dcxmW60qpwwx0HQD+mnbeJvreTZz++mHvq6Gov32Qem6DJdCC3dFN8WBwEosOhqhkrvsWFesMnuv/rytdigN8zA3TV/j1sPp1geSgbcK8Jk/Isxl5xQqGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016wxy4t4L6s2foqJye3RrqB",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of the latest monthly charge, paid 6 days ago, because they are switching to another tool? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HXo4XrhoLYsRtxsT2RvHWe",
+        "input": {
+          "invoice_id": "inv-60222"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031663000000000004,
+    "input_tokens": 5825,
+    "output_tokens": 258
+  }
+}

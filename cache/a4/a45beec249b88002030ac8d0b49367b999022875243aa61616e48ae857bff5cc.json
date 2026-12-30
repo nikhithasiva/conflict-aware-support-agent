@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1675.63,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzgYKEAgkGAI4AUIIdGhpbmtpbmcSDOnVzwEzMXwaC0V3ZBoMvo5vOgBO5zvEmgOUIjDlG2ugsRu8/Y1D4rFg+5Efps3MuoMxn/g8kzOaXPQn2fjq7wwb2RUKUCGX8TxvNhUq6wVphe3TWqwprwKrdW0yFHjsEuEs4hP29RLOy+0BF63cE28q7ypkbMik0Bp5+R6bl84axrkY42LqsAFfA3RlBNEcBoTlUt01HzkD7esylaPd5XcK8lkLiF6dsbc2qv5JDJ2TPJQc+sOaxmcv6Cu6g5/XXLvqBP5YAC0gFHqxWnawY/+FipVN58FJOWsUSZzX+K2x6AVzDL1bN15vMr1gezQeIngllpPvHv5Nb6AzGnTJ3wf5XIK43rh29NLUb0ZJm8Jff4hSBzbtZCYB6SALkgZsTdwoaW0XRvIVKfB4fV3+LCZNesrRJWjCXrJBwtXrjJGObA6p/YzX43DxZ52pl8G9XIjqcV2Va6kPsmX0OJqudNqqyQ6nWE72GlEYnNof7YwlHsxk/mh0+YC/JmpQCrV9PZp+3grV7M80WHcopSxknxXbtAItt6ISZDx55Ew8Js9YTrvvUS5kdmE8bVwTv+ak/UNuKnDNsmkX2EtnnKY2A1KH9OBVpqo6tqiBCeY0WQjjxBFZhMBwBhbx85GojPe5U+rUTq/d2TwZlorJAPZLV4IbMalyD4Od87lShRQKvvsCd9E6qW86i06DR3XS2R20+uV9SJ/RDXTo9hzIFKhNMfYqq18chkWXlLeN9NLsQgjPHp3YCXbE8UmUG7PzIrTjrE4l48MDj3Bqgfi9DfHuSXE6lSVz6m/tLRHcjxhq0RGieAsvEWE+9qETX2slc6sxgCCCuRj/w6+pAyxdqV77JmniZ/wN5udLmAdjgdda42ncUqF71ZfDFSxA7ASM0W1zp0o7xkN4vVm3rwMPYeVLthmVjmL/tNtZgd8CA2bLpxse07wyOikj0y/0pVYM6Zb2NUWnW961tLPIJQPh9IyedVvNZ/ygnUhOWtX2Meok+O5q6JSEONYdqgk/XHVHhG+jyEIkaGctGRqdpHCg3j+anhk3LF6rvN7eBEO0TNrzp79Efzi1xffKPXq6Z+s3+u1QpayAsOAKoWeDmmUYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0182LCbwQbgYo4VWhfXicR9i",
+        "input": {
+          "question": "Monthly plan customer asks for a refund of a renewal charge. What is the refund time limit, and how many days after payment can a refund be requested?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038517,
+    "input_tokens": 5755,
+    "output_tokens": 183
+  }
+}

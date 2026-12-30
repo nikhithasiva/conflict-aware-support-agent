@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1126.606,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0122HnPQYRrS4t9eRDfvbhi9",
+        "input": {
+          "question": "Customer on a monthly plan (EU region) asks for a refund of a $49 monthly invoice paid 2026-04-04; today is 2026-05-14 (40 days later). Is it refundable, and what is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0017857,
+    "input_tokens": 5819,
+    "output_tokens": 120
+  }
+}

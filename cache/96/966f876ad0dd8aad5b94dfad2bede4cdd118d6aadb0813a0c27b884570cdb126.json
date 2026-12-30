@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2199.893,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDAYi+NqSWhAQ1VUmMhoMg1JU/js3C04EkgT5IjDo/v23UO64fiVUfWhWh0X8LUjBzYNiccZgcZyb/sX0ICNpaCAv5IR6BatIg8gm1fQq+QX5u+FKUV+NHOjOyjKKldX1ho1Y0l2n4jiB/i+hGcW/xFOqjVGcKI9TC+W45YNcL4XtHjZl6Cmn16/37dzZ1KwEYn1ZxgDNz0ujB1wUmrfidsnQ2CahUgEgEZelg0uhSMtz/MnMwgzdHqjDGLarXXR3uCvuCna2WJ9AXmjI7DqodItt+EQc8cAp4/yMhQ1V9bXze5wwiEUy8XdHhqnJxeJ1GDHP91SKJABO3Ypfx43864y55m3pn9fwuSap+rYZoU12tqOO8J306+g6GdjN+/mnkUWV88FPY+MDhH+KhV0hCI9nE7FQwntOz9Ozo+HgO2pNcV0AgP1ZJJ2bdmuZVsCUlv1W252umz+/C8y/vKgOG6QHy3hoYNxpVgZgjF7ONRs6sajZq74vc7LoSAI41OV+VXmeC6Wzn2/blC5U5mqL8+2fOaWYPr4LgySCMcREMv1wCmWa7wctz3yZy+hEZbPLLC7ouPP7JLabJsoCbSpI0xJb35ULgf2DzIvDfUwb+LFXCFvma1Jw6l4mDMzgNodR5O/xDE1pw1p6YWFlRKhzZUzA+l2Z34LLlh1Jd3EhuvSTr/coDrksFEtHwCEMMmBjs1bSoPWlpNXrjhtK2Dq7LpkvKl0ScYCWeAYoFcZE2UrhKqGxyFnJrohATQf80XuogGKEha2Rd5Hs19uyz5wQ4knkUoank3/MEgrOYE3dNX/6FDq5SF3O3wFJvuPaXCk8yxwarCeyf7FRimJFkCHWcl579C9/9d9syHYtJ2B4u4ILOr93WfYSxEIjvDyyx14lsTWaASr79lnbkVVrakp24U4zHihG5eGh5dcHXazModDVYNHato6rE3M1Ad0lUfj9BAjU/eKEwvIE0E8tB3ojt/8fmzbecytwo9e8qUk993pOfw30FPMclNGRPwomzBO95HAzMplyoPDRAmzoEBLnv+kRPbZGnfBioUDN3UANMwMbwXvf/JUKuWrQlJmAOxuPBecwKyFsUrYjaTngGPhukytgXFeYMDUUgBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LyEHoMiu3FMYVvA973de8Z",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-60092-tk-2009",
+          "invoice_id": "inv-60092",
+          "policy_check_id": "pc-001",
+          "reason": "Customer asked for refund of the payment made Friday 8 May 2026 (inv-60092, $39.00). Monthly plan, requested 21 May = day 13, within the 14-day window. Customer keeps the later $5.00 seat invoice (inv-60093), which is not part of this request."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051225,
+    "input_tokens": 6355,
+    "output_tokens": 318
+  }
+}

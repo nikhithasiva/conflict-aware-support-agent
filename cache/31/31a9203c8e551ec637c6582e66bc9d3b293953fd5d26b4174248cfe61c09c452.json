@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1882.295,
+  "response": {
+    "content": [
+      {
+        "text": "Paid April 6; today May 9 = 33 days. Outside 14-day window.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FERkNxs58AJWTMJdtDD3CR",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Theo, thanks for getting in touch. I'm sorry, but I can't request a refund for this one. You're on a monthly plan, and refunds on monthly plans are available within 14 days of payment. Your only payment was $17.00 on 6 April 2026, which is 33 days ago, so it falls outside that window. If you'd like to stop future charges, I can help with that. Just let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046462,
+    "input_tokens": 6264,
+    "output_tokens": 254
+  }
+}

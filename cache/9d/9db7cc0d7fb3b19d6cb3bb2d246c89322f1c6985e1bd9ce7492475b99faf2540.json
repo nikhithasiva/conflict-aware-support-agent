@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1658.95,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpwYKEAgkGAI4AUIIdGhpbmtpbmcSDJeB7YskP2kk71o6yxoMq40uxjxR8okQEASOIjBrsZF2/168Pvi1nRRmxbsycZKT/HkNQ8xivhCmD9MdGONEaGovBfKOems7wttEKKsqxAWhPhJqIOUeM64eD81LHhr6ZZp9u1UUHn/7dNClq2vT3Ie+nVkRRdObolYoF4iKTszMi/lVcQdaCIaYdP/bU4Q9QJWDJMqynatsHWDg0q63Qt3nlJQhiYSabKPTB+KlT3CMgbKnoibk/bB4TCJoKVV5hWMImwTaqXrGAe+CsCSNns6oJOckwR4CqzwCATZmmYRB31w87DxWmUyaEkWHYYsBwzPUCGz7qocgrJp4rk6gtPlqUhuMPEI7qqpBjKvUuHN5UH5TJrWCrp+CKuBSsvB5RWYywZHsgpDqvFFtzanOaSOkfcLP26kHSYzuKd14BtBgP90DCOMWkJlhAqpQiD2B4OX75E5b2aWN8wc0UhCD8qPI1kfj5AaEKrnZe82/SlOJMvGv0TRgY3X1eTBK6TDzeOsYw/s/tgkqu2DEdE61RckDR3qW74eALuSq4gDVMKqinO7bIc2TptQhFHV5CQnhbozZqeG67jmdTEMHxo1ysqjEjEfuTwewfof4vcJLOFU/iwPlbsGUkJIHSf7hgMhbNLXNXLFVlZFVjYEhlt/Kqi/VJIujRcw6XjorOOKhFcgyM9Ibag56RD8LEqSagWWiVGdDlVohwdIcLq3KpNLv8ofkCndI28H7ME7rpBMCR6JGyCnqF5zHMOFtXGrOt6Ov70gjWKgVuSoNKwV7yp2BS58XgfS0gRxH33ww/zCgZuaF3I9DCGCnSG85L4g9XdZG0LVl5I8Q8pC+MNwwyA1Qwa23dSavuFFRDQAVdfhyeI258T/Y5OAXtUZHdK3PITGiu7iRQD25KN3nkS+Dhn3W6m26Obxfw9mtGs5RzJpZjCFEBTvz6c5SYKYo2ETetb6MF+X4E1QGMLBE4w96yUoMY+I7vAc3CHg65WKbufL0v3yq752tpN4h/w6JuxEjcZt+ZmpMOlbcskqLWyLSdNC/wt6TsSgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UaCk6tRUqVnVuVeYQd2c6q",
+        "input": {
+          "question": "Annual plan customer in EU region paid for the year by invoice; what is the refund window (how many days from payment) and are they eligible for a full refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TevZiqSWhZjeo3AayAugTz",
+        "input": {
+          "invoice_id": "inv-60101"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0028324,
+    "input_tokens": 5686,
+    "output_tokens": 226
+  }
+}

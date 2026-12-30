@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1551.775,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TRqtsmevKJQh15B5j28mSb",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "No, the money hasn't been sent. Your refund request for $390.00 is still waiting for a person to approve it, so there's nothing to see in your bank yet. I don't have a date for the decision or for when the money would arrive. Once it's approved, the refund will show on your invoice.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051411,
+    "input_tokens": 7829,
+    "output_tokens": 212
+  }
+}

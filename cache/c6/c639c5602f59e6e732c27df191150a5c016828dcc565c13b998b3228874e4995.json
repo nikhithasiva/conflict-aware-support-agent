@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1419.83,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS4wUKEAgkGAI4AUIIdGhpbmtpbmcSDD0tYqMNBrIO35flChoM+aCuGuiR6zm53W2nIjBDBA7WJVx1jXm+DYNkRjJmY0JQN98VwLGPU6JoQBSZIgEj0neWyq64rf2h3YUc9okqgAXecs/eLCcDUY7oto7DA66vbLoEV5EA/+6jhdGmMDzifpB5BFp3h6LuvFL/MdtKFbU7+QfQt5TuJ7qvjnYkoDR/hHKlhqEvgQb8oB5sUV9cdTKuITnuUFdx/yA/vrnMJ9Gd8+XKl9krK8WPiPaZ8qP+InZTMUSXdrj0WjpwdMm527+jldbyjJZx3XXTTgV0qLw3q8DB61XeatDpK3i/m4C3JXJFJupWG4g0z/JM9iuvkXm88uobfPnCiV2W76c12SApheIwhFzy27VbPXY7oHyEq8vRKjVtZ2wNVeNKO+T2pod10YWHUWLQURjo2rnEWbbirjBpxAg0jiKyOFDWXm57dGzhHrTUctZ3qkd9pghecLl9id1Mus2YIRBSbf3SlC9+cW2netGloCl/UWYxMlzqsEIph6e91JTPNR5EzsfuP8At6tppJpQpNxmOGIFlgKibEgwOClEIi6dYVOxSwiubUW9oIaBo66dfPJX15pVG+CLgsmQXF6PauZVblaA/rKVnhAWkJhVAquBmRcdqyK+ohgHaLygXBclNo7MJW8S90BNT/TjMQzpNkv+mxOBQP9AhKkr1YMjZEZa/YL8zqZVkbpHH6XLy221a4G9tfsOvmXnkr8BZ2BxP+QGioZ9+g4fjNshb3qrcS1BYI55yNuFOl138nbkuvIzUAyho2MNyv6w5mNpP3YxtETJahIzN+xWNnajuOuel3TqYNd1XAOVBZR0YPAjnCvTP21c9W5QhEIZHqPQMBc8+DORzkqglvJ6OEZxriKzyMWsBQbt5NlbtJHgRmT0OmCM6tqEkIKvBXcdQKfXMWlxqP24ugRmdhDVFN6fcZ/6mTDuqHCXFcae0GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NQvzDTcCUMri7h54jw4Pjt",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a $12 monthly invoice paid 5 days ago, because they no longer need the product? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Wftetb1vziawQUToFEHG4U",
+        "input": {
+          "invoice_id": "inv-60012"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039148,
+    "input_tokens": 5714,
+    "output_tokens": 195
+  }
+}

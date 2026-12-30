@@ -1,0 +1,24 @@
+{
+  "duration_ms": 835.205,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015cqJLjutHYVva5Jf9ENXSg",
+        "input": {
+          "question": "After a customer deletes their workspace, how many days until their data is permanently erased? Customer is on an annual plan in the EU region."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0014286,
+    "input_tokens": 5448,
+    "output_tokens": 88
+  }
+}

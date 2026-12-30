@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2506.23,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01G3ogfoDGhuhCUYzimGPbpu",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-60112",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for your message. Your annual payment of $390.00 (invoice inv-60111, paid 4 May 2026) is inside the 30-day refund window for annual plans. Our policy refunds subscription charges in full rather than pro rata for unused time, and closing an account doesn't trigger a refund by itself, so a refund has to be requested separately.\n\nThe invoice already shows a completed refund of $100.00, and a further $90.00 is awaiting approval. I've requested a refund of the remaining $200.00 on this invoice. A teammate has to approve it, so it isn't refunded yet. Any tax on the payment is returned together with the refund. We'll update you once it has been decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0063763000000000005,
+    "input_tokens": 7457,
+    "output_tokens": 345
+  }
+}

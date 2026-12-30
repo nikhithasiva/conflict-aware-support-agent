@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1598.335,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016TqKAfAUDsjw6yg4Zk67og",
+        "input": {
+          "question": "Customer on a monthly plan was charged twice for the same amount ($49) three minutes apart on the same day (duplicate charge), 4 days ago. Can the duplicate charge be refunded in full?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0123CkFarJeBC4GKvv8HqMYj",
+        "input": {
+          "invoice_id": "inv-60282"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024926999999999996,
+    "input_tokens": 5689,
+    "output_tokens": 192
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1976.19,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plans have a 30-day refund window from the payment date, so a payment made 10 days ago is within it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Tax on the payment is refunded along with the subscription charge, so a full refund is possible.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "The Billing FAQ agrees that annual plans have a 30-day refund window.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009466,
+    "input_tokens": 3293,
+    "output_tokens": 288
+  }
+}

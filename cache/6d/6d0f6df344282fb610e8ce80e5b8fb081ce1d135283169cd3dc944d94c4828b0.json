@@ -1,0 +1,28 @@
+{
+  "duration_ms": 701.36,
+  "response": {
+    "content": [
+      {
+        "text": "Full refund of the latest invoice; check invoice for refundable amount.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BDEDQJHFULeqfxXMhN5erd",
+        "input": {
+          "invoice_id": "inv-60022"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027351,
+    "input_tokens": 6301,
+    "output_tokens": 81
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1205.368,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSywUKEAgkGAI4AUIIdGhpbmtpbmcSDOnnHwcMstSjZEvdARoMQQSvjTL1FAdvVvsgIjA80JKJTwOVuHIGSrL6kWMEFZ57Rxf8skSz3Q3OVKtStyprJjh9LMVf3cwOVROpyI8q6AR6L/Jle8+P27UZKxzAzta7nHZQRdBfJJpFeRbH+RyG59DTQbCabq7mx0e4sw7+rijx2whvK7ocY2sEL6ykSz/ulbOALcVXtR8IakH3BdHMjDB+1dxfZnhlXTLcTyGHjWI36mx/a4IsxLgl6YXUy1lLI+sq7cLO8cr9lwC4caQDqR6scstaYp7ofB8vB462tZ5ofgjll+LXv+V+Wu5Cu5YjrEUgYXrIf+LpgBCKaiBifXj5l9LMLgdYHrrekJ1X8gQIPjjxrvt2PtpGNsHyoBVyuDAxftZPFmLquH9KMwHTmLfX5AWc5Ss0VE2quJEwQaIxWvbwvc0CeHGZ/7lXViHyBXC25+UhScxeDl+FWKzCEtMDkY4hQhdBIw1jFSFcNUthZ0Z1OUyXdQPqaAOfO0Mr3rlebB1pbY7z5QGKBZJBOHUZuK70MVx930J8rYIiDL5wByyPkIwjVVuH1a2dyL3wbbwoDUfOtXKF/M1bxRZJjORe3MylyWjyUBNYV7Wh7fug+v0fTnDevgOjlwVdNBBRc2NYHgLoOf0Mz+u1vKVh0dsSYOksBiu4t91n+O1kBQxSkVdcmKK09BP74evliJfxejtUTFkHnIaBTOTY1+nHw/gIYQ8Im/dJiwUcBEex5/fUqYXM7fcBtQhehcwcIBBiAtTlj1TeRuA8JUbyGvYQLtJtQBdr4JJPmwOmk/1PA5MxsZydVn48FPFKDX0b5ysVYTWxoSo9HGhus/tzoHFk9J8J2nDODZeXlrMDp2hy55NkzZPDpMNxS2W3Bjm5tQXKj5U3TQiuhMnSPAs33X1RrF2oyU3VIM0dGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012UsBUspxYjN3Smi7VJz3Va",
+        "input": {
+          "question": "Refund time limit: can a customer on a monthly plan (US) get a refund of a monthly charge, and within how many days of payment must they ask?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032541999999999996,
+    "input_tokens": 5756,
+    "output_tokens": 123
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1056.076,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2wUKEAgkGAI4AUIIdGhpbmtpbmcSDNqHADytLigENN3mWhoMsUWJLPBPPVGisWQSIjBCGFYWvDTDr7A24jmI88MHBEGkCkGvl/p3MO48VRMjVxiKLsnxUaQkDeBhuA6N+K0q+ATpjIHRkibCgahex/Wyj+liIqPeyjm5lAXFnmyxV05Eyk72SEGljHThQ/xWdz/Voyyoap7zKDpsX9Rn/MY57UTjBwru0OIMx6Xtuy2tsRonBYo5mDFQujbSJZ5MylL0vupS+6Jc9h5DKyy31smz2Pk46Dqc6h6qTsnwVWAVbJ75V2q1glzCvoTOhAnJMnVxnQJZ4v55h4TIA9a28XVYzXRD1ZY65sLIYHkrv0c12KCjeVYb0ZjKTbrP3ZcKWQwYCrI2RlpMC7sK9/JcNvVU7pm6O+o4SeB4rUld5kCmU9iCdtxBOo9z9RtZYzaPnfYw+asErlUc7RsP1b/6c7q9rRjEvwX7Ceg+d6t+9xVM0NsnwdA6/SOE08R+O3CgpukQGpt51Pmrn1PYrQ3+uTwU+U2C34HsjwzOCu94QqSgx8BeJSZqUZaLwJi8xnzs+36ytWwxxBI5pRA+0oDcSusKK1pns8f4deawyp0ctXfxCyxmBGDnKk2UPJ9OhG599eYG0ayRCH4shmia+jlfye6lZ1ScFSUsXCIT51lr210xEep4DuYM+ygk3h9fhEHzwC7MvzRV+rmUHr0j1xSHutjV3eJHqhTySyXrw53GpY10IrbKj+qaLujOFCWLyVSuxUNwqMM1cTKGyDOIWfbuWD5FSOqkrnDkWpCZz4RTjui7vIuS4xfpc50kdIsY1Yx+8el97uoDTIbU4Dk4qbqY22YRF/t7lYHnXf51nUmNjaO4xgUrg6VIp0F2ozPSRM0oAJe6LB+/tYExyOhenrQP8eetysaH7i6nVk+4124Ai1Ub76pXHQ1CueXqW3zwSu9mpo9sBDEIDkUVbMMT+hgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P2psJX3aFEkkke1EsnwhAi",
+        "input": {
+          "question": "Can a customer on a monthly plan (EU region) get a full refund of a payment made 11 days ago? What is the refund window for monthly plan payments?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018517,
+    "input_tokens": 5679,
+    "output_tokens": 128
+  }
+}

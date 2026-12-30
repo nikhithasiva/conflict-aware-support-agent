@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1717.92,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UgXzNNaLEnXjmpjETNk4Gx",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-3452-tk-145",
+          "invoice_id": "inv-3452",
+          "policy_check_id": "pc-002",
+          "reason": "Monthly plan customer requested a refund of the April payment (inv-3452, paid 2026-04-01, 8 days before the request on 2026-04-09), within the 14-day window. Full amount of $39.00 is refundable; nothing pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042507,
+    "input_tokens": 7313,
+    "output_tokens": 251
+  }
+}

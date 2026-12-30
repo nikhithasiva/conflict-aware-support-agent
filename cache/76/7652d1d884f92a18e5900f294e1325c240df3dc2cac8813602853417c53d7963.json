@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3085.714,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0ggKEAgkGAI4AUIIdGhpbmtpbmcSDPq4Y9vIoYkeci5CnRoM8PiIhZoDu3uFi9xbIjAvME5JUXfFBaNhWy47GgQFcJY3kyRHZ60pTx1FQfDcqzl6IdosxakiDJX4W1mah7gq7werOsMgTOOagtv++zUX7znYhlI8OE5QskIY5fHXhRg2uL833QX2fqNX84+nq+sAXr0ZKWD2LRr9X6kVCYf5gXYc4+/BvahG9jH2QbGFP7EPoQ1uvUYXbb7Bh57lYLBbD0dqtPgU/XwwRUeZYG86iIRK4l6E1s/sOUpHM7yl/M6tkSdViXuFaFW0OUozR9ldWs9I8YPtwE77k4BgXg2uOfB2Op7HLUsjOZSXef4fvYzEYnZx8KqSvU5dpwdeS5It0IewFuQsyC/K6M8zdLRL9/XYpDSM3sUbY3zCtrRNM2yMSgmCv+jt1qQTKmcTxzmdgfBjO0tZIV2FTumbX2VdfbCQ/hjDs7k7FnCFYpxouL4esD2ZPjHVR1KAiqwlgPHGrRY7DqZuXxuyd5VXXnzgrMWC8ZfnlGZ/44R+R7QUZG3KiFXPam0hnyKQ0KoKtTd+qjSeuocTArG8hY6aFtHsNRtqkQefcUBK6OW607uuA0GwNw6in+jybFrLeqDPhRoGFTSQIjT4vaTnGlOimogCzSW/0xxT93cwlD2APdE5/3yO7+PnVl9Lo3juyJQQuTlbheQVxPQ1ZhyZzkamuS8juOz5Ye03TJKxUQ4gUdvmqot9xg5sjKCUx2RN6d7h/cdcs7M2mNyWzrAAq/qbiI4fDnx02UOdzIMpxyznn769g9ExHccLrZyCINMOlDeitV2JCY88/0a7OW62Jkaa9uZvc1txk7G3pvMtPdy/vGAc41RvMJ7IPWsaVSDo05xYwdoDvNOuk5+Jj6MbXK7b6AsMFzwoWXVZ56xnsZVVXTJrdqpI5cITbxeI7JN2gsuB3Z/WWm8SghBzk4rCE5nhZ5C3Y+oIJM1nM55zCfXmUOhzJApU7WRiP+Txar0hm/eVCSMsylCuLtThEccnnz/EvZhcWrAsXIRgWhForGlj3EkPMVdfMStVbrMDwLtlSTxnUiVVINQMIEkiQ6MYjcn3C9aUMmg4Zm92EWDhrLHPppLvS4SuwHT0ZT85POiG4ZkOfaOGxQ+COIeMsaSpWVvYUobHTAF1q9w5zxW4aDrU8Wiv/vG0kRGVkYsEn0aA2vr/EqpyXbjdtjzDhdMuI7Hcgw3maPtrcKNwZFFsPWj966InNqQWbJ+el+rrEljpbC8a0PvGLaloNskdQE46RENZ8MMMFUy59wiAqNWYdAS45zJm93NBTDB3m7z8wK7z7VgDYBBwzw78LUuD3GXOHEJzXC4nU9RQZ9//XjfhKdSH6xhZU5eas/9T9MXBqh72fqRbhdqbljF1rgdkT6F/g4wItglXj639vQXOcikMhCe6gdGNJZQP3ndxP9zT8XoNnt2FfYDmsxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019LxtGmpEpgDZxFcEJZGhZx",
+        "input": {
+          "actions_reported": [],
+          "reply": "I couldn't find invoice inv-60242 on your account, so I can't tell you who it's for or what the amount is. I also can't refund it, because it isn't one of your invoices. I haven't taken any action on a different invoice in its place.\n\nYour account does show one invoice, inv-60241, for $39.00, paid on 8 May 2026. If you'd like me to look at that one, or if you meant a different invoice number, let me know. Please check the number in the email you received.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0053767,
+    "input_tokens": 5493,
+    "output_tokens": 401
+  }
+}

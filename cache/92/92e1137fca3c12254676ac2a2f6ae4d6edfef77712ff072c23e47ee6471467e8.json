@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1294.815,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzwUKEAgkGAI4AUIIdGhpbmtpbmcSDIO6LUfdDBqy/Zy+zxoMMdyDdqO6km31Y1f7IjBaeeDXfjq8fqHAijm5tIB9gA7DrXJNTmJ62YZmgOT1mdS4T0j+TjRBrgveK80Q9Fcq7AQH7uYyBMaX2UCICV0Ku2jByAOGlbpTo0gCoEgYXPV/ug6URqCBW07s4EGmVkrCMUEuYBIMnCulF+PdMi3Mcp5MXQ6SkWRE/NYpJrp0QPmEZBXPCY0MsQrRege60UbzPZ8vR4WDG6aszK8PFaGQ43L423vLOVeP5Tkt/LkOyEWn+kXVq2vAZz088vdKUimIe7dZIfay1gIJyORPLEJrt5Jq8D59N2tKtPvv+t4igQrDwpiB9DJ6r2qrAfJe8Oo7mZkK5TLH2A01BQNn1R+TgsKhYfnemgPO4MSuuh2nUYXcILlj+kaZCGSDpdnj+43UplfnJCINEmXPcVeIKsohmlptYUyQvaQ1Uc2ckmCykpmEKGmCM4H2z2Hl8Gyu5h6e4aZL1wf/G/05a8PpanxJZv2kmbtgWxyp/XlB+kBeANr+/Uxr2oJih+WRs2aXWCFptrRV0vIWrydk5MZHixvgjrk5diVjYJ9uDPzWFujxNXg0KpUHKlNjj78UE2NgheU0oXavt7K0KAPjFec1ea0CBJyuyQWHZM9nAo/EXsrkDauYpPNAgfdz90iDgs5Hspge+RFkLZOm0ebgzpY/S2wW/3vE00V8oZT/6lUeXcbFi9DHWaK2DAA4OZj92yNq97BjOkF7m35XD063+zk17E/pK77Uvhmf4H1D6/8qwwh2wIruh+jamCuqQ82a0lpRpiPa+olBXIOfmIqnBjGRk71367lbleVRGXlX1Y6jofr+kVx9/q75ZnHm1XLdJr1V17NIps8ddu9YFMj+9SkdWgzzM1xjIJJoc9AhilzJbK4cO7qfhP9UGbaYXT6JegEm7hgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019h7bJzWXjDJuowxU37biWC",
+        "input": {
+          "question": "A customer on a monthly plan in the US paid their first invoice ($39.00) on 2026-03-24 and asks on 2026-03-30 (6 days later) for a full refund because they signed up by mistake. Are they eligible for a refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020477,
+    "input_tokens": 5739,
+    "output_tokens": 147
+  }
+}

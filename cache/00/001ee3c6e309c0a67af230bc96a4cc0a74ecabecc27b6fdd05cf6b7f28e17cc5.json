@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1813.836,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnQYKEAgkGAI4AUIIdGhpbmtpbmcSDLl8QTT/aZ1BWCGNDxoMvlsuvXaOIAVj2ClcIjDFimsRXy1v2NgFGquiNR7FyPwV7+ER95Q1yreDWDeX72JHuEb4hRqbAexgYXtDy0IqugUfoZmWmcxYpostlwTh7EphOZxn1CTgaEkM81oGv+lNbnOE3hrtV1hr8JtEul5b6aw0aabO6purczGMZgthPy2CQsDKkLXIJPk9COkHuO+H3NvUzU1sg3J22DalQCtCD9lu5pdYb6onI2ECmx3/wA1qWcBQ11+QL0m9IheK/PNubmltkbCFivI9EKigERM7J5unGfES0/GPrzdU5BwYqzRfxloLQFuznAzxKqrqF+nj4Q35Fzi+v1XKlmr6Eg0eXqsFXo2yzoZ3yGhRHKAR9E2RXV+xqkwGPpzptoiKN/2DzGrCnWgx/gEvyyvMJXbmjVI1FNwGTVzIoOXIz6a0RdkVv/IKtyMz22LxulnE8rxDD5MV7obJzPMUIhnCeCgEzhS8M10cPzIEOT23h1gFipoNHh2V1xzVVOCTfb79MxGASzU1HsYdCZJIZH3bSYdwxvzPWV1ctEGLI3OgMxzcQdUwkgRlEyZZKGUBIouGSC7xl384UUHmIab4NomWM/XIF+LZAsRpcmEF0esSsOMCO/V3nfcYgTqQNgJ/+Gp1N9H3zvSfd29xPwmUZ0bzujm2EasaxFnCdtY2gG/91dnqiS4NFZ6a+d7C6EENRnggrcFv6z2yBXHXCprxxlcgZcIOEd7EJt+86M2NED31swjGfwtqHeisqqLol1n6qsLv16rT48WlRmneeDH14/tEE+XCFqho0znkNTMkHgMgRdAnFTAhb6te9lH010d9j5FLpMXm1aPKGWmIVouQjB0pscdLlPAKtwVwYEmMP3Ue57wlkV8GlvItacuqDryDovDZ9XVZPUiFqzMI4tP2wryCe3K7Oh/QiVQn8ve1Smz8EjIEzLdnpU+HDpkw6Uy2FNOY9tZmAijIc2FBz1BvwCGi6BcwCcqEvkxC0UaAFZtGgBAhNzECIdt8GEjtWgVGARgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YZBqCcvsFn2V42CCtzFcnq",
+        "input": {
+          "question": "Customer on a monthly plan paid a $39.00 monthly invoice on 2026-05-08 and asks for a full refund of it 13 days later (today 2026-05-21). Is it refundable, and what is the time limit for a refund on a monthly plan?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041438000000000004,
+    "input_tokens": 5812,
+    "output_tokens": 197
+  }
+}

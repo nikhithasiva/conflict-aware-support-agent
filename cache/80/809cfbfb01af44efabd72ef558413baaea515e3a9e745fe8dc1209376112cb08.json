@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3548.786,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyQgKEAgkGAI4AUIIdGhpbmtpbmcSDFtyN/iOXaMi57inFxoMcZORi8JsTIq9bDnqIjCTh6aRKbgBMp9WXbl9cf4rxzqlYmL3WXh+qd0XHFOuvPwgCV/GAPd1EpPBsf60/ssq5gedV8kwxIEsH+zp4NqHNQ508on2wuog7BzeftA+9O/eFZ4d5B5vHb2NCHj35BiKcFJ7R6W0clWQmlWNBqq0EzVbVoUy2LC28S1zmImwa/YFCfjOnCk4b+FjRbanu/Rn/Qch31Pn2Yv0pSNCsA/R1MCHUr5SGYbv5FVNB2O/A+L51FkfijOOy1Qx0iq4483XYFOP/pHXx4s7hsSI1unWjcs4EWreJc+6CML6ITmFumm0WULDCqpZ6/lKwFuhU/8Nr7wIZkfkoNs8C6R7iID4j5BxW0YDiEgmyd/D6fnJh3oAUksSovYTjSiz1RlYyIRRC+AdfQfYVg5bQWK7jsftvUlelSD0VcH1mREUHDLKH64LklZrN8guLEtFPEDsH6ZobRUOgzVevyB8slt4G4h71pRlXK6DxOwCp8FseeT8nuXMhPXj4XJvQgUwxxO7AYPu66+BGDCV9h0Sc5fx4F+uqvXsy0KVb74vipQZ8iRN6kz8LH1oCAoFqh5Afq9xKnIvHc3tj4PRWPzuxhwAmFSwOibKs+FTMGPjH7cKvD1Me/nMuhcKN8g/dSOd1iGUGyFrTsmH6BuI3SkYUBf3fBm01PuoUSuZmsSmw3hZ6+4JhFFZ/NKvDJRLdlcbqOIeAzedsf1bvj8D4o6F3DBUXgaV1BOHd/BpbmefoJdBNs/z2EAF1t2aO9mnm/fX7ooI/XAnwCFRs4nqN+rOEHJhATaLtVwT/GGMH0nEe8rk/Lv5S1pUzNnEqvgUUNa9MMZlRIJ47pRO97WDe/dPlnkBCsfJgzWpDvKiJNl+Q+wbdXCX0jFnjvRCDNeZYwqpX09FNQvBrWBtR8bGkgzJ7I+QjHODlEMUUgWko7mwMNkpROrgAZprGWIu2NKwHTw3bcPCBrKxEadqGUyjF/B4NgGtw3bx0pFDDoq+eFfGVFIjwPbXUWrsGdTdDBIph3CBPvQ0W3PqNzFdYEKMk26JtLEt2xLqcT+/rgTaqxch7f6XLXBeXD1UCEbB1rB9Sj7ZrOAXZ2sNsT1WLtWBn82xWxed6/0lGRWoRCYA+wKIx3quDln8f0n9oY7aAxxDrA1QAAsu0o6yUeYdWY/iTYxKkvtg1ZULSsMTdz9zWP5xhB2qzR/E8CBZR7XJNCtEiV+12CbYf1MMil2IAn/XCV8QcZxdUr4AdiV7ML3T00Ci+8mEUuuOSUrvdMx1LLNENj6FnZMih7kZmpuXSWNMpIB3qnZ8mKsodwkQ7dbxssCiuOIBM6FuevtJG+fuIX6BEO2ZdNp8X26Tmh6EqNWCuU4sIz0CMjqKfsU8Bk0my8X+OfkLkZHfQWQsBAv7sPCm8BgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MA45CoFoRppXyqzoe4ASGS",
+        "input": {
+          "actions_reported": [],
+          "reply": "I couldn't find invoice inv-60242 on your account, so I can't tell you who it is for or how much it is. I also can't refund it, because there's no payment under that number on your account. I haven't requested any refund.\n\nPlease check the invoice number in the email you received. If you'd like, send me the invoice number you see on the email or the last four digits of the card you think was charged. I'll look into it from there. Please don't act on that email until we've sorted this out.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004343100000000001,
+    "input_tokens": 5493,
+    "output_tokens": 379
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1694.595,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0179XNuPkdh6LTgbnCCJehEr",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60083-1",
+          "invoice_id": "inv-60083",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested refund of the May 12, 2026 charge; paid 7 days before the request, within the 14-day window. Full amount $49.00."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033672,
+    "input_tokens": 6474,
+    "output_tokens": 220
+  }
+}

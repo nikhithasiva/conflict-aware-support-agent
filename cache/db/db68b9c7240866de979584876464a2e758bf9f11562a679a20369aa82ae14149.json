@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1126.473,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UmAUUy6GHMyNb9r4HYugLx",
+        "input": {
+          "idempotency_key": "tk-141-email-change-1",
+          "new_email": "books.brel-atelier@example.net",
+          "reason": "Customer asked to switch the billing email to books.brel-atelier@example.net."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020213,
+    "input_tokens": 5375,
+    "output_tokens": 148
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1198.873,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0111j8jYtmZpRCcQiVd5aV6k",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of this month's charge, paid 4 days ago (June 1, today June 5), if they want to cancel and not continue?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01S4k3iCdatncm1g3aRmFpMS",
+        "input": {
+          "invoice_id": "inv-3401"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036689,
+    "input_tokens": 5771,
+    "output_tokens": 154
+  }
+}

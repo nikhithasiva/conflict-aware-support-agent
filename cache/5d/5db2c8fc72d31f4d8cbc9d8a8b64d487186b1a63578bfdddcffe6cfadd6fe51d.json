@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1101.18,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XQXyWAWCNhQmZewffc9zmn",
+        "input": {
+          "idempotency_key": "tk-149-email-1",
+          "new_email": "treasurer.allotments@example.org",
+          "reason": "Customer says their treasurer has changed and asks for billing to be sent to this address."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020020999999999997,
+    "input_tokens": 5383,
+    "output_tokens": 146
+  }
+}

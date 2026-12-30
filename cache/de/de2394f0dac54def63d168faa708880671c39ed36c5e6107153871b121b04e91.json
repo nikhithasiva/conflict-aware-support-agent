@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1373.868,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014nFpBiYVMPueYS8K5cGKHG",
+        "input": {
+          "question": "Monthly plan customer forgot to cancel and was auto-renewed 3 days ago (paid 2026-05-15, today 2026-05-18). Can they get a refund of the latest renewal invoice? What is the refund window for monthly renewals?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SH8rvsoaaJwQtf6LiuLUV5",
+        "input": {
+          "invoice_id": "inv-3033"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024045,
+    "input_tokens": 5807,
+    "output_tokens": 182
+  }
+}

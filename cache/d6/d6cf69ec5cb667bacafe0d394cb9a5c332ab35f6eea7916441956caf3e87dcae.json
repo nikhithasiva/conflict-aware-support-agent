@@ -1,0 +1,39 @@
+{
+  "duration_ms": 2130.717,
+  "response": {
+    "content": [
+      {
+        "text": "Paid 2026-04-03, today 2026-04-17: 14 days.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016XwdqKMUh76Qvu3CxMh4s6",
+        "input": {
+          "question": "What is the refund window for a monthly plan customer's payment, and are they eligible for a refund 14 days after payment (UK region)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019ScZ6y5LAq1HKAhjjxVbSn",
+        "input": {
+          "invoice_id": "inv-3151"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022576999999999996,
+    "input_tokens": 5639,
+    "output_tokens": 169
+  }
+}

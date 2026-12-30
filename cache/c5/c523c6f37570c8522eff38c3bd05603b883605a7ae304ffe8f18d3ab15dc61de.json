@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2451.941,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015zdFNoSuoaBZN4ebiVLFJp",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2019-refund-1",
+          "invoice_id": "inv-60191",
+          "policy_check_id": "pc-001",
+          "reason": "Customer requested refund of the $39 invoice paid 2026-03-18; monthly plan, 6 days after payment, inside the 14-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039973000000000005,
+    "input_tokens": 7175,
+    "output_tokens": 216
+  }
+}

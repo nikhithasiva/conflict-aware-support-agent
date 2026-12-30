@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1352.071,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DHj4NQgvcc2mBgfcMhgWsu",
+        "input": {
+          "question": "Customer on a monthly plan paid a $49 invoice on 2026-05-10 and asks on 2026-05-19 (9 days later) for a refund of it. Is a full refund allowed, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PqE9pwWEWLhTExi7597MCq",
+        "input": {
+          "invoice_id": "inv-60122"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036923000000000004,
+    "input_tokens": 5717,
+    "output_tokens": 172
+  }
+}

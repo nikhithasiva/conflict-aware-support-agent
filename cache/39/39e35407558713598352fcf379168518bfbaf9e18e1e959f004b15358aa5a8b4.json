@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1584.966,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Vi9jF7WxFAryLae9RWQwSE",
+        "input": {
+          "invoice_id": "inv-3121"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017GLBUFX1tU5wWQiQN2MDuZ",
+        "input": {
+          "question": "Annual-plan customer in the US paid an annual invoice of $390 on 2026-05-23 and a partial refund of $100 was already issued. They now want to cancel on 2026-06-04 (12 days after payment) and get a refund of the remaining amount. What is the refund policy for annual plans, including the time limit and partial refunds?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039287,
+    "input_tokens": 5673,
+    "output_tokens": 210
+  }
+}

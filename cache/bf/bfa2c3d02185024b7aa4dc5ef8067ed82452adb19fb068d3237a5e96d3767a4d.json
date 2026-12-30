@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1651.407,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ckd2RsPD7q8qsFS2uA5e6q",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for your message. Your annual payment of $150.00 (invoice inv-60261, paid 6 May 2026) is within the 30-day refund window for annual plans. I've submitted a request for a full refund of $150.00, including any tax charged on that payment. It now needs approval from a team member. The refund has not been issued yet, and we'll update you once it has been decided.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037775,
+    "input_tokens": 6577,
+    "output_tokens": 242
+  }
+}

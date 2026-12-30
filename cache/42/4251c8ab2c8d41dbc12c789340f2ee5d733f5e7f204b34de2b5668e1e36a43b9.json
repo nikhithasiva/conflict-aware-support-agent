@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1946.007,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSgAYKEAgkGAI4AUIIdGhpbmtpbmcSDFKS+7p7FFy8gAXPnhoM6AyyKhf7kdARqpooIjB4u09orTRlDq1fSPXfy3SZgoYfypTZavH7V0Oz2Ml4aNSHn+6nKes5hLAqkAnOA+sqnQWxuWXCfLooaqkcLZLsnIAxceuYJV3/o/UCn+1DpDTVC2MkUzKQAv8ioUL9Y07RnNQeMOXhIda+/Q8LOA6rw2SfO2n1GtVv3Ohd1hAz8DPhGvS2Pm63F8EzdPwVTWQXAIVmc0BafjbgVX9GTXbtm9F2me8jCi4YdkkWDiYUQJiF2HvuCJAZbGO4i966+XxLLHVlUrvsER2zGKrDqdpK4qDQf8NwIEHxvuLmdydgvYnyba0dciRjgb67NCYdLMNW/dkKDuT/tDGG1kPHTNTUgj7GMXWXcXlub4wV4hJjLjH/bvrgPOCCHG3ikKUSvICowEjp+ipON+AlmQ6q5H7Qo2mzeonN7sPi/ix7vpKqP8Trpl9iLXz/PIOEg01AXR7MhxzfshPwE6YUeDCFrwcoISYJzzfvg4VUWZJHGCt19oubmgvNURNpRRdr0dI9ekf9BzCt4qvD5DzQBx3y2cc4M7ff/QQBdooETasZLpTC/5ct9YHeR/t3CSHKNipWymel7A7MCETmziUq9f8iM2RXK4hymsEHvmH642pgXer/3/g3ZDSlWSRnFWJuFyV1khM5/n7ZOVwvBhuygtFf4x3IIibarv3twTmDBs8hqMeP5ES4MHqtezQSrd9z9/NG0lupIudJBB2rsPStdKmHSwcxveDAVn+PYjaUyu8BQuVEDO8YlAR7AOmfLeCm98xlZUZC/3l7btuKi47RSrAlOrVTJ9OiKLLZBHlIVCUJH3U2TGb8YqURMjhYSECsUGmJEuyIfp0yD+9a0SiAAer4ElW/7fxfAtAlaj7wy6J8Q+0AXBjuOCpZnHDj6m8QxQWx2L11c0CgtcaJPmfkIQ7IpLxQrKsxuXJO8k3GqtdyoZ8YdRmFFFO0uj9mtWfVf6RHFsYYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XXpwZRCQ9CsmHEkHcXE8rb",
+        "input": {
+          "idempotency_key": "esc-tk-111-nonprofit",
+          "note": "Customer says they are a registered charity and asks whether a non-profit discounted rate exists and how to get it. Policy check returned no_coverage, so no policy was stated. Please confirm whether a non-profit discount exists and what the application process is, then reply to the customer. No refund or other action requested.",
+          "reason": "Customer asks about a non-profit/charity discount; help centre has no coverage of this."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041175,
+    "input_tokens": 5473,
+    "output_tokens": 276
+  }
+}

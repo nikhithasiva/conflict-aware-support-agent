@@ -1,0 +1,41 @@
+{
+  "duration_ms": 2189.793,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017EEr2y8KKwQEE6TwgJTMj6",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-60161-1",
+          "invoice_id": "inv-60161",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on annual plan requested a full refund 10 days after payment (paid 2026-05-05, requested 2026-05-15), within the 30-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VbiKZzc9PFxB9UfvK1fXnD",
+        "input": {
+          "idempotency_key": "email-cus-2016-1",
+          "new_email": "wrapup.ledger@example.net",
+          "reason": "Customer asked to change the billing email to wrapup.ledger@example.net."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0058378,
+    "input_tokens": 6376,
+    "output_tokens": 361
+  }
+}

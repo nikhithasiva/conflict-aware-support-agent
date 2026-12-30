@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1982.096,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpQYKEAgkGAI4AUIIdGhpbmtpbmcSDJpJvYv975QRGlQgLxoMufPbfrdmKVtxvpeyIjAZa6Qm0Voq9tWo1HiUTnk2tuxBu7YxfEz+FGt0rRc17G8CZn1jy5AxiJw/X0NWfZAqwgWtGG/krw5nbnE+iSH1M9nF/0gyTgwiTwuAn90XRgO8dhvZmVV2KYP+1Z4mHf2mOBKGsVpco0nJM05Ih3zGWX+up1cxcqGfibrd/1TSTDzsNHHGabDWbJFQE9EkzkIsQrjGEt2mL9KR/T+SCu5uE3yZbTMfNo/D+MpfjIkIYcKjsxTJvARjsz8uMz9K3/j97dVl+pGpUYFBGuvkLUpmjE1498bfYL7nOsbZ3yDkiwznbPwSX4gwO2R65q9XQ5njKUf1JsoGtdlDImROPPHmfxrburYEBExM5P6BJP9PZ6EYnmzLJCHa+BVpsskr0HvW5WrysEg5kTPFu+2g0OMvPY6VLD+g82Yh7cwZIqxCKzgiOGc5cgvngTHTSzvbs2/tW1nqGc3Avd0RPRsErbqrHbhdLId+T3bUWYoqK4PQGUmMH/ecl0HNDhJJb942PXNLsk1HPpGDlPS+RmtqaRnf/aqUteFb2hDXls6yjX8hsYA3Hc5PHDfCFLU94FAExEU42bXg+usc9JMf2SsW2jP83qMKHwvsgvD+XAXBeSCKpoC5NGsAEShg1a4n5dTw3MuNMWAV1shKjMDnAYoKyKoPon421NIrjpgANCRHvmN5jRb9aOChA1A0hz9YNh8Hz4KGHFMs/AE71Y3tUqikPt/qu3oS8eN08Yg38J4POaJTceDs4/wsdve0/m7gXXodkqXLl/+uc5jVH2SuBdIZTZry5CK9AinN078jzZq8LqJWl/rV/4tkN/pyenTnVVQqrR4VO8Idl75fvui6TEp4lubMmRDIirWpXWmphSNAs0lBHPBUxb7Nq9pahu0au7NVnnwuR6gDJOF1ObcwEfmErKFJSE+fm/UZ59KaeiJsXwPGbCBuXwStOAtJCRzPvW6aOYuXZsM6neWxovr94usxGKQUKrKZaeGRYub+wqvxRMR1NHTkWe9PGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qz23heUVGC97QN7LJ2UxRe",
+        "input": {
+          "amount_cents": 29000,
+          "idempotency_key": "refund-inv-3121-remaining",
+          "invoice_id": "inv-3121",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer paid 2026-05-23, requesting refund on 2026-06-04 (day 12 of 30-day window). $100 already refunded (ref-3120); requesting the remaining $290.00 and cancellation."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005211100000000001,
+    "input_tokens": 6353,
+    "output_tokens": 294
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2005.505,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSggcKEAgkGAI4AUIIdGhpbmtpbmcSDJUMpdu0FQJ3iKoDfRoMfOe4kHk/OFt7bo55IjDGP09MLzDeyJ+nkVidv9c+nD4wP7YoeSQRUmuemZlYxvSBc+JBOLCcg09vGSQJ5BwqnwYrhj87rTlu9bqTV6JDRSMenMMT7ADy4x3i8yrFoxX0rZuhJQywUtK+I8oMtrNzwhId9iVC7N7Y5aTw+rpdtU3JFlbAN48adg9T7ks7EbDHIEpmt1u6rRk0fUP7+H8GaQ1WPvU47ute0VW+rrNKPugc7Pgu5zxs3pT58NCSVW8YLoHZyr8i2hYzJoFdjy3IREUrrv8WGlzarkghbALA6d59Ht+JCKjSpaE5RzyPaY07U5CQOQGD/c8sC5JB+ZHFcPxSviEatT4mi/UvO3orp3N23BN+PT8rrm6G9TzwqjOHu4mOFkUaFnU9I7ylFiN1oegwEDf6yb3uV6LUP2xaS6ibykdncUWDdnwfZl0J8Kdh9QpQyeHqqk+hQiO4xsA+p4whq5DujUvvxI3y0qFfSBul8zsgbOOiY3vhtOqolaMGywEe2C7uLQkE2mPv1ZEfUzgMIY87LGnRItoh9rVcHiJO03B8k+SaMr24FO4bWJjKWliDfZ3pw1KGv7CCC2AJcBsKzM/2avXPz3mPBK2ynIwq+7Kweu++NAarZFLn0PDZAX/rLll4N99Q12laBdrD+TWo4OO4EFlqb5MMrWz/x77kOlE0a1PKOCgdmZzTwq2cgECiDPuADDJ+Xql238l2QVA14QJ5Y63ZBWuEEnRxC3IAopKOSsyOUahYATaHugCPU0MftjBYiEMUhmIMshEy4RtoAz1oaVhOAocPrsaFqErDf3e8u/KpLszAwpCFEa/2aB+GZQ5IEf9z2NRc05+9RIirXkFBX+q4itDzetO+6MqlFIMkQExNOAusm1ymmcZNom+HZSdygblKR1HWbBURuZpV8vhAUq4wEeld1abLcRbqKPT+GQmobNLlbubc3NMf9h70YwEQZo6I5oRxgkHEJaBUenXELrt+P+R05f+J3QqZ7ogNemVFzPd7FOhvKUiGkjS1UJCbCv04ozXkki7Tt4atcGKK4eIuUI6EjMvpX0w+W1a5TsZ9J1mLnK7lMYIjuTEHBypWJ1kfDtf0zhbi3EJtoPXbmr0ZvFrl2EZBnOdXR3t4hOPQ/mPMxtSrjGLuGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DmZvSaGzZKtzJfQiianSv8",
+        "input": {
+          "actions_reported": [],
+          "reply": "I'm sorry, but I can't request a refund for this payment. Your yearly payment of $120.00 was made on 19 May 2026. Today is 24 June 2026, which is 36 days later. The refund window for annual plans is 30 days from the payment date, so this payment is outside it. I haven't submitted a refund request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049946,
+    "input_tokens": 6556,
+    "output_tokens": 290
+  }
+}

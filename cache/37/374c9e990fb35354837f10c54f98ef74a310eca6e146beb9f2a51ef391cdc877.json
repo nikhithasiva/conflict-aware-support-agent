@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1357.131,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6wUKEAgkGAI4AUIIdGhpbmtpbmcSDPHpk5KF+2QFsUrnAxoMATULvkBfIyH3g4zjIjAXceWAlSNyFmesA5h8SLYK29yUK+jBCQDaUDfw9XggV1aQ7ZYPAza7R3DHs4W2pKcqiAU8n7nZR7K5BzOaet6SCLg8+j5Lz9iwxHqL9fOg50/fO/6Rn285lfzCLKdu576S3wlLAl5a0wq2XaIY4kxkUbYQjsJ8FLxKlOGlB/o9YeZypAAoNznJDutcLgZW5wUB9CL4noQuk4GHJL4T8MkpDMM/mYzH38GxM2g6qLq5f6UlkZqIfaiGq2FAzkY3lncO8ygFTQaAepgbl2x2cQSRn9hwnbNr8+6BoqyxS9dFDQb/jWjLfZhnKEO3lMwlXxTq2ayOEQ0mtOamTrnPQN9gfFndPnvfJqntEm750UM4/vzfTU034nKMsHECH61J8smiAuVsIya4IaEcnFWEToZSWbk9otANEcYq8gTgQzxB5PxApiTVLiqNOocjg2ueTYnlY2TOZ5jWPKtbxwEmMdJZwHtPY686iN4XfKDVb920dWJHLnkSMKK+2iOiIlQnQoUXOmAyntJMBDucH/su5L3XwRo0fSbmNqbqndWiqb5Cux4rU65fso9PELVdvI6iTwI2+l2vqZtRE1UMfCH7qI2fYPRnb73aC9eIipjtpSz6fIN4iwsvf2UvIlnlL8MXmmDK0h5NtGARycRkxAD1Ti/HfBcY0Hex5bXhI4Rn3iGzmkFB2ONZGdySA2z6ApU6UXxBiAbsBLbohK6XHsqKOaXiVV7yILbYLkUwprJEiRZNKWFbTPkolB8CeiaSgIJ9Snu+inHNeczcasKNnkOiXc14ZXqhQl8nHCKo0d0ipDOmnHfKvRPU12Sl8jfJl7BE6wqJGZB9TEVm3xwD6MPXGzpKC8y5eCHiIAIUj1ln60kkDW4kEeDSDA3953gePs7xoVAfza4NVKaB+w8Jc9CKffsN8OwDOveWw1yVdLMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012QMA9ZtiehNZd5SkYEjmJQ",
+        "input": {
+          "question": "Customer on a monthly plan asks for a refund of a monthly charge paid 7 days ago, and another monthly charge paid 68 days ago, because they barely used the service. What is the refund policy and time limit for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021925,
+    "input_tokens": 5787,
+    "output_tokens": 161
+  }
+}

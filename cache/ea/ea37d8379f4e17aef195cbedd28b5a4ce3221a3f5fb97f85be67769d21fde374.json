@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1202.779,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KrT57EVx36kTjMmBe776Sq",
+        "input": {
+          "question": "Is a customer on a monthly plan eligible for a refund of their latest payment, made 5 days ago (paid 2026-04-02, today 2026-04-07)? What is the refund window and conditions?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TfyV9aWQkogJB7jk3ZccBq",
+        "input": {
+          "invoice_id": "inv-3311"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022281999999999996,
+    "input_tokens": 5644,
+    "output_tokens": 166
+  }
+}

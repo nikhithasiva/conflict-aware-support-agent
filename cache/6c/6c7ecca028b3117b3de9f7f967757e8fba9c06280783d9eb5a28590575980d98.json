@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1223.099,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XmCnQQmtwCQXsCrxWFKazr",
+        "input": {
+          "question": "Can a customer on the annual plan (UK region) get a full refund of an annual plan invoice paid 11 days ago, because they no longer want the product? What is the refund window for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D4Dd7b1mp9eKCWcijW36Qi",
+        "input": {
+          "invoice_id": "inv-3021"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021818000000000002,
+    "input_tokens": 5680,
+    "output_tokens": 161
+  }
+}

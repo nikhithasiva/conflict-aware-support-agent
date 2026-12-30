@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2487.575,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PwWVso2Da8SAJqxnUy2NqL",
+        "input": {
+          "idempotency_key": "esc-tk-124-1",
+          "note": "Customer Wendell Ashby (cus-124, annual, CA) is cancelling and asks for a refund of the unused part of the year. Invoice inv-3241, $120.00, paid 2026-05-24 UTC; ticket created 2026-06-09 (16 days later). Nothing refunded or pending; $120.00 refundable. check_policy pc-001 returned conflict: 'partial-refunds' says partial refunds are never offered; 'credit-notes' says support can refund part of a subscription charge (partial-refunds likely stale). Also the refund window for annual plans was not confirmed. No refund proposed. Please decide the policy and the amount, and follow up with the customer.",
+          "reason": "Help articles conflict on whether a partial (prorated) refund of an annual subscription is available."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005937100000000001,
+    "input_tokens": 6365,
+    "output_tokens": 360
+  }
+}

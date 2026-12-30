@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1879.639,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0163JrAMFw7sWhHDmxGbSKmi",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2009-refund-60092",
+          "invoice_id": "inv-60092",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of the 8 May 2026 payment (Friday before 12 May launch). Paid 13 days before today (21 May), within the 14-day monthly window. Full amount $39.00. The $5 invoice inv-60093 is not part of the request."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036907,
+    "input_tokens": 6525,
+    "output_tokens": 260
+  }
+}

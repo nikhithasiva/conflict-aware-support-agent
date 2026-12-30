@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1448.58,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSmQYKEAgkGAI4AUIIdGhpbmtpbmcSDKBVz+VW1PL7WOFKmxoMAC413U1fLxdTKjrKIjCfnIIlUR1e6ZyVdFrpDRkan6/KPG6V2+l0oao4wUz2HBd4J3wZfm50PxkIuFKJhLkqtgVV8Xx0NalScy5dOL+OzpACk3vpe9jZNGkNplRNKq5f7OI/98nXf1lIiQc7Ekjl057jdSFfknfIvkZ9v21wwY6JM8zVgL3hcFv5HKvZm5IOWWegdDZXK1MpEJyMD6pxddy/8IA3/uper1iB6zBuMNvFKR+6pMggOTkLz/OiDIbOw9m9qXOpA8BpNZwAztWy8M4+L6FjCLdzqS2cIlCKStgo8EDEdFr6so5IFce7LnjFwo8ky1yKqE18h8cHL9O6BUuQhU4OkGEvXn4VRfrk+0tvq3auvUyvp5/czQAucqSVsUwg9dgJHiBJs2jMKw3/+0n7IHo4uUuc6tI8wqSa3/YKAF4lxPWX3A07UrwzbKxdrPw8n9LF9iT4NsANjk1LxpPeG217FjBfqxPH0H0SwRaJ4hMZk5jzMS47Q9NYax6Hqra+6PE7b3HTcKOsr8XTBrYGL07ZgDiWxjDsXW8vBwShHk3GypXH+YzW44Gya5FRWCn0R6XiI0yBkbmhCRvJ+0YJKumc04aJCrHYQDIqZmZoF0HzPH/3K0nH/1tyGGf74imCqG1s/v1gKPCAhgQsezCnjeQfZIX1OWIVETvhDHuGuKcWujs9g6exGxGqZAk5yL+52yAqCygj9HBwsERZRG3GQKBU8/K6HKEdgQbpsrp5locra0js5e9Xzs+q29+zQdWj0K/57mYnck/UubIBj7IVT25g+13SDKozw4L0HC+Q2h26RFoUNbmBuNlb/BawVeqe3jbgsJSy9+3IyZfREtYyYuqdTWGe4+A8YyewbpgQs/F/0C6Alo9iU2QxaP5jSLGNJl7iIQSHF1+jXHbDFV1iPRpHVEsW4458VxTr07zfFEbR1bK7PD67vAYowmEpwv4UKehZGeYXMPp8qQbescEkQW4J+pFmy5xnqJ+t2nVpmUK5GCWQGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CdpSEEQg3HTzQZm7LyiLeR",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes. Our record now shows treasurer.allotments@example.org as the email on your account, so the change has gone through. Billing will go to that address.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038296999999999997,
+    "input_tokens": 6479,
+    "output_tokens": 175
+  }
+}

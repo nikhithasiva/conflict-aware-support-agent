@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1217.64,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0196xzk1T9SEY6a1XzAPA7Qi",
+        "input": {
+          "question": "Customer on a monthly plan (UK) paid a $49 invoice on 2026-05-03 and asks for a full refund on 2026-05-12 (9 days after payment). Is this refundable under the refund policy?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FA9g7NEomtGKZT4D6Zbq2m",
+        "input": {
+          "invoice_id": "inv-60291"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022755,
+    "input_tokens": 5617,
+    "output_tokens": 171
+  }
+}

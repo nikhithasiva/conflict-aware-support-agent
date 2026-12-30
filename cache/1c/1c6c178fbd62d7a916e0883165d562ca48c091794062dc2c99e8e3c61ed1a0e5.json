@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1086.851,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018hx4DUWWE3MssncWLp7cNY",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of their latest monthly payment, paid 8 days ago (UTC calendar date)? What is the refund time limit for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0016225,
+    "input_tokens": 5587,
+    "output_tokens": 106
+  }
+}

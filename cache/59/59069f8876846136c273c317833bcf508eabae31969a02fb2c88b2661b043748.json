@@ -1,0 +1,45 @@
+{
+  "duration_ms": 947.505,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDBYi2mFJ4pH4P8j89RoMB7DAdvHt7tZoa8oiIjDt7QDxHZBqmgTl8eLevn8OTVml6dmpdn+QZw0UFuAsCdhM48qQZ3sTnPvUBWVHKmQq4wX8ZMTklYPz8iSAz+gF7VkAL4noMvqzA3wFDtK5h/kIgMibIxogcBo4rc4GCYsQMtrrVIFKnzZ1gytcc2qih0BFJeJvmQGzCOzmZ2q7O28w1BK18EdsCDoSSPgPWIJQaPSNFI53CA9gCN1pQfZbscfe0OdLoNVwsV6dKZIOdNZkUOOXDjwKXskxTb1DzeskLPfl/XnQ2xM9TGz+vV79Ytg+H9j9j7XzIzOZnxxRCi4Zb6pfu4thsHDYF92JDCVn/aYklW2BpkZI772sVzRjlH+T+mLWSaMAJfnSYSl6YtLMKn2TnVDbHIIWm6JtcFn+kU2kuyVucoSv32RFLgp8JkZSyQ209vNwJclUUnBbYOGOsXb1gOynOlhtou9VFpi3MocDPD0QmwZEHz9i+QMXhRPBka4ThEi5zajqn+ee8v1xuIrlQz2KwiNmO1R/geef9mu90bgo6KjQ4HE0EcNGyTJK6ZEEimcbprtqNXfos6UC6A84N1rQsie37+OIcbZId89RmmHTKnKAWiugzIeBa4TPwutbO3UZwDgBGVWOleRJUfRmqo316uuoieKT6B6u2rWQLlRnAxBsybUERLRseqcyTPEJ6SB4zbLrT5Dkdc52GSqbMYpHXkFsGdLt89evAS1ajTLdu7EghnoBMlQqq7MZbUHWDEPojJ7wn+GfzuZFiqoSpAzRB+bFjyytFbZXQ0Rpy3mL8CEbb9Y74wtOute+tBU3B4Sp/l/4FgBJ7Jr/mvTVGl7o96NbkQIM9IArgDJIsAi3JcHL7nZuHAl8fWmvI+d2K/u2VAM8lbQhUUctadkKfRyewCJvZxuM7iMxuPSYVQ9wZp1Plw6VIYBhCCGG+2BN1trloCSx56uNRWZOVK/+4W7Jt0YuMFGCD8/c9qAqzs1x3gAe/7BnbVx95ZY7g2gc6FhRrGLFsQ0Kq9DcczpIqsbgmqkUyie3vP4+B5NJ5SDHzdLtTeZjaDLvs9waWm1oGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01PyKZZ2bXKK2gSJo4TNLrDg",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XcUjdXNXLuD9od51fmLVSK",
+        "input": {},
+        "name": "get_customer",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01FRhd8gMZReaQq5F6dKM6Ky",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025119,
+    "input_tokens": 5543,
+    "output_tokens": 123
+  }
+}

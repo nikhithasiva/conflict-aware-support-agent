@@ -1,0 +1,31 @@
+{
+  "duration_ms": 543.874,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ERcYkaWCDVaNFPAaR3xVpn",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01R4wni9gnse4B5t2hZbefUA",
+        "input": {},
+        "name": "list_pending_actions",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0133605,
+    "input_tokens": 5125,
+    "output_tokens": 55
+  }
+}

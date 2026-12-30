@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1999.826,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS9QUKEAgkGAI4AUIIdGhpbmtpbmcSDJdmFFtJ9Vyk+BqyJBoM4jSBKneNyNI+UIEnIjBT9Grbh44N6VDLtC9QJCCiEp9ro6vcXW9Hg0Iydfl1iVh1ItKLLYEx4ygjAaloLXgqkgXrLuu0ZzfJm6xUpZYdKd0oY7EZq7CxmjvuLrmajIoBquftuELPHm4+iRnG1phMxfYKbI6z6SSB5sqXzwsxr3BVSgtRlPpU2PqsTqcJ+5jUyKX0WG39RhueMBvKQB5o0aAcw5dy2ZGoBzQalOdhn01h9XP/jtxbudnwXrFCXLMcmQ5IB7uOJ2QR8/jwvqCO3nIvjp+hxPktIqD6DBC1zV+tt+wG+3fsE2VAfMCl91sdpmI0amUbJPq2hpy6bzjjnRLOOLmhLbrO4alsLCpDpC9hwcRL5cj3UclhhddjntRKMAFLw5+tJTgIAk0AW1IgUL9P8MVPJohQPcsGplmloqLAoeWdai/297zZqflR1rg721eBCbGoJf/05dV311RQPXWKFsZm5roHSfEWLFw2PZGRY9LQJEp78odYxrsCPHqkad0dS4C0r2iRo0d0KJM3kqK/3fqHqAelMWXwv8c0edy/pA82+l5TNw9zFM8mvExloWYOHtBgCmEbEo2qwCr20d58L2szY1CZmsitOAbaYuGzEQuVs+9ysOkI5ZF19lk4NzRqM8mREIK8WBLx0N0nt7sbcAlbxX+EQbqmZcsBh5BNrWxPugzqqgZl6Ij7LHIRFNqHBuG5hmSphsHwSah4iqq6G6mLLBPtaL3KuZEE8dSyEEb/XwbqHdV0jXszS1JS7cP8qPMiqwgAe5+jJJ0FWcJoDo947qADYuOUC4mwH03b0pZX4W6UL/2WVF6+He9SeSuiJTdjN4GiJX6nCWqAOtKWdqxV4w2BpVcRVkcMt2v9+WJppy7nQVxNxpYflVJLrzAZo8+x4oKNT9ZYBlro+Xa4lhjtaAz9rFBagH8ztMrNwSc7VlS8UcX1KiQ2ya2Pg+JrGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Nb7bFTQFaCJaMKo3UTu99s",
+        "input": {
+          "actions_reported": [],
+          "reply": "Yes, I can send a request to change your billing email. What new email address should your invoices go to? Once I have it, I'll submit the request. A teammate has to approve it before the change takes effect.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0025187,
+    "input_tokens": 5249,
+    "output_tokens": 199
+  }
+}

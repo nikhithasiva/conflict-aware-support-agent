@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1528.525,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+QUKEAgkGAI4AUIIdGhpbmtpbmcSDE6roXhCtrlIq02HQxoMFyy0487Xmakh+j0NIjClVMNKlXaKjkohnIK1u8XXKFaOWMIrUb3EFMy8JG8ntK1cx9PtT8zVUZ5mnPhuxnUqlgUxgCWMUL5BZIVDoQ7M7yq2QZDwqmzCfl2qslprMf9MLYjTpFSMe8cciC2vELj43Nnb1RxI6blpUoTkybnfi6EF4/6hmk/3UZ2n3+ek/pfDV7Fe1UdDdZvUWhapFIaf79PYAnPH43aOnABJTGyAHRlPpICm+4+62q/OYjnlMnh+2dpSXsMgeiXInG1V/FzOyDgQlj7p4FZg8bXdW8JfnWCKU9CUKDQYysLueEt1t9LeE0+2EUPnchAgf4pHsDJuHXAijnu5Znp8b4rQxGe0aGMt4EUyH87KRt1XxHrfUy36AZTR7cOB4JaUKhOCkolZj2ni9MPExxT4R0yxi+To2259DJ56dZv8hMJnGnQPCqFqab//JTa4MiHeObxXA27FVOEV0eQG6r34bHHwbUL6EfCHeY2IOtgOkTmB8ib/ohE6LBp+RMAKwMKbnnkuJsT7su7ibYx0pNoObgD+dQIcEKe9GrUtLOhxj+JW3SdClJW2ZgoFwYj5OJB5wzwggamctXUQJoRx1Tqj4xBZlunYWuoox3lFwxIYXhrLIzSaEfcSubELb0wDcNeVGlpvXsa4RBvl+2xGfGnX06C/IG0OtRmEaTU+9hAZpjMhl1Mp8EEVLxAvZF9rcW1YCmiTJZ0KF8zG15vBpwj+zxf1Hca8IxScHxKxrPGrRsZ6ArKbzi9S5iqp7MMIcSz0OQgGMezp4XTVIc0a87VYIB8875pa+iCB2WuUlNwzpz3guxRmUcOiWqW5peO3H6QOE5IrVfteyOo0rzfbiaWBHzuF5VzL1/cwcCh+TVQtV/bA2ivUcSEHxZ121JN86lghz7J29bqnb6OV9RfvoDuMN4JYlb0otVygFdP5zYIGoN6SSfrUujWWjPTC2cM/ABgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01K9aVBqXGhBYJ6syVnAbben",
+        "input": {
+          "question": "Can a customer on the annual plan get a full refund of their yearly payment, paid 30 days ago (by UTC calendar date), because it is not working out for them? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022305,
+    "input_tokens": 5667,
+    "output_tokens": 166
+  }
+}

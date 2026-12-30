@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1486.35,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Annual plan subscribers can request a refund up to 30 days after paying.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plan refunds are available within 30 days of payment, matching the Billing FAQ.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008502,
+    "input_tokens": 3266,
+    "output_tokens": 197
+  }
+}

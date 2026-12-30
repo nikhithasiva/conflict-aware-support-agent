@@ -1,0 +1,36 @@
+{
+  "duration_ms": 2490.259,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSiwgKEAgkGAI4AUIIdGhpbmtpbmcSDLeFskkVCYG37sRFhhoMEcfxgYDOnxr5lwbKIjDeu+4YzmtP6CBNLbcNplucLaJATDE7e4IrFsjd3gX4vCwD0A8dsEPZxtiBGLYkVSgqqAdMPRYA+c9dFI3OcwQHJGOtSz/qykj4s3YRRA6XRqcwJhsXHRTqbp+fwAgN5cuW6eOZQHglFrhyX4WZXADytUMTT60HFfyCAF1MG5Kqc1kG6fL3+91ghyoC4gSHGi+qahS+ByqPwuLJjjKIBGsnVE9WTZZ3mpsfzckjPnlraWbYsr9ef7YsOG2TvCVC/YemmH/EbjANxwpRuq+ycsQEhkNBHvY3+4VoqSm4UfAZlHcshtK8OIA06KmXMPed/A3BupBisD/+cC9Q9ZbY1k/H5zJDFCxkZXHAIBw8h1QrrgVyvAjJpEQcCsdN3miHF17atdFKtVLNbqULJLsuc0JmWdUrBNtFtCD8d08OEou68Td8d0c4vXneoeVzxEIyEAuROY84w77idnATyT7ipHb7DdcmBws5s/MqjLMjqeqDpFF2jUkwXftJpUVPPGWCY/vZc2IxyfOHpzm4VobrZE53K4dxZzcG+2YWt2fGuZDC0AQYe/ZvUrqrFEo3z3EjL/LaDp3BfyAR3m7hOyRxffenHaeuL1mKGmPg5GHfOAw1if4FnMqWoS4kIZRSex+qQwxEXXQXikWQvGc6zETugAt5aYEVPwqAr8gWw6/J56jKKmpGNljRAho+7xdfDytjjKw7dd7vxL3ARN6u0dl/xR4GYvoBCVdJCDE/s5R5RdpN0aWHZxQr3p+WvEhUvMIhjXg2+7qZw5Zbyr3ZKxAUYmV3bAxnWjL35Vdzw4hKdbjSXSjziuJtgunQ95dsRqoSgpbjiUYj61vhZd2xz+eknGepAG1A2az9E/SjO8JpUcGcSPn2yqFeB6rnV8VD4xM/en3nWWmY3PAfmfjvjaj7ARMRf2n2S+HfeKjxWdnWQIJmRcsreLVN6AewPlqPmtJfZwVvsuyDrG3SO4UxIAsoUo0OpEzMf+II9RojdRs5OMa4QJ2bV1BHh1IY6gpymq7HG1aw02f74gZGEK/kC+2G2A42A95Le/JEOUVuf9UOjox5Ja8LheBcVr3u6slmR+uDyV2M6ZzJuntwOcBnFHvPB2ohwa6iVz9m5JF3v6HDVlqe1MD5CtdNL/YXv9JlZlJa2jFmEoiTq6yCUOaY/UyYwoCHkn0i70XDXY/i3YP/E1J8SioCd6gOoqKZZP+2kbCmsYXrrQxycRwihmwPiVk5+mHbG24BYnDNue46WpM3XeQeNfQel0REkKMiaCSGU+QmLwALfdjCpbYnzeaL1clYQf6mmPdSuUW/FhRX1L8YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AhCSSKCh6owYTqHwYap9cg",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "No. The refund isn't going ahead at the moment. The request I sent is no longer waiting for approval, and your account shows no refund on the $49 payment from 3 May. That means it wasn't approved and hasn't happened. I haven't submitted it a second time. I can't see why it wasn't approved.\n\nThe billing email change to books.handover@example.com is still waiting for approval. It hasn't been made yet.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0071065,
+    "input_tokens": 9371,
+    "output_tokens": 336
+  }
+}

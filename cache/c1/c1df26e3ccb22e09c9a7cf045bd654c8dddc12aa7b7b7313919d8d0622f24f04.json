@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1577.09,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0AUKEAgkGAI4AUIIdGhpbmtpbmcSDHPeHvUHzd7CBOOzahoMXU0kxUS++FdmhsUSIjAT6W1wFPtT5RWSvfI5NAUHK5+eigmC+sX2jhLzp8QVFhz7cceaQfOp4tk3ooDUXRcq7QTQbpg+eTZybC278X6nn5LDpwCRlazw6v9kaedaYot9gtVZS4gwOiG716ncmPaQi6/BL+2OP1sMNughosS3xsyAfDX1IZKMyIjmTmIgWX1xX8Ym/z/6I5n4hKyFA43hqJWwQa2wX9SsgiLDC/s/VBXHiTid6V3GyP7WfvKqmXAd0XiZMoJNV+1dBmO314qJJmfQpW+mWVbY5bNY/vsSzF9btdD6H7eodCJl0XNN1dXMR1rIm59rdHsTWwKuYsWttSgb9hDqN3VL35aT+0t7E5ftnwkx61fVfuuEp8D1/PR5YQ5YFXFWpbJZrm82Awb1x3iMX+ZaVJymEQoytbOEMJO3aNesvMMdTTb5CWmbji069uowBKBrmk/+FX723cWK85r7aXHpwL+TbJeG45brGSrOkDdw3MD/vgLMhEgwSpg4QCqaB4BkHB6Q2u5BIC19eVXatiZEnWT04bPCN2gcykjZ+tK822x5vq8JV+bxU9xFUgMKfEAO3RXqg34Xdy5eoABhXroPOHwA/zbgVpV3uL5mGImt7cEekxs5a+Rqca5HkFX2OtIBJETDoL5rydjm2YEvxh88onlj5TQ39NkdmlP97jwlugXxAfpTEDg6AcIN6pXK0earzIvxIKNafPeOhBvMHiBcwmCR8SUo3x4cBEujItmXLByGDwuwsoI+i8j89ukRnuLWZ2aEqlQblICBK5AFi3zQwtpYbUT+hdO/yZeQVJv1jmW6yjb2yUh1IjP94SQViGQWP5bW507/sp3SnHaZYQGxgVM7Zdgi6M9tB1QzumV4Fk1g8pY+qMwasdFYSGsgjVvgaUUXJZ5OXDsYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QMjToScaRfwaHb28SDgvPU",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of their annual invoice 21 days after payment? What is the refund time limit for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015WECReFqDJpGcALgUHBRUQ",
+        "input": {
+          "invoice_id": "inv-3191"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035748000000000004,
+    "input_tokens": 5646,
+    "output_tokens": 178
+  }
+}

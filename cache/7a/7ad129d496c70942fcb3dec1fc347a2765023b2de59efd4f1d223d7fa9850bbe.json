@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2564.614,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/AcKEAgkGAI4AUIIdGhpbmtpbmcSDIdyEdqW5qGYxfXKaBoMg7++ABfXeqTA2L5GIjCpKiBOyP6vGMWqG0UJtNlko1u/Lf4DpVBR7b1yesFpoh8ydjeadfiHffeLFtejaMIqmQergDeQIW1gSVxq9NP1YayAddLswDZACes3dIQIae8X88eA58FnTe6bcXFdml1Uu0NcKK/MczWCbWz3kBVXUJJhF82cXXy2tuEyUvd/IglfchPx5fx0CZqBeV4aAUJe6tenfjx5jzAvEYQyhAHsPGBqm3PQkrAqBL7NIejncRJKHQziECu1/MigaDbjnFd+m8fAc0i2XipUyJezb0/gfjsqJEA3twCUa5b3D8jH0ZYIcbHIQyNnsTBw5GazIuSJ1jifq6VKzKNXWVCKgs2hCisKz2oQveffpSE5+ZG1U2HkKDCsPn+T//34WbVSxrsJnRRSySdIsbPQj6OKq6Ji4//2VdAVLrWuEaVKFvpcUwre3W8492iV8iiRkr7gXo0XpPI6LgxLfMPX3A5W+L6FNfK788F6JCFO2mb6Cc0V4fRgxhhra+Koih/xKfxdmfX3yWfT26J3dl717NmkDKLjHvbIhKzo/+dPvFilTwmmlOIBqQqgu9ZGLVwvD1SeRCqV77BKbyUHNJ3eqvNG4HtGQ9YRruy1HvApZQ7eyDYPxSCPY+XNNYDBAiQXg7kySDtZ6ZfLsWGxxYH9Kgy0yIOdL3mnBUV51eLTydxVBJEewzZ2nJ2t6dGxE0l6fTD3anRu6hOHfTOmDp3qsum9TFipYMv5Mkz5mVY5oH7d3H6d7h1UVaAEeRwtX5T9zk4u3hJWVmCkajf/HsX2IV115+S9LKxuPzExDdeeVySPSEb/jhbyLcn8Mwf3fg8rrlq63Mvcv97l3Ufwif0oWP4syiVGv6kPvANteMx5IoDvxOhUPM5HzZAwfNH+69RccofdEenenS36zHnuno1qicyGzL4gOSNc6/icJclm0iJPOEaaZxDbqZ6rbQIRCcaSltyXJVq+oV8TieaLXWSHWO152dGnltJYP4jewEl4Qs4fitUC8ljZy66SMYsGf1AZDEJa5DwwWUySWt96pEhmxhVgEoA8ddXPUq5OGYAhOOlY8JYLO9sGp5bc/a71Ke+3sYBQuBdd+67gk1ffpU93m32ff+qPA2TotG2MP7aPnKfGxAWs4Fx8c7CbqscI5ZO5LwuwptEpV/9TOsdvCnQ4ZQ3MwTJLiyoAWOPoKwUEr4JdUYrO0KNzpLO+AgYDC/PiAM3xQuJQpwnS1oaqh4Vsmq25/YyUTPPHvPnJheAX7FG58iH+eie/ilqNMWeKPk5eTG3h08sgvcWqZsioR0CIT2EYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KZgmXQSvpxhyHKDUf8NzD2",
+        "input": {
+          "actions_reported": [],
+          "reply": "Here is where both stand.\n\nRefund: this has gone through. Your $39 invoice from 18 March now shows as refunded.\n\nBilling email: this has not been changed. The email on your account is still the old one, and the change to skipper.accounts@example.org is no longer waiting for approval. I can't see that it was approved, so it hasn't happened. I won't resubmit it. If you still want it changed, please contact us again and a teammate can look at it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049072,
+    "input_tokens": 8126,
+    "output_tokens": 327
+  }
+}

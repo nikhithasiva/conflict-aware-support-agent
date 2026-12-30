@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1469.544,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01ComzEMqdk9mdMyNxgrPdpp",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-3033-1",
+          "invoice_id": "inv-3033",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan asked for refund of latest renewal (paid 2026-05-15, 3 days before today 2026-05-18), within the 14-day window. Full invoice amount, no prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004657,
+    "input_tokens": 6492,
+    "output_tokens": 236
+  }
+}

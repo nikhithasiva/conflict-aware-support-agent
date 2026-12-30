@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1334.817,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0gUKEAgkGAI4AUIIdGhpbmtpbmcSDCLlJiY/+xxKgBdRyRoMGsxr4BaPwUoIWaYbIjC9OZmgLYV6FP/EnowbJFL94vVwKb8TIC6jiwf0W5xMEVnaBgaAnfs7XsAXd0Tc6JUq7wTcHGdCU1HAEf3moHqcmv6y2B0EHEVLSdurOIlyQEfDD1Qx6eiBKDMHK2KfSrHmnUlQubZ3qnZQfPDy6htX989Czde/l883EAifPp56VJSCVW4i/xoRZOdTSf7HEth5/9LxhBRQP0E5Uj6M9cuQ9ApzLY443KGDj/5ZQEW2DlM8nKdDUYHOTlj6Cl6e9KaC1gNOYWd3zY+QovM+wQngyFl6EYaf6IV3GMPSlcJSXjDwQ/yFeLbMKnnUNFDytQSrirbeZbhiKLozaE8RbvmEccYMTYqX7fWO366C/lcDTVo+JDGgDKWh78014X98fE1Q7YuzmfyYJhYK/zCGjzP4/zWzpdAO3mzN2mIL44AP6nEIZuKFDJhQS2+zgK3m26SvSbpouuCMut/+ZsJgMV2Y8SlrlMgADCnWSIWSqoXb/8njpgIu3sMBY2qh7/9ekvwFulGZPbIWz+m6u6vLZSXwjpZ+LyGeI7b6AhVui/aLvVSa5Iqd7AEfhdouLaO9X/Uj3KhT4YmKlCunloAYyzdYdqRfK8EegLa4cQatUKk+gdc5/o//sDuIYM/r6rrK199gIHz2wDZdK2pLBA8TMQmmaWA2YIcGrWN0xQL23aU1Ecwj1KNyyGyXrFI6inTdQgvBggRxJ9jTd4Y1g5bfjUlXcQG476LHHJbFsRAWhNtQcJc0RqKTEtUv64oWQWTRwel9dnEwJnOJ8UffevfEudu9XLr50ZrbpKN7FkeGtiGuE7NLO5aYPCwxcRzxIB5oQYLil7jI6CY3Whj9S44TpUw7B4JBpJkamHhGDizbABDp87pKMXihFdWSDY4FiM4mBw3pdxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LVd4wT4bvUNJXq6AcKdCv3",
+        "input": {
+          "idempotency_key": "tk-105-email-change-1",
+          "new_email": "accounts.oseiarchitects@example.org",
+          "reason": "Customer asked for invoices and receipts to go to their new bookkeeper at this address from now on."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023556999999999996,
+    "input_tokens": 5419,
+    "output_tokens": 181
+  }
+}

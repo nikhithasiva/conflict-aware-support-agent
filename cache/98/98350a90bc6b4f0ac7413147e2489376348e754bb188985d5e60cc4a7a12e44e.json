@@ -1,0 +1,22 @@
+{
+  "duration_ms": 561.215,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ue4XwLushNqephEUEyFp65",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0008053000000000001,
+    "input_tokens": 5177,
+    "output_tokens": 28
+  }
+}

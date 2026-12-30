@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1561.34,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Hj1pwqmM8DAUWYQDUSdf5p",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks. I've submitted a request to change your billing email to marisol.books@example.com. A teammate needs to approve it first. Your invoices will keep going to the current address until then, and I'll only be able to confirm the change once it's approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031541,
+    "input_tokens": 6167,
+    "output_tokens": 202
+  }
+}

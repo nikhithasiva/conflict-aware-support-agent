@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2137.677,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2gYKEAgkGAI4AUIIdGhpbmtpbmcSDLfq2p7ne3DP3To1DBoMVcJ+DBI55GDYcC7sIjD9lQWuvZL7q3Fn13+g1eUQgdMjsNHoF/cXt+5KQxifvm93HYV+1zQbMn19dcUxJHwq9wWCaD2u9AmvKxBIXGCdTjFS4LiY2UphgV+8tn+NLVF5Z+9Qezmehs4LvrFD9d2spCNsGUtFxpMI/ZIuKxVv5UzCjMuCrHeCcE/tzWTFj3iS6TZK8IxNh7PW9TEVtxCjdi4z2x4X5BIBuG+OeS6Ffb8jST8nUSXw++12Wp8N/Gy9bih28m90yNoqH27SpWHAYDio2CYm7r2+U3KfNBW3/CWuOOh4aFYKaASFYSs2GEeimnSQ/SbvhKa3ADFTxBUuTo7diUzff4lj06YpVAg5m4/ZzA70HMQiulYsadTge6rsmNiOJlspnEsxHrbVY0PvoJe/0CcoNs+ZTcUotmzpAqLTVbdR7n8a2RTU3evT8dryCHUs4cWR8whSDMH5oBN7mM0pUMLrMhJe4+J+CjMxfdYsyVB6puNj2HiOrGNECIqktafkxElwXre/Wl8r7oW25ocndpSMgS4s+UrCUQhaA6UkxVQvKGuNgrsze4etsPqfGYhjA27Zy4XbGqaCb/mRL8vJNCD9xj5sxib7lBDTwzoZ5iHS41lv1lys8vL5qEv6CeDj/1sjnzHhni9jbgyDl1cSAm+q2KaqMynTzc3LzUOrgDLsTmQ1rfjIoF/19cKNO7p74zmSFW5JKXWi+q+J0chOvbZAu6n9tlos+VuPVn6ja7WS+vWPWPEYcVSLpqIqIruTYL9FUNITU/UlRCh1b9iv8D4Ouz1P0d8GWAjoOzmdk33BPopw2d4BY/CMfKuDStCR5e5l+Uavj7fHTyvBqL6aLJJCyBcoFyvNy3PHBCD+tV64Sndkn0upsLdYx2x8jlgoHEiQIV3wlkYdTAtGXUwtW+0BfJix/Z5SxjkDBppuQetFhh2yXd9WidORnVxfz+p76GbB4RCr4HCxbeUUJR60GTyWQltHD5p+B4UkyEvturzmg6+UyHleHfoA8YNdkZIwhAcn+b80RFexpsFnt3Eco7Ie4nbID7+C2E09fVyG6IoscNAo1Yx4/nVxeqw62jTaMBuHibwYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WnSGkNxdb4zRazSS3ADrQT",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2022-refund-inv-60222",
+          "invoice_id": "inv-60222",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan asked for a refund of this month's charge (paid 2026-05-14, 6 days before today, within the 14-day window); reason: moving to another tool. Full amount 3900 cents."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055888000000000005,
+    "input_tokens": 6690,
+    "output_tokens": 284
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2212.971,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDC8PBJksK3xvggFx1xoMOLdgUkJKv7GWUNK2IjCIJA7pAeDS1awjt+P/UCQ57LfTmjxKEiw38Yql7fyYWrUyBEJNrqDY8G8IzxLfbF0q+QVNDCVFsFgdlXH43lMQq1yLg5Zp4X0WGPVrRtRk6LPYZnxwgmFnayUriDBi3I2Uy9BH13bHUFrhNVEgezj6rfU+IhFnnuWbjwmE1NNsIpTiJxl5FVHf0l9ZDXy2HRqn4tEIQNbF4sU2bf49/9p8HRDOPqQHQ4kbM5ZWb/gxlkxjG9ICp58q1plT7odkQBkg3xSBvXoL6hJ1L4tt0mmEGHnQAGz4KitK+pSLmeiymUOVzGQh8Nhvkbl4QYR3cU+iSjHhFRsbGcpbmtDtLy0GZ7dufrouSwZ+MStwzqoDYsSEvO9tqwxJtoQAY7nSopnZqvKn+aEEe2zPzxiY0XJAmNJ+42CGkejXqZWaN0obY6dn4AheJIjDH3kdffNPRJWrzmT99b1F9FR60Mo6ntqwweRFroCMDx7Bf0W5Jje8k1TOt//bL5IBjBqeZJygKcMtxl8Chm87D7M1BQWFe0RbtvJ4FZ4Y0/XxbE2QfnL5UpWExyL+t9sVc/ncKdNcNbJSpvbkqQwyVzSaRbQ30faOcCDfC4DfcGTq8+Wewm5yxiopoXMsRjyyObGN/ulFItAmp1m39iHNVNkHlzUVEalRln7Vrijvnlr18Q/fExhJ+nfkE0rw6hfIuPphumI9tDPA/zjFStcW6puVHTEY0QGfL++FlAicZ65x0/VlXKcunteMNV5+2m/+8GoCP/Ur8Vx74MFnbGkd0IMrxXHFp7KB/t7cjdGJ28RtYBp5F10IAQRK0nXiBUpn2YpZlhwtvvvBchtF04w/DN8Ug1+bwzd8mNxGLL2cI1zzWpJrj61LHMqvIj/URX8p9c/lluh72a29ea7kjMZ2VXu7b0sln12x/xxC+r/T99NV86st62ePRFZwk2mneAzsHtNOI7BF3uHadC1TKWVwo/EGm3wLtL5HFZDvaU81ZQURaSlpctDYO5ljcIzlCgAlGdEpLnK/GydoU/UXqS0md77X5SHx4a28k2N9WESXrZOKYoXgFtDe6wu03B8Pjl5mvcMNDRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T8qdkf6nH5zHkxuwYYGHi3",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "tk-2010-refund-inv-60101",
+          "invoice_id": "inv-60101",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requested a refund of the full annual invoice. Paid 2026-01-30 (UTC); the request is on 2026-03-01, which is day 30 counted by UTC calendar date, so within the 30-day annual window. No prior refunds."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0054874,
+    "input_tokens": 6376,
+    "output_tokens": 319
+  }
+}

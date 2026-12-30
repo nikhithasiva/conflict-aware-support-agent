@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1288.093,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDM3MADcygRD2qPk97RoM0pDB6nyV+H7/IjFFIjBKD/e9FkKvSUvbppuLiOfq6hrfNsoCbnhkmrhXDnF/XyVWHzjszmtxk8Zv61RcYAEq5QSLUcmjTvfgHpQf3dlZ6sKF6oadf4WNQNfFP1pIlgAMpvBT00hxT0JnArAYlbPKwwukGIoqsDHwN19RzWYn5mZAg2ukrfnDtB26paLxxgOtOdokGZFwteZ8s9Ordg4iDjuorYPgKp+XIh2I3LrfhiJ6zePfLoZpf28DCpRSqB5NMG4Sh/0jV9uqhT5tKcXci+ewB2OF489h6K0xhMI1BpH4W5BU2VjKadBtPBO4JvAdK9JJXolowl6GSU+Qfa80iLHHfTSwcxOrmY5PX9MSh2pNMvE7HlktZi3eWRH3uMzgaqeFg7LzyjNUDhvC8pQNl9smkBceGa8nrd8C9JDhuItKGVn8/eFm92Dam0Ykl0ADqw5Kq+9labLQ5Xq8ljDUD9CE/ZJ4Aa11ePILtRDIZq9IrKDlQc958YSLfg7z9IbIPrYBxlVldcXam1zA2+DkKHS9sMpVVlLXyCuTU4bIsWgpBka3VKhwKc/baZW6PBr5SRGhD5xbCKoHi/16cZ9NUo4OlqduR6ssP9o6qGafRj9TrM+YQWEz4Fg2UEs6ELqG+Z1JPHnQCUmssWg6qyHvy51B0WKZI1hBccwTeBsX2yXTXmVogKpYcKgzH5r3pjkpnd9RJ0JwP8v+ucx5lxYOWi78fdQhb3zY7T5aCI+RQJPhYLCeFeth7lFgt/sFN4PF4/FPdGCUaPIFvnhmh8qiuOxAPRLQXhyrJWd2EbYcfWyMPsi7aHVnP3yOSirA/YfShnk2eIPk5htChsYF979wQ+TMLp+yW5Y9n+lSoWLXSM8ko1Qhw4QhOwSwqhh5l1M9ztyjCEc/GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VhB7jNbkSV7obemRxk6EA3",
+        "input": {
+          "question": "Can a customer on an annual plan get a refund of their annual payment, and what is the time limit for requesting it? Payment was made 9 days ago, by UTC calendar date."
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0018491,
+    "input_tokens": 5653,
+    "output_tokens": 128
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1753.362,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Monthly plan refunds are available within 14 days of payment, so the charge paid 7 days ago is eligible and the one paid 68 days ago is not.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms the 14-day refund window for monthly plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The time limit runs from each payment date, so each charge is assessed separately.",
+        "quote": "The window is counted from the date the payment was taken."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009382,
+    "input_tokens": 3321,
+    "output_tokens": 274
+  }
+}

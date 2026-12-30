@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2333.154,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwgYKEAgkGAI4AUIIdGhpbmtpbmcSDA7bI2sEx9CviWwbgRoMcgTrvHVcm9IobwOKIjB9MfynX9YMAluvc1891by3pncX4WjGDO3Eu3EiSdCvPdUKCDuXkDvFFmEekKTouvEq3wWTXGICcY070W0bDz2vKu9imLxVLbvQckOiuhB+rxJHaa+j3t3zR+nmu86mUVYzCN1WnYsn48ictz99nArH3S/HK0UjPKA0dEI8JOLua8MEyJTm5WuywF1o8oA0b/DVA2Ss1rZb1l3Ayjjb8rlqAbFCKM0FnDaN89QTrDfXjIvdfyMksHS1V7YR/UsFQRHqi/v8oZxjGm7h87nNbls0eEVGVicod9wczvBd9SaNWt5OpXvh/vbGKb9pzM9RFSvNHlpfrEWhW2GxWah3crY4jEJktscDqttkN7FzzrvrV2v02b38SrTxZpYRB5aEqRNDOf2mXch8TtVe3kFqGNcqG0si9JGwv5bRDK7J7msT5OgmpTbpMd6TWoM534iOBZe6XjcNKFZssQsg+Ox3a1DyXO3mgudV4LjSRuvadtdRZoFxItyvCm+ueQnDNcmgmAXY3ylkbeI/fDuGMvPdJwrdc2WrBEoO21ycLJF70EYZtnFMKL5Zho7c0dQHp+AlEz93A1Jnd8Ud0L8Dr3RedycSwqN5kzH4suIdNWUKAgx9HyfFUHQptDg00/tRxJzjgSmU8XZLokA9ea9d5eD0Gr7bL3zbEpyvEaqjhSHDXuQq1UcjFnAlV03h8wyUfY6M72XeeKNu90pS+VzOOcL2clZz6UMVLaWwtoewPyj2pApKKDk/dQtcZWV4esLuYTIVpmjA4gPdFlkDaXwaNpB3MD/i00sZf8FMeoc3dew9AihiOZ13U4OxU7GoXyE/kFB6Wc8rj8JfTNRpBMKdHpspE4HdRPG5EcFPJhVlqIecoZFZMAzbpz/NMkYrhswWM309KtZGlN4Q4T/ZDTYs3klnn5cK6CnUbUN0V9drAgY4Utk3eK5zGS7p69Z9xUSCWRlPqpIVuc9FNTTq/ot7j6btOq13eGE0Q4iNrIZmfaESxpncFoEmuY6gDCdZJkp0c+XQDrRQCq14tYfOY/CIA+tQzsyYVU8YAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Rtyq8CT7Jjb8Bkg3RSqnKW",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I'm sorry, but I can't request a refund for this charge. Refunds on monthly plans are available within 14 days of payment. We count days by UTC calendar date, not local time. Your payment was taken at 22:40 UTC on 2 April, which is 3 April in Sydney. Your request came in on 17 April UTC, which is 15 days after payment and one day past the window. Your earlier invoice is older, so it is outside the window too. If anything else about your account looks wrong, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049818,
+    "input_tokens": 6272,
+    "output_tokens": 311
+  }
+}

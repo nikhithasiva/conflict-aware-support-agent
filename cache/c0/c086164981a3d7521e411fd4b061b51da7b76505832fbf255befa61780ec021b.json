@@ -1,0 +1,23 @@
+{
+  "duration_ms": 5769.03,
+  "response": {
+    "claims": [
+      {
+        "article_id": "partial-refunds",
+        "claim": "Refunds are all-or-nothing, so a refund of only the remaining 20000 cents is not offered.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual-plan payment made 14 days ago is within the 30-day refund window, so it is eligible for a refund under the all-or-nothing rule.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.01466,
+    "input_tokens": 3375,
+    "output_tokens": 791
+  }
+}

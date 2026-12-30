@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1175.69,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TzK7po8A1AkS4YiWSTpSNJ",
+        "input": {
+          "question": "Can an annual-plan customer in the UK get a full refund of an annual payment made 10 days ago (paid 2026-05-05, requested 2026-05-15)? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SRn9x8TsFkGd1xzZ9K7QFH",
+        "input": {
+          "invoice_id": "inv-60161"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021953000000000003,
+    "input_tokens": 5715,
+    "output_tokens": 162
+  }
+}

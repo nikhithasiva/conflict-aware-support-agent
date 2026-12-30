@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1671.458,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSngYKEAgkGAI4AUIIdGhpbmtpbmcSDEBZDpMU1CVekzQqfhoMN0Yy5j9OZs04LghaIjBQvkDYrZAW+VAipLVyqvAo3IVwDdOxwSwSoIT8rB40e6mC9ifjezyQ5lqbOHUPMKcquwWMZmxC49tITL7W8xAHxqVHvuzZFuywKikSpF12whHHAkEgCjud5kr8+QWT/fo1zxEMZMfpXwGSUi42kgkL7aYn142Oa+ZQ9Xjpb08wi7Fvuc9zN6z0dBYiJ2ZUUy3GCmDStkdjuvLPU4jbxe53ofKAz9/5+ysWuKjpbKWXQwQjmbFqF0ssBpnh+IvqsUUgrAfVN3ZYTo+0psDZKTCJo+a5ZiyTH+KxXRo7NLYXdeZJ3PyBrNUSR7tyrR1fmO40LehAPMpauqIoQZk458zJvc7O8fwNa65s3J+eTbz2G8elEVyomwsGP6bsM7yqIPDDz+n9F7S+9Y0Du8qPfMpRpaPMr+TrbubVML+jwGgvM2LZZzmDBtKZGUID/ftkBydPxtK8X583o3NC8CQuR7e4ANvw0Tc4EnW3iE45BZ4sQnYdllXzhR/3nI3b3sTcVbv37sx6rZ0dYhYHXN8zzuuY/OPRzioh8GvLveAjoGHQ1mAHHiA82TQwB2dnfepmv4gGdyoWYA0LouMnvVbGv7zGPuZ0hscrTS6xteFFoXXxes2ODLdXbWp4RpIE/u7jYSvVrf+2hqzXiuYxLPZgy65gVUtu9wQeRD2z3L1Y6baaEgRnS/HJdoxrm30b3FrgpKn2lu8veYPLGQHQ6fotU+PoRPV9wSFQAi3uDr3Sem5fUuqACCmv60aOxzMoTxfcgDI7ZDJ8jYJ12n9/DcVjRqmX0rC4HGaHJZWChYP9ru800L78Xc/66wtxfgz1C6fHJQHT1AV/jN/w69vZbuzGiwnLCnmmW4KFj03GES+JQR/ivExr15QxXZqYNN+Yc9AMpfgNcNRs6Ql8Py9OHlzMHoRchbfpXqlHTFFP6zTi7zreJA+Z8IHPTfhYsPAmpUmP27VBM3CnJZMNTfekK/UQqVWEpd/uHJd9XSq9K7ivW/kYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_012d2A7BGVwd5NDbw2tDv93L",
+        "input": {
+          "question": "Monthly plan customer in the US paid a $49 invoice 7 days ago and asks for a full refund. Is it refundable, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YRwPwNrwiP5vFjkJoY4RpZ",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026631999999999997,
+    "input_tokens": 5694,
+    "output_tokens": 209
+  }
+}

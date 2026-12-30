@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2813.695,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnwYKEAgkGAI4AUIIdGhpbmtpbmcSDCHSyJKX1ZgynT6V+xoMXJgMIdQmtYNvfAEUIjC1ZrvatLPOrrFlCCNJ7Txfq7puTdV3DQA4hMLt5f6fmNlwE9fZxZ36uqjFvGKChbUqvAXWxqX5p0bq31MJ+P9LtJAIKw8Lbe1/l9wzzZoJNklwMC0/dFaFlNTdanpQAjWRHhN6ZbfGnVBC9VL6Na2cm28M8SbJhi9S08XKdtP6I83M/ZWrGjN+QgGZ+kTcnu67OZJNpRLFsumxqdmWsqhu9Lwe74/DxjfBwP3uizYp218ZN4gYAMdDre9sbmklZpSebQvtNk++4SKWLlZ4Jn8G0Txc6DE1ipm4uN4WirfxZ13NnzKQROA+uu2U/GIzwFXUU3Qo4K1+Hah8N9eZqjMx6t5DOEqvsZFHs8NEjcKGhP2gvJCRCET9IT1LXismvljqeTmX+lW0sNissYQM4XqhPKVnuqHO3R6aFGUcjxBoQ6c91Ud1lXozXHRYTVgJZdrnr51ml0jK78hH+E9QZHTg9R79qMz3XnbG8lnZNssTmjpZXmGAV/wJ8ybFHZvBTqOb+7Vu2Ajs7ZqsQgiai7Z7G8BreJuDfrCmPcNaqnzdvLelakBPX8ZBkp+vKCsXvN2Ki/chFWuwJSztmkfa2f8tJ9fgCVLuGw/wEumv71z+SjnxCSbWbd74rCc42eUCO4LnX9bYRoy+6fCrEEe4Q3MU5AHgdEtZmwX8Zs5rlN+m6CXgHB0wVrrnvg+hP/ZORm8qZWwk7XBKBsY+HjC8XeeyZMgBDHkws2jojUMmWT4POpUtQB5nRdam6WNcZjg7NAM7xBgNRH7kR4rl/fc3C+kddPGZ2eYBwj1L8IAklEdFvSzK4DBeQA9dgy0pS+2CyU1zdxtIng30F4VKebuiLLV9daM0mUgXLMiAgD4udI0a5cAOkMCA5CJYhufRFb6qB9lzOdsuyNJ0DasqHYAINZtoj62N3Nq1k6u48dWfXM6PLRggoVz7sfxggtiv1FwjRQ8i5bs7pGQvKJA6Iaa+c3t6N5Ptrev8UpYeWWztP9jhGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D73mzUD4LYhTvvswz6ayu2",
+        "input": {
+          "idempotency_key": "esc-tk-109-1",
+          "note": "Customer (cus-109) asks where in settings to change the billing email; wants to do it themselves, no action requested. Articles conflict: 'billing-email' (updated 2025-07-15) says Settings > Billing > Invoice contacts > Edit, owners only; 'change-login-email' (updated 2025-10-09) says Settings > Account > Profile > Billing email field. The older one is likely stale, but unconfirmed. Please confirm the correct path and reply to the customer; the articles may need fixing.",
+          "reason": "Help articles give conflicting menu paths for changing the billing email, so the customer's question can't be answered reliably."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.007325600000000001,
+    "input_tokens": 6590,
+    "output_tokens": 355
+  }
+}

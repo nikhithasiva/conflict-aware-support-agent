@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2291.356,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS7AUKEAgkGAI4AUIIdGhpbmtpbmcSDGhtCcy0jqmF6h2WRRoMvW/ZHc9G8Qbiv06ZIjA7Uek1PYO54iuzkAbTLOULTJfCQ3Bk2+xTxp/Z7oQ7Um6ab8d4vWemXuxq0KWi3FUqiQVuqRCBJRjp0bwS0kiyCrFnK6QfOnxUzIujI786I4gJbbDpo+DIFMewef4a7wZy53Qy7ZZcGkfP4g9IJBXZ+US8UZHlVv+Prc8lMkoGipX2rVWxouBEUonRiaWHtj/LKdx40pVeTY/eWy44fRZHYS1oIK5ZlKr0PrG/bzDKNj3fXMFCBhtK6RCCMSNtT3GIpWiULnvfpKCdv+yT5GBcWLIWSv2Aq5rtFX/rA46h5X2rFm0GxVHFi7AQWo96UsQ9A2vBiwcqApKQIi9sAGs79GUH8SeteKAHv1zk2XuTUhOFXY+qx1BSoA/a00WMqylONLOJdNqBFlgVglbHBkZnpAf+Bs489oDnkTTGnVu5D+pb6cXZHo0e9WB7lYpyU9wzK6RahsB4DatZ6QdWz/3elTrsSkYUW6T2oEe567K855LnBLMjXoFewagXRuViuF6i3SNUOGJzm93OUinXREQTh3fbWTL/J2VtvIQ3i0UBJGlbTzgGRzcoH8BD0a6LLnYCqfekhxo/40XtdaZJzWFa7XYvAjRDR/2KQGfZHJD75GalrOedQ0mkWKAYwiaW42TyiCqNotHNc3RYcGpmz2C0iTZChU1k7O0Koe9vgHbdOpc2WNshPeICun/7ukqKHC6jFZnnwzqfUMLBEd7oQzX/3UUt1Vl/vgEd9XGrd+EssTk+IT4eb7eu5ZUcq7GFVF3mzAmQQC5dsxkG5WYIK0c2fHF4SGVEySv+HJgIOqOHNylXIDyQ/Zm1FNYNUS1zVKXprxFB5SiNwGHgxLvZQ3CwgZte586RMcPjRppye9i7RK5R/smAmnadlXtNudR7fyPir47qGaiE4F5FVFQ2jAhsnZztOy2aC8rg5CNcGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XiUCztvsGV4gW3EKgG6SH1",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello, and thanks for your questions.\n\n1. Timing for bank transfer refunds: once a refund is approved, we issue it on the next business day. Refunds for invoices paid by bank transfer arrive within 10 business days.\n\n2. Refund of the annual fee: I'm sorry, but we can't refund it. Our records show your annual payment (invoice inv-60041, $390.00) was made on 30 March 2026. Annual plans can be refunded within 30 days of payment, and today, 14 May 2026, is 45 days after payment. The window closed on 29 April. Because of that, I haven't submitted a refund request.\n\nIf you have any other questions, please reply here.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005831899999999999,
+    "input_tokens": 6421,
+    "output_tokens": 347
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 2495.209,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual-plan payment made 16 days ago is inside the 30-day refund window, so the customer is eligible.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Cancelling alone does not trigger a refund, so the customer must request one separately.",
+        "quote": "Cancelling does not by itself trigger a refund, so request one separately if you believe you are owed money."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "A prorated refund of the unused part of the year is not available; only a full refund is offered.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.00938,
+    "input_tokens": 3310,
+    "output_tokens": 276
+  }
+}

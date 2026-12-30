@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1713.494,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01VNc4jyrxD2VchX99W7JNyK",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello, I checked your account. Your April payment of $39.00 (paid 28 April 2026) has already been refunded in full. The refund was completed on 2 May 2026. Nothing more can be refunded on that invoice. If you haven't seen the money yet, it may still be on its way to your payment method. If you think a different payment should be refunded, tell me which one and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034203000000000002,
+    "input_tokens": 5877,
+    "output_tokens": 220
+  }
+}

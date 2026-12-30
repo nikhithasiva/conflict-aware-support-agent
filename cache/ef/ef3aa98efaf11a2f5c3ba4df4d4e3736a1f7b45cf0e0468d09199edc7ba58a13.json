@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1619.675,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Q23YpYk2973FsnTnjnS9yG",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2022-refund-inv-60222",
+          "invoice_id": "inv-60222",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of this month's charge (paid 2026-05-14, 6 days before 2026-05-20), within the 14-day window. Reason: moving to another tool."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004863800000000001,
+    "input_tokens": 6600,
+    "output_tokens": 234
+  }
+}

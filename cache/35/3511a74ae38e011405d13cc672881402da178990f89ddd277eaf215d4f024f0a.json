@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2807.435,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDC/WDJlwTov4+AyLKBoMzziD3I0rR1/RtyHBIjCTD3MR+VlEo61LvLPBiqsrkgO0qyVK80qPDKO+URczAdpIOFZlf1J2qY7WdvpqCR0q2QUrY+tNdj240YkjVhGLBETac6zAJCFSRGwrRQ9V+AikyL3wIec7QyGuqBcINqyCQC1kQhKKeO+p9YS1xQe9GBhXUsDG5LFbmxg8TCc8rPPqanmBDC3vp3j9RjjesThTOsd5yaSCPaT4Q/ogF5cNMztWUJ+wzPbBC/HrfQ4pLLu8Axhl0cD3tE6PMiWElvxf3RXi57M+FJ5vJdmaneNz5Q/Dy+OLc/4lLT5BQppU+/rbf5CHWb5GOZUmrboi80ClqZpqZyN6+zt6bUvIRpBtWDLipoYZaiBwS+WQfqDdc4Eg//gXpzBtup3rQeqHYJRSXQfK8BfTSUXkfqU8uRE5tccSOKAV9cV8Qir8L/HUev/TdDseNcYCqyrFzrVTc/Sz6qlnGVGOeASzz6AVgtv4spE9vI4rZD4zzVYtHoSMpy+wbnc3CaRETdbegzi/8htQpu/WDtlCLahPKNmR375lj243NKSjHTgeFEIQPEMqKql7Q+AvPGEPFGbGVMx7q3pP+E8nYAdf2s0p6w7VL0FLVJ2uMcTTlPKaZqDehe9v3YTj+/w+8mQlYtYar9XRWeDdy582nUj24PZltxLrn8sp1P6L7BwnXGGu1ZdFeqgL/ASGvsT77DHk1A6QCjLEwGv50n7tezckSJphK9cb78uGRXJoZDfcUbrsxsDB75Lbj0zb8QPNrXjrZ0f9Rz1jGj0TNGWlOxe09wetkUuFkViockhhLo4va+1U+UetYfJbFiwTFG3l1noA5cadIVQPSo7ZUWH9Mbc25ncynMg0N6p22V8VV/cO03/+03B1CTYmEsGqAs1d/nQ1KRe6FtZDYXhLATJk/QRCzWPdCFmGP49CHScpRiqbKXRpIhccthAIbS19+lwek8cb8qC0m7aiInHI9x8R26O/znSQIwbI6Ccv3oO5AqQOCf284cpq5FkXNCv7w32e/OgCJGloWfNkxjZkRWTCDUJet5jkJWgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013tP5PVYfDhP1CNQZr2ZU4w",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for getting in touch. I'm sorry, but I can't request a refund for this payment. The payment from about two weeks ago is invoice inv-3162, for $49.00, paid on 4 May 2026. Today is 19 May, which is 15 days after payment. Refunds on monthly plans are available up to 14 days after payment, so this one is just outside the window. Your earlier payment, from 4 April, is also outside it. If you've stopped using the service, you can cancel so you aren't charged again. If anything about this payment looks wrong, such as a charge you didn't expect, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0054912,
+    "input_tokens": 6334,
+    "output_tokens": 333
+  }
+}

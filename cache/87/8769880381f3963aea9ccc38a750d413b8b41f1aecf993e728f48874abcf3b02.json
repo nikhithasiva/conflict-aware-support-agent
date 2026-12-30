@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2121.885,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+wYKEAgkGAI4AUIIdGhpbmtpbmcSDOzQgGurasJDtIKTFxoMhW0LFWv90swm6FEzIjBn2Rewdepv8yu2YBZI778Bc45WhEnsqMIdVv7AaLdMh0SL0e407TJjCNE+x4JIWm0qmAYkOvhBzVYzzfDzSejmxfmvrngec7aeh34FmfxBIbD1FNk2oonSE+QN3BdnNXTydVtBCzWGz3lp/UXx+3HzeK+UH0v/qx4KQBr5Bywa0vyXwt7i8WUOFWDhBz2WlAMpIJu7sfZwHGeV5FSwwSjez4GgVWBIOP+Uk//Ci/iVwiPDZUW4tEmHULtoWmelY/B1Zj1AJoUc2d9Z1aOmikxIYwFCYlpY5azwUOJaGlSivovsB9fIafq09zDiB0bJMwD1eOwZG6vXU0vyro0kiN+slZKDwh9u+Fyen2l93b105YX2Q/s09/wQlJZXWFNi31c5MHsPbMDYuXFUN+R3y8QLIkL1aAuUDJLii8IrVwEYyKPF5Lx6t4P7Zg+V7eUSvdGgN/JA8vhrJj3Vrd8eCKcvZufj8RQCfF2z3zBRoRXVhxXF3JDTUjN845FQeI+CbjcqjKssVXNXeTZi2eBsjmamtIWp9U+ZP8VDc/S1fg9KsiYOiqLsJH03ZHcBSYfAAJULLuHwQ01sJGJIJD8RsY3+Qm+Cfa3eFSRkKdm6ni0I0YvdrvAnABBC0m9/VF3iEROBOOt4KEr9x84ODhz46jHP/VN9+hjNaKtulBJxYFQ6OkwNHjgubdqqaKFzopI1gADP3C8iKi6ggt4ezQKWr8bgrzysgzsf+KgwJRvwzN8m/cso+LpJ+4wiuXXW7mRNvnupl1KZ7yhYbPWviDkwgnSWRw89RWod8hkigYQqw18iI2VBpbVCNn/oIx4Ts5lC0iF2FKa6Y9AodVBZ1Aow/3YpWDrAyEmfQ0Sjqdd0xUEmK6OEaFXaR7wcFvFd5N4BbxASo0eIOB+NMe8DPtn43xwxa28ZqAieKs7Q5MSDCp6sUh9ifJwFguFtjCHRCy8NskwTTPmRyAeAACEqX6E9EgKBGDQhOw4qJZFxA1rbbrZgIHRvRJZnXqEXrwAZ0b7QwmDzrh01ZgpBlnb7KmYNCyuu8y1WZ7NSCebnCd2uogpcBmcsRpOfs3tHSSIKLEY7xSzNGoVaIWQQCPPaSYH+YT3ZXBzrjsj3dnLfZ7EYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DmfW55TU4VkiBPdBjJKD1W",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60131-tk-2013",
+          "invoice_id": "inv-60131",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund. Invoice inv-60131 ($49) paid 2026-05-11, 7 days before today (2026-05-18), within the 14-day window. The second invoice inv-60132 is open/unpaid, so nothing to refund there."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0055607,
+    "input_tokens": 6389,
+    "output_tokens": 325
+  }
+}

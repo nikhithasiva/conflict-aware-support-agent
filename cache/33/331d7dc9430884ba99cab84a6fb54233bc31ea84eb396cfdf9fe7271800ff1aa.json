@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2401.217,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSxQcKEAgkGAI4AUIIdGhpbmtpbmcSDFyJbqrKJ0R2vOvJQRoMePe9Y2TuiT9htoQOIjBIoYslBOSejtjx8bPv+ccwKw8q6Qq4VVC3+n9VhnF0aOIwyONZfoWwSw2WQBzU2gEq4gbKclJC36MPXUIl8DiJ2fJ10VG9kN1bzuCrLueGeMQ9byOv5E/NQO/G33wW0u9U7fVjr1HNc5QkDrjAKgQAZ8SQZ4u5psATh/d7jpHe/UyWfnt0r7vpqqtAG3YK8RSJkRgtyqj7kDiQlkf9z2JgpBCOKtmKGfKX2C2wJ3vfNbLYxYPwG3FVqiTK30ttJmRF2APRd7mEPOcdPJWcRxBe/4zY8cRN5p4BbdixMUEVJoqZvtBl+nwaj3JUZDYx2DTgrXbMvstqu4plwvWAS4jW59JBqXA0+bKa+hKobIDHYbaZ752zB6tGccZVuehMsfXQUnFwzpGmfNdvBvS/63tgNACpVdP+mn9ncxKnUqOKUYXX4klw9cyeNM6Z+zdWmHCFrpwZUtKYP11RYpqV9MqBAih5uBd4VK6A1XAlVzMJnpIWECRBudffZbtqmEdFuy1jcKIRXhBM9tDOwxjlvoIAW0SQcqdr3F1yGsaIRgnFONW7ulUvkUClUUsbJ1qBYtrMFCDgL6YWPlsaXZjpX89XAYecGdzzYYnepPAgBTG/jVjI6hhj++Ck0NA3y4yjRU29cdSx/mnyziWME7iVMIiTQzETDm29z2wkt75cS6cZfsKeMxCdOpAlxVCDP73I/yHAxdwhDqMgFHyTf4sO8ymLn/6up1OcfiXC1usCKNISHj0898BsSE8ri0kZ4fN1a8A1QqA2+edjyWoFHtphSfdkwpfOi+88mjncfUqG8qsfdUcVxIDOlm+GKrOTvnTcCLNSJi+JJaeCQ/pSwr5ZOlwdffNkIHXesHOINguvV9BAf44uLGNTmUampPZ+hWj+OYojNVlNVa/rtitemZUlSGEjMDf/cWSmDhN4bIb4KJC/3/8SraqHW63ctQ2PHvDl3PAyt6zDoZTIovu1NzcGkfqcQoSIQzecAXxxNzbgXA1edYUP/QoOweYwrXXyFoM1Ue2BHvPwF5V9ZBuQISpkKbkVu1CiAswBapRH6OpDRvPGvk2OcDEmTlLeaWZkARt85rsDbDzFvsbYYfjufELHYPRcoHhzRUXSJT2ZevYXrBdc0yj1sMCK42iusVlUgCIlAAPnroNKVZG1ifwyZ6lXPrc/oirTlAb9oIhptcOvYw8xOJQxN3bEiFTHPjzqL4MxGPl9n/gsFRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015mTuEsTkMVsbpvN71sAybq",
+        "input": {
+          "actions_reported": [],
+          "reply": "The refund has been approved and our records show it as completed. Invoice inv-60282 was refunded $49.00 in full, so nothing remains on it to refund. I can't request a second refund for the same charge. I can't say when the refund will show on your statement. If the second charge is still there after a few days, reply here and a teammate will look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.005407,
+    "input_tokens": 7796,
+    "output_tokens": 273
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 4046.44,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnwoKEAgkGAI4AUIIdGhpbmtpbmcSDOluEXFHN3kkj/l2yxoMhzqlMCaRBzSheVGPIjASoYXLAm7hVIE52sa4qXC0pp3RWobOsiwjLiQwzUUIZgngF+ZpZcn0esNV25b0sKsqvAmzCW5FuQkf3VgELKiThthhDCGpxOM1NWKaayQwRJsViq2HhgE4n5brOxjfEYyIlq/KFcuEOtdBe2KBO8UBPUukeAkrz35ZPDKc5bBwhfYSX/RVJHCa39MmcmVJhMGiIUE4rr2tWokkhE2dx7/gfR7oRuZw1p+qr2Gg5ZR/8apgHMc5bl63ISzXcdzNIupi7IKJO9kPisA1Hg4Q2oE2Cl70pMlGkeJ52Vt1AfcffR+zL5c9MZmDiJwvwOTxKEWCd6tc+Llu58XBeT5HS1ppLmI6PKUaZqA5ckU24EVXvGgJ5Rj5IGS239cUcOvNf9K+VXGpVpcFsjN0BxWmy1AkbjluFNkdQg9AM2XxEb9qk+BGitb3xq0ob7cVUfnRIzqyIjTLcuHM7gx84kPJpjxzelJ9x4XYV16ZpG+mB+yQj42bIKI90jIjJrBMsEVjekI4yWUNHCNhnWf+g1IDZIxC8eAMDPEjTt5Aklsidyi+tlIGpw2ZuLeEFJeQ7407lBqJxRR54nhK0XbQ9hxkIvKihjKtthHz9sw8+b1MqwSVl1fMncTq3RQS5IyPEM95D4NC/wIOOAdp6Pp5C+wWa1jCM0dJVinJ5Yk2LrU4pGV9R97Y7TKROp2T6+bzzZvUwsdcTyEfu/ALQYNhrVtcIKH9a7NRTgDAqEip527ehPm9iX4S8xMzT8qKcpO6J7YuqrJlC+ggLPPOWSwnA1F0JIKf2MJCxSkBsASY9rLbJ6aaiQXiR2tpBuozEhAws00fMrCkaT1uByu7ZF4ghnryVIl27hzm5Tidpj6xYcH83IgLWifHJozwJG56xzmdH34hLjq0ARwT8BsRDvxlu5S34wqdOAwrMvmgn+MOlJWC+neM7i+QWEEvz1M7QPXWusXOf6p/P3tkaxnCqZ258NIgGWlhSFgeqVKyvHLi7KiJkH92FdnWTlSL9E8eIAOhIl3cUkiElsCPRjBhx7NIw+gDgr1xSNnO69jXWbPsVf0f1F61StWNbimpKoEXsdGrusxakp09je42ZTa5rDF68enOKHKMC4G+UU/vyX6bZeIfZia/iMjoAltuYAsK7fuH9zGcjQJHGd9iJhbREBEYYY5N7xTLFwoqD1dqWeNcMczv/pjLNmiYh/CDytK1i3IjeCVEf/iN+nDQo03sTIq+JZ/f4QzYUJYFYk5zzpn12sCYO8Our8RZx9lm26YD6pBP1qTSoHawWObUzXFUQnvvROIb7p+DiLlzWz4HwlMfpoercbwuAgotFlBmPsTEjxgBjMTtHlHCJDCJPeZKH9kZCUPZByzBOfAZr7/zI4uSx2NA1YdRRdaltQgoM89VNyVeyh11nOYOdKxhbECrfvkj+YhhzbkN11VZuE/4Tgm5qLcHKLf69nI37UtHkg0sasGu8oVSjVwrBjFeK4ocD5W+T5HibuK8gsIV9AlV1mXu9UdPFEpqb9YyxuKaLpB6BJNaT7H+aToHjxo0BGEMaDNkwYgpZTz63ui25SvTjW1b83drdHP4Mu8PZ6W4IgkcvzUSVcj5l7wUgwwRp5pbld4MXRgn4XBflsoZsdCXD+FlCEsiQ3+JyGGO9yrP9WRCqILNuWbkE1TO0ytLfxiiQlOHwsBYswkYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MnWnsR4hxmzWqxh4hi5SNp",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Quillon, I'm sorry you haven't heard anything. Your $49 payment from 10 May is inside the 14-day refund window for monthly plans. Our records show a refund of the full $49 for that payment is already waiting for a person to approve it. I haven't made a second request, because that could create a duplicate. The refund has not been issued yet, and I can't say when it will be approved. Once it is approved, it will show on your invoice.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.006973,
+    "input_tokens": 6396,
+    "output_tokens": 470
+  }
+}

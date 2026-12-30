@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2086.6,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSlwYKEAgkGAI4AUIIdGhpbmtpbmcSDE06+8kj2B7I6FWR5xoMt8rY9MaZRoyfUBUeIjDMKwwZRFwU9nSLcWGCEq+ep9IarZ+SUP/TASND0pyS+8yotPDkD4aL/3fPLKXIDMcqtAUzZ6YI0apaC/lcBPp3Pp7TXH6+WzI91jfTaRbIjk6/mwmR8D/ykAoDsz/D7ge8WC0zJQsBbWyOFNLvvlFW4vQqqSbIm8qMBDGkSOenUsbzfKrPEYzDpwKaUkHpO7btXwjr/iqAe4+H5wsBvOmv5wR9tYUdg0uzb5KAcnGzcLo5hlERZnrc+5AORpWY592s2B2Qr0snY2XYEzIIoLrcC6A8vgITiTagxerZRJyhfGlbiOq0moyKo8StVgjgGd6Cj0qZqRDbNZkeA1CYhJuVLfBCQem2WbS2qelZ7mxTQAY0xdsP6jW7fZjscVHzcjcTHY5pnyi7AsC/AHl6n2Id2zdfzsWt3own1Vm7ARtdlkHWKfd59HqpKS4PgIeP+VzjNsrLJlyFL2K0SOILQPBF1XeydtCQsjZJMew4Mo/6sCfwY9CWNIcRxlU5sAGsW6j+O+qT2F5XklyzoBAK2wqxY9pYdIM+vtarlM79Srb0YXqvraIb6GE5Sh8Bu+imzfvrTt1zpRTvvOpxrSYbiNQYHUpUBz16XDP9L0pUfjB7DL9Vc+ohYiSgHacS6NNRnl7N60QNScb+bMbbaE6627gTNiUxF84SG6saGDMmTwmJZT2N00cQMlmVJMGciW9AqS8t9zjaZuRKfTLLl2ARpX7WWo0Eg0IVsPNwQXf+7GpOnAV2w27cuKQEvYsnnHlADKjCu3+pA1Wg/0wm8rLp2yvng9KZxac1ZSExRLaS7DfuMSvAyvaiR7BQNS0a/tbJUM/c8b8X/xLdlf4qoLK669BcOsa4mQ2UN3sRhmkBTP8nb154kCu8BI8ONMhHfSWtV0YKo1ap8DdFUKlbjRr7UomGHErd/Zg+r6Rk4Fh0GOfM88pO+dKXegIf3yU4K0auTqFKybTwl+4xHrgpIZP58tS4x8ZjrXT3cxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0156XktN7zAf4ajMFGJ1Wy59",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Sunniva, I'm sorry, but I can't request a refund for this payment. Your annual plan payment of $390.00 was made on 31 March 2026. Refunds on annual plans are available within 30 days of payment, and we count days by calendar date in UTC. That window ended on 30 April. Today is 1 May, which is day 31, so the payment is just outside it. If there's anything else on your account I can help with, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049455,
+    "input_tokens": 6241,
+    "output_tokens": 288
+  }
+}

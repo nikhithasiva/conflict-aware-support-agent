@@ -1,0 +1,35 @@
+{
+  "duration_ms": 2186.272,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01A2sf1DCT1WPWcKc2Mg7jgh",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            },
+            {
+              "action_id": "a-2",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks for letting us know, and I'm sorry to hear the business is closing. I've sent both requests for approval by a teammate. Neither is done yet.\n\n1. Refund: I've requested a refund of your $17 payment from 13 April. Monthly-plan payments can be refunded within 14 days, and this one is 7 days old, so it is within the window.\n2. Billing email: I've requested a change of your billing email to closing.books@example.org.\n\nOnce a teammate has decided on each request, the change will show on your account.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051497,
+    "input_tokens": 6887,
+    "output_tokens": 313
+  }
+}

@@ -5,10 +5,8 @@
       "repeat": 1,
       "median_tool_calls": 7.0,
       "max_tool_calls": 14,
-      "refused_tool_calls": 1,
-      "refused_by_error_code": {
-        "invalid_input": 1
-      },
+      "refused_tool_calls": 0,
+      "refused_by_error_code": {},
       "not_completed": []
     },
     {
@@ -16,10 +14,8 @@
       "repeat": 2,
       "median_tool_calls": 7.0,
       "max_tool_calls": 14,
-      "refused_tool_calls": 1,
-      "refused_by_error_code": {
-        "invalid_input": 1
-      },
+      "refused_tool_calls": 0,
+      "refused_by_error_code": {},
       "not_completed": []
     },
     {

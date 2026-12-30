@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1800.64,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ugn3J5Tn143WMDjmXaMKeu",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thank you for getting in touch. Your annual plan payment of $468.00 was made on 29 April 2026, which is 21 days ago. Annual plans can be refunded within 30 days of payment, so you are within the window. I have submitted a request for a full refund of $468.00. A teammate has to approve it, so it is not yet refunded. Nothing has been paid back until the approval is done.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038248,
+    "input_tokens": 6526,
+    "output_tokens": 247
+  }
+}

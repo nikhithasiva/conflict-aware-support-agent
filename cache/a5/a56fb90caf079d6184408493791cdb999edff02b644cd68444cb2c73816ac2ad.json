@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3991.385,
+  "response": {
+    "content": [
+      {
+        "signature": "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",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WrhYafmhETBN7gvRh2KLmu",
+        "input": {
+          "actions_reported": [],
+          "reply": "You're right that your payment of 6 May 2026 is within the 30-day window for annual plans. The refund request I submitted earlier is no longer waiting for approval. Your invoice inv-60261 still shows as paid, with no refund on it. So the refund was not approved, and no money has been returned. I can't see the reason for that decision. I'm not able to submit the same request a second time, so I haven't raised it again. If you'd like to take this further, please reply with any details you want a colleague to consider.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0075704,
+    "input_tokens": 7634,
+    "output_tokens": 508
+  }
+}

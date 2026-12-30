@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1718.463,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDP4IQWbgfu4ddIWUMRoMnRcNrvc3mzT8g1puIjDqdLWQj9jywGClzVuTfFmWsYOxOdkqLFGEvxGdZdOGuSGskZhmZnpw3WSPiS/j8tMqowZKCND+9nUrxPwLt960ZHsxXRRMkUaBGmYkD8/lwl30YKUaANG2cjazqGWbM4huOG+kAZCKmsXDQhhRxXzUj8LoXV45PqSm5RLuiRauI0CoyrU/TeOdUss2iTeLpcJpUC9Mx6k3Bj0crwD3eqSiDb3+23ZRYiksl5joTpoNOfFO/DXkzNDGYCINOa9eBgYqGP++SYYeJqLdQ/3tmp29RZE/2VofNJi4wrs1Gwxi1GRi59+m+Zx8XRKgb1UoO7zGJByefxh3Da7zXLigcwili8SuVaX3lt2/vQ4+py+I20nUe39MEH/Dj1tnSb6ze0GuY+PY5c93FqNCaQqpgnW48PYkubSMP6xfXzNN7Kmpe+mi4nlEAClyjDTUDsJMl7hjlvaM2LbqhS1cm13+1R139unMXlV8OAPmzdDDl93ONqytof4V0Mf5Xdua4IYugwTTT0lCM9eyGqZwWVxh/QlrX63c9dM8DNIvA9P8yyQT1tysQjZKFj2b9uq2+9rP5cxwnGv4PLbXmjYt6PhDUTMPu6K00KA/Kcr+MgvZYKsMAXoR2moIgcLeaZdWAvM2tTuetEMwr0OIP50c6tj1IZlPBxvH2LjfMcgvCkGDcdqkjLIQzjNIF+bO28VbDJQjh0c9t8+XTukvgMJHsjHP8uNHUwrRIy42/FlZTZ+Y7VeQw+U6jRmdoCFIV8nwAslPb9mh0YQpiPRlOKN+Mo1ZaG90wBaoTJ/8a12MxoC0/6SwVBYhYSdBW/8fXRGIDdmSn2g+KJNcoRauCtddjMg8PYeFYT5fw5Jj9mT7/ioihk0u8WRQVX6HqPZk6Usf0NHzuJEjwDmqaJ0bhCok4hSPCprLT/4Y60yfv41o34cSGI5ocU727XPSoV3viK0038gt7ZzwvODhTiWbwC3zZGxe2d+MNc+1P18RGi9mKPBm63Vwd5pqmf/tYlFGG6q4R3Dx7ZaqsMRpyDypcDV9sj8PiLRcC8VOusd6wHlWtduhpuKuR5urnjfco3/Swk+5LJoj5gkbrtu105fK2mxZBsZLjPkQMtsH0eee3+TVzoolRxvFcqpbC2FKqxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TGms49dK68ZkoAbQAKxciC",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of the latest monthly charge, paid 6 days ago, because they are switching to another tool? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01AzBPBdLas7r9RLVCvNTJjt",
+        "input": {
+          "invoice_id": "inv-60222"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0031963,
+    "input_tokens": 5825,
+    "output_tokens": 261
+  }
+}

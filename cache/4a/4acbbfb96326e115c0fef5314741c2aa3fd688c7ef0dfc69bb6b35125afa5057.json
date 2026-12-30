@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2040.174,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwgYKEAgkGAI4AUIIdGhpbmtpbmcSDPd2jL7Nr9LDwB9f7RoMORU59z/0HTpfleQHIjCa6NXuDZdevxCEZ6oUnadLrDNUillsol6nU8vMODRYk6CwjwR6mkaW0O4TLwsE/cYq3wU6OGRFnur0TRadw6aWPDQH2Xw+XSgS4PS40gnVfxkK+qVMf9rbHlUgLTDrwZd02TEiLVUPco7GTcXqaOvI0QISYJoGzRbN5MrFrXoL2Xt5N6CGaCuuUvgizG/dEtYVGp8x/CezYuWEVqyzp4O8gm8MPwI8n4K8DPQYLgWi6Y/NW6taUy6nAiCYkqR/422Wnh3yEOuGOIUvwHuDY5JYOhNpjHhd+wJ8BByrMtmuP9vpoXh0YsB2TABQA3cqHqGwfAC+8q2XqUy5Jez0o1fEyrT5lT3v84Fcqlk9kCfEEF0QIWOihw2u1YfzFbkTovDohOQ9S8pbCCYcxNgl7ZwFrVHeHtxzpEEw38v8tu/Npg0iOQpIJJ+LuVv63DgYx723lJxUeYEKf3PwH2LeycxO+ZX5Q8xtnzcrfMMpdw0BDk1lCDXZ0QJgDIOXej65KebfbW6onA1EKfw/dLBpLLHv3rgyg5u1s7hLw08+B02kzwxeVNZ0izSnTwMqVQe03cgYKKka1dKUwgm76VbnbTyw0tPvVeQY9r2+jrR9Bq0pH6GkOhSA9PlFhCLEjYWRon3HWPtk0BIGJTL6TgrJ2jrVvWbjWFf7dJu7i8wZ2qFcq6j4Y3C/lQnjtyXMbD3SuYysnFnM79YNxfR3jtIDF5lF0WL2vnnZyIVMbBfWLQLz8I4toZ6DNM5An00TiLC0Ac3yBiZxSvCGO8KpBTGa0qRQkc+J0tt/tMc2eLqB4K3lEBRfcT9pS3Fqe2MDImZPulnL3XbDjkth7r4+56srdLSn0FjziAoFTypwZ/cJtP5BirGfa9Wlb45a+CVRODdWGIucfmMD5lWid+/ay0zelVdi/DExL4P+UCatryvvVx+4l8PulbUo7xGjRnOISqFtJLZYUrFuwOdLZaZku1pfVFTu7u8IEAauiMNadptj5DbwXOg8eiQGS7dFU7sF3GzqduExmGYxsx23VZeK0y9+gAV0k5AYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_015Ldk8kcHWVdVXH62yYZ5YL",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Delphine, on the yearly plan you can ask for a refund up to 30 days after you pay. Days are counted from the payment date. If you decide it isn't working out, contact us within that window. If you'd like, I can look at your invoice dates with you once you've paid.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036723000000000003,
+    "input_tokens": 5769,
+    "output_tokens": 235
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2347.609,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDLrXsT5/J6JWl7L/kxoM0TMAy7Vjd+rmeC5WIjAAOESfbcgIuWVOxQ+35nSIvj9vuqFQXJ4TXFMueml8Zr61N1Bcoxb4OANs77A3bvgqqAaWHsjXQdpIvGWHgt7eCwqbAB+WYZSKTKgQmygmIhtMmrPCxLLLobRcRaLPzeMN3LwuAOAnIAO07mJRRGVVYD3QoEp++4CLX4uNk+POuzwKQhqAveA6ALwJPLvc/o/4qx/JQim4yEAakLcA8ZpvMPQ+hIbpNsFipMkEl5tw/GfDPjazUp3BVfIzK7beVVPf+eZRvC7Q6TlxW37Vfje4T5UXAV5WW/2MqXhYpT+GGnZYzLfkHWG9pvFAG4PoZ0fsdxBVMzi0CHZyVbjrEZJrVXqD2fu+tFhZP9q7Y9nlxrC8oAHNgU3CHIbiK5h4HoDr90ajUmLb6DK4VwJVHGhzAutkvflF0lArYdbIGuum9W9WAGJgpYNJ8x6Es0FjJubgBzkUVeBlvAeG0jKuEgYtLem+6YJLWnPIagl0DQraDToBJOxskocCOqIy9f2EYZ2JmErvxC8R4jDska677a0VGllmP/hcqVxak4QBC1kn5uz6MfzIOzxjQ80CubOMDRVdKE7B5rRj40qGlYMuWUDBs949JdQhwuhRG5QIj1KXZKHzS8baTBbDvEyRSDVsnJoxXQYp/1t+AYXYuaPwf1GQNj01T/1QXl4QKTKubiPfjGy0FwOEkrXkXkRk5NNghXXf5Yu2bEzCbkwEfcrFM3pYN8JpdL73XhLhpTuQ8zDa/GOicF2/UHe8wto0hgxfPe/nRP8phU7P8AfFlL51XHIcbHf+x8ySojGLprfZfD1OIimETWu81UinKXm3Hn+0RDlvMQ7g/+EO8/mTYOaw88f4k5HRY2uNFJF8dDZ6xfZoHM7TxqhvjfYoFUtdf0E45hAk13W0wXZum1gCmPKbokkH7Ox9tYyHCrqx6ktEzGVUojmUzyEjDQYZ0DNbo/LJOtvPZbxSICKDpyRywsiCueZYsi0UBPgsFElbblUF10n3wMVucXkTF8Cv44YZtHV/nv1fsFHZLIuOhmD91jgKw/khKNV0FwwFgtZvcvOhwbea3VYzJR5jU6MyO08l0UOebFd7j+udp6FVdaWOoZiIb09aYYRozcrJk4f+Oy6faDIz94QtnnTxKf5oTFZjGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NR4G9URWgwX2UHWTZv86Bd",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Nadia, I'm sorry, but I can't request a refund for this payment. Monthly plan refunds are available within 14 days of payment. Your payment of $17.00 was taken on 9 March, and today is 24 March, which is 15 days later. We count days by UTC calendar date, so the payment time of day and your local time zone don't change that. The payment falls just outside the window. If you have any other questions about your account, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0048503,
+    "input_tokens": 6113,
+    "output_tokens": 316
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1649.297,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EAgj9xNJDjqQCoPuwnyTbB",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "refund-inv-3261-1",
+          "invoice_id": "inv-3261",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested full refund of $39 invoice inv-3261 paid 2026-04-20; today is 2026-04-23, within the 14-day window. Full amount refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044998,
+    "input_tokens": 6264,
+    "output_tokens": 230
+  }
+}

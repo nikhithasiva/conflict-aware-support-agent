@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1615.781,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01G812wLT8YzigToforUgEqP",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for flagging this. I can see two $39 payments on 12 May, a few minutes apart (8:01 and 8:06 UTC). Duplicate charges are refunded in full, so I've requested a full $39 refund of the second payment (invoice inv-3142). The refund is waiting for approval and hasn't been issued yet. A teammate will confirm the outcome by email.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038848000000000003,
+    "input_tokens": 6626,
+    "output_tokens": 246
+  }
+}

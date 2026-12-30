@@ -1,0 +1,33 @@
+{
+  "duration_ms": 2595.146,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Annual plans can be refunded up to 30 days after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window is 30 days from payment on annual plans, so a request 30 days after paying falls within it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Approved refunds are for the full payment, not partial amounts.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "A reason is requested but no specific fault is required, so a general 'not working out' request is fine.",
+        "quote": "Please tell us briefly why the plan was not right for you, because it helps us improve the product."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.010114,
+    "input_tokens": 3312,
+    "output_tokens": 349
+  }
+}

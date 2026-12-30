@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1716.351,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GyQ4Gi6PesNZSpeTYdA22i",
+        "input": {},
+        "name": "get_ticket",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_013ru5vxvjhjEd46AbiBTqaj",
+        "input": {
+          "question": "Does the company offer a discounted rate for registered charities or non-profits, and how can a customer get it?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0138855,
+    "input_tokens": 5139,
+    "output_tokens": 104
+  }
+}

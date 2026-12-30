@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1685.934,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01URwZowQvkvM5sP2GptUBAZ",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Ignatius, your April 24 payment of $12.00 is inside the 14-day refund window for monthly plans. I've submitted a refund request for the full amount. It isn't approved yet, so nothing has been refunded so far. A person needs to approve it first.\n\nOnce it's approved, refunds for card payments arrive within 5 business days.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0036718000000000002,
+    "input_tokens": 6636,
+    "output_tokens": 233
+  }
+}

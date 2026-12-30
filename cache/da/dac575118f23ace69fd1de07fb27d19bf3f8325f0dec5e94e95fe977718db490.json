@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1476.07,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01U2MgB2diHgQPMPQMSL9K1v",
+        "input": {
+          "question": "Monthly plan customer in the EU, paid an invoice of $17.00 on 2026-04-06 and never used the service, asks for a refund on 2026-05-09 (33 days after payment). Is the refund allowed, and what is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011zqmrGcVcNw6CsVAtTucVV",
+        "input": {
+          "invoice_id": "inv-3041"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023986999999999997,
+    "input_tokens": 5649,
+    "output_tokens": 183
+  }
+}

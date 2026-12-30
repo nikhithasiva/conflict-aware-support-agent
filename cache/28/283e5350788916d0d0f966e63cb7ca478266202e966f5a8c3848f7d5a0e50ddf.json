@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1743.964,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Wpa33UQGJ8m8oL5athEDvV",
+        "input": {
+          "amount_cents": 39000,
+          "idempotency_key": "refund-inv-3021-1",
+          "invoice_id": "inv-3021",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan, paid 2026-05-11, requested 2026-05-22 (day 11 of 30-day window). Customer is switching back to spreadsheets and asks for a full refund of $390. Nothing previously refunded or pending."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047043,
+    "input_tokens": 6353,
+    "output_tokens": 245
+  }
+}

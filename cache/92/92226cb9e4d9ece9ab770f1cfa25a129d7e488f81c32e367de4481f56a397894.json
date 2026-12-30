@@ -1,0 +1,24 @@
+{
+  "duration_ms": 809.068,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01JaHQ1tjtBd5GPeAociw2gA",
+        "input": {
+          "question": "What compensation or account credit is given to a customer on a monthly plan for a service outage/downtime?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020881999999999997,
+    "input_tokens": 5460,
+    "output_tokens": 78
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2795.821,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/QcKEAgkGAI4AUIIdGhpbmtpbmcSDFCH+nZnSDqqH0xaxRoMuX1EqFH4wXw1uUWhIjD6tjn53ABStzmklObV9BierrnNcEHadQ1oIDPXqKyzGbUDk+bz6zwMC/IuM4rsoW4qmgfm2lwN46DnDlntDfP/MXKs3ZybBqA5NxUUcLpLFfRZoK0wNoF5qRqsT23rF0suej1bf1TddOcaK6DtdH+JM7rzxe4hKtP3KtjEsknDFQb1H2Y0Qc36y+tF4EEEsLz69piY/eIpjdrHoqtuhoOeQvh4wXULPfltXvtjx5VXIL69Qab6LGi+3z5uQz/BiuIzjif3PSSgztA9/wrvZM2hXLvbgcaTB73CyW1rZNc+csl2fXiGPkGOTtH44yG701DOkB0y50VYiQj47yEh2Itphpmsq8MhLiajAdwjvE54PreY6ngjOyY8Lf9qrcntShmnRQUiZY2zHFPYYSV/98kFJeaJEYRr8ZcGXD5yYh08pepi+ZUhPMLsqDc999J6dihPSD0X2S6sdRTKAYjwDL0eWKhIG8uN/lO8i8OcMI1MhWD67MmjaCQx7ngKPlVUqgq43bmyKMg39OeHO+93H8xfudfgyISUd1ikDmoabdIVmAVdcRS5/1n2mWnaBuhQEtgskKzCZg+oCOlRPQe7Aaf20778kRRGmNkt1jPQCCHdLb/ToegD0YUoqSFM8bHonKA4JctapxmorELKiI+zPHAmloLdfA0dclfsmETcc5lyDG51KlZHBIA0oJAFjORnFCUdsi0c6kMt3Mm3nkYcsZhkX8dI57cxoWX9OS7Ikg80bF2MxLJwriIR8n165yJQyTnOvl+YJH/80O0Dqp8vQ7k/OBZ0/urBeI2adoGhXDl0Pu6xctl39iE77wCe9uN4lRD5sgFWSmhnNHWmbF1MyeBfnpuCVvF7zzs0eGX4q1c8HOrMkBvxp85FRWf7qeCGlkk4nP59tfgsFEnAYsEWOdWCaQawcxIzIPxnp6iYR51hL/SrMkQDl3loT1qRkFwJFg0twKBWNGlEVzb3jAGklLKT+qQ99Bv+IIEnmCR/F9dy3mI3DgcuZDhy2XPN33hMeUBWGRRtRyRuwcy1Mbrv51ic9gNPRlf8XrR3lspHYQZ/dzssH2f/dl7Xedwv0S1Pg4VqIp67th5SUKM4Ce6OsnbcQJSakO4Dbp8V15bwsDvQWI7HcdondbKtjbhIol0DKTnFccEL2GX+wKGBa4178Z8r1YhAmiQ07laTsY1MoqbdfJ6VKNC/8ku0H0lQvY+M6BahBFqC9kSCLH7YdA4RXuEEnMy5uvMrVi4Iz9z9BRWQC+V3EMWu2F9sp3ink5pPcLExQeXsfwp4KFasdH5yGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01J1KEowjpNxCDXHoSXT561Y",
+        "input": {
+          "actions_reported": [],
+          "reply": "I couldn't find invoice inv-60242 on your account, so I can't tell you who it is for or how much it is, and I can't refund it. Nothing under that number shows as paid on your account. Please check the invoice number in the email you received and send it to me again. If the number is right, send me the email's sender and date. If you'd like us to look at a different invoice on your account, tell me which one.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039131,
+    "input_tokens": 5493,
+    "output_tokens": 336
+  }
+}

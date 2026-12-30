@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1870.839,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSsAYKEAgkGAI4AUIIdGhpbmtpbmcSDOtPr4T9UpFVy78oKRoMR8JTLZOaO29phzEaIjCzbiYnll1txjpK69DR6nlTvJPokNPR2v5R9Qz6qBN+dHNLWeIzZfFAK+0CJ5JFknMqzQXfrx/EnbVmN4H/BOkLTz/1oxWbZthkEXdVQEuFK0aGWgB2OMbXDI3lGt/dFKuMsIZsR0w3D2qtMkfa8B+W3cHmRM0HhEWvVDgDsfVpn5Thm/J18SH90ywpfLfmSJjr/+u2877IBCk/whTzZcbzsMqMzDtwCLcZssCU99cABmr6RZZJnOhyN4y9GcknOAfcjCPIiBO6kijxmwqIfYjNGvGMwIhX8vK9eEtqmXYwT53awmpdzu3sN2tDsarYICuP7ixb3GGDz91RQYCVDPrqRDBorV21veB3E3I3LVPo6v8iAF7semF1acZhGcnBKMkgp1arLIpFmo9FvYVqbOnH1IpviEQ1JG48poXoG3DapfjosmbCD3iUBTqAfmFST0iDt3bTy3itBbDNUfRbnKOoMxWa+iwXS+njJ2IMKZVeyhKkPVmok/fZ4ihfmq0fMuAEoPfblsVn67aFdKuSRSxuRAjlYuoTLNtI3TaJv+hS8FvSq2poWtKFnPuT2QOzB8itT0y7XJbFFayU2o/oguKZ20kLjWFos0fzttiqwVEvjOcJixbwrqFX5ohE9/PHZjSnbqw9p6aA0zmnFssGqA6Aevk0pgBchNQl3rpvDSGPXYCiWI85pih+uaESOkMsj6xW1CmQA1nkBxkq0GJ5Bg+rxLD3mRbwIzG115Z5995FGuu6G2oA6qAUg2+vbHlxQUzBOM7Ir5WEzX+exFjciS7AcSO7j3ZfBBVxWwD7tr8HnuyO4rgj/RMRtV5kJZuQhODPKbcEwYH64Eam2WLIfsEKQ3sGk0u469XJogzKwJTS1J++olJAHx9EG7OIFEP4g+GdWQND1zd5W5uhXvE0loAypeJCWQrlEvj68PuRsyIHH3+4uYNK5YAydr7Jek8ow3mmzdQJvVwWuQlhlNB057AMtj1D7UimoQWQ8yGo+yJ1a/Q99lFQoLP9s/BFMHc2eDIYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DPesb8SzgbFt9dmf5nNgNZ",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-tk-2015-inv-60152",
+          "invoice_id": "inv-60152",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested refund of May payment (inv-60152, paid 2026-05-06, $49.00). Requested 11 days after payment, within 14-day window. An earlier refund attempt (ref-60151) shows as failed; full amount remains refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041283000000000005,
+    "input_tokens": 6541,
+    "output_tokens": 288
+  }
+}

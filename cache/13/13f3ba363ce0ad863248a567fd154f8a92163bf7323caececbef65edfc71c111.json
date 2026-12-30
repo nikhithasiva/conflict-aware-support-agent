@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1614.998,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Y46bR1dwXsaNzNS5j7cdVu",
+        "input": {
+          "amount_cents": 46800,
+          "idempotency_key": "refund-inv-3471-full",
+          "invoice_id": "inv-3471",
+          "policy_check_id": "pc-001",
+          "reason": "Annual plan customer requested a refund of the annual fee paid 2026-03-01; request made 2026-03-09, 8 days after payment, within the 30-day annual window. Full invoice amount, nothing previously refunded."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004439,
+    "input_tokens": 6212,
+    "output_tokens": 241
+  }
+}

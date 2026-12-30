@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1107.716,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSyQUKEAgkGAI4AUIIdGhpbmtpbmcSDFhG+hMOSi/x1l5bjhoMo7zmVzsdo23nvIF1IjBko3JvgltA4Mibs/PzEUU727ThXQZqaZz+Jynx/dSHANscmRL0r3kDg3Spzbn+IQ8q5gSOUJdcE8/KYblldz0f1P3vi839OXi+7gZ+nqFrIWNjG6Y5mY4M73vkFbGtDWIJVL2n1KG8LPghTzMjolJUw6SSb/lQaGzOLyyInFysjGTlzeyYfQy3KRlpTRRdGb1mPkD417vnl7DNi9Ckgf/+Q5kaOW1jjZQLf0pqcCuQkdmNBoaZKIkAXw6pLUS0ft6NWV2BX7c8aYvDaWrjrvI1+yclEa2Uqh4dHUP+6vLsirBnJTuo4sd7OM3+MfS69KD7b9iG05CxXuCR4K0PYnIX2BtGTP7+J1rsUdkFCjuJs6fTfXF10E8BJVFGu/sHlWKim24J78W2Vld3ymxpZ8tyFVLpeDPG9FcqkLjRdtPCcuR7xKgqnQd8Z+kTRtikxHGuo15FWfJDZBDft06QF+Dz+B/w8WrorFIuGBjquD9aaX82vdk66tVbuni1Z6RDwtteq5OuBaie4EqyO0fJ5n0rQzBoUF41FmbcSYP34KurBCd47+uNmI4H8DZSwG3zTN7HWxxLh+K/wh4SdvN4c4u2pxnjVmwFVwiZmZdNnQvBT8nqYRvt6SIUEp06a0qCWYnGk2xqtV5W1uAnVra4Zj/FALqPj7PGAZPe8c3yBSMW666Rs2L0aRH9nKhxwQQvcy09UrKc3vNPCopanv1pkCNwc77/iMhVPdr8zUpG8L3OnV3jhLNltYlzSIisFfSGKFp5Av4wU4vIwJGvmcBWWcfgM1t8ex/6EibBKOuZC3j7e765D9XAmGZWBeS088mohK/svsTuiftzzCxdsw3ZUOeIMyxbPMufH0kgcumY8PEEgeN8SaaApRfaMRgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_0132v9cbKXYjvv9jxWiaaqzx",
+        "input": {
+          "question": "Can a customer on a monthly plan get a full refund of their payment 21 days after paying, because the product is not for them? What is the refund time limit for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0030117,
+    "input_tokens": 5631,
+    "output_tokens": 124
+  }
+}

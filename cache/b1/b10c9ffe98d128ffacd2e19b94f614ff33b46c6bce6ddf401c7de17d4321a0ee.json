@@ -1,0 +1,29 @@
+{
+  "duration_ms": 3664.22,
+  "response": {
+    "content": [
+      {
+        "signature": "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",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BsuM4Sca4nFm9ZCXCfGDkv",
+        "input": {
+          "question": "An annual-plan customer paid $390 on 2026-05-23; $100 was already refunded on 2026-06-01. On 2026-06-04, within 30 days of payment, they ask to cancel and have the remaining $290 of that payment refunded. Can the remaining balance be refunded?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.007251100000000001,
+    "input_tokens": 6453,
+    "output_tokens": 473
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "duration_ms": 2882.596,
+  "response": {
+    "content": [
+      {
+        "text": "Propose the refund for the paid invoice only.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_016YMBzeinMeYkVDzeTZtz5K",
+        "input": {
+          "amount_cents": 4900,
+          "idempotency_key": "refund-inv-60131-1",
+          "invoice_id": "inv-60131",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested a refund; invoice inv-60131 paid 2026-05-11, 7 days before 2026-05-18, within the 14-day window. Full amount $49. The second $49 invoice (inv-60132) is open/unpaid, so nothing to refund there."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051481999999999995,
+    "input_tokens": 6416,
+    "output_tokens": 277
+  }
+}

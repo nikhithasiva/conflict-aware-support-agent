@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2417.79,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014qrkFHVme9vEYm3QbvCX68",
+        "input": {
+          "idempotency_key": "esc-tk-123-1",
+          "note": "Customer Marigold Event Styling (annual, US) paid inv-3231 $390 on 2026-04-01; ticket created 2026-04-10 (day 9). Requests $195 partial refund and to stay on plan. check_policy pc-001 = conflict: article 'partial-refunds' says partial refunds are not offered; 'credit-notes' says support can refund part of a subscription charge. check_policy flagged partial-refunds as likely stale. No refund proposed. Needs a human decision on policy and the refund.",
+          "reason": "Help articles conflict on whether a partial refund of a subscription charge is allowed; customer requests $195 of $390."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0047792,
+    "input_tokens": 6082,
+    "output_tokens": 314
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1939.288,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Monthly plan refunds can be requested up to 14 days after payment.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window on monthly plans is 14 days from payment.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The same window applies to renewal charges, so the customer's renewal is eligible within 14 days.",
+        "quote": "This applies to new subscriptions and to renewals, and it covers the subscription charge only."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.00923,
+    "input_tokens": 3280,
+    "output_tokens": 267
+  }
+}

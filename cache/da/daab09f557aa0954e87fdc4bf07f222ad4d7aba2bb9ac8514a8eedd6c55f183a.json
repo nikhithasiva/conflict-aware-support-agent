@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2528.019,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDO7nNzCjA5V9u956OxoM37y44I9o1egRk7K1IjAsZTRUMzIxweNkkTl2rRyRGTnnvhM94kRBSSZIzU2GSfHcQBqK3WpIrXwE5pLQ12Mq+QbO0qUbkSUCd3czPsATfE1fJA9VL6FkMzHPg3KSKjZLeSOaF2nry+bVLp/zQ84vdM0k+BMbsQbWYzVNcocHdHlWZUtZRokv+LiE4m6ILJ1KX6oW8W/uZZGJu65yJWz6PFMYfi3g3kRQkZ6OZeNVa1jL1IiN3XKHphLBFnfn7yamoAIKST5sk/Z8b0WNAGhrKBeaSiW1WjaAWdHslJQpJ1hVXRLeQ2XOWysg1kPZA4pwxu15vRxbFOCMTaZWWUYq4sFkz0j4bouizmi1SygOol9y76YKuvTXeX/+1B1Uje2e3JilojVU+Tf1X5iIs5SNCwygYBc5GaVAhBFDYQe+guw3BOmZyAf/xvq/x4PnC+jrDcqfd8PpFLeM6ZObOnqpF93riMxwVImZK94eBlrFzx4VMKUqRK3utMll5fqHDLpw2/Nh4xLeTnNCXsmofYf8+JAfun7mogQI67FtvOUgtnrQbTUeOjtNtq0xX4zF8i198ifnOO5IiLEwIve5zhhJ2xYoVaCaZTY2QZ5O/C2UGFBWt/jN+g7Abn6lYf/oazAdbcKKAGv4n3Z5hiVuX6c0tFCSft5xT0e3ra68VshD+kkYCETKaMc842qHYX5c26gm9Q++aNpdfFEVe6YnUOYwuF/k2Fy9lanHHLHn1bJ6OhPBSLuH6Q7NPqVD+dOC9eCWR569LlPcSCAm8j8k4TGPAT/5vPuHo90ouKZRozgJc4tg+CIKCihs9NoS10HNP7zt5lKgCw8Bhwq9nH7SwyoZRTfs7iuUaxo2EQ/AhRg79UQjv8g9W8f/rlleYasitymC5DhUjDbSmMaDqlRcQsigqsmPNP2OfGPa6XCWEPXKYnOY37Dy6egmlGuCt69n4IbIf7h+OQhC40QgdjRDCO0Z8/SskkhUhs1bzgQ58GofJqsEiMOYzgdAXy2+g6E/DU+euugJoRhxW6k6Y8/n3G0orqbrIJS842AwopiHin3L/ylGOxa4kZRg8PhP5FMPHIG1UlsuiSRzwCMkTTrlwvJyvAQWR6QrYDq0oQCnKDumJmXn1Wfp9Fa7ZT0BUA30LNdct2FdFLHOMLAXIAYXU1iALIZ6oJq/lpPHWtant8D5cUKwP+raLhvjauMG29n9i6oBBvEfSegf0lu6gFplw7rVh5qs/Q5ip1tmb1ZWkmnMLOa248SXtDR74IBmGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KjbvpKEV8SrkZfKyZd3jEw",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello, I couldn't find an invoice with the ID inv-210 on your account, so I haven't requested a refund. Could you check the invoice number? It's on your invoice or payment receipt email. Please send me the correct invoice ID, or the amount and date of the payment, and I'll look at it again.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0035668,
+    "input_tokens": 5730,
+    "output_tokens": 299
+  }
+}

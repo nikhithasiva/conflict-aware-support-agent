@@ -1,0 +1,28 @@
+{
+  "duration_ms": 3247.929,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plans can be refunded within 30 days of payment. The passage sets no regional restriction.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The 30 days are counted from the date the payment was taken.",
+        "quote": "The window is counted from the date the payment was taken."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "Confirms a 30-day refund window after payment for annual plans.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.011882,
+    "input_tokens": 3286,
+    "output_tokens": 531
+  }
+}

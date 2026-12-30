@@ -1,0 +1,31 @@
+{
+  "duration_ms": 3471.147,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSjggKEAgkGAI4AUIIdGhpbmtpbmcSDMAIKxLALgusHSg+zRoMsA5RFECGA3nUdefpIjDhgZZ7TqsnzMcUAiiYVl2cqzQTsa6J/BaFv2P6D6WkMCjaWlu3hklXPsh3bgwWYSkqqwfz0u9STNlGPVeRijr5LmfVPTgHOuFk2vQRL/xu4AjeG9DCEcJ/WnhaX/9m72bp+SiAkvXa96rP7Roc54pBQzRiEEI8vvgufJvemqxU6BVpMUZPRbvVRPdjBYBIoabDkFwXZ3zjyHx6bAdQgi5RL1tDA6yP/CN49QMq6ers9/zthk8Niz1BxbSxMl0R9UqqG3Hec0c8tHOa1h6dhZOrKqzmx7umoAKPbxiPyvht+7chHUpzxCNzv3xc2bm5InoOb2QnKQwmj/lbTsQVGVFCJKY8+JErERhzBJBydkniHKqOxRQYcjF1jaJqhCV26/O61HEeIdggL+fQDzapamCh4j5gy8PNzq7slRAaTqXiiRDYF6nejwaxwFVmGrwwLbSg2wJQ0D4kA6mG+rpEfxHSrA3hbq+yRaMQF3HoB7ilkR5y9lYxl66pfzFZPEGBhLaOyNoYZCg7gXaiCSOxQk2AmfMPWEB4/1iVt5Tht2NvC5+faRrf/DJ2TTdKGCEJU8mFt9KF6Cqh+iBX7Gsf4/hj9Cg9aqN+9Aff04J86pBdUCHn9mwQzRIfn954xW0Noaunvl61jbX5ounjtfX0F09VJmRBTYj19Vt22BxQFYc/sHwQqVvoQtblvgvssEPrVgb3S+HqSxyYquUlV7p4DXyS9t9X0tMl7/BJxlNpcgUo+IyBSoImEQNRh+ryYUrkcO9x8RkMDBezI7HSu1eGNlMv2ROlcjSp9gXcLiEVIvirXCA9MGI+LbBwK4Da9bB6ZcLFvA8k5fm2DYxMMdaeOatggisqJIe9YmHZvG5RoJ1X0Vdirgr/LzB8RJ8Xwwm4cEukiRj0rZgWyv1O4ZdgB0YjqOpHlgMK2Tu+q9FZP0E7cPNJLTSQDTnuCTe/DK9P7gd1XCIwuymxBukfclJYVcVsJGxn4QDBDYxTnKE4HpFMJC7TnN+pPKKGiG1uzJIHdjerdjVgVpLhZfCv/DVrdb4Il3rfaQjYoRncLvCi6/VjZLup7Z6wC/UTwYHtjbVsJsCi5oTGMqaTb6UMwQEmbYEMDTnAdR1tdwMPK/tw8bQGF/MyVLe7cCvUNd4PWrOFsMbun4LJ0MJCN92NOvBO/YCOglT4+hBRPPyevwIteczI47K46jeKkV4rp0d9I1R7+Hj+iQO2WXHducVzv7IG/mF2/lXyBhJrt6Tu4GlSaWv45GVeKwYltFemdlJ442HuPUMufRk/8upwIWWTX2LkJ+70WiIdinHO62k8SPtzaTQYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WFoz6cWFB1ETCBEgSZAsmq",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Wendell, thanks for your message. We don't offer partial or prorated refunds, so I can't refund only the unused part of the year. A subscription charge is refunded in full or not at all.\n\nYour annual payment of $120.00 was made on 24 May 2026. That is 16 days ago, which is inside the 30-day refund window for annual plans. So you can request a full refund of $120.00 instead.\n\nCancelling doesn't trigger a refund by itself, so it has to be requested separately. If you want the full refund, reply to confirm and I'll submit the request for approval. A teammate has to approve it, so it won't be done until then. If you'd rather not take a full refund, tell me and I won't request one.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0067796,
+    "input_tokens": 6466,
+    "output_tokens": 419
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1724.906,
+  "response": {
+    "content": [
+      {
+        "text": "Two charges confirmed. Check policy.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WAWxMRNZRqJHeZNtQf8mqZ",
+        "input": {
+          "question": "A monthly-plan customer in the US was charged twice for the same subscription, two identical $49.00 invoices paid 3 minutes apart on the same day, and reports it 4 days later. Can the duplicate charge be refunded in full?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XFHQ3eHRykjtvCkBXQ1tyA",
+        "input": {
+          "invoice_id": "inv-60282"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0038511,
+    "input_tokens": 5689,
+    "output_tokens": 192
+  }
+}

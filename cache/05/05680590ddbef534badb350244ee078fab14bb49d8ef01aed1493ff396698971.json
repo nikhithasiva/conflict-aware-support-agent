@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2824.204,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSowgKEAgkGAI4AUIIdGhpbmtpbmcSDLNdqRmQSwYhD8XTlBoMfGhsAXnkkoAtkqFuIjC3q6q9NzfrFaSejWO7NJumj7kyiF+4muwPOVbgLM+2SA9DXEnU451T8NPh6TZfAIoqwAfYst8dhZvgWCLWgTwiPkpo4VHgkIkrJhGpkxOsa6ukoMTOicBfZSzeOxy5JBpL1ef3vYRJ4PkJJa0IZ17U6Ty0CMaRYFWErJqVBTlOohmfrs6zcf3ozxw9/oNyKkpEFPGxSHfHNGhFRFpWV7QZZKzkIb7eFzPqQsH9hXy3fk+T99eLbEi39QKSc0LLDbHKpNROOWaB16PXufYbyYu0+Qtl9fGnGn9Z1ypBqwpN3+wEH4oiy+hzr4jboIEnVRlrDQN4SFMhpUHu1HqtFZDmZwjfUt/Sp4y/2A8O28cQqfIgjCd11sba+msnIljFtgkRW6lWBbVxqK6lU63qhvvjy3JWOPaBUQFiTnQb1EklVD6eFFkTVx67KymDleccVXLCSEeCJjIGBwpn2nURoYqims5M0eBuHUMlCg4QWtDvH36i7WVpYcunDCfzD34FX+8uVJvdSSZiS7HlTbP0iO2/HDduSKthLsoZ1lWHQJf+zwgf5ok3/ixzhODqmVL1ALGsg47TN9YjbMy4EoWDQwObRmfMSwQZ6TLmlUcJuan8ThG097u7K2ikc/EwAnwi+PU8pRREmiAuQvmso/mCg9NEuDHvhGL8E/TC0MX9fuRK4Xa6hwghB5TMsCwSlH5ngW5dWCImutHgXwXoDvSUTe+aGwMKEVHCchDIZru1hxJt+OBGDPo7tyt2dzAq7jRqeGO4af6LfK4vAkcoI0jnJLEoLeg6lyoDb+9jy94pUZmsYSSFtPpYPS8aeP3e6oASyi8dvEcaUMiWkc7OJrXJDeNShO3n7rNRVko92tX2qFPRcRFEA3JfLWdqD23bDPyzzS6ByU/77JKf0PcXNlfA9lbjO8Tg/LpaRsQHUJ+ni7jWZDxyyEoYzi9wzcaJRxiMtEDEepCDoAcSeQJEk+fD01rbjVHUCDpWKL3DaGNGUamESdAJW9erXW2ihYk8BYEzENowVRzWdkhUlxPun6kwbezh4io30PzlH9M0rWyvzIDUcXKOSpn0zjGAFzQdSq+MEeCsgB0GSg9Yr7xILfnwhUij+JbtVNSkegyC5nL4tPCZwxwDdwu3Ka06ua4TKtKpMcEoUfAJW+ICTJIpxSmEgT50R9g0rB/8D4E12vEhD08QEea5Y6U6cezFiiHOhtRLxzhD2Hc+bENDLRGxUeWlMtptmvFNhAy0hozVJnJURqRJq8PnUDwSk4HxvBFtpCA4q8Z9HkBok3WC6Q+hfiUNR8qku1ofiR4DvnfA11swEZW8voK8q+I2dADRmzOChR5X9WYiv8kYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017YtXCZCswSPLDJe8DNaSoK",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Quillon, I'm sorry for the wait. Your May 10 payment of $49 is within the 14-day refund window for monthly plans, so it is eligible for a full refund. The invoice already shows a $49 refund request awaiting approval, so I haven't filed a second one. The refund has not been issued yet. A person has to approve it first, and I can't approve it myself or speed that up. Once it's approved, it will show on the invoice.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0058739,
+    "input_tokens": 6441,
+    "output_tokens": 351
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1617.833,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5wYKEAgkGAI4AUIIdGhpbmtpbmcSDCvK2BGTuDXNBhFYxBoMJcOrm4/hNUapXdg/IjC2PGyF7ZfFA+0W/c6qdbPMR1gmDNjPpHKLvUBDq4LvFpvIPa0ew9RfzEP5XL8dOZkqhAarT/lPwQZd/WdqY5RAcCFXNFitrpLn/sFIISs8OE1kLF9+ZZJVYjUE5elHonXqVh3UxevDuSwXJIArX1fpAC2YBQAQv/D4Gu3LyXOlwcIR1GnXsA8bobjaBKvWud6G2VqSgJcpb+n7QKXZSK5Wx6QrBP2nDl1ceKD1le18zzj2PfdZ4PgvhKcGHTN8/97LkDqHhTtYBSpJ/NnPbla4wDvgsx8OpQXgdRdT2aPR5WtF4U7A4JCn1/QKle8BIeNzs4A9qIWgu3Q+Dn5fEBYjs0OlTNEg/Fy0cKU3PTRoqeBqLP7fW/H6e5Qnij/UByEXw8GQHUp8Asep7rvk0pgDMlub0R8/96XblxQgtJgaqax11WBu1qJblL2lfrzyxy3JJVz0Je5WmGy7Afs1ADg+biHjrpru8zLWisOIWV2R5GCS3EGUh91yN1xqFGtKP7d7BiHzWUAgxobclBylEE1XHjbO8kk8LV2HdC04njWBnrrhJ2hVhUUquVer/XWS+uO95KtydyHKejSHXnUFa3Dr2/MUPhgfwB1huIlvdF6W6chDGjNQZl4q/nAK7eMSmcLv2c1nOQlhlzJFXIzlo27CLtGtxCgLXJnvzMvkxph9iVQa6cchSSiS7PWRFJ3ftbkX6ZtUdKfYrXt5k6a6iqPJhc/xv5ztp9noY6k7u+SbwSzsK4hxpVHP5NJGW5TWjqORpPL2CuOPzdqMYZ2y8bgYx9pRGJ5gQuhRa1lnVwLFD9OWcO4FYLjqkGefw6I+D6Dqr3YZgOcgZEE0WvODF4qITOcdceg7Nmeju1o/32dj1mjIk+TddeR70gHxCKTFqIrJc+fKvIu0DMEh6vtOkrlODIge5GUI58QNisevSyBppLXLKZdcj7S+dK6LY0X6HpE1haZBAWYrYP7xeiO4mw06KFNAsqyz1RBHECz4HoyFlkkFRU/399TCdZlniMIte9cm08p49HEimQP16a9BTwWf9aJhv7iayGrY6oz2VBg1DNmHw7u9AV6yxtUWSr4mRLmRKSNGhkXjGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01MD3wVrW5yKmXBjrDFH4e1a",
+        "input": {
+          "question": "Customer on a monthly plan asks for a refund of a monthly charge paid 7 days ago, and of another monthly charge paid 68 days ago, because they barely used the service. What is the refund policy and time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026925,
+    "input_tokens": 5787,
+    "output_tokens": 211
+  }
+}

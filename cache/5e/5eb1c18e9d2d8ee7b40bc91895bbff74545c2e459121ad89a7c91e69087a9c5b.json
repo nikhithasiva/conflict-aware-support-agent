@@ -1,0 +1,26 @@
+{
+  "duration_ms": 1712.52,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D1fge7i9irD5VYpZvXWxTz",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hello, our records show your April payment (invoice inv-3301, $39.00, paid 28 April 2026) has already been refunded in full. The refund of $39.00 was completed on 2 May 2026. Nothing more can be refunded on that invoice. If you can't see the money yet, your bank may need a few more days to show it. If you meant a different payment, tell me which one and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034728000000000003,
+    "input_tokens": 5882,
+    "output_tokens": 224
+  }
+}

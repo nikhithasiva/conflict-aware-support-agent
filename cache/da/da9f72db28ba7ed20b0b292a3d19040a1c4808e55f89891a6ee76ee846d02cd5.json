@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2986.098,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDI8fJGDuNwCYtXyg9xoMXVwpvWq3kiGx7czSIjBjcUijsk1KTujznmQzP4UbCsshrmZK7dQAknZOnTZl0tQm/Ls+XFahzTbkh4hTKAkqygUu1TS/HyVbmKD54hp42bzsYVRgbUv1D3AaCuBgfBhCFIKdc1mLYkHL+VjfcNgbDZRDWQa8l7EK+q2zITEz7ly/IfiDLPLmD9CXOfFjuYfR6l8eHL4xmyX9oOCf+9qwWaJxMnQGZ7mOt4OUro9vVg79wY3Plh+wh3QsTlEgXAuhm006Sda8Bj+mJcG7dmfWKDEMnnMXQyk67ptoAI4BFSN65Na3TNuBpjjMfKL7zfwierlsbY80cII6n8EIoA8NKcuSkY42vnGjxfDtPUP/OdnzT/l11ZrnA9OquyDSXLG0d5HFyVSZPg6Xlq6Go8WRC2eFuwLSEjj0v6bkzEvNJX2LwSgy4raS9Az9n8P/3+0Gsc8230gYMFLZT0PlXEPRZas7JPYoZPnQ0MrNg80KcKB5205cOzcgUL3OLz1WTipqSpoiIrIcbwi6676r1B8aEPgCLAFOE320IhyFabeoLjML2cnKp9Nd/lbEHWEmMlJyp/TvfW2qM3rAEXKskXrMlgCSjUMImcN+GUCrbbRYmU3hZtaHFIoD992/TjQhVllcJpd4PQqznY90JFcoKczefT5GLgRnWcffB7bunXT+wPLNXxfSpHWWCxwPjqmTvA1KtwhACPNUE1lUhepXDflqkzkZgwQF755r4xAHcRrhtUK8Rb1bwBJkSFT0zFCLZelF8M2YjcGoS7GGdeZ53H28Ah/3pVQpomCkCr+k8y8ar6cTAKNpvmeYW/64xraJ86pcA0lmty6qcYurjqglEfbCxB07GgWuVlbNlpoZVYPncgw0etD3Hyp9YgzQsHIsEbH5Br50YowyP+57aRcZ+cpgJPe62k6uHxCexvwr8DNcf3GqbuVKOaT4nySfFAlQj+gsyz9a7IriPaPpkJ5ZdM6jZGbA8z9yLn2MqE5tX5YemVj8zxcA36/qeLzTlDHHLo8R7yNnJkcaw4eTxVoYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RFJ9N3RTkfzSqHCHy1WMTZ",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Isolde, I haven't done anything on your account, and I won't unless you ask me to.\n\nMonthly plans can get a refund up to 14 days after payment. Your latest payment was $12.00 on 19 March 2026, which is 8 days ago. That puts it inside the window, so a request now would be eligible. The window is 14 days from the payment date, so it would close on 2 April 2026. The policy covers the subscription charge, and it applies to renewals as well.\n\nI can't promise the outcome. If you do ask for a refund, I'd submit it and a team member would need to approve it before anything is refunded.\n\nIf you'd like me to go ahead, just tell me.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.00542,
+    "input_tokens": 6038,
+    "output_tokens": 373
+  }
+}

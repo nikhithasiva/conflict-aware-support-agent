@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2020.196,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSqwYKEAgkGAI4AUIIdGhpbmtpbmcSDMs55CHPXFxXtAeJVBoMr6H0KnWn+nEfXVy3IjCdQH77xr1aY4Kc0BEdj7mE5EM4eegdtDNyyTmrbAceoJROU79FEnyYaYstGLxaWgMqyAXApntSw7/JiAfyCClQT1PM2VTx2L8o6ibgr/h5epsXynSWtkRgyS4cKyOCULLw8CX3O4NXyAoqGPh5EJ+GHVpjTAaWzeaAWvVYUac35AaqqG0GNtoAOnf26rRWfQ6GewvY+6F6nboqsOBO8xKgClu2Po9h6GuWOXqG0TdvcYnr6kqFTG1TaZhNVaH3tffUhmBizGVIriugxDJi7JRgyGjI7CP2sExtQz5ydyWiO4/nmlNvZyDg0xaCYE4xybla5RdhoLw6xwnXPs7ZpDGfOzr9UoNgNj2RH0XxhKs3xCatFwCYkYvOXDjYtvHlu0VUbcFvJEvMxKZ1LOvfltEaQnWZRZ7+tipVxZ47M/5vkEG5q+W80yjUyFUEze6rfqtwVAyBsBgOJdSHkakxpGJ12ba15VqJq8/mmuoeIUY1XuaXBhBP1m3Pmbp0+bqHWXw1UwP2b6UzqbuqSUps/Ga5CwfdbO3YtpDfaVu34jH0Wk/Q1EdeSPXYSgjW0XkGhkBXDVrjrIk60bPIKTSuAC0TVZhGJJoeT2LMpw8EjHtCYhHhkl0RTD7IC49qIHr6aJcMfqLnwB7a/PjZhvi/Sp0Xbw9NiBQ6Ce5beuXklEA6qD8+FIU9zXrXSJiXQ3xImGTvqDmwTPddrXHA79G9GEMM2j/787ouu8phjnIHLQLs0IV6Zxmmqfmqsxd26yF/Tu+6pN5mzp7rGN6LcI0n/b3AkLeNt2AuTIeGIxgTR4yOnZSgvFDv/Jvn/Ap3zysBu83brUUGNJGwrgQuT2Epd7kl1dHmS0Fv4HJW6zUiv3knd5B2nIUhonx1LfEiY6mjC6cnOkXkaoe26YOTkFszWfH7LaMXjYAr0Gpk+tJt+y18zU25JaHkF+Vx2WNRKqxR3y/xYTgg9upSsU9kekmmU2BmYtstrebxEen+g2w4DdBAZ4ZVQGUTHN8OL4/8GAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NzcTA3A3heh31YJ1Kcj8bR",
+        "input": {
+          "actions_reported": [],
+          "reply": "On a monthly plan you can ask for a refund up to 14 days after you pay. Counting from today (8 May 2026), the 2 May payment is still inside that window. The 2 April payment is outside it. If you'd like to request a refund, tell me which payment and I'll take it from there.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041796,
+    "input_tokens": 6222,
+    "output_tokens": 244
+  }
+}

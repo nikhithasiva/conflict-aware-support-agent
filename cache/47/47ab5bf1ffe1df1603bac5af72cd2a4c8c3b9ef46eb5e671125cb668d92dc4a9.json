@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1717.851,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01W9sxdFuqok2WasPdjjxmBA",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Osric, I've requested a refund for your May payment. Our records show it was $49.00, not $59, paid on May 6. It's within the 14-day refund window for monthly plans, so I've asked for the full $49.00. A teammate has to approve the request first, so the refund isn't done yet. It will be final once that approval happens.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0037156,
+    "input_tokens": 6466,
+    "output_tokens": 229
+  }
+}

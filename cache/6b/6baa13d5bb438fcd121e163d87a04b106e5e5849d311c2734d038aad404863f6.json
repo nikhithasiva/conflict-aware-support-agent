@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1267.281,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3AUKEAgkGAI4AUIIdGhpbmtpbmcSDMtfy41vJKThF5D1bhoMFNxCxIwSNVpaLYhaIjCruIVzNbjjW4JPEgPKbd0C4aihx7Nu7wXlSZWj4SNRU4INjwZpQQp/7PU7Gy79l2Iq+QTup7F/cHCqCRoaCJ2BBNnTLB8cWP8TkMzD7sHrjcUsKynMcGmJXplJoHLuv4OKyDUS0z2C4EcTVj6+ZJtcYkzNTP31XI9/ipW6bNNg30j7W4SCZYOyct10Lk4TueXYj1bNzo4hkRKrPvCXmmRhoRVLDDiTuj0FZAt/A1Idnq5rfRpEnsZoA4wIVFLx5ac4XIdyz7LP+PjNf6PEjMma52qbZ76K6yCe/3smGETobfNcfHS5Fi6whwMusOHwJmEQnyYH1UmBJL2Pr1QjIsyV6V6IYE18WID4OFd/wrcdvDSfO1O5TdfWQOHlYpDeuA6lGKu62hp8b/XdWyqTAQgd0+HFVPviyld/L3he2CK7+dcFplemDQ39A1iQMKqYywlgqCZlZbj1ZTNvXuCR9f381DMEnZ/OEkHio8HfbPJ840ha9JTiHhx4o3vPd+dTYJMWFbeVeW0TAqvSXG966MaDnDBm9Ww7EXrgN339r4RA/jAbhju9YabYLCZfVHznGeSh4IIVTWoqUZfPdd5CONpVWiIXaQ4vBX6dBpD3bb8F20k+uJMSbJB0y5fJKf434frDB7C+aLhp/j5plbVcfdzs16jxE4HTTl8wLahlA6kC/xL5IYop4qcRBY+TaNjqljpd6EFSVOqIIUF7URNJo7yeU1+udxOWWGIEBOs9RovQizCqcvaf5jlJPG1XpdrqAGlps/iyJ0KQnfG5+TVLdknyK8Irhr6USIQBjfVQnk2krQ4S/0qcwqZrZwG57M9lVwm/YDRnqDA6reTpr23VNBH/6z+bWSSa5LAwIz3Zj7R+lZeYfDQqfmtdeaIAdxLJ/GSU9q/e5BgcGO19JUgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01J8JheJpSq8fBGGaebPHZ35",
+        "input": {
+          "question": "Can a customer on a monthly plan in the EU get a full refund of a $17.00 charge paid 5 days ago? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Wqf2JkGRZ9ByfA889joVdh",
+        "input": {
+          "invoice_id": "inv-3271"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024039,
+    "input_tokens": 5701,
+    "output_tokens": 183
+  }
+}

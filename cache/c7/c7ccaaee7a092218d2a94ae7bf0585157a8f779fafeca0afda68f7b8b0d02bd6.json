@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1422.705,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS8QUKEAgkGAI4AUIIdGhpbmtpbmcSDPiqwj2EFGGa/rrp3hoMjxipZC+7kBn4qAfRIjCADKbc+I6D7hrL0I5mJiw8/SOXUHaIF8cepmdnycNIvT6TN8fgQcKAIY5eAED729YqjgWqCY7DKPrkpor+Y3BM+IB2OaCtGhcP1m/s8hKE4bJGx83Uf+fEEwyX7hTc8a0wPY7xTb1Y7BNWwVavmDnTB/Zi5fHKkdldqmMRy2HbZSqe+VHYkHNJtlGYxERz+0yJm5sFQ0rt1wNUH05Vf4v6z14lPSBkjejiakPrY/FuCcPAhisGRg436b2HCLde9gqCrxy8WVJpPvn2MdYDkcLDW0pfkHzDk+Epi9RVWKFbsPgmvr4/1rvCVtmgtYkxXvxWC0weJMBGgpF+kV1BYAHY+tATswm0vKsiY51NN27ZdHmduCyIADwwpRJ83svlEU8DVA1O6sACP/byRER3PMldGPjGVWBeAkLOSKoQXMFFmwHZgDmM89Ul6FUeW4PJjQckl/U2QGaYtgLZ76PtfbF1OAJQeEjusLPZ/qYhFY+7dUNaZindYSaKD8xVn6f7F/8uC4AmXkdW7uBM2TVRHGpCUa0u/tqQWMOpOS9OtAKFMsXVSi5dJR6SirNZ0OcV+dpFXwlcsmmKgOfgkQwG2ohLTqo5RXx2zeOA7WAfLLIMqixgU2vadrMoZc8fkkeJU+X9B35xlM0u9RmBxGdwleEfPGGs6N0Yz5LMBNsHq5nMKAFlQHTsjP85utOdR6eH3pOH1dLeLtyuaFYZuiVRCtonhXjNG0BoLO9VSC3jsK6LryJTAeq+H7rru7hKzGcItjg+Rgu2ZEQd+ZVtP4eRVUN7RI6G8JI3Af56MneLl3r5mUIZmyREypfwks025KgZagraz4CXCHQHgJcTCg6cWx9YDe+B4aOJ/cnKmcSRmf7y+eIHJjJIAEqdQpVpruIz+hvrCPf42T1X1d7jG4joiEYWVcaLx1UMlZ/SDD+4IYy+jYQYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014Sih629pJUWxcdTrhEscKn",
+        "input": {
+          "question": "Customer on an annual plan (region CA) paid $120 sixteen days ago and cancels. Are they entitled to a refund, and can it be a prorated refund of the unused part of the year rather than a full refund?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QhawTKXMGARrv7aNKLMzzE",
+        "input": {
+          "invoice_id": "inv-3241"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0026996,
+    "input_tokens": 5658,
+    "output_tokens": 213
+  }
+}

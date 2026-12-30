@@ -1,0 +1,39 @@
+{
+  "duration_ms": 1444.469,
+  "response": {
+    "content": [
+      {
+        "text": "Paid Feb 14, today Mar 16: 30 days later by UTC date.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BzSzyCAD89Qsb12kYpn8Ny",
+        "input": {
+          "question": "Can a customer on an annual plan (US region, paid by invoice, 30 days ago) get a full refund of the yearly plan? What is the refund window for annual plans and how are days counted?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Tv16kBkMsG6rx7yJBvXB85",
+        "input": {
+          "invoice_id": "inv-3181"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0024605,
+    "input_tokens": 5667,
+    "output_tokens": 189
+  }
+}

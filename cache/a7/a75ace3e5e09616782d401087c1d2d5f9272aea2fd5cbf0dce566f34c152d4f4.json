@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1061.695,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzwUKEAgkGAI4AUIIdGhpbmtpbmcSDH5g0zkVy9RgyHuDDxoMP19E0uDkQ7pyctB0IjAqfs1m6YrqEZ/VuHtOUBf4hzlNmWHSZhbUqWU60HQLtLfjiaElBI4zLwfhg10GGr0q7ASIsaTpHrQ/QUMp0PLLjonPXB4e4h3sWJUbvDyiUKKUfOP5f2FISITvhTky2kw4ZDYZOHhpEsAEkjEVHvoqX4/Bzr/kiVvV57LB32US9LMT7XxZBUi1Lwt1H2wFtm3NjYXS197aq3N4vOatKOIthVZB49aTmmM9OelYsFqgO2ay7MDLatARViqTov7ayIsk5r1R34ArJ2+76Q0oU/POs7+plgh/L+7q6U/6S3A8SUm9VMsuNQd+KM4LfrEhhIjUmhDXPP8oMqrHLto6iFlC+E5vgXOrdmgnMWx7CtRJzqkcYhcCRn9sytHxC4g8cdSypOAj+cyUbJpDFH7KQK/pmC2cq8HyxLxK4HZrMZTtXsaw9aTAT8D+mSWkUejdMr4GUPqd49SFPG7iCAzn5HJmpdB5QRcwKgamPr9P2siG/ZFubJA1ei2qMq2o+u1WRBI0lZRz9zpR4bbOenq07h0+wCwNoP4hfD8ZNaf5j3HgBsw4VBihRmJaBDIZrcxTnJOJXgUm8vekaHSorC5KOIIeXAYW96Jax21w2a+PkYjlUuJ29u0pFJZR/g+LJxUhk4IqAqMCqQZfyZtgm6OV0gPqA0h5HwH2bpXWSNHXiqgmTj+14xXNk+rMW7cunf3xJqaeOTgGssiXdYyodFZu4WY6OP1NeVcnPXa9ZC+7+Tq9Kgl9pMNwViRCwqqfydJ4ZkaxJuDMtg7MVXDcuTLxOJBM0LbtgrqSB8oWcMkZ8pUqZvyEQ5g1UGdV98njOqJHeGPPbTVyMnPSrT2Ca/+dar+FC4eYb1/rOzXSKwn8NwUHk64bzuZiqJAuqs74J8q5hhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01SCMETqxgDwZwDxUC8eNx39",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund of a $39.00 charge paid 6 days ago (March 24, today March 30) because they signed up by mistake?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033013,
+    "input_tokens": 5739,
+    "output_tokens": 125
+  }
+}

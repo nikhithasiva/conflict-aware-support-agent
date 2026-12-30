@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2078.937,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrgYKEAgkGAI4AUIIdGhpbmtpbmcSDARf8D8/faozi9SyZRoMbGiToO+ZTkAuZkGiIjDPgXzHbfFgAnQH9vpWmH4tS3XztJtMQC7anFAK9YvJS62elr5sq3U7te0HeTzmkH8qywXsu590rmxqJx+Hsnu0oO8VpBFWMDNy4RVD9UZ4s+JmOVLhvwOEhWAqha9d+4EMn5Tnk+8nh/RdohAyDn6KwXkdP9M3GX7z9VrkIK+ylwO4n3H8xyZzCiCH+h/NInksW2lJawjiIAWLb3Mz4RnnySkTUzRKy27ZSO4sXRiSAJaB42SAHu7ERywj1Zwd7pgTATGAUuVpn5zKM8+zuGDKNAACulHjpCl2PfSaDS+1vCeDq4+YL+3IwQX12QORF87hQDnq3UsDvftzdDzcPJijWNAbHmD1Telw89tIChzWLVsWfIfLW1Sm5hFJgEzWaJUVenDHEnJb/Wb3KkBdvm/R3e/yEmxIcP5vDfKgm+eqX/nafvprVHb01a5C/st8DTwmP8BCf1HJRcEmO62QNH/hq12FZxfOWliji20gMlgjbKJUWi6jmYxsC95ulpsJ/XwoMC3zTEbj9mm5RYRfDysPwmRRGu3OIo7b3zQjcnLIUdzeO/ia0Olwl30s1F1NVe8Fuzat7V4xe55lAk9K0SlCSYClLCFr34bgRchv2Vr9P3TyMkSbrC7+uwsQh3nnkBQ1MEZMYodRMwOd1JumCnNuHxrH0umMZROdvNOeTX/3FwXVNHV9bpBgitDfNx9J68i8j9m2Zw9xwEiHFDB/YUjnVjfvmg08MiLrg1P5EPE0H2j2IsGY6B8yynj80v7uzaw3MyFZdICIMXBdiQzI+OpqInAf06IzO/q94E20MZbAYtB2Ulhjvh1r9tyNuiYo+acFtM432jHn5rom68Auwz0Grww+j+PQImiXQoyf+ijP8bMnowt+e2N8YWxs+Kf0IMmnYH1mRnnWCfjR4eVA5/MeUGBbyh8RCJc0xGK9McwW7e6fuzwOwZckeddfeDIS2FWsR1ib0BNdVWp3Yon2maiqnqHukz1qItnAUit3O+0yYlJF2Zcr0WgKQKyUHgPnGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TgszhBdqNFNzLFjB3kwniV",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Nadia, I'm sorry, but I can't request this refund. Refunds on monthly plans are available within 14 days of payment. Your payment of $17.00 (invoice inv-3171) was made on 9 March 2026. We count days by UTC calendar date, and today is 24 March, so it's 15 days since payment. That's one day past the window. Refunds for subscription charges are also given in full or not at all, so a partial refund isn't an option. If you have any other questions about your account, let me know.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046303,
+    "input_tokens": 6101,
+    "output_tokens": 297
+  }
+}

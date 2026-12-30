@@ -1,0 +1,23 @@
+{
+  "duration_ms": 7077.762,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "An annual-plan payment is eligible for a refund within 30 days of payment, and the customer is inside that window.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "partial-refunds",
+        "claim": "Refunds are all-or-nothing per payment, so refunding only the remaining $290 of the $390 payment would be a partial refund, which is not offered.",
+        "quote": "Subscription charges are refunded in full or not at all, and partial refunds are not offered."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.016962,
+    "input_tokens": 3336,
+    "output_tokens": 1029
+  }
+}

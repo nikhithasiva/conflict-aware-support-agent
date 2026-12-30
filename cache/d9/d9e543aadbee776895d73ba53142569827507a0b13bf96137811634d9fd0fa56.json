@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2415.556,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018TBQ6AvUnVasrvENZXfHn6",
+        "input": {
+          "idempotency_key": "esc-tk-2005-1",
+          "note": "Customer Merrin Cartography (cus-2005, annual, EU) is about to delete their workspace and needs the exact number of days until data is erased, for an auditor. Article 'data-retention' says 90 days; article 'delete-account' says 30 days. Neither has plan/region conditions. The check flagged data-retention as likely stale, but this is unconfirmed. Please confirm the correct figure (and any EU-specific rules) and reply to the customer before they delete. No action requested/taken.",
+          "reason": "Help articles conflict on the erasure period after workspace deletion (30 vs 90 days); customer needs a firm figure for an audit."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0046236,
+    "input_tokens": 5834,
+    "output_tokens": 311
+  }
+}

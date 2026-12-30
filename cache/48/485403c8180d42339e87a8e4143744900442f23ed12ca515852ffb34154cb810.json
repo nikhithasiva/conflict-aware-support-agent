@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1449.798,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018uNU3WeX6Mtp6PP4FAqA1F",
+        "input": {
+          "amount_cents": 1200,
+          "idempotency_key": "tk-113-refund-inv-3131",
+          "invoice_id": "inv-3131",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests full refund of the latest payment (paid 2026-04-24, 5 days before request; within 14-day window). Paid by card."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044804,
+    "input_tokens": 6342,
+    "output_tokens": 222
+  }
+}

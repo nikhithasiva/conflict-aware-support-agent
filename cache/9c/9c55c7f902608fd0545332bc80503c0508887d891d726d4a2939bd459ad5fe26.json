@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1693.198,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NSf4s6ySmnrucMpBaf3fNE",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-114-refund-inv-3142",
+          "invoice_id": "inv-3142",
+          "policy_check_id": "pc-001",
+          "reason": "Duplicate charge: two $39 invoices (inv-3141 at 08:01 UTC, inv-3142 at 08:06 UTC) on 2026-05-12 for one workspace on a monthly plan. Refund the second in full; within 14-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0045661,
+    "input_tokens": 6319,
+    "output_tokens": 256
+  }
+}

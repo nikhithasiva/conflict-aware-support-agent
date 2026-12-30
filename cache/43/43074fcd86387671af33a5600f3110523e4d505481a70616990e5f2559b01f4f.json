@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2293.15,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSrgcKEAgkGAI4AUIIdGhpbmtpbmcSDNck50QUyoLrkgI1KBoMJAggP9mD/24Tqsa5IjAJ731rZ0Lr876kzi1n6gOie7U+mKiggTIDPqT/kAg6n1U87jT79JptXiunzoyQzK8qywYmDhXN70EAQiq3dGufb3dc3K4G4fBISkNOICrcCvhJrJJGTAdFeB+6JQtY0iKm3X+vqvnmIM/GWh5D/p8LU5KBhq38UXPskEoC3VePsMKrTE4Xotu5vpPqVVuU8LkokYPu1KLFov47G3ntRKg21vDewNyn9On+gJrzhpvpU0yN1NvNgktmTc3IidaaC2J6hcPYcOaQqZWS1U1i4Q0WjoITr2zAowLX/QN77Qx4PFL/W5RQwAzTMw+mcmCV2U92FKLfKAuUqGHz81bJ7a7GpOK7aMqyCczRlDI9mPQFqddRpa3lRPWunbyjdkENSEr0rWTOJo/xWHjNJuJSYfJ85gdSOSaS05ws/qnsXebRi0PNk+/KBFHuP9tTNCZVT6eRFMEUONl9DcGctZibyS56nMtQBHTmjehruqInkgs+SuYV3sWCxAcGxGzwNZv2axT7t7DkzQAGdZcJyGHjwXJf+7Yvwedk4nApGfdF73c0KwZF9z92La9mDCjx6O2QCuWrbKjCKCd9RB0yEzWT0zbfsnUSVvFPxuZqI2Zo/BWEHirhIkDJ53dLmOt4hWmPYibMzgbObBvbU5/Yv422n0Itf58osPqfxZowttOg6I0z2Yf99AMAGaaeiEsJAV+g2Rxc0/Wd9O0uFxvazzndfuefuxMC+kxw3Vc8HsVjKW0WYvGQ4pHDJQjvHYYOpWmw43fWhlyCyoO1DnYHpRvIVHVrN1MaBAW5v9NApohWB5jmc47qDlDfhW/3hugY1eJEK2B+TSC3LqcnEYLc1D/yuCnRmpLMmiLnMC47vYbQM7XigNdO0c1drVINKctNian4ZHjDDhUkhulRI463CLlgJaxrfy1HMK9vxm9WPGyHaWjxbOgez1JWzA5PHM3N1jvoPLJ3nPvCGRQSzdi+TvwlSwIm/yBbkOVc13KXCOR+dwspNj7muLsqMjlEzBaSPq1gOco/a4oHNf67/Ku2GuSBN/llfj9yA+k4wcWpr4RAJyaa++QSPRfgvzwsvgK4JjJOQ7dGV2/EVe//zKVRC3bnmV+SVHx9UNF9I+cS6FAXJHFbZApW8maPH98pqI8rp0Ng+UD8NyXl86/IX9jeDPP2uLU+PYWHk83LY87d3A4fN6IYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01D9fK3LC52xXXoGKks6nY7i",
+        "input": {
+          "actions_reported": [],
+          "reply": "I'm sorry, but I can't request a refund for this payment. Your yearly payment of $120.00 was made on 19 May 2026. Today is 24 June 2026, which is 36 days later. That is past the 30-day refund window for annual plans, so the invoice is no longer eligible and I haven't submitted a refund request.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0052134,
+    "input_tokens": 6572,
+    "output_tokens": 311
+  }
+}

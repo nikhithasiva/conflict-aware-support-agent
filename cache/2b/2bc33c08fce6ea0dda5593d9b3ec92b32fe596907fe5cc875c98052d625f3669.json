@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1180.656,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShgYKEAgkGAI4AUIIdGhpbmtpbmcSDHCT8HeWJGXB8sVZKhoM34vG9Etf6ocmFrtEIjCPy81qwqdJ5rktt0zElAB/KGUiay9icBTKUUflVxgfihiZaAehaL67i4k0XOA7jkEqowWL8IB5HXZOkqmdR3mpZm6CtTkIV7xPmSFnR+SlH5ITll2N4jjGoHi8cmLcbFQxHQyTHIg1dBkxRfVAAhHc0Nf4sw4NfNxTh5Zs4iX8U/Nb/ELhYtjP2cHnPMfXJsARVc7pPLcBe6VThpmpgxMVWLVuv5uBfIEAxToZ9bD6Hr8xjH4+98Yu6Q1FkmF5jHfgqIttjpIFyTasBvGHUfMVeAW6tsewZ0bctbREPzADO6j6JGnt25nDaq4RwX3FMWQfdsLfa0ebD/8p2G9AaA2zgb75r+VqJ0G6spro7nml7w+vT58QsM02jCQJOXfHEe6jv+IjO5kGImjyxR1oynrkYAW3+R5oEYED+owhGz3BdCVdXHPrnmK8HFOS2zony70EaijO8SbA3SlpfZYJ5+ejoF+xyO93+vUhKocuU8aG0rwCVrywajbateb32f6UIUPQ+2FvVZCf6Ujn8cwV2Zq2lUkdrQmOmgNgNr0a3btz6WXx2s6AjyvDkvexf3RL+q5oMsR0Ydo1ID5wuA/JWh4NEzd318LrpgRjqL4xAWrtT2nJ/5OZJ2+ytEkK/4b3tKsc4hXiAuuXJ/4AE1f4wafjFRSYEP+1mpVQhJfOrvUuU63fRhBvmXufrmND31EWKTFeFFskqeR2n8HGBaxi46Xo9VZveA6HlAPhwh3bUHwj3wahRfeJKBU9MUYYvhHmV/UAi/XT3XlqEEuLM1vaUBcjOoqUfi2CeVeQpnpKMMd4fGzZeYFF0Qc+OhCNxJ2q33+/LxvtERdMksFImNEKyUy6GVxzmoxIUfY8AdM3YbKFe2E8En8gYsCwIgr48XJ8P1+LHIngyIqbK+9+s6Br94InaI8KIwOjsrEqG2S3lO1vNgujik4bRLvfBvpmLvh5lKUhZffNbPMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014HT3VhEQKxwPMakKiePNTg",
+        "input": {
+          "question": "A customer on the monthly plan paid an invoice 20 days ago and asks for a refund. What is the refund window and are they eligible?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0019334,
+    "input_tokens": 5796,
+    "output_tokens": 135
+  }
+}

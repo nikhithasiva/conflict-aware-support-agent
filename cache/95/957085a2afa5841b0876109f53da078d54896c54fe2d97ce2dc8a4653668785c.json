@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1550.687,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01P6gLzfdEcCD9Wn8zg4eoBh",
+        "input": {
+          "invoice_id": "inv-60111"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01LTmYyYiYR7aMyTtEq4QofK",
+        "input": {
+          "question": "Customer is on an annual plan, paid 14 days ago, wants to close the account and get a refund of the remaining unused portion of the annual payment. Is a refund (full or prorated) available, and what time limit applies?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002268,
+    "input_tokens": 5642,
+    "output_tokens": 170
+  }
+}

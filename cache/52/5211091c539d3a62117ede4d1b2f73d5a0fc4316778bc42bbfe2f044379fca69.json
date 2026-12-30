@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2004.312,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSpwYKEAgkGAI4AUIIdGhpbmtpbmcSDMuO4cYk6P7p7qoFsBoMjXsoh1anPz2IX1kZIjDv/3XWG8YBLOUF7Bt1jqrA5Ol7Hr8J577Iarb8QQ7VhLbA2k6pUmf6M8PgK3fcStQqxAWYGqjaL2W+SRHjMlJksGc1L1TXtYuRPGcyyg/ogGumwApUNjUL4cnOVAskbQviBRzXSejLfl6AxoIuRW8xa8J8B0omdvMQktAMDX5yx89h9I7x76MfGLMLvxTd/zAP1O4GZhXbylb1PCKTPMlUWdgVTZp3KvndurtN+58g3Zhe26oPl/Tw+PbSaaDjhMy/wA2NMHjUHCL1C/N1xm+EN2paFn9lH39Yge3etUckSkBQS39skawnPKULl8hFVZ6wLHmiPipOyG4N5iw4qFKO5pmNLfklLn3Piii1y+w/KhywYh5OQc6R4h5RMrDCNXVVBRFdXOdUJajAzPxkYro4bllYEeNq5R/Sj40LISNw+EtxLCADk6GT4CsqFP1dBSgGP1zUzntmos7W8hQhZ2j41ymd1A8Gj9Su+xgC8iHHAiY4BT1o3mV/+smVHUjJRQLe4lYKzTWgahIG3uzT6EZ6OBHfkc5SrswN7aj/lADc4eF1g7qQTj5FmJWEJWHCJ1k7zsrpfCn4tr4fXOCHDZ/Ev+3Okfb5RRTEQ4KrOCrZPDqHAKUIhG7NEYYIRgkspBRGJLnbnTs1qLP0Ot/z+qBty/grTA0DIDwbqXKVA0ju9M76bEsuj5Qs0hYKl4wyz8fdL6RFoAlrKJ5FCcJcJukQLkE0oJ63OaIML2O61yIWJJ/+BCUU4MTEg3NyLHDKr2rJVCvSHetifPn+3dJb9LrKdrO3ICytsHmXYmD3KzbjQxEjRM2HIrh88SZ1MfZXzHuRqOy/VzUc19JFf4QxcZMsmd/vxwe01QoWppH4WBp71bQ8Jb1/5qtF6TxZ229KMuCe3h0Wt4VpvosprU1wgcoLWgMWRha9d4k2NRVWvMggW0lwoJRst0lvKj26KQR+ex9K0u7DwNFXiL68DlTRmoEAcrUxHvdYcVV6CX5gIWnR+93COwzRE3EYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01L9eaEwZTqPpn1toPy56MM2",
+        "input": {
+          "actions_reported": [],
+          "reply": "No, the new address isn't active. The request has been reviewed, but the billing email on your account is still contact.pallas@example.com, so the change was not approved and has not happened. I haven't submitted it again. If you'd like to know more, or have a reason the change should go ahead, tell me and a teammate can look at it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004312,
+    "input_tokens": 6394,
+    "output_tokens": 232
+  }
+}

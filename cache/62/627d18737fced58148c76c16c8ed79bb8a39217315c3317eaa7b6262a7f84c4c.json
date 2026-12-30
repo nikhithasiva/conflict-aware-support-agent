@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2766.174,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSzAYKEAgkGAI4AUIIdGhpbmtpbmcSDK3tnAJdIWU/yp38bRoM1IA3bJYL16twFLo/IjC3Db+3cGNPYUYeHXo3M3S/lh9tKJXAPRAXWxzJ3CbNV6LE/mYOiBF4r1Ffv3Kdd9Uq6QW53VmTYWrZB7X1pNoFqL5dEjqAY4HCf/oBp2POSQ4fgpQlAASm+AWBWmcUFy6Esh/gV28oV9ghCXDmXA+YYtmV1s/rG5/r92vfqgj8dv3ebQTJV9Bd/zIERBPkmOgA5b/YDmj+Sdrr/HUILowdD78hbh/Zz9vGPAHjQMgJGyz7y+BSgvN7cQ+TZYz7+rRlsmduyk9S5mbLKX8RUr3oIjYA6Rz3UO5JD/CYaRy+NaC5nZhAPMUFWZfKWOhEjNs3N2I9CZu5akV5jJG0Ipkt+/O0cK5MAIozma4Vo3fU6K4DOxVmXyId5IaHYyDYctwJMwUEXeqsNXdQY+3/T1KqFhCrK4F8UjGTh2j38vWBVHfqRXzY8UUhwXfQyjZx6OVw4R/5LxR9anPZhTErgpwODi4FPzGssdY/PNdTw7m37zI2HOlsqI417VpUBHKje8zcEQs6Gx57xA9HAjHVScyZUbFkELq1xkeyusW3t9Vmj9RyP4XS+wuJslO4JmwDiGGrpeF+IsGnSRN+L68yhTLfmJGQJNLAPXhkd0k4UEQ5rDlGh0wql+JWSzeVMC8Ghdcl913LQhwhZ1n26uHX4pb3BU6p8K+nOdfDvd71pBXISgiofw8CsMJK3DZ8IaSlnIwIx/qfZ8aVkKZBPFKC/C08W5+uriEcYgkmzoB1zBHMUiHifL6S9YZMNtLuRM4BfXJGOo079rgaoNkOX2fn0Diqc1lN/Dlpn9HVS3jBDWhAaS6Kws5HihVJ7eUyFlJ3NVH1RJi29N0FWB9/RsYFontTR1xKwY7iMOPicCcIEK4JqGFOhJyn76fQSgJeZPBP+crkxSOby2RRynN2eJp61jxyoSz1eZyCFi1e9cdbDmhfWsRDDDCGSp8XgPGJQqTeffhYK0IjfMyA9l6NjR48AyyuA16Q+cuNL/1Pd037myorF/SDlJ3DPuCOCy6eNI2bIKd0QHwbj9g8pmiC2Tdx+vt+MuV31Ap6F/H9KruaGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01BzRKbWJMbYFoYSV3fKsCtr",
+        "input": {
+          "actions_reported": [],
+          "reply": "Thanks for the details. I can't refund this charge. Monthly plans can be refunded within 14 days of payment. We count those days by UTC calendar date, not by your local date or the date on your bank statement.\n\nYour payment was taken at 22:40 UTC on 2 April. That is already 3 April in Sydney, which is why your statement shows 3 April. Today, 17 April, is 15 days after 2 April in UTC, so the 14-day window closed on 16 April. Your earlier payment, on 2 March, is also outside the window.\n\nI'm sorry this isn't the answer you hoped for. If you have any other questions about your account, I'm happy to help.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0054018,
+    "input_tokens": 6256,
+    "output_tokens": 357
+  }
+}

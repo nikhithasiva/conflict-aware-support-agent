@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1798.279,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Annual plans have a 30-day refund window from payment, so a request 7 days after paying is within it.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Annual plan refunds are available within 30 days of payment, confirming the 7-day request is eligible.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "Tax on the payment is returned along with the refund, so the customer gets the full amount charged.",
+        "quote": "Any tax charged on that payment is returned together with the refund, so you do not need to claim it separately."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.009506,
+    "input_tokens": 3293,
+    "output_tokens": 292
+  }
+}

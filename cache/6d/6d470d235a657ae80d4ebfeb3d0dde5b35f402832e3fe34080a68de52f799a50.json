@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2179.216,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5AYKEAgkGAI4AUIIdGhpbmtpbmcSDKWPuFUl4WD/TBSm/hoMlc61TzItYycO/pVbIjCeGozZHeZtYRLwqmZTcnF2VxikTZKSMu1EWJ7hnKazBruAJX9FaPKJs6Y4AI0o4K8qgQbfYDIN8+2BdHU9Yl1P/WtWcp5D6pad92Di4N/jwn+Xy3K7vLVAfvfDZVS39e4jfoVK000HAuckIsPxd9mb+7onDieVnt5bChzldIWnKWzYYrDNmgYMA6E6+3PWe7IkwWrkuY5NL3vYm6SJQo4CXXc5D1VkUoxazAqXYnLEJXBuxIztVgw45exQQgZkzelCnmfP91GJJkvYFxsxKSym5Mja3a69RGhD3NBCpwoEyCW3u71lPXd61YWxDR2NudFa0+cZJdOrjEeeqpA8JlRR1Vg9GXFsIYLCrA5DQGVb0g9SVLk5jifGdlHKglTTShEXi6T2+Scx9rToUEmnfwWNN7DKyljSuaJ65rrF3lHiTQFj586Fq/K7pVPjW0dsocxhhHWBAJysL+lKBID8n3bvsY2bo0ksyI3ucxne4jhwBwwP4joRWIJ8Jow//qBDPQAth2YS6Y0K0n/KduHvofiP1ZRRzAPRYHEtpLjcpmwwlbZ6cNrkgFW9nHO5YZ0GkYKkRdIZ8Lv25iVFswcasaRIzeNYW6kIVB/4RURofMmubtz3b1SRa2qqCBJKFxuLDm8DbLy3MEAzQstCyvN37ZL73hADA+5Mb61K3ojN77WjsIe9Zx77N5OSFLEdcNsTGb9eEO9c2/aACTCbFRzYJJro2mlhJwYIxmsS+j4+szorhRrktiJMoiJn+Y8ATfwn4bIbxPlkjpBmL9jJfC8FvGcytBpVHq5/4Z12aCd9oeFHXEKhioeh7xNY9PyHy/kkjdX8n/QQF5TMSoOPv6f3L61Y/XzmQ6sGOkW3rsoKfwn+d+vvlMtxNk1+iA1t4qKalwBYCe4LnAMfSX0w3BmICSUw0tt4T3yOnWBDE9AZdYFDgmmublXeji3C521W9oUc79JxfwvQYu3wqqmaNjjXQVcwbnEKIF3Z3krwJqkKvEOxALASjUj6+r8WC/GYWs+4+yMbXWw91srumW4guPw6U1CBoC0+I8ug7jp0539/x5K3ZRz1TygLNILJTGZ6hSm5sdC4aMVmGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01WHTno8xr9axjfo9bRetq9Q",
+        "input": {
+          "actions_reported": [],
+          "reply": "Our records show a refund of $49.00 on invoice inv-3061, created on 9 June 2026 and marked completed. Refunds for invoices paid by bank transfer arrive within 10 business days. If the money hasn't shown up by then, reply here and we'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004661,
+    "input_tokens": 6128,
+    "output_tokens": 265
+  }
+}

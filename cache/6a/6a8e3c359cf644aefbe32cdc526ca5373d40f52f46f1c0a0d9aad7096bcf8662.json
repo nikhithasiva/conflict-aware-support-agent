@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2002.879,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS+wYKEAgkGAI4AUIIdGhpbmtpbmcSDEC5i4JPYXjChGz4pxoMHKlQ9l/YOgJrJLv7IjDM6NSBXq/MdDB2U6GQ4rR/fgNB4HbSMuJeKjU64h8ra4NPcWUuRYGUK+HNqnSF8jAqmAa1GCKuoCSD3BDCm9A0VKHF1PB+HPojg0zk8Snmx5OBOVuYrg/ca++TFSyYlHhD79ub6D2vhW62V+rjdc+qroekmgA+o0gIG6d49RP6H42xFFDDhtRzd2BDLH+FPN0IVyg7bnN+/HKyGPvP4xlcICqbTVCg+WG95UeJIsLHOzw8ba/6NAfBo0j8qZbJCcfs3eLGnnhHuLYdlk3770OsWFUG6ALbcooiQyRbeP4a625c2MiKHxPWKMtrUXSkTBQ1Qvbu+J5EHwZSUUjz0YFN9pc3k9uubY54OktICJlqYIqJmemWVbGNCvjUSCeE3MvjQhj3HDDNE5nqyLfvk7UGgM5fDgRGoN83omeKMQ2YN3bA5+BaLJUFsPsUIEwiV/+XxRbSKz5QQ6mHd6M9wG0GNAd7oBQbYUiB0Tn1gWFVpNMHLnNc7KYOgk+0EpljP0T8W105MUnxJxgwiNK8I/eF1WPZoU7goChntNd/LNC5pskndDf0tBXCouMNPEDZXd+LXDOp+QVRd+5qbCL+xG48YG/jWciQSX3mvlxZ89oSuHzMKGanodE6xUvtFl5iOgfdOCZ8JDpy3QAOSJRrrAw8VLq/MZjq7mr1xGgRrNN9GbQHbZmBd/z4GT2Z4vtcXKPpu7cKPLI+UnQKr3xlz4MfAFvvuQ8/qIWSyf5TwnSXS/POZfYrWIDewuYyVmba0O93YhdupRN0RrylVztl/UszO67NCt4oIHREZ9LRw4CqhD9mGrQj3Rz+b7nkSJv71W9zD9bEnSuWTRNFQxG60wN2tItisqu9wm0ouDwXDW/rtHDMbh3i8DZKiyD88KvG9I9Uw/uBphiekqCVPjuVvgLRvyZvxAFBGlDOQm50RcsQgcYO7GAZ3h7gS8iFCyy8PcssZEQo5bjcqoOLhEesAqS3M+4WrDmuZUTI+hjnizTlU2bQH6eN3oidjQMA29zAH0FnEBMCjEw1/SAlEVgwoWPXANMfvSbXuEfz0Ol74X4Fqa5/fzwXMMxTmPofo+L5eye3qMzSL6ECksWOQbHxrQL9g/+aDBeJ0WJBrJcYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01T3Hop78hsBS9QFkU64CMF3",
+        "input": {
+          "actions_reported": [],
+          "reply": "Here is where both requests stand:\n\n- Refund: this is done. The $39 payment from 18 March has been refunded in full.\n- Billing email: this has not been changed. The request was not approved, and the email on your account is still office.kittiwake@example.net. I haven't submitted it again. If you'd like to follow it up, let me know and we can look at it further.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0042737,
+    "input_tokens": 9015,
+    "output_tokens": 237
+  }
+}

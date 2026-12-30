@@ -1,0 +1,24 @@
+{
+  "duration_ms": 775.513,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017V5XkafWCX6oQh9bdwsucv",
+        "input": {
+          "question": "How long does a refund to the original card payment take to arrive after a refund is completed?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0021198000000000002,
+    "input_tokens": 7826,
+    "output_tokens": 72
+  }
+}

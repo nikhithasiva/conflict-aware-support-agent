@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1401.331,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6gYKEAgkGAI4AUIIdGhpbmtpbmcSDKTD/XNyBSSScTf/1hoMmb1vhI4YueJUrtt7IjDqSvjNiYE5evWRM7TdIWVBempV4LffCe19R1J135Dh53KjchY7yVuu5qLfc6Kq1tYqhwYMqMMk8E/BU/mgOXtfVnwwy6CiUySaky0ajaVwXxwoNDoCtGxNZQBMFj/M1VXHBAL/IiowvE1ppE7tT16dqdv07Iay5aL3D4K90otwfsm+3gE8ZBOMNGWjT7IJdfOFGj3F+HyvZZ7GFaVD21ZRL9TW8/knWmIudErBWk7ZfduPGmqb5nciD0s+bpLz3W4t+brHGLKGs2XrUdzjkCxDI3mfslvJfm3hW1XMRsSz+EfhP5FEnLp1D59xkbaWrNu8wg6Pl62CXs2y8RPpjYvOVIp+aNENTXyWabGkgBZdeoN7E50+k3vWTyiC523GN4wyzln5ACiCGDL7JorNhdLaYfNrxWl6mr+4JVbwR++rXCsQLDqpj7K+UVnZdHVvK/lZslbKtBDemem6rZx24aKxm9xeJrTdKKaawWPnfMM5tKw87NNpRc/qRqOV7lScJe3dNl3S8pyd6B5eY+oomnMb3llgSV6Wpmau2wbHFhNEWu4PooSZ/W0+RfovOU6kNz8u0R7PBNQWT5FflLtESyD46OlgsUBUoj6Ur9jwhof+rCN4t9cJvtBONUqMQc1EISVjtAaxXY93q7HSOWt+lTDmD1gA/nEqxFIOZtR5OB1DgGPMxCpM/w+ZcnlsI1lLZYAnczgxMbFYH13k9ZIcVAZ3FALD9sh971r0WJmN2j+Rd2HHeL6nNPdZEFk0q2DUt9U2fNeVLSc3H8H1sQAuoEiqFfUoQ2gVFNJ08B2KpXBlGi35Lg9zVCrLcXsY49ctUu5/5njtPHMlNUWgLDoYTQpUkJDxKNnFfRsUpZEtwbjXWoXXFjsWAkc9Ftu0gwjG9yV2rqQw+wS8FyF+YqyCgMWzsNyXGK04WiD02CTukz7xrFoSAvQG8ksjB/bhtrdGAC8gOpZlt55QZ6MZlBuRULCOunqtOE9afnevbDeJaWI7LbWyUHoD5ZU3vT/xH4BuDELAMU9ZBBs2jQMFZTZRw+LtAhpt6cE8EeDPuJSBa0ptlyJ+D+glVfssPFO/iYCdbV5qYY/1MYg7dN0wGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_019JgUbur8DRDCovyDWbK2sz",
+        "input": {
+          "idempotency_key": "tk-2030-email-1",
+          "new_email": "accounts.castellane@example.com",
+          "reason": "Customer requested billing email change from info.castellane@example.com to accounts.castellane@example.com (same domain)."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032583,
+    "input_tokens": 5809,
+    "output_tokens": 204
+  }
+}

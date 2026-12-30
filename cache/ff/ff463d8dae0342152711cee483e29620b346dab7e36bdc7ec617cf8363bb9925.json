@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1239.432,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQShAYKEAgkGAI4AUIIdGhpbmtpbmcSDKXw0qjhDNIaOEq0choM+LKvHfMVTYbWPvaPIjCAFxbSER3smSTTWrr00aTEM3B9dqb7M08MeCh6qvtZALpOjFIFzbzE7LqWXv124ycqoQXdWjclrArm6w+U3+QySo7ivsW8/JLsITnl/x9kR6fTeKMRYWEtcMY+mw1T/38fsWMVlZ7VdIXs8i58pT5BM+Rup8l0ivQwalnn6XxDeWVxFx6d/0E/sRn1I2qBN8HPXO5FjHQLZDUuwoxQy/Jz//YPFrIaQ4Uqaq1cZma8HMu3dl/iTXWl348PvSCVxxY7MYic2ie5G0ONHJ1KgDC2B6e23zhoZt+ocjYw5Ut8AoewKwc5LbyuOaYBMi3fZbmi7zbiteUZvvrjSrleVouh/CQ08fFJYUIAM7+BPD5l+LW3U+relwFhLUat8+kQ2X+lnb0CYIJUv+80Cx0g4OlMxo4KIWlQBpjhPjzNNvsy4JdA1a64Nv72sHP3dQ5FFmF/9xIlMLArcCFK28+7rO9VHFM2aSgMrYM1Z/Md10k+BMx/hWzl9k4MP67u3anUh5OK0nrs/EuIyM6S0XOjB952cET0lZQZLsLuejovwcAlmGE340HWFl7HZnffyn0+dGy3i/0Gm/JYv0Em6oZtWh6TczH0XkXkRFxHOk2pcXBNokgliB+q6bjQhpVCa7vut12qKMgDbTYbPyvSOOqAAmDxo9Fzwl+cdzVsjSVcAz9HPqKBnIorBQKEVMw8PLLo74tYY9rCKmnBSYD6OdRLGTLgW1irQxNNaiv7zydfgkyBOqCfh2pfbf8Kty3jWKTrTBr3uJvlCWyBLBqf8Imgp1Olt4RevNWQCDoGaR6ybrbPXA/2XWiqPFTG+f8lQBB2+qJ6yqO+bHs0zlG/AYAzMMDpjQlPs8iFump/UVxPttGWW8A6XySdslG5hnVtV1OLODC8Rgw9ZSuTC6osC3a2a/7/kPWmvB4pFEGpGL4+tmRtT9qFH1+hRArtgaH8E5VsVXZpYQteGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DQgpMnp6pKHvoCazvF8piV",
+        "input": {
+          "question": "Customer is on the monthly plan and paid an invoice 20 days ago (US region). Can they get a refund of that payment, and what is the refund window for monthly plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0020434,
+    "input_tokens": 5796,
+    "output_tokens": 146
+  }
+}

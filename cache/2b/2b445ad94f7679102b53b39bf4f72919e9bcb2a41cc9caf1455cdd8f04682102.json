@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1880.394,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UZeAPRgQpVxaB1yr54aMqe",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-2",
+              "type": "refund_proposed"
+            },
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "I've requested a full refund of the $39 payment from 18 March. You're on a monthly plan, and refunds are available within 14 days of payment, so this payment is eligible. The refund is waiting for approval by a teammate, so it hasn't been issued yet. The billing email change I requested earlier is also still waiting for approval. I'll confirm each one only once it's been approved.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041971000000000005,
+    "input_tokens": 7705,
+    "output_tokens": 271
+  }
+}

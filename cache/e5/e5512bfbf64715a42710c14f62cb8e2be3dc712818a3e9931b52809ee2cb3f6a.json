@@ -1,0 +1,33 @@
+{
+  "duration_ms": 1844.551,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS2gUKEAgkGAI4AUIIdGhpbmtpbmcSDE4r29OQ/6262UE5+RoMpEuA7hcq9vWQj4MMIjALkQpXVm9CUAYt6Z8ZZJFqstdfzfkk8WZgeXB0JWIJy0sYsBDY/9vQ+2HNuDWFhoYq9wQLRRkHjbnU7mqzWM/AsI+PQkCJl3EzFJEKWVUTRxgZTiJ0KfXrGD18iii10SwppilQPJkmP/2WO8i0cGW+wozPapF4fzsZM9+QobYSXo3AvdlhsfVeovWtsYG1APZf5BGTklDcQY5MlQvjtvF+MEnqo/B4LG0sP3FyDe7hi352S1IbR6JCvp134CQQR9VamYmC0q0P8J8xGOlbqsQADha4fiJzvqyLg/DxRAXfwc4TDTgQOgqxlL8JqUbywJGqaX+nb0LZIbfy3+LP8JmW9Xqq1LEv9kO8ym4BhebNkjB3YyhpRGoEmg+jijb2ofE/S5cfvdbyoH1/wjwSlDW9jJ0ggfzVL2tQW4wbT2BTZ4KjW5tfhd/ase3nhxLc/zU42u6s2KIPGuWMhKZGLdLxcLiPWEKTLcijI29WP3DAwabrn2qbI2MOS4t6P+8EgdUk+Ty6gwbmaDcyl2I1hR1Vjb/zpG9H6G1JfKPEmnnNUaeri1ys6/8n43TRFyYi8CDLy4oIwwBBc14kT3jKBHiwYubU1U155BLHhGBf5mZ3TOl1ubTpnpRONoDHeoaNCedYO8Ci/C+x0Q2bnEIj8aobi9qYVaA6hINodBhoQr3CBV5tUsNiSHMm+RQRWpydeO8EE3Epe7kRrzpv2vXqRgleCYLNBLbCMdW+qoi8KXZH+HR373oTmqxb46C+lI9+BEv934QO1hftDSVHJ6LhI9qUtobrVOhDhl/6NAorIcDlYbGPRh2uGUHA/p9ZZBohA6snJaRvNvbWDbuSUQDY1j97BRbmMqdtjISSzl6PqaOZd23PxjyrvSxZDNSQudMM+Skbq4H8ymgbMQEkGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_017aY3MSR7219dWJBHZ2326T",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-115-refund-inv-3151",
+          "invoice_id": "inv-3151",
+          "policy_check_id": "pc-001",
+          "reason": "Monthly plan customer requested refund of inv-3151, paid 2026-04-03 UTC; ticket created 2026-04-17, exactly 14 days later, within the 14-day window. Full amount 3900 cents refundable."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0049426999999999995,
+    "input_tokens": 6313,
+    "output_tokens": 269
+  }
+}

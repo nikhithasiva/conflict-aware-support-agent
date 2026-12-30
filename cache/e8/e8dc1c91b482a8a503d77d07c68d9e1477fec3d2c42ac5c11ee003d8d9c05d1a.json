@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1312.111,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS5QYKEAgkGAI4AUIIdGhpbmtpbmcSDEnPO3XXYfGYNGlGwBoMqRhLKFCj3bbEgZG1IjAl0UIBiV5jphVWXr6zesZWD0Qtheag/8ZBciriy/mk9Ipo5uEvfWGVh4JsBYY6Xqsqgga6ECOoqN6PzezSltmd3hh6PDpzAsWo4S4uiLVKPJUeKsXrjHjqbM8qDrXoP1EmClGGvp5tNOxXcfY00GwqiXnTu8civv2PJuKhecnYiqI88lXpgHOnnXNzB2ggwOyEHd2tcef90rGf664OmJMizMYYa1DfUTbLlz0n8XfjORceTXSnC27pOG2129aineOnsz/sEQCxL1ngUqar5mMerGdLr3jWnPqsvljJ55bYmGoKvr/HGqIZCFmgMT5zyDijs/O8HTvT2oEC+pFcXcRLmldEHA+oapOUZn0dArO81Z1unXvx2Ma8nAodZQ9lIv5jDUfg1xXlXyh0sbUgIGQKUX/U5B1fDh0YdU86y0xZRqDlnrxXJik9NRgBRKW7LnN9zdUgrLptWbV+cmgDb5NY0F4lu05VLJuVKNbh2mwrF86S7mK52aDe61CNyPjmxP1a+hB/5A0MvQPSVA32mrKUWVMSDix1xjqDH895NAlrH5nRVa4gIDWl8OxFKZLBsVanzPNktC7TlM1v0LydrgUE+rZtz5ACM+6b/T0Bi3pjsWNPDIA/KGuoA950x33kM5x+Va9ohCM6dJaBvZoNgwDOoOjpk+B1t4iOpMyF24Vx2sYxGlT6Srl3x/BoRWh7zFR70tFyfyzDExOtjiiKnXSV1I37ZdKv1gb9UdVE+U2aGJDBnm9z7q2XSo1duYXJ6UgkdzR4JOvUR0JdMQzwLIwKLjeQUfRlpKVGUwlAm95LQel+jlqucoF/6MEn1y8+giP6UmJSoea/bpz17qRMQXn9EPBpNLkx97HAeLQF5x1whWYyq4TRoJwtbS3NrVli/Z7SfiV021zY2OpD/2a9/YLye7UojZOHNOHLgbzhEypjDHsJMI5TX30AjdR5seFRXRLr9MnfyWHkr+LlVasKoFPtDoKDymk6RInl+KurXpg9pgBbT+gCNozc3diFpJ9MQ5Q3dUzgro/fFrpD+cJ0s32JOy1s3motg/VNgJvuXwfTW1cNbffeXV6x04kCPJZ0eyJRNNWIPhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QkZeHXAAE1SMBvC8HDuD7c",
+        "input": {
+          "question": "Can a customer on a monthly plan in the US get a full refund for an invoice paid 3 days ago? Refund time limit for monthly plans is what?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0039352,
+    "input_tokens": 7086,
+    "output_tokens": 149
+  }
+}

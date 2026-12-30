@@ -1,0 +1,30 @@
+{
+  "duration_ms": 1325.346,
+  "response": {
+    "content": [
+      {
+        "text": "The record shows the refund completed.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01By958AjwBoZtMRX3hDbZRD",
+        "input": {
+          "actions_reported": [],
+          "reply": "Good news: your refund has been approved and is now completed. The full $468.00 for your 1 March 2026 annual payment shows as refunded on your account. Is there anything else I can help with?",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004234600000000001,
+    "input_tokens": 7560,
+    "output_tokens": 167
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 793.565,
+  "response": {
+    "content": [
+      {
+        "text": "The invoice shows as refunded already. Let me check it.",
+        "type": "text"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Wr78RAQ15vK2fDYwtvdJFU",
+        "input": {
+          "invoice_id": "inv-3301"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0013253000000000002,
+    "input_tokens": 5615,
+    "output_tokens": 76
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1669.997,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSwgYKEAgkGAI4AUIIdGhpbmtpbmcSDM/ogNanhUcwaBFoBRoMSWT5QXYYOy1Z1kgLIjD0Ix1qZlQvpiMYUp4itVI8Tf6GMNmgYPVBVk3V+n/XFmUs2OGNHTevMmSOED88QAYq3wX7PG5PqSftX7FPW7jneXGjnpcOGvfGbIXeIR4Q5VmHREu9ALzkEIBQh4AQ/8XYRsmxGdpAwz+dASsm/zdtQcUxTgoVIfc6gfTDUvzDohix9nfIP7vdS8+qzihyHisNlU9uDGt1fYjFzfDHJsGteeyULHNGElavjpKl09ytcMVi2djEPEufqHWBfNgMdKPKw/pwyT9GcOw3R8V55zvnAIV3tMiLNCBz2XAgLPw4r5vcye/jnODW3Ms9i3QP6gVs/69KQrrd3zVTdy4JFs2Zdwsq7ODG/51b0emdkjsZKW/xAF+rB88YzGaNgUblBQI4+8BQOwp7GO8SOgQspXGyMzUXTK7/DOnBltCcZ1suCEinN8SlvUU/cH4t3xuQjg6HITdTUULlvwgs5eAd+MUo9ap8hxBAmVz0W5e2SnmjzPnM8TQ7d29tHXnb8XxKMp+8cy0kKiDCevdtOBrxRksTkhNIEBDGjs5FjFk9rKqPldIAlGHhsRgGNBX3fM+edq9X3Z0TRcetWP1PgVrMh4bKDEyiz4IR92jpmN1yuuotzVHk3Ipnb1rwQFaj8h1OTYNcsMQeCToc1ZUJqp+OoST4MApqh8WrnVim/rMiLUgv4EAZ3cH6yx6Fi50P90KtJ9l52hRLYtOqdWmpj2WKgPcdb/rVzQzQfsMkH5hAyEewNrRQqmRrPLcC7wjHdaqB9bknfsaVOF4zdL78ItcCzOhXxRioh45INQnuwUEWRiFZbcXTZbvC6+0QE7/j/qImcxTOS819nK4VTEntMYaomAc72yQxrEK9qxrebJ+Ga8vB6ZTVwChM85uZiDkbnp/4QaOQprvGdC6WlsOfhQ7g2OKYRsirjk+3qxLKGQbZcaYXe3KvNaKlOZVqtGAQ77Wsna84XA4EgkeDM+qAp+/nFvNnPoW8abacrOdzIpFDNmtKsfQPtLiR3XoruUGvJOxAOrp/xkler/mfO1jlB76u1LpQFcgYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Qc31izmUpAVnF4Zbb8hg7k",
+        "input": {
+          "question": "Monthly plan customer paid a $39.00 subscription invoice on 8 May 2026 and asks for a full refund on 21 May 2026 (13 days after payment). Is it refundable, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.002615,
+    "input_tokens": 5812,
+    "output_tokens": 203
+  }
+}

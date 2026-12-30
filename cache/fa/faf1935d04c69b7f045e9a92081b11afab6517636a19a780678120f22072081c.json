@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1555.969,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refund-processing",
+        "claim": "Refunds to a card payment arrive within 5 business days.",
+        "quote": "Refunds for invoices paid by card arrive within 5 business days."
+      },
+      {
+        "article_id": "refund-processing",
+        "claim": "Exact arrival time depends on the customer's bank, and the refund may show as pending first.",
+        "quote": "The exact timing depends on your bank, which may show the refund as pending before it is final."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008114,
+    "input_tokens": 3257,
+    "output_tokens": 160
+  }
+}

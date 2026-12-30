@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1488.397,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01YcLxZRGSemFqzGYjZN9Tmh",
+        "input": {
+          "amount_cents": 1700,
+          "idempotency_key": "refund-inv-60181-1",
+          "invoice_id": "inv-60181",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requested a refund of the $17 invoice inv-60181 paid 2026-04-06; requested 2026-04-10, 4 days later, within the 14-day window."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051603000000000005,
+    "input_tokens": 6533,
+    "output_tokens": 230
+  }
+}

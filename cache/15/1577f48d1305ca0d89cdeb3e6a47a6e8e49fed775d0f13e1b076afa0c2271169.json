@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2293.962,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XJ4hZgv1CJYKGnQWoDgJzP",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "billing_email_change_proposed"
+            }
+          ],
+          "reply": "Thanks for your message. I've sent a request to change your billing email to money.thistledown@example.net. It has not been changed yet, because a team member has to approve it first. Until then, your billing email stays as it is. I can't confirm the change is done until that approval happens, so please check that it has taken effect before your renewal.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0033062,
+    "input_tokens": 5604,
+    "output_tokens": 225
+  }
+}

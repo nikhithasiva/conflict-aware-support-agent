@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1637.759,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS3gUKEAgkGAI4AUIIdGhpbmtpbmcSDJNayNsvwBGRo0pksRoMi9KUw4XgfsTD7no5IjAgaM0lQTXvE8di6cdnuMP/8btnT8X4qIQ6Xvdzqx37bp4fxQgVea/w81PPh6RsiSEq+wT1rSH8VZJsmUWkwEJNG6TaybDcQKrAnbx0luVyjVx/Agq4Y5bemPjqEV9Cb1aV5r+2NGPAsa9+E64Z/zZoe29dMgZYARJ5Bb15arz90/9ApOewHmsPs+cD1V0uFzeEcnNy0CAc09VLdAHC/UhLY9cX0d3+R80a9zfGjHiIvEzeZfv4BJL2/L0uJ+8H54B/G6TRdPaHgafIKKRueJ6TXPdcOhrG39sZKy6o9xtRheS6uRbr8a3LvBV1BNn9g6j+q5skd2/FX2XjUvZHf+u7YxUiEc30aeMK5fzxapHY/BLJEPzOnjhdw0iyTQuYVEihzzjmJacKdmRuGdBM3/Jzy9Fm7/aLz1yJsYKaJFLGPZ1H6s0bCNzeaJsAs3XeawFxpGcuOeaI0/hLA/POMPvARM4YL3MedPxdwwKSeHELVfFm909HwLhH4XHG+DcXt3ag5K0pEr5OqgU4HSjSGZgRV9MICj6tA7GIj+56VUtrV7MbO7ihoFWCmOUZo2ZYcxgrcNWlYoKJTgp+wkC7Rtt2Qz6Z8T0t7Ql2/v4AAlrYkq4VWqFp8gM4VHkOqjawy7ZgRStSYmp1WZiNAMfoBsVBZoXvprGgJwipJXNJ+Rs2P5/JSTiN3kge2Ey24l5XwiqI7mBedCsTZb2+XtFO6yIkQbyHGa6mByT9pSlCR+Dz8TCQK3tzpQyJDJzdJRdlUgKLyKnvywMwZgg9oCV80T2Q916j+qffO08TwI9zYGKEnFqUjBXa+hWSVL6vfFznCeDEP4FO30M3q559fDTzaifYLMhxlXB4WL1P5qwj0/gobiG3p9VY2ZnDA4xc383jz7+bvIbaXqfdCpoih6OyOhgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011HWpt5QjQRoecK3mnrsUqL",
+        "input": {
+          "question": "Monthly-plan customer in the UK paid a $49 monthly invoice on 2026-05-10 and requests a full refund on 2026-05-19 (9 days after payment). Is it eligible for a refund, and what is the time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_011aMGV1Lcw2TuiKebxDbEp6",
+        "input": {
+          "invoice_id": "inv-60122"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003468,
+    "input_tokens": 5726,
+    "output_tokens": 209
+  }
+}

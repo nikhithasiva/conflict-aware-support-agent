@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1309.069,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0AUKEAgkGAI4AUIIdGhpbmtpbmcSDOVN8+K5+S4MAH4ATxoM/V5BUvgWEoW3Ne6zIjBC9q5myKXGfBLuhiLlJfP+Mee/eVojKRla83yEiEp3eJaEoUJA2NfnsTOVVbUovDoq7QRlkwLXWSzhmMTILKvhHWFJiFuVEDZ9eeL/do3sS910rUMecowk3tSkLitK8yDYT7u5sfw+qwhak/fYuA5L1Fy0DepjKIu1kgA0+vWXfPqX+y8P8aMTNnvHDT3yeWQ4jVf/qSZgq3f2FhDI6b5uMviC/RSKEGTNLBqrGiL+uxiWPEgXY3PIJ+6qpWHR/0xTRslGDn8MbQZX0Rf20haOt9UA5ta6STwK9ZRJBMXEL2GAew6T2NvF15grPSFcy6ik98ltEcsGD7T0InPXDFpLZF50f9jWlsuozZY/WmfeTWG5Y57NJSGkbNpWE/VDOG7ej5icUbiEohHNgVwIjoNBFzKEFb3ibB9Ympq4apG63Nfl37hb1vrR9yiTSuqXuEkUPSQ3vTtdMkexwc+t9bQDgVrnf+8P8gayx+N7MG736Z010sjzqatbrhzygQA48aeLW+YeBdGXnJBltWl7r+/JusgtnxvqaZaRujbn4ap1TgFXrj9cuwc/re82yP0dVDpURuXOrppgWxKqgFIHWNSnbrV0Pyk7udqYnvrIxJsMnwALVo53ohzz566LKXvqFZrGwR/f/OdmNSSSKCCpgmCAh3zOsaWdF3aOgdeQgr5Oacp4rUNarPxo7+Hmt0Xl8XPJwCJaMrwTjoIVTQW+DDfK2Rz65TnOn8cp7uy/zc/hT3hHBKhPeiKVvyClrVX0DWNgw2sAFDaHmEyID7jYZXxO8ldCdoA7EwD/QPvkBDciKoDlEp3AdXi614OCF4v0FMoreo/4MK5/f4z9oMTqcUWw0m2JghBqH/0qtsZD867JBIcWh3KXvHB6rrBLfLK9FNkYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01QWZcMXy71aAQRjy8pZwC7W",
+        "input": {
+          "question": "Can an annual-plan customer in the UK get a full refund of their annual invoice 21 days after payment? What is the refund time limit for annual plans?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01KGZSQuJtYV25TU3ZvHJPtb",
+        "input": {
+          "invoice_id": "inv-3191"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0023884,
+    "input_tokens": 5646,
+    "output_tokens": 182
+  }
+}

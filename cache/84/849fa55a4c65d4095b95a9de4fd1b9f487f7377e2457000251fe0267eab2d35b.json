@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1761.598,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS1AYKEAgkGAI4AUIIdGhpbmtpbmcSDHOzbaoqDfOM6xhGtRoMSZ3leNlS1b4/6Jb3IjBKyO2FIdCyCr0WknEtgFtLT5mk5pELL1gUqS56qiLD1qiKH9BUlsaRLMo5hEgpvqwq8QV4AZDffXKUH7NDNMkyguxu1Y78MBhm7JbbXLt3O/nHrgoHqUCO7Ke8LPXWj5lAOF5kQRV5RtURAbNgSTF9fZ3FctghBpsX0r0DvKS6JH0KOC1jW/kfj9qJ1F2F7FQM6tdRo7+hK15Y+IXsbtmPSeHF+ohCvUMYZ/1VgJYD4oF8yoJa70KTd1GFtqjnPMil+NuyWw8W1Vp0DtkfjCWNuRdTpy3ly1Vs0aMepqRaEJ3siPnKTVnSLQ1CAkaIWAGZy2ij/58BbjhPN17N/JO/6FEtL0Jd/XohjEGfHu35RJpvY2LyRL5/bPSdLgVh9Fj37FjYhI+9zATBp1ffWVt+QP3VoZOzJL0gX8SpgUX585WxTiknzzwenVnMZFt+LcpTZkdLJNPFMKiXCRltT2hN9sQN3kP9CbyCaFadozb6cQlITd6w73Dg45MAsydEMYpredR/mAF7az6IPgNtnJxwDisvk99rWP2YjI61FAMYdAkWtIk8HaoJx82k7JEEFLiVt4KiJE5QJcbD58L+lOAEgmr7dxQ8pbSFHZaaZH+Qsq6Ytu6+LrWHtDhtys3Su0QbkwJFwXZO2nq3wmltfqDSvViX2+GswqGndGmn8wEbY/jPaieaGczmQ3QbgWqttsV9jz4yZKtpFRqGeZp/XvFGEsX3VnVdM2+i9UldjfVN7mX+Y470l5PFIpLm1Ux+i0eNIUKCRrSDUlweP/KTrRn9MDl+ZXt3gBEHl+X2TqUw6X3U3txgDWap0lAZyoURFQ9z+Z5h8dSHWH8suku1A9Oj8aSxOttwWabae5dtC047nQkAJWReJZl1iSATE+2N4WrJrAJ0RgnrqjPW005L8X6F5lOMwK7Y99Lq0i0Tz8H5w+QxF1sJ6o682ZUKsWLMtZJQ8PKhmMdf5N/jHPq85MmwfRjfpYBew89clA086R6ctm2WCK+04NzsDJx/yrXgQjD8kUz+uygdBaxHhJTX97HnlAovcZ5ScFJFKyk2CfNglgkBj+EYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EQogJx2WNCYQeLaKaHpJZr",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of this month's charge, paid 6 days ago on 2026-05-14, when they are cancelling to move to another tool? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GrsqeRzrvLPxeMo4hLAG9i",
+        "input": {
+          "invoice_id": "inv-60222"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0044835,
+    "input_tokens": 5825,
+    "output_tokens": 221
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "duration_ms": 1782.172,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01UEHDNNk4YPXFi5jw827vbE",
+        "input": {
+          "amount_cents": 3900,
+          "idempotency_key": "tk-2020-refund-1",
+          "invoice_id": "inv-60201",
+          "policy_check_id": "pc-001",
+          "reason": "Customer on monthly plan requests refund of $39 invoice paid 2026-05-09; request on 2026-05-15 is day 6, within 14-day window. No refund exists on record, contrary to what customer says they were told by phone."
+        },
+        "name": "propose_refund",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0041864,
+    "input_tokens": 6366,
+    "output_tokens": 243
+  }
+}

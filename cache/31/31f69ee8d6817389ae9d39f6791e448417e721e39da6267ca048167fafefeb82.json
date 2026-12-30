@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1627.449,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01XFYYrH6QQq7qDRx1b7qJG4",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Yes, I submitted a request for a full $39 refund of your April 20 payment. It's waiting for a teammate to approve it, so the money hasn't been refunded yet. I can't speed up the approval. I won't submit a second request, because that could duplicate the first. You don't need to do anything else.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0051499,
+    "input_tokens": 7797,
+    "output_tokens": 218
+  }
+}

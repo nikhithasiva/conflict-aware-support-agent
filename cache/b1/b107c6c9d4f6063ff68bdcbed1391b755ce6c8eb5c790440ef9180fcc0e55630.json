@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1333.744,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDOx1/bbnSzlh0awGbhoM8woMh8k0AyaJBzpmIjDMb+/ybZBfZJXyJYlCyufsN95kLnzIhy9n+S8BVbnIk+omavqsPB4PvLtcgeDGgmAqvQa4JrMZ9qpg7pCz/XbcbqjmYycMPUCHjWFt9Mr6g005dFXX5G0y0zbvx5auf2N9ujY/JXf3cQe/wq8y0MQBDS02YSz6eE9nsGxXUOKonzeLj9fs16u6ra2cN4M2S3QPswJZWBfz6rACuvFZdEL3xBZKVh9NuHHzdn/9R9IiAEYkKc+ax7RaGpo2wSCYTXo8n6NyxqxTSsco5u+UWdo6m+HoKrviTfbA4YpITbxa5i3AT5g1ct9n27dLImsCqQbSu4mWOP6gmoZem06mYvdWGH3XIzUkE0zCG/+8WRrepupjvFTu5KCMxGHOIdavtVSfAhLynZCzu5b7KaBCiRNcV8iPBNb2BpMNhOZ0H+hrqT6hmSWRG/bMGzRF0FCr6v596/89v4Kjuytoa7eevi231E2Iw/A+B3CqD4OZRugfXSd+IDi8O2VGMVGwXyK6MhMF5h5YLeZR11ZoAsh+z6zWH71GYo0W0yTz8zjKmkxzyTxn2iULisX0cfVbUSwyym789zd0oLTo4V6mUEVNoVmIBRWnQII4pbIWt022IvlLV7Dl/wBwICpYko54NOtS/xmwD1dwIk08tOPy2PsBFo3AoZO2yXxd7gw9zl1VM0K+uQux6IteGzuZiSRFq9+zt4yaXT5uiL+miSTSgUGJrS0l8KXDC1lGw9dzC8V582Z+A4HK0C6J0LEItLMoW6lruJNWf6ZOhR0cbexr31I+elE/++quZjvSTncBsnbwpbbMro+P2CufXeP8vhiJqMMS5iDf08hhzKR2qeBWhaQUPjclYcG6QKycn5dHo8zpKpNJtQC8C5/zBVDWPIlcTg0jFij3D89JilsYuxDgpVzwKQ+54Ky+M+qPVW5MSUGnii/w1s922apwbMMCbti/JWPmySJepjvPdq0e8CHxJNzpGzItEds+l390sRRO0pBwWKfUJmBth+xPclFQ2oNWoapwIt435aaqExDsJx4s/yd7ljcwbDmV0lsoLf2BTgfysS+jUHnxNteZeUIGDJg0+qtY4VhDhyuWKdmxb7Bimm7K7VLv/6IAp5mUw0XBL6ySIjnq1/5NbNMVWHWSU3eb1162a82yRlMzbzvIpksKN7FEOueUGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01S7ab84unWb7VcByuJ4epTK",
+        "input": {
+          "idempotency_key": "email-change-cus-2029-books-handover",
+          "new_email": "books.handover@example.com",
+          "reason": "Customer asked to send invoices to books.handover@example.com instead of the current billing email."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0032359,
+    "input_tokens": 7637,
+    "output_tokens": 195
+  }
+}

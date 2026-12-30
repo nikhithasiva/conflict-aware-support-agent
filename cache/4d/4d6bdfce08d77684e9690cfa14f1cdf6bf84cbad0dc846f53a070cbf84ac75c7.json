@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1576.247,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSswYKEAgkGAI4AUIIdGhpbmtpbmcSDPnI6oswFV3V8V57TBoMaMcUhoi74UwpMpXrIjD/SAheY9gbMnyn3DC0Vqwoo4+yz1mdLU7mMKee+Q+9FM/NSCWPyMkEosrFNIzV9M0q0AXDiMABmsh/fXMI3Q9/XI1RhOJJJaZEBJz+cWWQobQaxjAeXxrCv9WLAnSStgoT9OJw6iz27tZTaCYihflDKcE2nnObjwzUK5gCcBburwk4oBUbUUnun7maQiq2gdWEyPYosE4fZBd7YvqLvJ4lamidziQABSipkEIitokTe03NWpEN+P9p87Nvf0tnhWIfgFsI4qZqB9cWR0HHqnqHlncLeS7RaiSOcw2mQfJev+qFrTYh3N1GEtC+offycp0O5GsIJewZJgRHxjWLGUog1b8a2LFHHn/ny3vUaOYryi6C0MkX9DYuy8xasSxkB7ia/BwFJzvgVJxoxTSuzAlz1ayKOtqS/w3henzU7gtK2lCXjemyKnLYrPmhImcojXSgLVfWm8E2cCzNEevQxmkWBJtUa5fYu0YFI5yHllOcpEIKrRjIb4X/5+no5KTsL6kVSQYiTgZu931MtjRqvpycem0aRaottukX2OCNwdFCX67aEWBaMrjMYAzwW3ejOz4VDCSltuSMQ+tRkzTuM2oXVqJg1QeFyZy/zuY9MhdFuQj3+7RsMW222sLJsFvTq0pK9PjDw15LZRdoHEWb/zn+quBemszUa0k/TknMFHYCT8ZSI/mWiAJc5HwWBa19RF7pBbGBCyq+Wz2RhTWWdH8Aelj93XUQqwNLicXL0iTexPMykkCDQNlduo6Lv3b2npGtucNjy5OjdzNaBsO9ocRD/bU12noTl/TAWj3w8yWxzK5HnYSe7k9tpnYK5+8gmfrP9BgHtGKuFVURroltEcDYEDdPHSct8zKULof/t13y/Wg5fqz0u5MQkh0w7c3Ux5PK2kwtLfBLVsTkUJ2ccAayqj3MTFodbkTFBFE54SaOY8l+4xdLwGyEvzOYIdURecAqNTSl3u9E7dZfUh0r1ElxOf9NVfcE6Kp0P4jNbn3mxilg5RJvP6zjhENs52FkBqvus2EYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01NF6xj71uxYDpeYbHe2uyJh",
+        "input": {
+          "idempotency_key": "email-change-tk-2030-1",
+          "new_email": "accounts.castellane@example.com",
+          "reason": "Customer asked to change billing email from info.castellane@example.com to accounts.castellane@example.com (same domain, 'accounts' replacing 'info' before the dot), and confirmed it as the full address."
+        },
+        "name": "propose_billing_email_change",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0034004,
+    "input_tokens": 5794,
+    "output_tokens": 221
+  }
+}

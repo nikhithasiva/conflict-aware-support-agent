@@ -1,0 +1,28 @@
+{
+  "duration_ms": 5080.099,
+  "response": {
+    "claims": [
+      {
+        "article_id": "refunds-policy",
+        "claim": "The annual plan refund window is 30 days from payment, so a request made 45 days after payment falls outside it.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      },
+      {
+        "article_id": "billing-faq",
+        "claim": "This confirms the 30-day annual plan window, so the 45-day request is not refundable.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "cancel-subscription",
+        "claim": "Where a refund is approved, bank transfer refunds arrive within 10 business days.",
+        "quote": "Refunds for invoices paid by bank transfer arrive within 10 business days."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.013352,
+    "input_tokens": 3316,
+    "output_tokens": 672
+  }
+}

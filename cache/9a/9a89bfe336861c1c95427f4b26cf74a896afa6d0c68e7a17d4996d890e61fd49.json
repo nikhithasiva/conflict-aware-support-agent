@@ -1,0 +1,31 @@
+{
+  "duration_ms": 4091.847,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01Ewx4jJ4NaPwpyVH8Ps7fVQ",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Hi Priscilla, I found your charge of $17.00 paid on 22 May. It's inside the 14-day refund window for monthly plans, so it qualifies for a full refund.\n\nI can't send the money back myself. Refunds need a person's approval, and I can't skip that step. I've submitted a request for the full $17.00 refund of that invoice. It is waiting for approval and has not been refunded yet. I can't promise it will be done today, and I can't say when the money will reach your card. Once someone has approved it, the refund will show on your invoice.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0043302,
+    "input_tokens": 6672,
+    "output_tokens": 298
+  }
+}

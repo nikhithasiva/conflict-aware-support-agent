@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1421.731,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01HanLZbATNgx7BPJkWFW8kj",
+        "input": {
+          "question": "Monthly plan customer in the US paid by card 5 days ago (invoice paid 2026-04-24, today 2026-04-29) and asks for a full refund of this month's payment. Is it eligible, what is the refund window, and how long does a card refund take to reach the customer once approved?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_018ssUuSCYwqErYYkCPfYbqh",
+        "input": {
+          "invoice_id": "inv-3131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003746,
+    "input_tokens": 5666,
+    "output_tokens": 193
+  }
+}

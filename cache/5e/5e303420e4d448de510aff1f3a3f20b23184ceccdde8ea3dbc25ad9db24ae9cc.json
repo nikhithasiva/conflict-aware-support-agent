@@ -1,0 +1,35 @@
+{
+  "duration_ms": 1311.249,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01B2d4DrG8VDoiRncBFDxafA",
+        "input": {
+          "question": "Customer on a monthly plan in the US paid a $39 invoice 3 days ago (paid 2026-04-20, today 2026-04-23) and requests a full refund. Is a refund allowed, and within what time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01CNND1TMMz2uPKU3PyJ4koo",
+        "input": {
+          "invoice_id": "inv-3261"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0022948,
+    "input_tokens": 5610,
+    "output_tokens": 173
+  }
+}

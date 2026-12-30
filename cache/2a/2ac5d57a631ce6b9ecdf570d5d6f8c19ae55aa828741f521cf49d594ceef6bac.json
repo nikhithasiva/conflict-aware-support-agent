@@ -1,0 +1,26 @@
+{
+  "duration_ms": 2019.778,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01RnB7SVjyn3YQxvT3M8DSX5",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Tallis, I checked your account. It's on the monthly plan, not the yearly plan, so the 30-day window doesn't apply. Monthly plans can be refunded within 14 days of payment. Your latest payment ($39.00) was on 3 May 2026, which is 20 days ago, so it's outside that window and I can't request a refund for it. Your earlier payments, on 3 March and 3 April, are older still. If you think the plan on your account is wrong, tell me and I'll look into it.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.004145899999999999,
+    "input_tokens": 6181,
+    "output_tokens": 260
+  }
+}

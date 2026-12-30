@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1502.257,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS6AUKEAgkGAI4AUIIdGhpbmtpbmcSDDKBiQCzEa+BjdaJmRoMxOcMo/TCy9V9R5PHIjBYKqum0SyNuwGtmbN//na1kL0Jn0Fx711bR4s7jhDyt7+EE1dvpzLDi2w5cMWU5nIqhQWUi61u4a4CkBicbEnD9lUaA4LVSf3lXa7uNODPUGQqNpVyBetNPUG7YpnXLQZ86DsKVq18J4Nwy0Ty370QmVmJQg/eMBhIVdOMnxyuruMupcewa/lfQABzB8WSVsxA8N89zyaaUm3F0jX5G19drNIdD9kIRCRP/Oaywgq6P+JffCsr49GQfC9JXitj947FQ7eEVYK69Hb6ONjuE7CyX9ZBlqx2MM9UKig5SjZpkzAlJLKJdBPaGFbO5nGjrBTV8p6lw8FvhZQMAkLJoRvOV0pyK7WZ+Ci4XgkaKodlllLmiyD5sLbJ+3B09U07ZIngcWglArTBKCgkrMAy2/FYpB//4Djvt7gdWeQcTC3w7Xi0j/RRFzEA1T/GMWDWeVqbeFAMHRUeDnHs8Osdmq1yUwx8ZkV/C5DI5XmhBurtKNNg0jl3cNlKi/t0kZcBHFkwLao1OMp97CGV3deGAFhoGY2iBHuJBR2+zuvT4HTKNlaTn1uBogUsuBUd9U5SM3ADGuDxcC6fYFwj1k/zKD+kunQ11lBDW1NVW+/0I8EcN1PoR56CTFcEHEw2dBETs2/BjacGrwmsP9eyWa7eH6gcAlxwg+hN0+6SYJ2aT7SX/lfA+859lEyVcH1Kl6fAUnmoYCye5dVJgsNsMdMDVRzcfOTGI++q/GnXxsYnC8vd98jILGze9TOkc8wlU1pejYfxDNhJ2YlcOD/o3rGxAGMefc/o5wjeFj3K2wBBNKSGIS6BpNH73jjQT5l6T5ug7v39Y/Ed9lsgchuja3d3ynbJznpybzykBhyICHp4tF7TQTV+IAUci7GKoD1FmTFh6w4QskSmWIVzLSDxIrezJhyjMajCLU7vcLMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DbYnE7XcMTZ5ZpgJ7d2VbM",
+        "input": {
+          "actions_reported": [],
+          "reply": "Happy to help with that. Which email address would you like us to use as the new billing email? Once I have it, I'll send the change for approval. Your billing email stays the same until the change is approved.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0027699,
+    "input_tokens": 5241,
+    "output_tokens": 193
+  }
+}

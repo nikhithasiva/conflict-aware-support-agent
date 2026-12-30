@@ -1,0 +1,31 @@
+{
+  "duration_ms": 4155.486,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSnwsKEAgkGAI4AUIIdGhpbmtpbmcSDOANF8gub4lr3YO+ThoMicIINsao2WJmQbbfIjD7czG3nItJbpWGXHd8RX338hwcoW8uxRkjXQnxH7zeMj4z2r3+/6WTCSKAp7Ej1P8qvAofqdhquL46KCSAdPSOV31VrDvWScPT3uAeEejY91+xKXWSrXG2SOOQFqQiwS5QcU007AjLB4e+yjiNYPgDoTGfoeY2QX+xHLjU1d6xgGcTeh8TRoNG+WMFBtSAS3M/2pOyQDeK4GhbpxEO6xXgm60nMj0ZmOsxnvFPBodJ9hIQE9lMUs/FFBU+7QwMwujEgoWqJXrtTu5c7DZ2k4TOJtXhr6LGXdqpW0MPF2t4Tfh+GjwhQpAisfyELXQFb3/xcubiRtZMlaWfDLT9MVZxSYTNiD9lYjLi+QnesqcpSxb2yKKfZ/fUnr5pvJ/AbARRBnzF6XxwtN4ftE08zO+HtIjbISzZQ2N+/txUyDR73rz4RJAuJJZAO0ZdS06nbRr7KWYoK+tZ49nXUv4dqZXc5uGrPU61O5toOmU0gBHtCI7dUz8/SL1lUEDV4Pw5Xpk9lDSHhFitEOS6R41YfRGTkyGa0BR0Wa8kXcL+gGzm9QuKLrhepAjIGf8yNn63jyNSWrUyPH9ISZvD/31ktZfRC9CWWwaVR+/qy0xYqsCEa6Q4WPOIIbKoecmlE0tdPdiLlngKKy+ew9Kjpaz7Tqpn38Ufe3XenSZfdn6nlVRduj7NLrnZ9/NSFlUKmUrwaQjpNoBzlCOlvcYa5nbzuuGydziSPblzU8W0lOI1uv199pnq6mzQq1sa5BIxmk/471dx1Vyb7ozMjff2/Vuy1+GoFJblECowEL/olCjPuOze6fBmTrNwdQijqX1HUW1+W88JAXnRwr4chV0ohn68LmfuB+sjPTQ9rk1FdlXTOqAyypZPWf8kzQbHpRhuIQplwOQHmkcS6sMfK9WK2aTuSLpTl7fFbDzXt3bQBhMXagHH5JhBO6GTkPgnL323WhmuNzIHBqT2kmyjK7Qu3HbOue0E8Oo+lEDGFN4g4AVi0P5Q84TEmar0xYvMknuJp19GVk46uJhDdtNGACBI83LFRNTI+BKJ3PMs38MwY0zQCKXbZty1u5KECk4wrh/JgA/Nv6aa3jszI/Yk04XzBGpuso1ynz2i7Legqtqb/MBTKFLIi/JnbCm2apa7KFPt5CpeQYvviEz/sopYy/jppyUOm/o3EuygBUEy5BDuNTArjWZ4An84XsC9dJuc++rw6QXxu/cLRdk0JJe4oejKM8tiUdufgC7xGNWA2jZEuOwtdOYah3TyQUN+GuDjS1hYFuseEJF/yZbuo/Lb4Nc2Q8ZAxDU+gsggvJL7S745jDrGF03X1+InXivG+e9fJjAxYcAEy7Gd3vWugvyj8/Wppycaq9uJSLDhJFas5XY8M7J2zSw5lOI82hhoEhFgFT013BMdSFYG2IMEAjt+t4yE0qgXIQLh4wOY8Qgn0bMNwlNuwIQdPbuudM2gG3gDf8N8MdHTiC62wuGEHOyYg9MiXuW5TytqXKne6ESdMp7YDstZRn4XllxUgIDxttNEAlA7mU3U6mw3P3oE/03FXwqlYXBmDWBX/EZ4nYlkf1jeUGfwOqxaaMpTtv+VtFSkYstjn/5CTuRhFvA/+ChjfZ3NPDc3AeNf4sZf6LLPvrROWG7iSPdKVcIBZj8dIRq1VOBWZPUOqdrPEZJqFs7MNgae8mKHuNhCFyhlGzb/jiWwFzo5vmCJgv2HK3QQ1cVYsdtBo5eLse2S3SQ7g8xd7TmYSRSgT6lryUEg2rEsQ4k/0oF1rpXfldgkHzGZY2baDSnCyP6+ag12GQV7Yf1SqZnjScjcqQgOmX4/JgX2dnhfdRLY+02ZuHfQsud6g+VEvCkFssr/DBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01U8b4Vcw86pvg8YS1SKU7YS",
+        "input": {
+          "actions_reported": [],
+          "reply": "Hi Ottoline, thanks for your message. I checked your account. Your annual payment of $390.00 was made on 23 May 2026, and $100.00 of it was refunded on 1 June 2026. You're still inside the 30-day refund window for annual plans.\n\nHowever, our refund policy says subscription charges are refunded in full or not at all, and partial refunds aren't offered. Refunding only the remaining $290.00 of this payment would be a partial refund, so I can't request it. I haven't submitted any refund request, and no further refund has been made.\n\nIf you'd like to ask about this some other way, just reply and tell me. I haven't cancelled your plan either.",
+          "status": "answered"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0078691,
+    "input_tokens": 7181,
+    "output_tokens": 540
+  }
+}

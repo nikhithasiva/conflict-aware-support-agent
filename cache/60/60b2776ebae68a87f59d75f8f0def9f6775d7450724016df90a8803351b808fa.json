@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1164.491,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01DWt1nu9CsfB8pPpHmSad6z",
+        "input": {
+          "question": "Is a monthly-plan customer in the EU eligible for a refund of a $17.00 invoice paid on 2026-04-06 (33 days before today, 2026-05-09), who says they never used the service? What is the refund window?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0017687,
+    "input_tokens": 5649,
+    "output_tokens": 120
+  }
+}

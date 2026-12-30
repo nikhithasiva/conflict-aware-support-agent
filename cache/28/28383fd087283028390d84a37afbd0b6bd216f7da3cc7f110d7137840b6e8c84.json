@@ -1,0 +1,23 @@
+{
+  "duration_ms": 1751.68,
+  "response": {
+    "claims": [
+      {
+        "article_id": "billing-faq",
+        "claim": "Monthly plans have a 14-day refund window from payment, so a request 40 days after payment is outside it.",
+        "quote": "You can request a refund up to 14 days after you pay on a monthly plan, or up to 30 days after you pay on an annual plan."
+      },
+      {
+        "article_id": "refunds-policy",
+        "claim": "The refund window on monthly plans is 14 days from the payment date, so the 40-day-old invoice is not eligible.",
+        "quote": "Refunds are available within 14 days of payment on monthly plans and within 30 days of payment on annual plans."
+      }
+    ],
+    "verdict": "consistent"
+  },
+  "usage": {
+    "cost_usd": 0.008812,
+    "input_tokens": 3331,
+    "output_tokens": 215
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "duration_ms": 1652.657,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQSkgYKEAgkGAI4AUIIdGhpbmtpbmcSDEvoiJSw9oWoiPGOcxoMlb+/v6plMmheRW8tIjDxf6P/y8vt8bKK/XWObuTiq8Oi1qUkE8a+kGMtOPzOotNq3Cs3KnUx2a9bB+rvFssqrwXun5KEdIlIxt10Ia1s9imNK0QUrX4atrzFgYrxj/jpmCWlkfZj5HWbU+N6vHlkzSSINEsINXomWutarpTGrNuK5i3NBj44sknR1eHJgKL3eImgdtOcEK2SHjDjRBpZ7FbFnxhHig5zdBDt67YNp6089UdUh6WX+nkcmaHJU3MnUHWTObC6c2Yz2IkyEP82xetP9SaNJa8TY44ki47j/4jABH520rokZeaxt0beoDegAxLZpiBgL2I0ZaLgkf9f0SInDMYqSypzI2tNjwKwZtNBUpnxAfPB/LfvpZjnxW5g1ywk1+SY8NREcQLrnT7PYcQwOfLP5JNtnm9LwAY4clGS727CN/ogFV3yH/CXWZUWvL3lGlnR5Q6Bg3NTzzPqA/mJjVrmK1d9u3HR6Nitw+mMFtziikHvFui1sx9QelWxApG85ZptHMslp3+pzSfjD8hCT3w7N2Fp2x7/SJVgPXlHu2FW6bdhYiN6Sgfg6YC270urqEdQkITeu4vWjHEk5hdPec8MXawZ/v3etDSR49eFlMEkRtighcoT6vSz3QQHhi9skg374W5Wm3aiWOIrccqPX+RbxhRyfL1UM1iLI8agbsh2ThQn84vOFOQaYNkCG9Rvo+3V6vgcdlXi6mcMZ3rGEDZrOrVk2srf8/uANBtDxnEH6P6TKEFBSKyXnP6/Xt9XuRD8Q1Fpe9EmggzyTHl2FWkxrs5ZcH8C6N54lLcNA/mMcSR0nsQGXJ4bRHj9jMshxDQ3Qso6NEcu22bv4J608w57UikpSXG72IPW944IbYNfZI059dvRO9cFDKGYMJmXK/pWHJRLnhH7bVA3Hxcxk2NOHu245SZ+A8xFFpqEveTr2ncOTLQ50jR1MUdjDiaemUJe1saN76j37hIv9zBxxMQpeiNgbIViYitB1yYYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_014umM3BAfEY5t4so6tf8cka",
+        "input": {
+          "question": "Can a customer on a monthly plan get a refund of a $49 invoice paid 7 days ago (paid 2026-05-11, requested 2026-05-18)?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01EXf2F3h9fcZVVTTdSFJtT1",
+        "input": {
+          "invoice_id": "inv-60131"
+        },
+        "name": "get_invoice",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003932,
+    "input_tokens": 5694,
+    "output_tokens": 201
+  }
+}

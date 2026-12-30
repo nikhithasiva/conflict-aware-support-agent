@@ -1,0 +1,29 @@
+{
+  "duration_ms": 1064.305,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS0gUKEAgkGAI4AUIIdGhpbmtpbmcSDJ7KHrQ/VKORAkgS+RoMYEk+mwgjZoVfnGTJIjAdmpzmTMdi9F/yBeb91BGKqOR390kWfnW0IrBEwSMwvmszYW8wSZs2j1rtqKUuBUsq7wRiVG/aJXyiN6M31hgwH+UrMG0J+AZxxOApnnlw5OX84Ej5B0fqmvoDpGxyCjNNreQbdO7IYpy40pZyhMtVTw8Z2ymnPNBRe8GSkjFYue6xKvZUtAFANBhtvYfDaJn6mT76Uc+x0njI09oIGhbXv+LZUW98iYqudAnkNQ3f7b9T+huooYh1ARWgDNEjFHCTEEZP4CIC2O96eRyKVEc+X6Yq1QTepFafPhAFLbw3iPYf9JtvbOH+NX/6LyrAj0AokaZFCtAVi7kpJbhmu3IKpTCPHKODFFL/QC6wLaSqxJFrCnTKfBL3Nc+JXi8IyjwwZA7a7/YZxOHav7p1yX96pbWaW0/evx5MU0IHxT6lSKcFv8LQwDHZ34d4NsAK1xWUosmhAgY548VezAElXhM+oZTtJE8JB3UQlRcKu4meMzW+ejUCZoxZlBcnYv8kCiyIMZlCeHz6hmlXHpToFax/dBlFZ9Yvecy6DynysqPEWKXcXatqMgIG18xAUWSjlbwLRtZGQZ6Mtr0deotdy61poH3cf91+C4HPd2U2/RD3lwQ16BThYm7opwwedNvDaX6Q7qakAWPM+0EIj+PQO29Cw0Ffzy3UaEQ9Le/T0trGU9Kidi/35qFNnhum04VLXUuln2TOu5CuNMEbdq6VF5fLjJz1oNwH65DsVgsDhaZAsKbJ2OMhamnT0gnEbDbdBcGS8qXDLdEOr29AcFt2iqFATAz7G48zBH101hsrj1iDSdoCWnii1W1EYWmL34LTKQ+fYolp08B569s+0IZWR43M+Vs8ifah41R5qy+7N/PwlQPuDxdFXeXmhCdPkyJyyuRSGxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01TcDj5boYHUGkaQf4T8Fry8",
+        "input": {
+          "question": "Can a customer on a monthly plan (UK) get a refund of their latest monthly payment of $17 made 7 days ago, because they are closing their business? What is the refund time limit?"
+        },
+        "name": "check_policy",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.0019600999999999998,
+    "input_tokens": 5763,
+    "output_tokens": 138
+  }
+}

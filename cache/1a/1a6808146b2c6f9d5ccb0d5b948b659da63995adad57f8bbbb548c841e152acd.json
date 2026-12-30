@@ -1,0 +1,31 @@
+{
+  "duration_ms": 2244.732,
+  "response": {
+    "content": [
+      {
+        "signature": "CAQS/AUKEAgkGAI4AUIIdGhpbmtpbmcSDGx5PB0ROUIujwGwgBoMogxQinHW5fLzA4hoIjDcQJ3cZpCdY4FYzQYGjIp+YDeHNqlgF51MGGbn57qU7PlVubBaJyNAHF/BYKApyyUqmQUdoPq/T9CbS5nUUN8WDsu9zaiLHb5Mv8VqP0FfTAbSxI6tGxozTvUWz4YvqRI7ilXqiV5cIpeBAmxqnGx80uEXclyuv1N8Z2Bp52kkKfQniIdZCBzBtZj9p4M4ggaC1bmviWz6h4Y2eZ4WxtsiUjF67H5rJMw6m/Ow2Fk4BxfG8m8XDpoPJHKyK6bo7FiiifcxdKPfqIFRtX/Z+QIiOcF2wpbjPRCA40ZHsecG+WUDedIU7xJx7udREYQgbwxlCO2a6veQfDPxLY49PX5cUwEM0GQkb/4U7ixoDQQQTK/KFRCyPAc5DyGHdcp90ugcqgyColMCS4pL28VDmellQaQab+WdZZ4wTHErD0xThcUUQTwqysKeTJfsPW2u0mLdlCZ4ueofNDWY18x5C3GuNYAIDoTyhJPcXPy/bHsiSprhAGGTx89tlluc9MfiL5BDPUZUBka1L/67q5bz+UUA8Oj5qQWDsPoroMbMvk2sft+HFCmxi1gJcqrQ3ygf4rC7+xvnoQHb1/lgqkA6eh2s03tlcuaAsLHz0EU9aTwwjjjAp0A22JwCEO36+/XP3ZnAmEwzs+fHDrZUO/IUylmTYhO6JsnHcJjMQ0BaXdU2oaXxR9e/005/f3dWGQPpP6rVFe034CEDoOn0Ot21f7d29kIdpXEt8xOt8snAVpgrqjeNwNWH6jKJ/XtfgAo/jSA9kCrv9EbIbXVKvFGgLYTNW2U2y1aZM5/4OxM+txhOpVxD2jQp5de07bs/4xRZGhsCGppeYxlvta7ovUtxEAF2dYFZ6JQPJOlcJWbyPNa7Qx6g/A4jV5e4BbakWisejSB6SaIhTK77AKlB7NaikJnviyg9ETXbmCaF1Gt5ESy4psXlGp5k2Lh2gqVqlxgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01GYpqvk4EnL9aG54Ey2UnoA",
+        "input": {
+          "idempotency_key": "esc-tk-109-1",
+          "note": "Customer wants to change the billing email themselves and asks which settings screen. billing-email (updated 2025-07-15) says Settings > Billing > Invoice contacts > Edit, owners only. change-login-email (updated 2025-10-09) says Settings > Account > Profile > Billing email field. check_policy flagged a procedure conflict (pc-001), likely stale: billing-email. Please confirm the correct path and reply to the customer. No action was requested and none was proposed.",
+          "reason": "Help articles give conflicting menu paths for changing the billing email."
+        },
+        "name": "escalate_ticket",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.007050600000000001,
+    "input_tokens": 6612,
+    "output_tokens": 322
+  }
+}

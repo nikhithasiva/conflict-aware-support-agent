@@ -1,0 +1,31 @@
+{
+  "duration_ms": 1580.55,
+  "response": {
+    "content": [
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "id": "toolu_01E63YAkk2UGa9BisjDQ3iEY",
+        "input": {
+          "actions_reported": [
+            {
+              "action_id": "a-1",
+              "type": "refund_proposed"
+            }
+          ],
+          "reply": "Thanks for your message. I found your $17.00 payment from Monday, April 6. It's within the 14-day refund window for monthly plans. I've sent a refund request for the full $17.00 to a teammate for approval. It isn't refunded yet. Once it's approved, card refunds arrive within 5 business days.",
+          "status": "pending_approval"
+        },
+        "name": "submit_answer",
+        "type": "tool_use"
+      }
+    ],
+    "stop_reason": "tool_use"
+  },
+  "usage": {
+    "cost_usd": 0.003585,
+    "input_tokens": 6696,
+    "output_tokens": 223
+  }
+}
