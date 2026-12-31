@@ -99,6 +99,25 @@ Scenario by scenario, from the failure review:
 
 The scenarios are frozen at the git tags `scenarios-frozen` and `scenarios-hard-frozen`. What counts as correct handling is in `docs/agent-handbook.md`. Live test runs are logged in `runs/actions/test_runs.jsonl` and `runs/actions-hard/test_runs.jsonl`: 2 each.
 
+## Live mode
+
+A local backend (`src/api/`) runs the agent on a seeded database and serves the page's "Live" tab: a ticket chat that lists each turn's tool calls, the approval queue with each refund's policy check and quotes, and the ticket's audit trail. It needs `ANTHROPIC_API_KEY` in `.env`, and **every customer message runs the agent and costs an API call**.
+
+```
+uv run api --reset --now 2026-03-20T10:00:00Z
+NEXT_PUBLIC_LIVE_API=http://127.0.0.1:8000 pnpm --dir web dev
+```
+
+Then open `http://localhost:3000`. To try it, pick ticket `tk-002` and ask for a refund of the annual payment.
+
+- **Local only.** The server listens on 127.0.0.1 and accepts browser requests only from the page on port 3000. There is no login: the Approve and Reject buttons send the header `X-Role: supervisor`, which shows the server rule but is not authentication. Do not expose it.
+- **Spending limits.** At most 10 messages a minute and 100 agent turns a day (`--daily-cap`).
+- **Dates.** The agent takes the ticket's creation date as today, as in the recorded runs, so refund windows are counted from that date whatever the clock says. `--now` pins the time stamped on new messages and decisions; without it they get the real time.
+- **No streaming.** A turn's tool calls appear together, in order, when the turn ends.
+- The database is `var/live.db` (`--database`); `--reset` rebuilds it from `data/seeds/base.json`.
+
+The public page is built without `NEXT_PUBLIC_LIVE_API`, so it has no Live tab and makes no network calls.
+
 ## Commands
 
 | Command | Purpose |
@@ -117,7 +136,8 @@ The scenarios are frozen at the git tags `scenarios-frozen` and `scenarios-hard-
 | `uv run evals failures --suite actions` | Print each failed action scenario with its trace. |
 | `uv run mcp-server` | Serve the help-desk tools over MCP stdio (`--database`, `--now 2026-03-20T10:00:00Z` to pin the clock). |
 | `uv run evals retrieval --split dev` | Dev only: report whether the expected articles are in the top 6 for each ticket. |
-| `uv run export-web` | Build `web/public/data/bundle.json` from the finished test-split run in `runs/`. |
+| `uv run export-web` | Build `web/public/data/bundle.json` and `actions.json` from the finished test-split runs in `runs/`. |
+| `uv run api` | Start live mode and the approval queue on 127.0.0.1 (`--port`, `--database`, `--now`, `--reset`, `--daily-cap`). |
 | `uv run pytest` | Run the unit tests. |
 | `uv run export-schemas` | Write the JSON Schema the page's types are generated from (`web/schemas/`). |
 | `pnpm --dir web gen:types` | Generate TypeScript types from `web/schemas/` into `web/src/types/`. |
@@ -129,6 +149,7 @@ The scenarios are frozen at the git tags `scenarios-frozen` and `scenarios-hard-
 - `src/harness/` and `src/evalkit/` import nothing else from this repository (enforced by a test).
 - `src/schemas/` holds the pydantic contracts. Only WP0 edits them.
 - `src/store/` is the SQLite data layer for the acting half: schema, queries, seed loader and the true refund policy. Seeds are in `data/seeds/`.
+- `src/api/` is the local live-mode backend.
 - `src/mcp_server/` holds the tools (`service.py`, usable in-process), approvals, and the MCP server over them.
 - `src/pipeline/cli.py` is the only module that wires harness, evalkit, and the answer pipelines together.
 - `tests/fixtures/` holds one trace, one report, and one web bundle built around the refund example.

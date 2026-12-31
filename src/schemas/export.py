@@ -3,13 +3,16 @@
 import json
 from pathlib import Path
 
+from pydantic import BaseModel
 from pydantic.json_schema import JsonSchemaValue
 
+from schemas.actions_bundle import ActionsBundle
 from schemas.bundle import WebBundle
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_OUTPUT_DIRECTORY = REPOSITORY_ROOT / "web" / "schemas"
 BUNDLE_SCHEMA_FILENAME = "WebBundle.json"
+ACTIONS_SCHEMA_FILENAME = "ActionsBundle.json"
 
 
 def _drop_property_titles(node: object) -> None:
@@ -31,19 +34,35 @@ def _drop_property_titles(node: object) -> None:
             _drop_property_titles(child)
 
 
-def build_bundle_schema() -> JsonSchemaValue:
-    """JSON Schema of WebBundle; it references every type the page needs."""
-    schema = WebBundle.model_json_schema()
+def _schema_of(model: type[BaseModel]) -> JsonSchemaValue:
+    schema = model.model_json_schema()
     _drop_property_titles(schema)
     return schema
+
+
+def build_bundle_schema() -> JsonSchemaValue:
+    """JSON Schema of WebBundle; it references every type the page needs."""
+    return _schema_of(WebBundle)
+
+
+def build_actions_schema() -> JsonSchemaValue:
+    """JSON Schema of ActionsBundle, the page's second data file."""
+    return _schema_of(ActionsBundle)
 
 
 def export_schemas(output_directory: Path) -> list[Path]:
     """Write the schema files into `output_directory` and return their paths."""
     output_directory.mkdir(parents=True, exist_ok=True)
-    bundle_path = output_directory / BUNDLE_SCHEMA_FILENAME
-    bundle_path.write_text(json.dumps(build_bundle_schema(), indent=2) + "\n", encoding="utf-8")
-    return [bundle_path]
+    schemas = {
+        BUNDLE_SCHEMA_FILENAME: build_bundle_schema(),
+        ACTIONS_SCHEMA_FILENAME: build_actions_schema(),
+    }
+    paths = []
+    for filename, schema in schemas.items():
+        path = output_directory / filename
+        path.write_text(json.dumps(schema, indent=2) + "\n", encoding="utf-8")
+        paths.append(path)
+    return paths
 
 
 def main() -> int:

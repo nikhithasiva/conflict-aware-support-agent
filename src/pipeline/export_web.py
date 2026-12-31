@@ -1,4 +1,7 @@
-"""Command `export-web`: gather a finished test-split run into the one file the demo page reads."""
+"""Command `export-web`: gather the finished test-split runs into the files the demo page reads.
+
+`bundle.json` holds the answer pipelines; `actions.json` (see `export_actions`) the acting agent.
+"""
 
 import json
 from collections import Counter, defaultdict
@@ -13,6 +16,7 @@ from harness.models import TraceEvent
 from pipeline.config import REPOSITORY_ROOT, Config, load_config
 from pipeline.corpus import load_corpus
 from pipeline.dataset import load_contradictions, load_split_tickets
+from pipeline.export_actions import export_actions
 from pipeline.metrics import AGENT_PIPELINE
 from schemas.article import Article, ArticleMeta
 from schemas.bundle import BundleRun, FixListEntry, WebBundle
@@ -159,5 +163,7 @@ def export_web(config: Config, output: Path = DEFAULT_BUNDLE_PATH) -> Path:
 
 
 def main() -> int:
-    print(f"wrote {export_web(load_config())}")
+    config = load_config()
+    print(f"wrote {export_web(config)}")
+    print(f"wrote {export_actions(config)}")
     return 0

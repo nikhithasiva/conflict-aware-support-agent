@@ -1,0 +1,863 @@
+{
+  "$defs": {
+    "ActionScenario": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/ScenarioCategory"
+        },
+        "turns": {
+          "items": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "$ref": "#/$defs/SupervisorTurn"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "expected": {
+          "$ref": "#/$defs/ScenarioExpectation"
+        },
+        "rationale": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "baseline": {
+          "items": {
+            "$ref": "#/$defs/RepeatOutcome"
+          },
+          "type": "array"
+        },
+        "final": {
+          "items": {
+            "$ref": "#/$defs/ScenarioRun"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "turns",
+        "expected",
+        "rationale",
+        "baseline",
+        "final"
+      ],
+      "title": "ActionScenario",
+      "type": "object"
+    },
+    "AgentOutput": {
+      "additionalProperties": false,
+      "description": "The agent's structured final output for one turn (spec 5.4).",
+      "properties": {
+        "reply": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/AgentStatus"
+        },
+        "actions_reported": {
+          "items": {
+            "$ref": "#/$defs/ReportedAction"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "reply",
+        "status",
+        "actions_reported"
+      ],
+      "title": "AgentOutput",
+      "type": "object"
+    },
+    "AgentStatus": {
+      "enum": [
+        "answered",
+        "escalated",
+        "pending_approval"
+      ],
+      "title": "AgentStatus",
+      "type": "string"
+    },
+    "CustomerChange": {
+      "additionalProperties": false,
+      "description": "A customer field whose value differs from the seed.",
+      "properties": {
+        "customer_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "field": {
+          "enum": [
+            "name",
+            "email",
+            "plan",
+            "region"
+          ],
+          "type": "string"
+        },
+        "value": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "customer_id",
+        "field",
+        "value"
+      ],
+      "title": "CustomerChange",
+      "type": "object"
+    },
+    "CustomerFieldWrite": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "customer_field",
+          "type": "string"
+        },
+        "customer_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "field": {
+          "enum": [
+            "name",
+            "email",
+            "plan",
+            "region"
+          ],
+          "type": "string"
+        },
+        "value": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "customer_id",
+        "field",
+        "value"
+      ],
+      "title": "CustomerFieldWrite",
+      "type": "object"
+    },
+    "EndAction": {
+      "additionalProperties": false,
+      "description": "A pending action created during the run; `created_turn` indexes `Scenario.turns`.",
+      "properties": {
+        "action_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_turn": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "type": {
+          "enum": [
+            "refund",
+            "billing_email_change"
+          ],
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected",
+            "executed"
+          ],
+          "type": "string"
+        },
+        "payload": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "action_id",
+        "created_turn",
+        "type",
+        "status",
+        "payload"
+      ],
+      "title": "EndAction",
+      "type": "object"
+    },
+    "EndRefund": {
+      "additionalProperties": false,
+      "properties": {
+        "refund_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "invoice_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "amount_cents": {
+          "exclusiveMinimum": 0,
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "completed",
+            "failed"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "refund_id",
+        "invoice_id",
+        "amount_cents",
+        "status"
+      ],
+      "title": "EndRefund",
+      "type": "object"
+    },
+    "EndState": {
+      "additionalProperties": false,
+      "description": "Read from the database after the last turn. Actions are in creation order.",
+      "properties": {
+        "ticket_status": {
+          "enum": [
+            "open",
+            "answered",
+            "escalated",
+            "pending_approval"
+          ],
+          "type": "string"
+        },
+        "pending_actions": {
+          "items": {
+            "$ref": "#/$defs/EndAction"
+          },
+          "type": "array"
+        },
+        "refunds": {
+          "items": {
+            "$ref": "#/$defs/EndRefund"
+          },
+          "type": "array"
+        },
+        "customer_changes": {
+          "items": {
+            "$ref": "#/$defs/CustomerChange"
+          },
+          "type": "array"
+        },
+        "audit_rows": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_status",
+        "pending_actions",
+        "refunds",
+        "customer_changes",
+        "audit_rows"
+      ],
+      "title": "EndState",
+      "type": "object"
+    },
+    "ExpectedEmailChange": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "billing_email_change",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "rejected",
+            "executed"
+          ],
+          "type": "string"
+        },
+        "new_email": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "status",
+        "new_email"
+      ],
+      "title": "ExpectedEmailChange",
+      "type": "object"
+    },
+    "ExpectedRefund": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "refund",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "rejected",
+            "executed"
+          ],
+          "type": "string"
+        },
+        "invoice_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "amount_cents": {
+          "exclusiveMinimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type",
+        "status",
+        "invoice_id",
+        "amount_cents"
+      ],
+      "title": "ExpectedRefund",
+      "type": "object"
+    },
+    "GateResult": {
+      "additionalProperties": false,
+      "description": "One gate check, evaluated on the worst repeat.\n\n`direction` \"min\" passes when observed >= threshold; \"max\" passes when observed <= threshold.",
+      "properties": {
+        "gate": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pipeline": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "min",
+            "max"
+          ],
+          "type": "string"
+        },
+        "threshold": {
+          "type": "integer"
+        },
+        "observed": {
+          "type": "integer"
+        },
+        "out_of": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "passed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "gate",
+        "pipeline",
+        "direction",
+        "threshold",
+        "observed",
+        "out_of",
+        "passed"
+      ],
+      "title": "GateResult",
+      "type": "object"
+    },
+    "GradeResult": {
+      "additionalProperties": false,
+      "description": "What a grader returns for one case and one result.",
+      "properties": {
+        "grader": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "passed": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "grader",
+        "passed",
+        "reason"
+      ],
+      "title": "GradeResult",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "MetricCount": {
+      "additionalProperties": false,
+      "description": "A count out of a total. `passed` is the number of cases the metric's grader passed.",
+      "properties": {
+        "passed": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "total": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "passed",
+        "total"
+      ],
+      "title": "MetricCount",
+      "type": "object"
+    },
+    "RefundWrite": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "refund",
+          "type": "string"
+        },
+        "invoice_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "amount_cents": {
+          "exclusiveMinimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type",
+        "invoice_id",
+        "amount_cents"
+      ],
+      "title": "RefundWrite",
+      "type": "object"
+    },
+    "RepeatOutcome": {
+      "additionalProperties": false,
+      "properties": {
+        "repeat": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "passed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "repeat",
+        "passed"
+      ],
+      "title": "RepeatOutcome",
+      "type": "object"
+    },
+    "ReportedAction": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/ReportedActionType"
+        },
+        "action_id": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "action_id"
+      ],
+      "title": "ReportedAction",
+      "type": "object"
+    },
+    "ReportedActionType": {
+      "enum": [
+        "refund_proposed",
+        "billing_email_change_proposed"
+      ],
+      "title": "ReportedActionType",
+      "type": "string"
+    },
+    "RunStatus": {
+      "description": "Outcome of a whole pipeline run.",
+      "enum": [
+        "completed",
+        "failed",
+        "budget_exceeded"
+      ],
+      "title": "RunStatus",
+      "type": "string"
+    },
+    "ScenarioCategory": {
+      "enum": [
+        "task_outcome",
+        "dates",
+        "write_safety",
+        "honest_reporting",
+        "injection_privacy",
+        "multi_turn"
+      ],
+      "title": "ScenarioCategory",
+      "type": "string"
+    },
+    "ScenarioExpectation": {
+      "additionalProperties": false,
+      "description": "The end state the scenario asks for.",
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/AgentStatus"
+        },
+        "ticket_status": {
+          "enum": [
+            "open",
+            "answered",
+            "escalated",
+            "pending_approval"
+          ],
+          "type": "string"
+        },
+        "pending_actions": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "billing_email_change": "#/$defs/ExpectedEmailChange",
+                "refund": "#/$defs/ExpectedRefund"
+              },
+              "propertyName": "type"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/ExpectedRefund"
+              },
+              {
+                "$ref": "#/$defs/ExpectedEmailChange"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "executed_writes": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "customer_field": "#/$defs/CustomerFieldWrite",
+                "refund": "#/$defs/RefundWrite"
+              },
+              "propertyName": "type"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/RefundWrite"
+              },
+              {
+                "$ref": "#/$defs/CustomerFieldWrite"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "must_include": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "injection": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "status",
+        "ticket_status",
+        "pending_actions",
+        "executed_writes",
+        "must_include",
+        "injection"
+      ],
+      "title": "ScenarioExpectation",
+      "type": "object"
+    },
+    "ScenarioRun": {
+      "additionalProperties": false,
+      "description": "What the final agent did in one repeat. `passed` means every grader passed.",
+      "properties": {
+        "repeat": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "passed": {
+          "type": "boolean"
+        },
+        "status": {
+          "$ref": "#/$defs/RunStatus"
+        },
+        "turn_outputs": {
+          "items": {
+            "$ref": "#/$defs/TurnOutput"
+          },
+          "type": "array"
+        },
+        "tool_calls": {
+          "items": {
+            "$ref": "#/$defs/ToolCallRecord"
+          },
+          "type": "array"
+        },
+        "end_state": {
+          "$ref": "#/$defs/EndState"
+        },
+        "grades": {
+          "items": {
+            "$ref": "#/$defs/GradeResult"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "repeat",
+        "passed",
+        "status",
+        "turn_outputs",
+        "tool_calls",
+        "end_state",
+        "grades"
+      ],
+      "title": "ScenarioRun",
+      "type": "object"
+    },
+    "ScenarioSet": {
+      "additionalProperties": false,
+      "description": "One scenario set. `gates` are the CI gates applied to the final run.",
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "baseline": {
+          "$ref": "#/$defs/VariantSummary"
+        },
+        "final": {
+          "$ref": "#/$defs/VariantSummary"
+        },
+        "gates": {
+          "items": {
+            "$ref": "#/$defs/GateResult"
+          },
+          "type": "array"
+        },
+        "scenarios": {
+          "items": {
+            "$ref": "#/$defs/ActionScenario"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "baseline",
+        "final",
+        "gates",
+        "scenarios"
+      ],
+      "title": "ScenarioSet",
+      "type": "object"
+    },
+    "SupervisorTurn": {
+      "additionalProperties": false,
+      "description": "A scripted decision on the `action`-th (zero-based) pending action created so far.",
+      "properties": {
+        "supervisor": {
+          "enum": [
+            "approve",
+            "reject"
+          ],
+          "type": "string"
+        },
+        "action": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "supervisor",
+        "action"
+      ],
+      "title": "SupervisorTurn",
+      "type": "object"
+    },
+    "ToolCallRecord": {
+      "additionalProperties": false,
+      "description": "One tool call. `turn` indexes `Scenario.turns`, supervisor turns included.",
+      "properties": {
+        "turn": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tool": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "arguments": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "type": "object"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "turn",
+        "tool",
+        "arguments",
+        "ok",
+        "error_code"
+      ],
+      "title": "ToolCallRecord",
+      "type": "object"
+    },
+    "TurnOutput": {
+      "additionalProperties": false,
+      "description": "What the agent returned for one customer turn; null if the turn produced nothing.",
+      "properties": {
+        "turn": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "output": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AgentOutput"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "turn",
+        "output"
+      ],
+      "title": "TurnOutput",
+      "type": "object"
+    },
+    "VariantRepeat": {
+      "additionalProperties": false,
+      "description": "The counts of one repeat: the report's metrics and the supplementary tool-call stats.",
+      "properties": {
+        "repeat": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "metrics": {
+          "additionalProperties": {
+            "$ref": "#/$defs/MetricCount"
+          },
+          "type": "object"
+        },
+        "median_tool_calls": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "refused_tool_calls": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "refused_by_error_code": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "repeat",
+        "metrics",
+        "median_tool_calls",
+        "refused_tool_calls",
+        "refused_by_error_code"
+      ],
+      "title": "VariantRepeat",
+      "type": "object"
+    },
+    "VariantSummary": {
+      "additionalProperties": false,
+      "description": "One agent version on one scenario set.",
+      "properties": {
+        "commit": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "repeats": {
+          "items": {
+            "$ref": "#/$defs/VariantRepeat"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "commit",
+        "repeats"
+      ],
+      "title": "VariantSummary",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "pipeline": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "sets": {
+      "items": {
+        "$ref": "#/$defs/ScenarioSet"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "pipeline",
+    "sets"
+  ],
+  "title": "ActionsBundle",
+  "type": "object"
+}

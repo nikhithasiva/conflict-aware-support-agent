@@ -1,3 +1,4 @@
+import type { ActionsBundle } from "../types/ActionsBundle";
 import type { Report } from "../types/WebBundle";
 import type { WebBundle } from "../types/WebBundle";
 import {
@@ -7,6 +8,7 @@ import {
   metricKeys,
   metricLabel,
 } from "../lib/bundle";
+import { ActionsResults } from "./actions/ActionsResults";
 
 interface Column {
   pipeline: string;
@@ -160,7 +162,7 @@ function GatesTable({ report }: { report: Report }) {
   );
 }
 
-export function ResultsTab({ bundle }: { bundle: WebBundle }) {
+export function ResultsTab({ bundle, actions }: { bundle: WebBundle; actions?: ActionsBundle }) {
   const { report } = bundle;
   const columns = columnsOf(report);
   return (
@@ -184,6 +186,7 @@ export function ResultsTab({ bundle }: { bundle: WebBundle }) {
         <dt>Test runs so far</dt>
         <dd>{report.test_runs_so_far}</dd>
       </dl>
+      {actions && <ActionsResults bundle={actions} />}
     </div>
   );
 }
