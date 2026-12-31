@@ -128,10 +128,10 @@ export function LiveTab({ baseUrl }: { baseUrl: string }) {
         </p>
       )}
       {snapshot && (
-        <main className="columns live-columns">
-          <section className="panel" aria-labelledby="chat-heading">
+        <div className="live-columns">
+          <section className="card" aria-labelledby="chat-heading">
             <h2 id="chat-heading">Ticket chat</h2>
-            <label className="filter-select">
+            <label className="field">
               Ticket{" "}
               <select
                 value={ticketId ?? detail?.ticket.id ?? ""}
@@ -162,7 +162,7 @@ export function LiveTab({ baseUrl }: { baseUrl: string }) {
             <ApprovalQueue items={snapshot.approvals} deciding={deciding} onDecide={decide} />
             <AuditTrail entries={snapshot.audit} />
           </div>
-        </main>
+        </div>
       )}
     </>
   );

@@ -106,7 +106,7 @@ function fakeServer(options: Options = {}) {
 async function openLive() {
   vi.stubEnv("NEXT_PUBLIC_LIVE_API", BASE);
   render(<DemoApp bundle={buildBundle("abc123")} />);
-  fireEvent.click(screen.getByRole("button", { name: "Live" }));
+  fireEvent.click(screen.getByRole("link", { name: "Live" }));
   await screen.findByLabelText("Customer message");
 }
 
@@ -121,7 +121,7 @@ describe("public build", () => {
     const fetcher = vi.fn();
     vi.stubGlobal("fetch", fetcher);
     render(<DemoApp bundle={buildBundle("abc123")} />);
-    expect(screen.queryByRole("button", { name: "Live" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Live" })).toBeNull();
     expect(fetcher).not.toHaveBeenCalled();
   });
 });
@@ -139,7 +139,7 @@ describe("live mode", () => {
     release();
 
     const calls = await screen.findByRole("list", { name: "Tool calls, in order" });
-    expect(within(calls).getAllByRole("listitem").map((item) => item.textContent?.trim())).toEqual(
+    expect(within(calls).getAllByRole("listitem").map((item) => item.querySelector("code")?.textContent)).toEqual(
       ["get_ticket", "propose_refund"],
     );
     const messages = screen.getByRole("list", { name: "Messages on this ticket" }).textContent ?? "";
@@ -161,7 +161,7 @@ describe("live mode", () => {
     fireEvent.click(screen.getByRole("button", { name: "Approve" }));
 
     await screen.findByText("Nothing is waiting for approval.");
-    expect(await screen.findByText("Executed after approval")).toBeTruthy();
+    expect(await screen.findByText("Approved and carried out")).toBeTruthy();
     const call = fetcher.mock.calls.find(([url]) => url.endsWith("/approve"));
     expect(call?.[1]?.headers).toEqual({ "X-Role": "supervisor" });
   });
@@ -185,7 +185,7 @@ describe("live mode", () => {
     vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new TypeError("failed")));
     vi.stubEnv("NEXT_PUBLIC_LIVE_API", BASE);
     render(<DemoApp bundle={buildBundle("abc123")} />);
-    fireEvent.click(screen.getByRole("button", { name: "Live" }));
+    fireEvent.click(screen.getByRole("link", { name: "Live" }));
     expect((await screen.findByRole("alert")).textContent).toContain("Cannot reach the live API");
   });
 });

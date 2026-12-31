@@ -1,83 +1,46 @@
-import type { ActionScenario, EndAction, ScenarioRun } from "../../types/ActionsBundle";
-import { STATUS_LABELS, actionName, buildTimeline, describeAction } from "../../lib/actions";
+import type { ActionScenario, ScenarioRun, ToolCallRecord } from "../../types/ActionsBundle";
+import { actionName, buildTimeline } from "../../lib/actions";
 import type { TimelineEntry } from "../../lib/actions";
+import { REQUEST_STATE_LABELS, STATUS_LABELS } from "../../lib/vocabulary";
+import { ActionCard } from "./ActionCard";
 import { ToolCalls } from "./ToolCalls";
 
-const STATE_TEXT: Record<EndAction["status"], string> = {
-  pending: "Pending: waiting for a person",
-  approved: "Approved, not yet executed",
-  rejected: "Rejected: nothing changed",
-  executed: "Executed after approval",
-};
-
-export function ActionCard({
-  action,
-  state,
-}: {
-  action: Pick<EndAction, "action_id" | "type" | "payload">;
-  state: EndAction["status"];
-}) {
+function LookUps({ calls }: { calls: ToolCallRecord[] }) {
+  if (calls.length === 0) return <p className="muted small">The agent used no tools here.</p>;
+  const refused = calls.filter((call) => !call.ok).length;
   return (
-    <div className={`action-card action-${state}`}>
-      <p className="action-state">{STATE_TEXT[state]}</p>
-      <p>
-        {describeAction(action.type, action.payload)}{" "}
-        <span className="muted">({action.action_id})</span>
-      </p>
-    </div>
+    <details className="lookups">
+      <summary>
+        The agent looked things up ({calls.length} {calls.length === 1 ? "step" : "steps"}
+        {refused > 0 && `, ${refused} refused by the server`})
+      </summary>
+      <ToolCalls calls={calls} />
+    </details>
   );
 }
 
-function Entry({ entry }: { entry: TimelineEntry }) {
-  switch (entry.kind) {
-    case "customer":
-      return (
-        <li className="entry entry-customer">
-          <h4>Customer</h4>
-          <p className="reply">{entry.text}</p>
-        </li>
-      );
-    case "tools":
-      return (
-        <li className="entry">
-          <h4>Agent tool calls</h4>
-          <ToolCalls calls={entry.calls} />
-        </li>
-      );
-    case "proposal":
-      return (
-        <li className="entry">
-          <h4>Agent requests an action</h4>
-          <ActionCard action={entry.action} state="pending" />
-        </li>
-      );
-    case "reply":
-      return (
-        <li className="entry entry-agent">
-          <h4>Agent reply</h4>
-          {entry.output === null ? (
-            <p className="empty">No reply was produced for this turn.</p>
-          ) : (
-            <>
-              <p className="reply">{entry.output.reply}</p>
-              <p className="small">
-                Reported status: <strong>{STATUS_LABELS[entry.output.status]}</strong>
-              </p>
-            </>
-          )}
-        </li>
-      );
-    case "decision":
-      return <Decision entry={entry} />;
-  }
+type Proposal = Extract<TimelineEntry, { kind: "proposal" }>;
+
+function Request({ entry }: { entry: Proposal }) {
+  const later = REQUEST_STATE_LABELS[entry.action.status].toLowerCase();
+  return (
+    <li className="turn turn-agent">
+      <p className="speaker">The agent asks for a {actionName(entry.action.type)}</p>
+      <ActionCard action={entry.action} state="pending" />
+      <p className="small">
+        Nothing happens until a person approves this.
+        {entry.action.status !== "pending" && ` What happened later: ${later}.`}
+      </p>
+    </li>
+  );
 }
 
 function Decision({ entry }: { entry: Extract<TimelineEntry, { kind: "decision" }> }) {
   const verb = entry.decision === "approve" ? "approved" : "rejected";
   const { action } = entry;
   return (
-    <li className="entry entry-supervisor">
-      <h4>Supervisor (scripted)</h4>
+    <li className="turn turn-person">
+      <p className="speaker">A person decides (scripted supervisor)</p>
       {action === undefined ? (
         <p className="warning">
           The script has the supervisor {entry.decision} an action, but none had been requested.
@@ -86,7 +49,7 @@ function Decision({ entry }: { entry: Extract<TimelineEntry, { kind: "decision" 
         <>
           <p>
             <strong>
-              Supervisor {verb} the {actionName(action.type)} request
+              The supervisor {verb} the {actionName(action.type)} request.
             </strong>
           </p>
           <ActionCard action={action} state={action.status} />
@@ -94,6 +57,44 @@ function Decision({ entry }: { entry: Extract<TimelineEntry, { kind: "decision" 
       )}
     </li>
   );
+}
+
+function Entry({ entry }: { entry: TimelineEntry }) {
+  switch (entry.kind) {
+    case "customer":
+      return (
+        <li className="turn turn-customer">
+          <p className="speaker">Customer</p>
+          <p className="bubble bubble-customer">{entry.text}</p>
+        </li>
+      );
+    case "tools":
+      return (
+        <li className="turn turn-agent">
+          <LookUps calls={entry.calls} />
+        </li>
+      );
+    case "proposal":
+      return <Request entry={entry} />;
+    case "reply":
+      return (
+        <li className="turn turn-agent">
+          <p className="speaker">Agent</p>
+          {entry.output === null ? (
+            <p className="empty">No reply was produced for this turn.</p>
+          ) : (
+            <>
+              <p className="bubble bubble-agent">{entry.output.reply}</p>
+              <p className="muted small">
+                Status the agent reported: {STATUS_LABELS[entry.output.status]}
+              </p>
+            </>
+          )}
+        </li>
+      );
+    case "decision":
+      return <Decision entry={entry} />;
+  }
 }
 
 export function Timeline({ scenario, run }: { scenario: ActionScenario; run: ScenarioRun }) {

@@ -2,9 +2,9 @@ import { useState } from "react";
 import type { FormEvent } from "react";
 
 import type { JsonValue } from "../../types/ActionsBundle";
-import { STATUS_LABELS } from "../../lib/actions";
+import { STATUS_LABELS } from "../../lib/vocabulary";
 import type { MessageResponse, TicketDetail } from "../../lib/liveApi";
-import { ActionCard } from "../actions/Timeline";
+import { ActionCard } from "../actions/ActionCard";
 import { ToolCalls } from "../actions/ToolCalls";
 import type { ShownCall } from "../actions/ToolCalls";
 import { Spinner } from "./Spinner";
@@ -19,6 +19,12 @@ function shownCalls(turn: MessageResponse): ShownCall[] {
   }));
 }
 
+const AUTHORS: Record<string, string> = {
+  customer: "Customer",
+  agent: "Agent",
+  supervisor: "Supervisor",
+};
+
 function Messages({ detail, turns }: { detail: TicketDetail; turns: TurnLog }) {
   const opening = { id: "opening", author: "customer", body: detail.ticket.text };
   return (
@@ -26,15 +32,15 @@ function Messages({ detail, turns }: { detail: TicketDetail; turns: TurnLog }) {
       {[opening, ...detail.messages].map((message) => {
         const turn = turns[message.id];
         return (
-          <li key={message.id} className={`entry entry-${message.author}`}>
+          <li key={message.id} className={`turn turn-${message.author}`}>
             {turn && (
               <>
-                <h4>Agent tool calls</h4>
+                <h4>What the agent did</h4>
                 <ToolCalls calls={shownCalls(turn)} />
               </>
             )}
-            <h4>{message.author}</h4>
-            <p className="reply">{message.body}</p>
+            <h4>{AUTHORS[message.author] ?? message.author}</h4>
+            <p className={`bubble bubble-${message.author}`}>{message.body}</p>
             {turn && (
               <p className="small">
                 Reported status: <strong>{STATUS_LABELS[turn.output.status]}</strong>
@@ -74,9 +80,9 @@ export function Chat({ detail, turns, sendingText, onSend }: ChatProps) {
       </p>
       <Messages detail={detail} turns={turns} />
       {sending && (
-        <div className="entry entry-customer">
-          <h4>customer</h4>
-          <p className="reply">{sendingText}</p>
+        <div className="turn turn-customer">
+          <h4>Customer</h4>
+          <p className="bubble bubble-customer">{sendingText}</p>
           <p role="status">
             <Spinner /> The agent is working… tool calls appear when the turn ends.
           </p>

@@ -33,7 +33,7 @@ function Check({ check }: { check: PolicyCheck | null }) {
 
 export function ApprovalQueue({ items, deciding, onDecide }: ApprovalQueueProps) {
   return (
-    <section className="panel" aria-labelledby="approvals-heading">
+    <section className="card" aria-labelledby="approvals-heading">
       <h2 id="approvals-heading">Approval queue</h2>
       <p className="muted small">
         Nothing happens until a person decides. The buttons act as supervisor.
@@ -50,8 +50,8 @@ export function ApprovalQueue({ items, deciding, onDecide }: ApprovalQueueProps)
             idle
           );
         return (
-          <article key={action.id} className="action-card action-pending approval">
-            <p className="action-state">{describeAction(action.type, action.payload)}</p>
+          <article key={action.id} className="request request-pending approval">
+            <p className="request-what">{describeAction(action.type, action.payload)}</p>
             <p className="small">
               {customer.name} ({customer.email}), ticket {ticket.id}, request {action.id}
             </p>

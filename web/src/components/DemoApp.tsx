@@ -1,123 +1,96 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 import type { ActionsBundle } from "../types/ActionsBundle";
 import type { WebBundle } from "../types/WebBundle";
-import { defaultTicketId, isFixtureData, repeatNumbers } from "../lib/bundle";
-import type { GroupFilter } from "../lib/bundle";
+import { isFixtureData, repeatNumbers } from "../lib/bundle";
+import { defaultAnswerTicketId } from "../lib/examples";
+import type { Route, TabName } from "../lib/route";
+import { useHashRoute } from "../lib/useHashRoute";
 import { ActionsTab } from "./actions/ActionsTab";
+import { AnswersTab } from "./answers/AnswersTab";
 import { FixtureBanner } from "./FixtureBanner";
-import { FixList } from "./FixList";
-import { Lanes } from "./Lanes";
 import { LiveTab } from "./live/LiveTab";
-import { ResultsTab } from "./ResultsTab";
-import { TicketList } from "./TicketList";
+import { OverviewTab } from "./overview/OverviewTab";
+import { ResultsTab } from "./results/ResultsTab";
+import { TabIntro } from "./TabIntro";
+import { TabNav } from "./TabNav";
 import { TraceDrawer } from "./TraceDrawer";
-
-type TabName = "tickets" | "results" | "actions" | "live";
-
-const SUBTITLES: Record<TabName, string> = {
-  tickets:
-    "Recorded results: a plain retrieval bot against an agent that escalates when help articles contradict each other.",
-  results:
-    "Recorded results: a plain retrieval bot against an agent that escalates when help articles contradict each other.",
-  actions:
-    "Recorded runs: an agent that works a ticket with tools, and proposes refunds and email changes for a person to approve.",
-  live: "Live mode on this machine: every message runs the agent and costs an API call.",
-};
 
 interface DemoAppProps {
   bundle: WebBundle;
   actions?: ActionsBundle;
 }
 
+function availableTabs(hasActions: boolean, hasLive: boolean): TabName[] {
+  const tabs: TabName[] = ["overview", "answers"];
+  if (hasActions) tabs.push("actions");
+  tabs.push("results");
+  if (hasLive) tabs.push("live");
+  return tabs;
+}
+
 export function DemoApp({ bundle, actions }: DemoAppProps) {
   const liveApi = process.env.NEXT_PUBLIC_LIVE_API;
+  const tabs = availableTabs(actions !== undefined, Boolean(liveApi));
+  const { tab, items, navigate } = useHashRoute(tabs);
   const repeats = repeatNumbers(bundle.runs);
-  const [tab, setTab] = useState<TabName>("tickets");
-  const [filter, setFilter] = useState<GroupFilter>("all");
-  const [selectedId, setSelectedId] = useState(defaultTicketId(bundle.tickets));
   const [repeat, setRepeat] = useState(repeats[0] ?? 1);
   const [traceId, setTraceId] = useState<string | undefined>(undefined);
+  const mainRef = useRef<HTMLElement>(null);
 
-  const selectedTicket = bundle.tickets.find((ticket) => ticket.id === selectedId);
+  const requested = bundle.tickets.find((ticket) => ticket.id === items.answers);
+  const ticketId = requested?.id ?? defaultAnswerTicketId(bundle);
 
-  function selectTicket(ticketId: string) {
-    setSelectedId(ticketId);
-    setFilter("all");
-    setTab("tickets");
+  function openExample(route: Route) {
+    setRepeat(repeats[0] ?? 1);
+    navigate(route);
+    mainRef.current?.focus({ preventScroll: true });
   }
 
   return (
     <div className="app">
       {isFixtureData(bundle) && <FixtureBanner />}
       <header className="app-header">
-        <div>
-          <h1>{bundle.product_name}</h1>
-          <p className="muted">{SUBTITLES[tab]}</p>
-        </div>
-        <nav className="tabs" aria-label="Views">
-          <button type="button" aria-pressed={tab === "tickets"} onClick={() => setTab("tickets")}>
-            Tickets
-          </button>
-          <button type="button" aria-pressed={tab === "results"} onClick={() => setTab("results")}>
-            Results
-          </button>
-          {actions && (
-            <button
-              type="button"
-              aria-pressed={tab === "actions"}
-              onClick={() => setTab("actions")}
-            >
-              Agent actions
-            </button>
-          )}
-          {liveApi && (
-            <button type="button" aria-pressed={tab === "live"} onClick={() => setTab("live")}>
-              Live
-            </button>
-          )}
-        </nav>
-        {(tab === "tickets" || tab === "results") && (
-          <label className="repeat-select">
-            Repeat{" "}
-            <select value={repeat} onChange={(event) => setRepeat(Number(event.target.value))}>
-              {repeats.map((number) => (
-                <option key={number} value={number}>
-                  Run {number}
-                </option>
-              ))}
-            </select>
-          </label>
-        )}
+        <p className="brand">
+          <strong>{bundle.product_name}</strong>
+          <span>Conflict-aware support agent</span>
+        </p>
+        <TabNav tabs={tabs} current={tab} onOpen={(next) => navigate({ tab: next })} />
       </header>
-      {tab === "tickets" && (
-        <main className="columns">
-          <TicketList
-            tickets={bundle.tickets}
-            filter={filter}
-            selectedId={selectedId}
-            onFilterChange={setFilter}
-            onSelect={setSelectedId}
-          />
-          <Lanes
-            ticket={selectedTicket}
-            runs={bundle.runs}
+      <main ref={mainRef} tabIndex={-1}>
+        {tab === "overview" && (
+          <OverviewTab bundle={bundle} actions={actions} onOpen={openExample} />
+        )}
+        {tab === "answers" && (
+          <AnswersTab
+            bundle={bundle}
+            ticketId={ticketId}
             repeat={repeat}
-            articles={bundle.articles}
+            onRepeatChange={setRepeat}
+            onSelect={(item) => navigate({ tab: "answers", item }, "replace")}
             onViewTrace={setTraceId}
           />
-          <FixList entries={bundle.fix_list} articles={bundle.articles} onSelectTicket={selectTicket} />
-        </main>
-      )}
-      {tab === "results" && (
-        <main>
-          <ResultsTab bundle={bundle} actions={actions} />
-        </main>
-      )}
-      {tab === "actions" && actions && <ActionsTab bundle={actions} />}
-      {tab === "live" && liveApi && <LiveTab baseUrl={liveApi} />}
+        )}
+        {tab === "actions" && actions && (
+          <ActionsTab
+            bundle={actions}
+            scenarioId={items.actions}
+            onSelect={(item) => navigate({ tab: "actions", item }, "replace")}
+          />
+        )}
+        {tab === "results" && <ResultsTab bundle={bundle} actions={actions} />}
+        {tab === "live" && liveApi && (
+          <>
+            <TabIntro title="Live">
+              Live mode on this machine: send a message as the customer, then approve or reject what
+              the agent asks for. Every message runs the agent and costs an API call.
+            </TabIntro>
+            <LiveTab baseUrl={liveApi} />
+          </>
+        )}
+      </main>
       {traceId !== undefined && (
         <TraceDrawer
           traceId={traceId}

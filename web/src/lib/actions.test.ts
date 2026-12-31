@@ -4,28 +4,13 @@ import {
   buildTimeline,
   changedSinceBaseline,
   compareOutcome,
-  defaultScenarioId,
-  defaultSet,
   filterScenarios,
+  firstFailedRepeat,
   keyArguments,
 } from "./actions";
 import { buildActions, scenario } from "./testActions";
 
 const failing = scenario("s-9", { passes: false, baselinePasses: true });
-
-describe("defaults", () => {
-  it("opens round 2 on the first failed scenario", () => {
-    const set = defaultSet(buildActions());
-    expect(set?.id).toBe("round2");
-    expect(defaultScenarioId(set)).toBe("h-002");
-  });
-
-  it("prefers h-027 when the set has it", () => {
-    const set = buildActions().sets[1];
-    set.scenarios.push(scenario("h-027", { passes: true, baselinePasses: true }));
-    expect(defaultScenarioId(set)).toBe("h-027");
-  });
-});
 
 describe("filters", () => {
   const scenarios = buildActions().sets[1].scenarios;
@@ -71,10 +56,10 @@ describe("expected against actual", () => {
     const rows = compareOutcome(failing, failing.final[0]);
     const matches = Object.fromEntries(rows.map((item) => [item.label, item.matches]));
     expect(matches).toEqual({
-      "Reported status": true,
-      "Ticket status": true,
-      "Requested actions": false,
-      "Executed writes": false,
+      "What the agent reported": true,
+      "Where the ticket ended up": true,
+      "Requests sent for approval": false,
+      "Changes made to the account": false,
     });
     expect(rows[3].actual).toEqual(["Refund $39.00 on inv-1"]);
   });
@@ -84,5 +69,12 @@ describe("key arguments", () => {
   it("drops the ticket id and idempotency key and formats money", () => {
     const shown = keyArguments({ ticket_id: "t", idempotency_key: "k", amount_cents: 1200 });
     expect(shown).toEqual([{ name: "amount", value: "$12.00" }]);
+  });
+});
+
+describe("first failed run", () => {
+  it("is the earliest run that did not pass", () => {
+    expect(firstFailedRepeat(failing)).toBe(1);
+    expect(firstFailedRepeat(scenario("s-1", { passes: true, baselinePasses: true }))).toBeUndefined();
   });
 });

@@ -2,13 +2,13 @@ import type { AuditEntry } from "../../lib/liveApi";
 
 export function AuditTrail({ entries }: { entries: AuditEntry[] }) {
   return (
-    <section className="panel" aria-labelledby="audit-heading">
+    <section className="card" aria-labelledby="audit-heading">
       <h2 id="audit-heading">Audit trail</h2>
       {entries.length === 0 ? (
         <p className="empty">No calls have been made on this ticket.</p>
       ) : (
         <div className="table-wrap">
-          <table className="compact" aria-labelledby="audit-heading">
+          <table aria-labelledby="audit-heading">
             <thead>
               <tr>
                 <th scope="col">Time (UTC)</th>
@@ -23,7 +23,7 @@ export function AuditTrail({ entries }: { entries: AuditEntry[] }) {
                   <td>{entry.created_at.replace("T", " ").replace("Z", "")}</td>
                   <td>{entry.role}</td>
                   <td>{entry.tool}</td>
-                  <td className={entry.result_status === "ok" ? undefined : "fail"}>
+                  <td className={entry.result_status === "ok" ? undefined : "warning"}>
                     {entry.result_status}
                   </td>
                 </tr>

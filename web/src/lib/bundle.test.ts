@@ -11,7 +11,6 @@ import type {
 import {
   articleTitle,
   claimsFlaggedFirst,
-  defaultTicketId,
   falseEscalationCount,
   filterTickets,
   findResult,
@@ -19,7 +18,6 @@ import {
   matchesExpected,
   metricCellText,
   metricKeys,
-  metricLabel,
   repeatNumbers,
   sortFixList,
 } from "./bundle";
@@ -59,12 +57,6 @@ describe("metrics", () => {
   it("shows other metrics as passed over total", () => {
     expect(metricCellText("contradictions_caught", { passed: 9, total: 10 })).toBe("9/10");
     expect(metricCellText("contradictions_caught", undefined)).toBe("n/a");
-  });
-
-  it("labels known keys and falls back to the raw key", () => {
-    expect(metricLabel("answerable_not_escalated")).toBe("False escalations");
-    expect(metricLabel("near_conflict_not_escalated")).toBe("False escalations on near-conflicts");
-    expect(metricLabel("brand_new_metric")).toBe("brand_new_metric");
   });
 
   it("lists known keys first then unknown keys", () => {
@@ -118,12 +110,6 @@ describe("tickets", () => {
     expect(filterTickets(tickets, "clean").map((item) => item.id)).toEqual(["a", "c"]);
     expect(filterTickets(tickets, "all")).toHaveLength(3);
   });
-
-  it("defaults to the first conflict ticket", () => {
-    expect(defaultTicketId(tickets)).toBe("b");
-    expect(defaultTicketId([ticket("x", "clean")])).toBe("x");
-    expect(defaultTicketId([])).toBeUndefined();
-  });
 });
 
 describe("lookups", () => {
@@ -174,15 +160,5 @@ describe("claimsFlaggedFirst", () => {
 
   it("keeps order without a flagged pair", () => {
     expect(claimsFlaggedFirst(check, null).map((claim) => claim.article_id)).toEqual(["c", "a", "b"]);
-  });
-});
-
-describe("metricLabel", () => {
-  it("labels the quotes_verbatim diagnostic", () => {
-    expect(metricLabel("quotes_verbatim")).toBe("Quotes verbatim (diagnostic)");
-  });
-
-  it("falls back to the raw key for unknown metrics", () => {
-    expect(metricLabel("some_new_metric")).toBe("some_new_metric");
   });
 });

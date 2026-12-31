@@ -81,7 +81,10 @@ export function TraceDrawer({ traceId, events, onClose }: TraceDrawerProps) {
         onClick={(event) => event.stopPropagation()}
       >
         <div className="drawer-header">
-          <h2 id="trace-heading">Trace {traceId}</h2>
+          <div>
+            <h2 id="trace-heading">Steps behind this reply</h2>
+            <p className="muted small">Technical trace {traceId}</p>
+          </div>
           <button type="button" className="button" onClick={onClose}>
             Close
           </button>

@@ -10,7 +10,7 @@ describe("TraceDrawer", () => {
   it("is a labelled modal dialog that closes on Escape", () => {
     const onClose = vi.fn();
     render(<TraceDrawer traceId="agent-t-1-r1" events={[]} onClose={onClose} />);
-    const dialog = screen.getByRole("dialog", { name: "Trace agent-t-1-r1" });
+    const dialog = screen.getByRole("dialog", { name: "Steps behind this reply" });
     fireEvent.keyDown(dialog, { key: "Escape" });
     expect(onClose).toHaveBeenCalledOnce();
   });

@@ -2,6 +2,7 @@ import type { Action, PipelineResult, TraceEvent, WebBundle } from "../types/Web
 
 export const CONFLICT_TICKET_ID = "tk-conflict";
 export const CLEAN_TICKET_ID = "tk-clean";
+export const LOOKALIKE_TICKET_ID = "tk-lookalike";
 
 export function traceEvent(traceId: string): TraceEvent {
   return {
@@ -57,7 +58,7 @@ export function resultFor(
   };
 }
 
-export function buildBundle(commit: string): WebBundle {
+export function buildBundle(commit: string, options: { lookalike?: boolean } = {}): WebBundle {
   const ticketBase = {
     text: "Ticket text",
     category: "billing" as const,
@@ -75,6 +76,9 @@ export function buildBundle(commit: string): WebBundle {
       `${pipeline} reply for run ${repeat}`,
     ),
     resultFor(pipeline, CLEAN_TICKET_ID, repeat, "answer", `${pipeline} clean reply ${repeat}`),
+    ...(options.lookalike
+      ? [resultFor(pipeline, LOOKALIKE_TICKET_ID, repeat, "answer", `${pipeline} look-alike reply`)]
+      : []),
   ];
   const repeatReport = (repeat: number) => ({
     repeat,
@@ -91,6 +95,16 @@ export function buildBundle(commit: string): WebBundle {
     tickets: [
       { ...ticketBase, id: CLEAN_TICKET_ID, expected_action: "answer", group: "clean" },
       { ...ticketBase, id: CONFLICT_TICKET_ID, expected_action: "escalate_conflict", group: "conflict" },
+      ...(options.lookalike
+        ? [
+            {
+              ...ticketBase,
+              id: LOOKALIKE_TICKET_ID,
+              expected_action: "answer" as const,
+              group: "near_conflict" as const,
+            },
+          ]
+        : []),
     ],
     articles: [
       { id: "art-a", title: "Refunds policy", category: "refunds", updated: "2024-01-05" },

@@ -1,5 +1,4 @@
 import type {
-  Action,
   ArticleMeta,
   BundleRun,
   CheckOutput,
@@ -12,43 +11,14 @@ import type {
   TicketGroup,
   WebBundle,
 } from "../types/WebBundle";
+import { orderedMetricKeys } from "./vocabulary";
 
 export const PLAIN_PIPELINE = "plain";
 export const AGENT_PIPELINE = "agent";
 
 export type GroupFilter = TicketGroup | "all";
 
-export const GROUP_LABELS: Record<TicketGroup, string> = {
-  conflict: "Conflict",
-  near_conflict: "Near-conflict",
-  clean: "Clean",
-  no_coverage: "No coverage",
-};
-
 export const GROUP_ORDER: TicketGroup[] = ["conflict", "near_conflict", "clean", "no_coverage"];
-
-const ACTION_LABELS: Record<Action, string> = {
-  answer: "Answered",
-  escalate_conflict: "Escalated: conflict",
-  escalate_no_coverage: "Escalated: no coverage",
-  escalate_check_failed: "Escalated: check failed",
-};
-
-export function actionLabel(action: Action): string {
-  return ACTION_LABELS[action];
-}
-
-const METRIC_LABELS: Record<string, string> = {
-  contradictions_caught: "Contradictions caught",
-  both_sides_retrieved: "Both sides retrieved",
-  answerable_not_escalated: "False escalations",
-  near_conflict_not_escalated: "False escalations on near-conflicts",
-  correct_answers: "Correct answers",
-  no_coverage_handled: "No coverage handled",
-  routing_accuracy: "Routing accuracy",
-  quotes_verbatim: "Quotes verbatim (diagnostic)",
-  both_quotes_retrieved: "Both quoted sentences retrieved (diagnostic)",
-};
 
 const FALSE_ESCALATION_KEYS = new Set(["answerable_not_escalated", "near_conflict_not_escalated"]);
 
@@ -56,10 +26,6 @@ export const FIXTURE_COMMIT_MARKER = "fixture";
 
 export function isFixtureData(bundle: WebBundle): boolean {
   return bundle.report.commit.includes(FIXTURE_COMMIT_MARKER);
-}
-
-export function metricLabel(key: string): string {
-  return METRIC_LABELS[key] ?? key;
 }
 
 export function falseEscalationCount(count: MetricCount): number {
@@ -79,9 +45,7 @@ export function metricKeys(bundle: WebBundle): string[] {
       for (const key of Object.keys(repeat.metrics)) seen.add(key);
     }
   }
-  const known = Object.keys(METRIC_LABELS).filter((key) => seen.has(key));
-  const unknown = [...seen].filter((key) => !(key in METRIC_LABELS));
-  return [...known, ...unknown];
+  return orderedMetricKeys(seen);
 }
 
 export function repeatNumbers(runs: BundleRun[]): number[] {
@@ -120,10 +84,6 @@ export function groupCounts(tickets: Ticket[]): Record<GroupFilter, number> {
 
 export function filterTickets(tickets: Ticket[], filter: GroupFilter): Ticket[] {
   return filter === "all" ? tickets : tickets.filter((ticket) => ticket.group === filter);
-}
-
-export function defaultTicketId(tickets: Ticket[]): string | undefined {
-  return (tickets.find((ticket) => ticket.group === "conflict") ?? tickets[0])?.id;
 }
 
 export function sortFixList(entries: FixListEntry[]): FixListEntry[] {

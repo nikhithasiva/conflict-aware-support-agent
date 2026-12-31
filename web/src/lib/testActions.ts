@@ -102,6 +102,25 @@ export function scenario(
   };
 }
 
+/** Passes every run having requested one refund that is still waiting. */
+export function refundScenario(id: string): ActionScenario {
+  const base = scenario(id, { passes: true, baselinePasses: true });
+  const refund = {
+    action_id: "a-9",
+    created_turn: 0,
+    type: "refund" as const,
+    status: "pending" as const,
+    payload: { invoice_id: "inv-7", amount_cents: 1200 },
+  };
+  return {
+    ...base,
+    final: base.final.map((run) => ({
+      ...run,
+      end_state: { ...run.end_state, ticket_status: "pending_approval", pending_actions: [refund] },
+    })),
+  };
+}
+
 function variant(passed: number, total: number): VariantSummary {
   return {
     commit: "abc",
