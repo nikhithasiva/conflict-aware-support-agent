@@ -13,7 +13,7 @@ function MetricsTable({ bundle }: { bundle: WebBundle }) {
   return (
     <div className="table-wrap">
       <table className="metrics">
-        <caption>Answering questions: counts per run</caption>
+        <caption>Ordinary bot and this agent: every repeat</caption>
         <thead>
           <tr>
             <th scope="col" rowSpan={2}>
@@ -28,7 +28,7 @@ function MetricsTable({ bundle }: { bundle: WebBundle }) {
           <tr>
             {columns.map(({ pipeline, repeat }) => (
               <th scope="col" key={`${pipeline}-${repeat.repeat}`}>
-                Run {repeat.repeat}
+                Repeat {repeat.repeat}
               </th>
             ))}
           </tr>
@@ -83,16 +83,16 @@ export function AnswerResults({ bundle }: { bundle: WebBundle }) {
   return (
     <section className="card" aria-labelledby="answer-results-heading">
       <h3 id="answer-results-heading">Answering questions</h3>
-      <p className="muted">The plain bot against the conflict-aware agent on the same tickets.</p>
+      <p className="muted">The ordinary bot and this agent on the same tickets.</p>
       <MetricsTable bundle={bundle} />
       <details>
-        <summary>Cost, speed and pass marks</summary>
+        <summary>Cost, speed and minimum results</summary>
         <CostTable report={report} />
         <p className="muted small">
-          Cost is the figure Claude Code reports for each call; the runs used a subscription, so it
+          Cost is the figure Claude Code reports for each call; the tests used a subscription, so it
           was not billed.
         </p>
-        <GatesTable caption="Pass marks (gates)" gates={report.gates} />
+        <GatesTable caption="Minimum results" gates={report.gates} />
       </details>
     </section>
   );

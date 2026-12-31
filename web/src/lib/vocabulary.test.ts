@@ -9,6 +9,7 @@ import {
   metricWording,
   orderedMetricKeys,
   pipelineLabel,
+  setName,
   toolLabel,
 } from "./vocabulary";
 
@@ -25,6 +26,13 @@ describe("vocabulary", () => {
     expect(metricWording("both_quotes_retrieved").label).toBe(
       "Search found both conflicting sentences",
     );
+  });
+
+  it("names the two test sets in plain words and keeps an unknown label", () => {
+    expect(setName({ id: "round1", label: "Round 1" })).toBe("First test set");
+    expect(setName({ id: "round2", label: "Round 2 (harder)" })).toBe("Harder test set");
+    expect(setName({ id: "round3", label: "Round 3" })).toBe("Round 3");
+    expect(pipelineLabel("plain")).toBe("Ordinary bot");
   });
 
   it("falls back to the raw key for anything unknown", () => {

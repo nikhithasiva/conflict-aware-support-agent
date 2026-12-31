@@ -17,8 +17,8 @@ interface ScenarioListProps {
 
 const SHOW_LABELS: Record<ShowFilter, string> = {
   all: "All results",
-  failed: "Got wrong in any run",
-  changed: "Changed by tuning",
+  failed: "Got wrong at least once",
+  changed: "Changed in the improved version",
 };
 
 const CATEGORIES = Object.keys(CATEGORY_WORDING) as ScenarioCategory[];
@@ -62,7 +62,7 @@ function Filters({ scenarios, filter, onFilterChange }: ScenarioListProps) {
       </label>
       {filter.show === "changed" && (
         <p className="muted small">
-          It passed in a different number of runs than before tuning (the baseline).
+          It passed a different number of times than in the first version.
         </p>
       )}
     </>
@@ -74,16 +74,19 @@ export function ScenarioList(props: ScenarioListProps) {
   const visible = filterScenarios(scenarios, filter);
   return (
     <SidePanel
-      title="Scenarios"
+      title="Test cases"
       headingId="scenario-list-heading"
-      toggleLabel={`Choose another scenario (${scenarios.length})`}
+      toggleLabel={`Choose another test case (${scenarios.length})`}
       selection={selectedId}
     >
-      <Filters {...props} />
+      <details className="filters">
+        <summary>Filter the list</summary>
+        <Filters {...props} />
+      </details>
       {visible.length === 0 ? (
-        <p className="empty">No scenarios match these filters.</p>
+        <p className="empty">No test cases match these filters.</p>
       ) : (
-        <ul className="item-list" aria-label="Scenarios">
+        <ul className="item-list" aria-label="Test cases">
           {visible.map((scenario) => (
             <li key={scenario.id}>
               <button

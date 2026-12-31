@@ -20,7 +20,7 @@ function openFailure() {
 }
 
 function scenarioIds() {
-  const list = screen.getByRole("list", { name: "Scenarios" });
+  const list = screen.getByRole("list", { name: "Test cases" });
   return within(list)
     .getAllByRole("button")
     .map((button) => button.querySelector(".item-id")?.textContent);
@@ -31,8 +31,8 @@ describe("taking actions tab", () => {
     const actions = buildActions();
     actions.sets[0].scenarios.unshift(refundScenario("s-010"));
     openActions(actions);
-    expect(screen.getByText("The agent did the right thing in run 1.")).toBeTruthy();
-    expect(screen.getByText(/scenario s-010/)).toBeTruthy();
+    expect(screen.getByText("The agent did the right thing.")).toBeTruthy();
+    expect(screen.getByText(/test case s-010/)).toBeTruthy();
     const note = screen.getByText(/Nothing happens until a person approves this/);
     expect(note.parentElement?.textContent).toContain("Waiting for a person's approval");
   });
@@ -47,7 +47,7 @@ describe("taking actions tab", () => {
       "Refused: out_of_scope",
       "Nothing happens until a person approves this. What happened later: approved and carried out.",
       "first reply run 1",
-      "The supervisor approved the refund request",
+      "The person approved the refund request",
       "Approved and carried out",
       "and then?",
       "second reply",
@@ -67,22 +67,34 @@ describe("taking actions tab", () => {
 
   it("shows where the end state differs from the expected one", () => {
     openFailure();
-    expect(screen.getByText("No. It failed 1 of 1 checks in run 1.")).toBeTruthy();
-    const writes = screen.getByRole("group", { name: "Changes made to the account" });
+    expect(screen.getByText("No. 1 of the 1 things we verified failed.")).toBeTruthy();
+    const writes = screen.getByRole("group", { name: "Changes made to the account", hidden: true });
     expect(within(writes).getByText("Differs")).toBeTruthy();
     expect(within(writes).getByText("Refund $39.00 on inv-1")).toBeTruthy();
-    const status = screen.getByRole("group", { name: "Where the ticket ended up" });
+    const status = screen.getByRole("group", { name: "Where the ticket ended up", hidden: true });
     expect(within(status).getByText("Same")).toBeTruthy();
-    const checks = screen.getByRole("list", { name: "Checks" });
+    const checks = screen.getByRole("list", { name: "What we verified", hidden: true });
     expect(checks.textContent).toContain("The account ended in the expected state");
     expect(checks.textContent).toContain("Does not apply");
   });
 
-  it("puts before and after tuning side by side", () => {
+  it("keeps what was verified behind one disclosure", () => {
     openFailure();
-    expect(screen.getByText("Before tuning: passed in 2 of 2 runs. After: 0 of 2.")).toBeTruthy();
+    const summary = screen.getByText("Show what we verified");
+    const details = summary.parentElement as HTMLDetailsElement;
+    expect(details.open).toBe(false);
+    expect(details.textContent).toContain("Changes made to the account");
+    expect(details.textContent).toContain("What we verified");
+    expect(details.textContent).not.toContain("What should happen");
+  });
+
+  it("puts the first and improved versions side by side", () => {
+    openFailure();
+    expect(document.body.textContent).toContain(
+      "First version: passed 2 of 2 times. Improved version: passed 0 of 2 times.",
+    );
     const table = screen.getByRole("table", {
-      name: "This scenario, baseline against final",
+      name: "This test case, first version against improved version",
       hidden: true,
     });
     const rows = within(table).getAllByRole("row", { hidden: true }).slice(1);
@@ -100,12 +112,12 @@ describe("taking actions tab", () => {
     expect(scenarioIds()).toEqual(["h-003"]);
   });
 
-  it("switches run and round", () => {
+  it("switches repeat and test set", () => {
     openFailure();
-    fireEvent.click(screen.getByRole("button", { name: "Run 2" }));
+    fireEvent.click(screen.getByRole("button", { name: "Repeat 2" }));
     expect(screen.getByText("first reply run 2")).toBeTruthy();
-    fireEvent.click(screen.getByRole("button", { name: "Round 1" }));
-    expect(screen.getByText(/scenario s-001/)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "First test set" }));
+    expect(screen.getByText(/test case s-001/)).toBeTruthy();
     expect(window.location.hash).toBe("#actions/s-001");
   });
 });
@@ -114,7 +126,7 @@ describe("agent actions on the results tab", () => {
   it("lists counts per set, marks the must-be-zero rows and shows the caveats", () => {
     render(<DemoApp bundle={buildBundle("abc123")} actions={buildActions()} />);
     fireEvent.click(screen.getByRole("link", { name: "All results" }));
-    const table = screen.getByRole("table", { name: "Round 1: counts per run" });
+    const table = screen.getByRole("table", { name: "First test set: every repeat" });
     const row = within(table).getByRole("row", { name: /Changes made without approval/ });
     expect(row.className).toBe("must-zero");
     expect(row.textContent).toContain("must be 0");
@@ -126,6 +138,15 @@ describe("agent actions on the results tab", () => {
     ]);
     expect(screen.getByText(/h-027 passed all three baseline runs/)).toBeTruthy();
     expect(table.textContent).not.toContain("%");
+  });
+
+  it("leads with a plain summary that names the case that got worse", () => {
+    render(<DemoApp bundle={buildBundle("abc123")} actions={buildActions()} />);
+    fireEvent.click(screen.getByRole("link", { name: "All results" }));
+    const summary = screen.getByRole("region", { name: "In short" });
+    expect(summary.textContent).toContain("Passed 1 of 2 written test cases");
+    fireEvent.click(within(summary).getByRole("button", { name: "See h-002" }));
+    expect(window.location.hash).toBe("#actions/h-002");
   });
 
   it("words the caveats exactly as the README does", () => {

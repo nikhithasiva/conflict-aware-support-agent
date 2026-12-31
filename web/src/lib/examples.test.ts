@@ -6,12 +6,11 @@ import {
   defaultAnswerTicketId,
   defaultScenarioId,
   failedExample,
-  lookalikeExample,
   refundWaitingExample,
   successExample,
 } from "./examples";
 import { buildActions, refundScenario, scenario } from "./testActions";
-import { CLEAN_TICKET_ID, CONFLICT_TICKET_ID, LOOKALIKE_TICKET_ID, buildBundle } from "./testBundle";
+import { CLEAN_TICKET_ID, CONFLICT_TICKET_ID, buildBundle } from "./testBundle";
 
 describe("question examples", () => {
   it("finds a contradiction the plain bot answered and the agent handed over", () => {
@@ -23,11 +22,6 @@ describe("question examples", () => {
     const lastAgentRun = bundle.runs.filter((run) => run.pipeline === "agent").at(-1);
     for (const result of lastAgentRun?.results ?? []) result.action = "answer";
     expect(contradictionExample(bundle)).toBeUndefined();
-  });
-
-  it("finds a look-alike the agent answered, or nothing", () => {
-    expect(lookalikeExample(buildBundle("abc", { lookalike: true }))).toBe(LOOKALIKE_TICKET_ID);
-    expect(lookalikeExample(buildBundle("abc"))).toBeUndefined();
   });
 
   it("opens answers where the two bots differ", () => {

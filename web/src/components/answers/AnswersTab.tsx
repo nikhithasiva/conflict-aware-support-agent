@@ -3,7 +3,6 @@ import { useState } from "react";
 import type { WebBundle } from "../../types/WebBundle";
 import { repeatNumbers } from "../../lib/bundle";
 import type { GroupFilter } from "../../lib/bundle";
-import { RunPicker } from "../RunPicker";
 import { TabIntro } from "../TabIntro";
 import { FixList } from "./FixList";
 import { TicketDetail } from "./TicketDetail";
@@ -32,15 +31,8 @@ export function AnswersTab(props: AnswersTabProps) {
   return (
     <>
       <TabIntro title="Answering questions">
-        The same customer questions went to a plain bot and to the conflict-aware agent. Pick a
-        ticket to compare what each one did.
+        The same customer question, put to an ordinary bot and to this agent.
       </TabIntro>
-      <RunPicker
-        repeats={repeatNumbers(bundle.runs)}
-        repeat={repeat}
-        subject="ticket"
-        onChange={props.onRepeatChange}
-      />
       <div className="browser">
         <TicketList
           tickets={bundle.tickets}
@@ -53,6 +45,7 @@ export function AnswersTab(props: AnswersTabProps) {
           ticket={ticket}
           runs={bundle.runs}
           repeat={repeat}
+          onRepeatChange={props.onRepeatChange}
           articles={bundle.articles}
           onViewTrace={props.onViewTrace}
         />

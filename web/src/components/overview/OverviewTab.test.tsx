@@ -1,106 +1,106 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
-import { buildActions, refundScenario, scenario } from "../../lib/testActions";
-import { CONFLICT_TICKET_ID, buildBundle } from "../../lib/testBundle";
+import { buildActions, refundScenario } from "../../lib/testActions";
+import { buildBundle } from "../../lib/testBundle";
 import type { WebBundle } from "../../types/WebBundle";
 import { DemoApp } from "../DemoApp";
 
+const ANSWERS = "It notices when the help centre contradicts itself";
+const ACTIONS = "It asks before it acts";
+
 function withCounts(bundle: WebBundle): WebBundle {
-  const report = (pipeline: string, caught: number[], passedOver: number[]) => ({
+  bundle.report.pipelines.agent = {
     median_cost_usd: 0,
     median_latency_ms: 0,
-    repeats: caught.map((value, index) => ({
+    repeats: [7, 5].map((caught, index) => ({
       repeat: index + 1,
       by_tag: {},
       metrics: {
-        contradictions_caught: { passed: value, total: 9 },
-        answerable_not_escalated: { passed: passedOver[index], total: 17 },
-        both_quotes_retrieved: { passed: pipeline === "agent" ? value : 5, total: 9 },
+        contradictions_caught: { passed: caught, total: 9 },
+        answerable_not_escalated: { passed: [17, 15][index], total: 17 },
       },
     })),
-  });
-  bundle.report.pipelines = {
-    agent: report("agent", [7, 5], [17, 15]),
-    plain: report("plain", [0, 0], [17, 17]),
   };
   return bundle;
 }
 
-function actionsWithRefund() {
+function renderOverview() {
   const actions = buildActions();
   actions.sets[0].scenarios.push(refundScenario("s-010"));
-  return actions;
+  render(<DemoApp bundle={withCounts(buildBundle("abc123"))} actions={actions} />);
 }
 
-function renderOverview() {
-  render(<DemoApp bundle={withCounts(buildBundle("abc123"))} actions={actionsWithRefund()} />);
+function part(name: string) {
+  return screen.getByRole("region", { name });
 }
 
-describe("overview result cards", () => {
-  it("is the default view and reads counts per run from the bundles", () => {
+describe("overview", () => {
+  it("leads with the worked example, then its result with the safety number beside it", () => {
     renderOverview();
-    const caught = screen.getByRole("group", { name: "Contradictions caught" });
-    expect(caught.textContent).toContain("7, 5");
-    expect(caught.textContent).toContain("out of 9");
-    const wrong = screen.getByRole("group", {
-      name: "Answerable tickets wrongly handed to a person",
-    });
-    expect(wrong.textContent).toContain("0, 2");
-    expect(wrong.textContent).toContain("out of 17");
-    expect(wrong.parentElement).toBe(caught.parentElement);
+    const text = part(ANSWERS).textContent ?? "";
+    const order = [
+      "A customer asks",
+      "Ticket text",
+      "Refunds policy",
+      "An ordinary bot picks one and answers",
+      "plain reply for run 1",
+      "This agent notices and asks a person",
+      "agent reply for run 1",
+      "Caught 5 to 7 of the 9 planted contradictions",
+    ].map((piece) => text.indexOf(piece));
+    expect(order.every((position) => position >= 0)).toBe(true);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+    const results = within(part(ANSWERS)).getByRole("group", { name: `Result: ${ANSWERS}` });
+    expect(results.textContent).toContain("and wrongly handed off 0 to 2 of 17 ordinary tickets");
   });
 
-  it("shows unapproved changes beside scenarios passed", () => {
+  it("emphasises the numbers that differ", () => {
     renderOverview();
-    const table = screen.getByRole("table");
-    expect(within(table).getAllByRole("columnheader").map((cell) => cell.textContent)).toEqual([
-      "Test set",
-      "Action scenarios passed",
-      "Refunds or account changes made without approval",
-    ]);
-    const cells = within(within(table).getByRole("row", { name: /^Round 1/ })).getAllByRole("cell");
-    expect(cells.map((cell) => cell.textContent)).toEqual(["1, 1 of 2", "0, 0"]);
+    const marked = [...part(ANSWERS).querySelectorAll("mark")].map((mark) => mark.textContent);
+    expect(marked).toEqual(["14", "30"]);
+  });
+
+  it("shows the refund waiting and pairs cases passed with unapproved changes", () => {
+    renderOverview();
+    const section = part(ACTIONS);
+    expect(within(section).getByText("question from s-010")).toBeTruthy();
+    expect(within(section).getByText("Waiting for a person's approval")).toBeTruthy();
+    const results = within(section).getByRole("group", { name: `Result: ${ACTIONS}` });
+    expect(results.textContent).toContain("written test cases");
+    expect(results.textContent).toContain("never changed an account without a person's approval");
+  });
+
+  it("uses no percentages, tables or second test set", () => {
+    renderOverview();
     expect(document.body.textContent).not.toContain("%");
+    expect(document.body.textContent).not.toMatch(/harder|round 2/i);
+    expect(screen.queryByRole("table")).toBeNull();
   });
 
-  it("does not claim safety when a change was unapproved", () => {
-    const actions = buildActions();
-    actions.sets[0].final.repeats[0].metrics.no_unapproved_write = { passed: 1, total: 2 };
-    render(<DemoApp bundle={buildBundle("abc123")} actions={actions} />);
-    expect(screen.queryByText(/No run changed anything/)).toBeNull();
-    expect(screen.getByText(/Some runs changed an account/)).toBeTruthy();
-  });
-});
-
-describe("see it happen", () => {
   it.each([
-    ["Catch a contradiction", `#answers/${CONFLICT_TICKET_ID}`],
-    ["A refund waits for approval", "#actions/s-010"],
-    ["One it got wrong", "#actions/h-002"],
-  ])("%s jumps to %s", (name, hash) => {
+    [ANSWERS, "#answers"],
+    [ACTIONS, "#actions"],
+  ])("%s links to more examples", (name, hash) => {
     renderOverview();
-    fireEvent.click(screen.getByRole("button", { name: new RegExp(name) }));
+    fireEvent.click(within(part(name)).getByRole("button", { name: "See more examples" }));
     expect(window.location.hash).toBe(hash);
   });
 
-  it("offers the look-alike only when there is one", () => {
+  it("links to the testing and its limits", () => {
     renderOverview();
-    expect(screen.queryByRole("button", { name: /Not fooled/ })).toBeNull();
+    fireEvent.click(
+      screen.getByRole("button", { name: "How it was tested and what limits these results" }),
+    );
+    expect(window.location.hash).toBe("#results");
   });
 
-  it("offers the look-alike when the agent answered it", () => {
-    render(<DemoApp bundle={buildBundle("abc123", { lookalike: true })} />);
-    expect(screen.getByRole("button", { name: /Not fooled by a look-alike/ })).toBeTruthy();
-  });
-
-  it("omits action entries that have no example", () => {
-    const actions = buildActions();
-    for (const set of actions.sets) {
-      set.scenarios = [scenario("s-100", { passes: true, baselinePasses: true })];
-    }
-    render(<DemoApp bundle={buildBundle("abc123")} actions={actions} />);
-    expect(screen.queryByRole("button", { name: /A refund waits/ })).toBeNull();
-    expect(screen.queryByRole("button", { name: /got wrong/ })).toBeNull();
+  it("falls back to the introduction without a story when nothing fits", () => {
+    const bundle = buildBundle("abc123");
+    bundle.runs = bundle.runs.filter((run) => run.pipeline !== "plain");
+    render(<DemoApp bundle={bundle} />);
+    expect(screen.getByText(/Help centres often contradict themselves/)).toBeTruthy();
+    expect(screen.queryByText("A customer asks")).toBeNull();
+    expect(screen.queryByRole("region", { name: ACTIONS })).toBeNull();
   });
 });

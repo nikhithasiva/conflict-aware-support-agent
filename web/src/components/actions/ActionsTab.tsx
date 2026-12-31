@@ -10,7 +10,6 @@ import {
   findScenario,
   successExample,
 } from "../../lib/examples";
-import { RunPicker } from "../RunPicker";
 import { TabIntro } from "../TabIntro";
 import { OutcomePanel } from "./OutcomePanel";
 import { RoundPicker } from "./RoundPicker";
@@ -23,12 +22,6 @@ interface ActionsTabProps {
   bundle: ActionsBundle;
   scenarioId: string | undefined;
   onSelect: (scenarioId: string) => void;
-}
-
-function passedText(set: ScenarioSet, repeat: number): string {
-  const count = set.final.repeats.find((item) => item.repeat === repeat)?.metrics
-    .action_scenarios_passed;
-  return count ? `${count.passed} of ${count.total} scenarios passed` : "no count recorded";
 }
 
 interface ShortcutsProps {
@@ -60,7 +53,7 @@ export function ActionsTab({ bundle, scenarioId, onSelect }: ActionsTabProps) {
   const [chosen, setChosen] = useState<{ scenarioId: string; repeat: number }>();
   const found =
     findScenario(bundle, scenarioId) ?? findScenario(bundle, defaultActionId(bundle));
-  if (!found) return <p className="empty">No action runs are recorded.</p>;
+  if (!found) return <p className="empty">No action results are recorded.</p>;
   const { set, scenario } = found;
   const repeats = setRepeats(set);
   const repeat =
@@ -83,23 +76,15 @@ export function ActionsTab({ bundle, scenarioId, onSelect }: ActionsTabProps) {
   return (
     <>
       <TabIntro title="Taking actions">
-        Here the agent works on a customer&apos;s account. It can look things up and reply, but a
-        refund or billing email change is only a request until a person approves it. Pick a
-        scripted scenario to read what happened.
+        The agent works on a customer&apos;s account. Refunds and email changes need a person&apos;s
+        approval.
       </TabIntro>
-      <Shortcuts bundle={bundle} onSelect={select} />
       <div className="controls">
         <RoundPicker bundle={bundle} current={set} onChange={selectRound} />
-        <RunPicker
-          repeats={repeats}
-          repeat={repeat}
-          subject="scenario"
-          onChange={(next) => setChosen({ scenarioId: scenario.id, repeat: next })}
-        />
+        <Shortcuts bundle={bundle} onSelect={select} />
       </div>
       <p className="muted small">
-        Round 2 was written after round 1 proved too easy. {set.label}, run {repeat}:{" "}
-        {passedText(set, repeat)}.
+        The harder test set was written after the first one turned out to be too easy.
       </p>
       <div className="browser">
         <ScenarioList
@@ -112,11 +97,16 @@ export function ActionsTab({ bundle, scenarioId, onSelect }: ActionsTabProps) {
         />
         {run ? (
           <div className="stack">
-            <ScenarioView scenario={scenario} run={run} />
+            <ScenarioView
+              scenario={scenario}
+              run={run}
+              repeats={repeats}
+              onRepeatChange={(next) => setChosen({ scenarioId: scenario.id, repeat: next })}
+            />
             <OutcomePanel scenario={scenario} run={run} />
           </div>
         ) : (
-          <p className="empty">This run was not recorded.</p>
+          <p className="empty">This repeat was not recorded.</p>
         )}
       </div>
     </>

@@ -3,17 +3,17 @@ import { gateLabel, pipelineLabel } from "../../lib/vocabulary";
 import { Mark } from "../Mark";
 
 export function GatesTable({ caption, gates }: { caption: string; gates: GateResult[] }) {
-  if (gates.length === 0) return <p className="empty">No pass marks were evaluated.</p>;
+  if (gates.length === 0) return <p className="empty">No minimum results were set.</p>;
   return (
     <div className="table-wrap">
       <table>
         <caption>{caption}</caption>
         <thead>
           <tr>
-            <th scope="col">What is checked</th>
+            <th scope="col">What we verified</th>
             <th scope="col">Who</th>
-            <th scope="col">Pass mark</th>
-            <th scope="col">Worst run</th>
+            <th scope="col">Required</th>
+            <th scope="col">Worst repeat</th>
             <th scope="col">Result</th>
           </tr>
         </thead>

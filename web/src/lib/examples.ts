@@ -39,23 +39,6 @@ export function contradictionExample(bundle: WebBundle): string | undefined {
   );
 }
 
-function includesAll(reply: string, required: string[]): boolean {
-  const text = reply.toLowerCase();
-  return required.every((part) => text.includes(part.toLowerCase()));
-}
-
-/** In every run: a look-alike that the agent answered, with the required facts. */
-export function lookalikeExample(bundle: WebBundle): string | undefined {
-  return firstInEveryRun(
-    bundle,
-    (ticket, { agent }) =>
-      ticket.group === "near_conflict" &&
-      ticket.expected_action === "answer" &&
-      agent?.action === "answer" &&
-      includesAll(agent.reply, ticket.must_include),
-  );
-}
-
 export function defaultAnswerTicketId(bundle: WebBundle): string | undefined {
   const differs = () =>
     bundle.tickets.find((ticket) => {

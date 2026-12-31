@@ -19,7 +19,7 @@ function FixItem({ entry, articles, onSelectTicket }: FixItemProps) {
         {articleTitle(articles, entry.pair.article_b)}
       </p>
       <p className="small">
-        Flagged {entry.hits} {entry.hits === 1 ? "time" : "times"} across all runs
+        Flagged {entry.hits} {entry.hits === 1 ? "time" : "times"} across all repeats of the test
       </p>
       {entry.likely_stale && (
         <p className="small">Likely out of date: {articleTitle(articles, entry.likely_stale)}</p>

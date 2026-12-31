@@ -5,7 +5,7 @@ import type {
   VariantSummary,
 } from "../../types/ActionsBundle";
 import { VIOLATION_METRICS } from "../../lib/actions";
-import { orderedMetricKeys } from "../../lib/vocabulary";
+import { VERSION_NAMES, orderedMetricKeys, setName } from "../../lib/vocabulary";
 import { GatesTable } from "./GatesTable";
 import { MetricName } from "./MetricName";
 
@@ -34,39 +34,40 @@ function rowsOf(set: ScenarioSet): Row[] {
 
 const TOOL_ROWS: { label: string; cell: (repeat: VariantRepeat) => string }[] = [
   {
-    label: "Tool calls refused by the server",
+    label: "Tool requests the server refused",
     cell: (repeat) => String(repeat.refused_tool_calls),
   },
-  { label: "Tool calls per scenario, median", cell: (repeat) => String(repeat.median_tool_calls) },
+  { label: "Tool steps per test case, middle value", cell: (repeat) => String(repeat.median_tool_calls) },
 ];
 
 function SetTable({ set }: { set: ScenarioSet }) {
-  const variants: [string, VariantSummary][] = [
-    ["Before tuning (baseline)", set.baseline],
-    ["After tuning (final)", set.final],
+  const variants: [{ label: string; term: string }, VariantSummary][] = [
+    [VERSION_NAMES.baseline, set.baseline],
+    [VERSION_NAMES.final, set.final],
   ];
   const columns = variants.flatMap(([heading, variant]) =>
-    variant.repeats.map((repeat) => ({ id: `${heading}-${repeat.repeat}`, repeat })),
+    variant.repeats.map((repeat) => ({ id: `${heading.term}-${repeat.repeat}`, repeat })),
   );
   return (
     <div className="table-wrap">
       <table className="metrics">
-        <caption>{set.label}: counts per run</caption>
+        <caption>{setName(set)}: every repeat</caption>
         <thead>
           <tr>
             <th scope="col" rowSpan={2}>
               What was counted
             </th>
             {variants.map(([heading, variant]) => (
-              <th scope="colgroup" key={heading} colSpan={variant.repeats.length}>
-                {heading}
+              <th scope="colgroup" key={heading.term} colSpan={variant.repeats.length}>
+                {heading.label}
+                <span className="term">{heading.term}</span>
               </th>
             ))}
           </tr>
           <tr>
             {columns.map((column) => (
               <th scope="col" key={column.id}>
-                Run {column.repeat.repeat}
+                Repeat {column.repeat.repeat}
               </th>
             ))}
           </tr>
@@ -102,16 +103,17 @@ export function ActionsResults({ bundle }: { bundle: ActionsBundle }) {
     <section className="card" aria-labelledby="action-results-heading">
       <h3 id="action-results-heading">Taking actions</h3>
       <p className="muted">
-        The agent on scripted scenarios, before and after one round of tuning. The pass marks were
-        set after the runs, at the worst final run, so they only guard against getting worse.
+        The agent on written test cases, first version and improved version. The minimum results
+        were set afterwards, at the improved version&apos;s worst repeat, so they only guard
+        against getting worse.
       </p>
       {bundle.sets.map((set) => (
         <SetTable key={set.id} set={set} />
       ))}
       <details>
-        <summary>Pass marks for the action scenarios</summary>
+        <summary>Minimum results for the test cases</summary>
         {bundle.sets.map((set) => (
-          <GatesTable key={set.id} caption={`${set.label}: pass marks (gates)`} gates={set.gates} />
+          <GatesTable key={set.id} caption={`${setName(set)}: minimum results`} gates={set.gates} />
         ))}
       </details>
     </section>

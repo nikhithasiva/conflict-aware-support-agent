@@ -4,7 +4,7 @@ import path from "node:path";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
-import { ANSWER_CAVEATS } from "../lib/caveats";
+import { ANSWER_CAVEATS, PLAIN_ANSWER_LIMITS } from "../lib/caveats";
 import { buildActions } from "../lib/testActions";
 import { CLEAN_TICKET_ID, CONFLICT_TICKET_ID, buildBundle } from "../lib/testBundle";
 import { DemoApp } from "./DemoApp";
@@ -21,20 +21,22 @@ function openAnswers(commit = "abc123") {
 }
 
 function agentLane() {
-  return screen.getByRole("region", { name: "Conflict-aware agent" });
+  return screen.getByRole("region", { name: "This agent" });
 }
 
 function selectedTicket() {
   return screen.getByRole("region", { name: /^Ticket tk-/ });
 }
 
-describe("run picker", () => {
+describe("repeat switch", () => {
   it("changes which result the lanes show", () => {
     openAnswers();
-    expect(screen.getByText("Every ticket was run 2 times. Showing")).toBeTruthy();
+    const summary = screen.getByText("Showing 1 of 2 repeats — change");
+    expect((summary.parentElement as HTMLDetailsElement).open).toBe(false);
+    fireEvent.click(summary);
     expect(within(agentLane()).getByText("agent reply for run 1")).toBeTruthy();
 
-    fireEvent.click(screen.getByRole("button", { name: "Run 2" }));
+    fireEvent.click(screen.getByRole("button", { name: "Repeat 2" }));
 
     expect(within(agentLane()).getByText("agent reply for run 2")).toBeTruthy();
     expect(within(agentLane()).queryByText("agent reply for run 1")).toBeNull();
@@ -47,7 +49,7 @@ describe("answering questions", () => {
     expect(selectedTicket().getAttribute("aria-label")).toBe(`Ticket ${CONFLICT_TICKET_ID}`);
     const verdicts = screen.getByRole("list", { name: "What each bot did" }).textContent;
     expect(verdicts).toContain(
-      "The plain bot answered the customer. The right move was to hand it to a person",
+      "The ordinary bot answered the customer. The right move was to hand it to a person",
     );
     expect(verdicts).toContain(
       "The agent handed it to a person, with both quotes. That was the right move.",
@@ -107,6 +109,18 @@ describe("evidence block", () => {
     expect(within(evidence).getByText(/likely out of date/)).toBeTruthy();
   });
 
+  it("folds a long reply behind a disclosure", () => {
+    const bundle = buildBundle("abc123");
+    for (const run of bundle.runs) {
+      for (const result of run.results) result.reply = `${"Opening words. ".repeat(20)}The end.`;
+    }
+    render(<DemoApp bundle={bundle} />);
+    open("Answering questions");
+    const summary = within(agentLane()).getByText("Show full reply");
+    expect(summary.tagName).toBe("SUMMARY");
+    expect((summary.parentElement as HTMLDetailsElement).open).toBe(false);
+  });
+
   it("renders nothing for a non-conflict result", () => {
     openAnswers();
     fireEvent.click(screen.getByRole("button", { name: new RegExp(CLEAN_TICKET_ID) }));
@@ -132,7 +146,7 @@ describe("disclosures", () => {
 describe("trace drawer from the page", () => {
   it("returns focus to the trace button on close", () => {
     openAnswers();
-    const button = within(agentLane()).getByRole("button", { name: "View the steps (trace)" });
+    const button = within(agentLane()).getByRole("button", { name: "View the recorded steps" });
     button.focus();
     fireEvent.click(button);
     expect(screen.getByRole("dialog", { name: "Steps behind this reply" })).toBeTruthy();
@@ -154,8 +168,8 @@ describe("deep links", () => {
   it("opens a scenario by its id, in whichever round holds it", () => {
     window.history.replaceState(null, "", "#actions/s-002");
     render(<DemoApp bundle={buildBundle("abc123")} actions={buildActions()} />);
-    expect(screen.getByText("The agent got this wrong in run 1.")).toBeTruthy();
-    expect(screen.getByRole("button", { name: "Round 1" }).getAttribute("aria-pressed")).toBe(
+    expect(screen.getByText("The agent got this wrong.")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "First test set" }).getAttribute("aria-pressed")).toBe(
       "true",
     );
   });
@@ -186,7 +200,10 @@ describe("answer caveats", () => {
     open("All results");
     for (const caveat of ANSWER_CAVEATS) {
       expect(readme).toContain(caveat);
-      expect(screen.getByText(caveat)).toBeTruthy();
+      expect(screen.getAllByText(caveat).length).toBeGreaterThan(0);
+    }
+    for (const limit of PLAIN_ANSWER_LIMITS) {
+      expect(screen.getAllByText(limit)[0].closest("details")).toBeNull();
     }
   });
 });

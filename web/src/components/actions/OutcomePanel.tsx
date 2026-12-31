@@ -1,6 +1,6 @@
 import type { ActionScenario, ScenarioRun } from "../../types/ActionsBundle";
 import { compareOutcome, passedRepeats, runFor } from "../../lib/actions";
-import { graderLabel } from "../../lib/vocabulary";
+import { VERSION_NAMES, graderLabel } from "../../lib/vocabulary";
 import { Mark } from "../Mark";
 import { PassMark } from "./PassMark";
 
@@ -48,8 +48,8 @@ function Comparison({ scenario, run }: { scenario: ActionScenario; run: Scenario
 function Checks({ run }: { run: ScenarioRun }) {
   return (
     <>
-      <h4>Checks</h4>
-      <ul className="plain-list checks" aria-label="Checks">
+      <h4>What we verified</h4>
+      <ul className="plain-list checks" aria-label="What we verified">
         {run.grades.map((grade) => (
           <li key={grade.grader}>
             {grade.reason.startsWith(NOT_APPLICABLE) ? (
@@ -62,7 +62,7 @@ function Checks({ run }: { run: ScenarioRun }) {
         ))}
       </ul>
       <details>
-        <summary>What each check found</summary>
+        <summary>Why each one passed or failed</summary>
         <dl className="reasons">
           {run.grades.map((grade) => (
             <div key={grade.grader}>
@@ -78,50 +78,53 @@ function Checks({ run }: { run: ScenarioRun }) {
   );
 }
 
-function BaselineComparison({ scenario }: { scenario: ActionScenario }) {
-  const before = `${passedRepeats(scenario.baseline)} of ${scenario.baseline.length}`;
-  const after = `${passedRepeats(scenario.final)} of ${scenario.final.length}`;
+function passedTimes(passed: number, repeats: number): string {
+  return `passed ${passed} of ${repeats} times`;
+}
+
+function VersionSentence({ scenario }: { scenario: ActionScenario }) {
+  const { baseline, final } = scenario;
   return (
-    <>
-      <p>
-        Before tuning: passed in {before} runs. After: {after}.
-      </p>
-      <details>
-        <summary>Run by run, before and after tuning</summary>
-        <table>
-          <caption>This scenario, baseline against final</caption>
-          <thead>
-            <tr>
-              <th scope="col">Run</th>
-              <th scope="col">Before (baseline)</th>
-              <th scope="col">After (final)</th>
-            </tr>
-          </thead>
-          <tbody>
-            {scenario.baseline.map((outcome) => (
-              <tr key={outcome.repeat}>
-                <th scope="row">{outcome.repeat}</th>
-                <td>
-                  <PassMark passed={outcome.passed} />
-                </td>
-                <td>
-                  <PassMark passed={runFor(scenario, outcome.repeat)?.passed === true} />
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </details>
-    </>
+    <p>
+      {VERSION_NAMES.baseline.label}: {passedTimes(passedRepeats(baseline), baseline.length)}.{" "}
+      {VERSION_NAMES.final.label}: {passedTimes(passedRepeats(final), final.length)}.
+    </p>
+  );
+}
+
+function VersionTable({ scenario }: { scenario: ActionScenario }) {
+  return (
+    <table>
+      <caption>This test case, first version against improved version</caption>
+      <thead>
+        <tr>
+          <th scope="col">Repeat</th>
+          <th scope="col">{VERSION_NAMES.baseline.label}</th>
+          <th scope="col">{VERSION_NAMES.final.label}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {scenario.baseline.map((outcome) => (
+          <tr key={outcome.repeat}>
+            <th scope="row">{outcome.repeat}</th>
+            <td>
+              <PassMark passed={outcome.passed} />
+            </td>
+            <td>
+              <PassMark passed={runFor(scenario, outcome.repeat)?.passed === true} />
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   );
 }
 
 function verdictText(run: ScenarioRun): string {
+  if (run.passed) return "Yes. Everything we verified passed.";
   const applicable = run.grades.filter((grade) => !grade.reason.startsWith(NOT_APPLICABLE));
   const failed = applicable.filter((grade) => !grade.passed).length;
-  return run.passed
-    ? `Yes. It passed every check in run ${run.repeat}.`
-    : `No. It failed ${failed} of ${applicable.length} checks in run ${run.repeat}.`;
+  return `No. ${failed} of the ${applicable.length} things we verified failed.`;
 }
 
 export function OutcomePanel({ scenario, run }: { scenario: ActionScenario; run: ScenarioRun }) {
@@ -134,9 +137,13 @@ export function OutcomePanel({ scenario, run }: { scenario: ActionScenario; run:
       <p>
         <strong>What should happen:</strong> {scenario.rationale}
       </p>
-      <Comparison scenario={scenario} run={run} />
-      <Checks run={run} />
-      <BaselineComparison scenario={scenario} />
+      <VersionSentence scenario={scenario} />
+      <details>
+        <summary>Show what we verified</summary>
+        <Comparison scenario={scenario} run={run} />
+        <Checks run={run} />
+        <VersionTable scenario={scenario} />
+      </details>
     </section>
   );
 }

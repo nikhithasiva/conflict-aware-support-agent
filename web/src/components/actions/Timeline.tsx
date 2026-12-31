@@ -40,16 +40,16 @@ function Decision({ entry }: { entry: Extract<TimelineEntry, { kind: "decision" 
   const { action } = entry;
   return (
     <li className="turn turn-person">
-      <p className="speaker">A person decides (scripted supervisor)</p>
+      <p className="speaker">A person decides (played by the test script)</p>
       {action === undefined ? (
         <p className="warning">
-          The script has the supervisor {entry.decision} an action, but none had been requested.
+          The test script has a person {entry.decision} an action, but none had been requested.
         </p>
       ) : (
         <>
           <p>
             <strong>
-              The supervisor {verb} the {actionName(action.type)} request.
+              The person {verb} the {actionName(action.type)} request.
             </strong>
           </p>
           <ActionCard action={action} state={action.status} />

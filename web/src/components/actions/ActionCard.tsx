@@ -22,7 +22,7 @@ export function ActionCard({
     <div className={`request request-${state}`}>
       <p className="request-what">
         {describeAction(action.type, action.payload)}{" "}
-        <span className="muted small">({action.action_id})</span>
+        <span className="request-id muted small">({action.action_id})</span>
       </p>
       <p>
         <Mark tone={STATE_TONES[state]}>{REQUEST_STATE_LABELS[state]}</Mark>

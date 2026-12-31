@@ -55,7 +55,7 @@ export function DemoApp({ bundle, actions }: DemoAppProps) {
       <header className="app-header">
         <p className="brand">
           <strong>{bundle.product_name}</strong>
-          <span>Conflict-aware support agent</span>
+          <span>Support AI demo</span>
         </p>
         <TabNav tabs={tabs} current={tab} onOpen={(next) => navigate({ tab: next })} />
       </header>
@@ -80,7 +80,9 @@ export function DemoApp({ bundle, actions }: DemoAppProps) {
             onSelect={(item) => navigate({ tab: "actions", item }, "replace")}
           />
         )}
-        {tab === "results" && <ResultsTab bundle={bundle} actions={actions} />}
+        {tab === "results" && (
+          <ResultsTab bundle={bundle} actions={actions} onOpen={openExample} />
+        )}
         {tab === "live" && liveApi && (
           <>
             <TabIntro title="Live">

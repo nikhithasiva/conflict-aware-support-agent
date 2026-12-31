@@ -1,4 +1,5 @@
 import type { ActionsBundle, ScenarioSet } from "../../types/ActionsBundle";
+import { setName } from "../../lib/vocabulary";
 
 interface RoundPickerProps {
   bundle: ActionsBundle;
@@ -18,7 +19,7 @@ export function RoundPicker({ bundle, current, onChange }: RoundPickerProps) {
             aria-pressed={set.id === current.id}
             onClick={() => onChange(set)}
           >
-            {set.label}
+            {setName(set)}
           </button>
         ))}
       </span>

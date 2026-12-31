@@ -1,6 +1,7 @@
 import type { ArticleMeta, PipelineResult } from "../../types/WebBundle";
 import { findArticle } from "../../lib/bundle";
 import { OUTCOME_LABELS } from "../../lib/vocabulary";
+import { ReplyBubble } from "../ReplyBubble";
 
 interface LaneProps {
   heading: string;
@@ -34,14 +35,14 @@ export function Lane({ heading, summary, result, articles, onViewTrace }: LanePr
       <h4 id={headingId}>{heading}</h4>
       <p className="muted small">{summary}</p>
       {!result ? (
-        <p className="empty">No result recorded for this ticket in this run.</p>
+        <p className="empty">No result recorded for this ticket in this repeat.</p>
       ) : (
         <>
           <p className={`chip chip-${result.action === "answer" ? "neutral" : "wait"}`}>
             {OUTCOME_LABELS[result.action]}
           </p>
           <p className="muted small">Reply sent to the customer:</p>
-          <p className="bubble bubble-agent">{result.reply}</p>
+          <ReplyBubble key={result.trace_id} reply={result.reply} />
           <Citations ids={result.citations} articles={articles} />
           <details>
             <summary>Show details</summary>
@@ -52,7 +53,7 @@ export function Lane({ heading, summary, result, articles, onViewTrace }: LanePr
               </>
             )}
             <button type="button" className="button" onClick={() => onViewTrace(result.trace_id)}>
-              View the steps (trace)
+              View the recorded steps
             </button>
           </details>
         </>

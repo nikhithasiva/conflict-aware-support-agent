@@ -5,7 +5,7 @@ const DID: Record<Action, string> = {
   answer: "answered the customer",
   escalate_conflict: "handed it to a person, with both quotes",
   escalate_no_coverage: "handed it to a person, saying no article covers it",
-  escalate_check_failed: "handed it to a person because its check could not be verified",
+  escalate_check_failed: "handed it to a person because it could not confirm its own check",
 };
 
 const RIGHT_MOVE: Record<Action, string> = {

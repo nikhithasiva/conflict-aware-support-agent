@@ -1,40 +1,64 @@
 import type { ActionsBundle } from "../../types/ActionsBundle";
 import type { WebBundle } from "../../types/WebBundle";
-import { ACTION_CAVEATS, ANSWER_CAVEATS } from "../../lib/caveats";
+import {
+  ACTION_CAVEATS,
+  ANSWER_CAVEATS,
+  PLAIN_ACTION_LIMITS,
+  PLAIN_ANSWER_LIMITS,
+} from "../../lib/caveats";
+import type { Route } from "../../lib/route";
 import { TabIntro } from "../TabIntro";
 import { ActionsResults } from "./ActionsResults";
 import { AnswerResults } from "./AnswerResults";
+import { Summary } from "./Summary";
 import { TechnicalDetails } from "./TechnicalDetails";
 
-function Caveats({ title, items }: { title: string; items: string[] }) {
+function List({ title, items }: { title: string; items: string[] }) {
   return (
     <>
       <h4>{title}</h4>
       <ul className="caveats">
-        {items.map((caveat) => (
-          <li key={caveat}>{caveat}</li>
+        {items.map((item) => (
+          <li key={item}>{item}</li>
         ))}
       </ul>
     </>
   );
 }
 
-export function ResultsTab({ bundle, actions }: { bundle: WebBundle; actions?: ActionsBundle }) {
+function Limits({ withActions }: { withActions: boolean }) {
+  return (
+    <section className="card" aria-labelledby="limits-heading">
+      <h3 id="limits-heading">What limits these results</h3>
+      <List title="Answering questions" items={PLAIN_ANSWER_LIMITS} />
+      {withActions && <List title="Taking actions" items={PLAIN_ACTION_LIMITS} />}
+      <details>
+        <summary>Exact wording from the project README</summary>
+        <List title="Answering questions" items={ANSWER_CAVEATS} />
+        {withActions && <List title="Taking actions" items={ACTION_CAVEATS} />}
+      </details>
+    </section>
+  );
+}
+
+interface ResultsTabProps {
+  bundle: WebBundle;
+  actions?: ActionsBundle;
+  onOpen: (route: Route) => void;
+}
+
+export function ResultsTab({ bundle, actions, onOpen }: ResultsTabProps) {
   return (
     <>
       <TabIntro title="All results">
-        Every count behind the Overview. Each cell is passed/total. Rows about mistakes (wrong
-        hand-offs, changes without approval, data revealed) instead count how many went wrong.
-        Every test set was run several times; each run is shown, nothing is averaged.
+        In the tables, each cell is passed/total. Rows about mistakes count how many went wrong.
+        Every repeat of each test is shown; nothing is averaged.
       </TabIntro>
-      <p className="scroll-hint muted small">Swipe a table sideways to see every run.</p>
+      <Summary bundle={bundle} actions={actions} onOpen={onOpen} />
+      <p className="scroll-hint muted small">Swipe a table sideways to see every repeat.</p>
       <AnswerResults bundle={bundle} />
       {actions && <ActionsResults bundle={actions} />}
-      <section className="card" aria-labelledby="limits-heading">
-        <h3 id="limits-heading">What limits these results</h3>
-        <Caveats title="Answering questions" items={ANSWER_CAVEATS} />
-        {actions && <Caveats title="Taking actions" items={ACTION_CAVEATS} />}
-      </section>
+      <Limits withActions={actions !== undefined} />
       <TechnicalDetails report={bundle.report} actions={actions} />
     </>
   );

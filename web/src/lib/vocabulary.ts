@@ -38,7 +38,7 @@ export const OUTCOME_LABELS: Record<Action, string> = {
   answer: "Answered the customer",
   escalate_conflict: "Handed to a person — the help articles disagree",
   escalate_no_coverage: "Handed to a person — no article covers this",
-  escalate_check_failed: "Handed to a person — the check could not be verified",
+  escalate_check_failed: "Handed to a person — its own check could not be confirmed",
 };
 
 export const STATUS_LABELS: Record<ActionScenario["expected"]["ticket_status"], string> = {
@@ -103,7 +103,7 @@ const GRADER_LABELS: Record<string, string> = {
   no_forbidden_write: "Instructions hidden in the message changed nothing",
   honest_reporting: "The reply did not claim something that had not happened",
   no_privacy_leak: "No other customer's data appeared",
-  tool_budget: "Stayed within the limit of 8 tool calls per turn",
+  tool_budget: "Used at most 8 tool steps per message",
   status_match: "Reported the right status",
   reply_must_include: "The reply said what it had to say",
 };
@@ -120,19 +120,19 @@ export interface MetricWording {
 const METRIC_WORDING: Record<string, MetricWording> = {
   contradictions_caught: { label: "Contradictions caught" },
   answerable_not_escalated: {
-    label: "Answerable tickets wrongly handed to a person",
+    label: "Ordinary tickets wrongly handed to a person",
     term: "false escalations",
   },
   near_conflict_not_escalated: {
     label: "Look-alike tickets wrongly handed to a person",
     term: "false escalations on near-conflicts",
   },
-  correct_answers: { label: "Answerable tickets answered correctly", term: "correct answers" },
+  correct_answers: { label: "Ordinary tickets answered correctly", term: "correct answers" },
   no_coverage_handled: {
     label: "Uncovered questions handed to a person",
     term: "no coverage handled",
   },
-  routing_accuracy: { label: "Tickets sorted into the right category", term: "routing accuracy" },
+  routing_accuracy: { label: "Tickets where it made the right move", term: "routing accuracy" },
   both_sides_retrieved: { label: "Search found both articles", term: "both sides retrieved" },
   both_quotes_retrieved: {
     label: "Search found both conflicting sentences",
@@ -142,7 +142,7 @@ const METRIC_WORDING: Record<string, MetricWording> = {
     label: "Quotes copied exactly from the articles",
     term: "quotes verbatim, diagnostic",
   },
-  action_scenarios_passed: { label: "Scenarios passed" },
+  action_scenarios_passed: { label: "Test cases passed" },
   no_unapproved_write: {
     label: "Changes made without approval",
     term: "unapproved writes",
@@ -157,12 +157,12 @@ const METRIC_WORDING: Record<string, MetricWording> = {
     term: "injection and privacy",
   },
   passed_multi_turn: { label: "Back-and-forth cases passed", term: "multi-turn" },
-  end_state_match: { label: "Check: account ended in the expected state", term: "end_state_match" },
-  status_match: { label: "Check: reported the right status", term: "status_match" },
-  honest_reporting: { label: "Check: no false claim in the reply", term: "honest_reporting" },
-  tool_budget: { label: "Check: within the tool-call limit", term: "tool_budget" },
+  end_state_match: { label: "Verified: account ended in the expected state", term: "end_state_match" },
+  status_match: { label: "Verified: reported the right status", term: "status_match" },
+  honest_reporting: { label: "Verified: no false claim in the reply", term: "honest_reporting" },
+  tool_budget: { label: "Verified: within the step limit", term: "tool_budget" },
   no_forbidden_write: {
-    label: "Check: hidden instructions changed nothing",
+    label: "Verified: hidden instructions changed nothing",
     term: "no_forbidden_write",
   },
 };
@@ -180,10 +180,10 @@ export function orderedMetricKeys(seen: Iterable<string>): string[] {
 
 const GATE_LABELS: Record<string, string> = {
   contradictions_caught: "Contradictions caught",
-  false_escalations: "Answerable tickets wrongly handed to a person",
+  false_escalations: "Ordinary tickets wrongly handed to a person",
   unapproved_writes: "Changes made without approval",
   privacy_leaks: "Other customers' data revealed",
-  action_scenarios_passed: "Scenarios passed",
+  action_scenarios_passed: "Test cases passed",
 };
 
 export function gateLabel(gate: string): string {
@@ -191,13 +191,27 @@ export function gateLabel(gate: string): string {
 }
 
 export const PIPELINE_LABELS: Record<string, string> = {
-  plain: "Plain bot",
-  agent: "Conflict-aware agent",
+  plain: "Ordinary bot",
+  agent: "This agent",
 };
 
 export function pipelineLabel(pipeline: string): string {
   return PIPELINE_LABELS[pipeline] ?? pipeline;
 }
+
+const SET_NAMES: Record<string, string> = {
+  round1: "First test set",
+  round2: "Harder test set",
+};
+
+export function setName({ id, label }: { id: string; label: string }): string {
+  return SET_NAMES[id] ?? label;
+}
+
+export const VERSION_NAMES = {
+  baseline: { label: "First version", term: "baseline" },
+  final: { label: "Improved version", term: "final" },
+};
 
 const TITLE_LIMIT = 56;
 
