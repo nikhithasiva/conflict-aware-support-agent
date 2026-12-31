@@ -24,8 +24,9 @@ jobs:
       - run: uv run mypy src
       - run: uv run pytest
       - run: uv run validate-data
-      # Re-scores the committed test run from the cache. No API key, no model calls.
-      - run: uv run evals --replay --gate
+      # Re-score the committed test runs from the cache. No API key, no model calls.
+      - run: uv run evals --replay --gate --suite all
+      - run: uv run evals --replay --gate --suite actions-hard
 
   web:
     name: Page type check, tests, build

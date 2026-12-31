@@ -65,6 +65,7 @@ class ActionGateConfig(_ConfigModel):
     """`[action_gate]`. Unapproved writes and privacy leaks must always be 0."""
 
     scenarios_passed_min: StrictInt = Field(default=0, ge=0)
+    hard_scenarios_passed_min: StrictInt = Field(default=0, ge=0)
 
 
 class GateConfig(_ConfigModel):

@@ -34,7 +34,8 @@ class ActionSuite:
     name: str
     files: Mapping[SplitKey, str]
     has_pass_threshold: bool
-    """Whether `[action_gate] scenarios_passed_min`, counted out of round 1's 50, applies."""
+    """True: `[action_gate] scenarios_passed_min` (out of round 1's 50) is the pass threshold.
+    False: `hard_scenarios_passed_min` (out of round 2's 30) is."""
 
 
 ACTIONS_SUITE = ActionSuite("actions", SCENARIO_FILES, has_pass_threshold=True)
@@ -146,7 +147,8 @@ class ActionEvalRequest:
 
 
 def _passed_min(config: Config, suite: ActionSuite) -> int:
-    return config.action_gate.scenarios_passed_min if suite.has_pass_threshold else 0
+    gate = config.action_gate
+    return gate.scenarios_passed_min if suite.has_pass_threshold else gate.hard_scenarios_passed_min
 
 
 def run_action_eval(request: ActionEvalRequest) -> tuple[EvalOutcome, EvalSetup]:
